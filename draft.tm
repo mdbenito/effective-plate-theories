@@ -1293,7 +1293,7 @@
   plate models <em|à la> <cite|friesecke_hierarchy_2006>. The proof is split
   into several theorems in Section <reference|sec:gamma-convergence-hierarchy>.
   For notation and details on <math|\<Gamma\>>-convergence via maps, see
-  <inactive|<reference|>>.
+  <todo|<inactive|<reference|sec:gamma-convergence>>>.
 
   <\theorem>
     <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>
@@ -1405,9 +1405,11 @@
     or <math|\<theta\>\<downarrow\>0>.
   </theorem>
 
-  <section|The limit for linear internal mismatch>
+  <subsection|The limit of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
+  for linear internal mismatch>
 
-  We choose now
+  To give some concrete examples of how <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
+  looks like, we choose now
 
   <\equation>
     <label|eq:linear-internal-stresses>B<around*|(|t|)>\<assign\>t*I<rsub|3>\<in\>\<bbb-R\><rsup|3\<times\>3>,
@@ -1436,8 +1438,10 @@
   This functional, where the elastic coefficients don't depend on the
   out-of-plane component, can model a monolayer material under thermal
   stress, see Figure <reference|fig:thermal-stress> and the discussion
-  leading to it. We will be studying this energy as a function of
-  <math|\<theta\>>.
+  leading to it. We will be mostly studying this energy (as a function of
+  <math|\<theta\>>) in the sequel, in particular in
+  <todo|<inactive|<reference|chap:minimisers>>> and
+  <todo|<inactive|<reference|chap:numerics>>>.
 
   <paragraph*|Separate variables in <math|Q<rsub|2>>>Assume now that
   <math|Q<rsub|2><around*|(|t,A|)>=f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|A|)>>
@@ -5278,6 +5282,83 @@
   Finally, we note that Korn's inequality does not hold for <math|p=1> (see
   <cite|ornstein_non-inequality_1962>).
 
+  <section|Using Mackey convergence>
+
+  <\definition>
+    <label|def:mackey-convergence>Let <math|\<Omega\>> be a
+    <math|\<sigma\>>-finite measure space and let
+    <math|<around*|(|f<rsub|n>|)>> be a sequence in
+    <math|L<rsup|\<infty\>><around*|(|\<Omega\>|)>> converging in measure to
+    <math|f\<in\>L<rsup|\<infty\>><around*|(|\<Omega\>|)>>. We say that
+    <math|f<rsub|n>> converges <dfn|boundedly in measure> or <dfn|in the
+    Mackey topology> provided that <math|f<rsub|n>\<rightarrow\>f> in measure
+    and <math|sup <around*|\<\|\|\>|f<rsub|n>|\<\|\|\>><rsub|\<infty\>>\<less\>\<infty\>>.
+  </definition>
+
+  Here's an application (used e.g. in <cite-detail|friesecke_theorem_2002|Theorem
+  6.1, p. 1482>):
+
+  <\lemma>
+    <label|lem:using-mackey-convergence>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|d>> be open and bounded,
+    <math|f,f<rsub|n>\<in\>L<rsup|2><around*|(|\<Omega\>|)>> and
+    <math|f<rsub|n>\<rightarrow\>f> boundedly in measure. Let
+    <math|G,G<rsub|n>\<in\>L<rsup|2><around*|(|\<Omega\>|)>> too and
+    <math|G<rsub|n>\<rightharpoonup\>G> weakly in
+    <math|L<rsup|2><around*|(|\<Omega\>|)>>. Then
+    <math|f<rsub|n>*G<rsub|n>,f*G\<in\>L<rsup|2><around*|(|\<Omega\>|)>> and
+
+    <\equation*>
+      f<rsub|n>*G<rsub|n>\<rightharpoonup\>f*G<text| in
+      >L<rsup|2><around*|(|\<Omega\>|)>.
+    </equation*>
+  </lemma>
+
+  <\proof>
+    Let <math|M\<assign\>sup<rsub|n> <around*|\<\|\|\>|f<rsub|n>|\<\|\|\>><rsub|\<infty\>>>.
+    Observe first that <math|<big|int><rsub|\<Omega\>><around*|\||f<rsub|n>*G<rsub|n>|\|><rsup|2>*\<mathd\>x\<leqslant\>M<rsup|2>*<around*|\<\|\|\>|G<rsub|n>|\<\|\|\>><rsup|2><rsub|2>\<less\>\<infty\>>
+    and analogously the product <math|f*G\<in\>L<rsup|2>>. Therefore these
+    are elements of the dual <math|<around*|(|L<rsup|2>|)><rprime|'>\<simeq\>L<rsup|2>>
+    and we may indeed attempt to show weak convergence. To this end we take
+    <math|\<psi\>\<in\>L<rsup|2><around*|(|\<Omega\>|)>> arbitrarily and
+    estimate the integral
+
+    <\equation*>
+      <big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G*f*\<psi\>|)>*\<mathd\>x=<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G<rsub|n>*f*\<psi\>|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:A<rsub|n>>+<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f*\<psi\>-G*f*\<psi\>*|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:B<rsub|n>>.
+    </equation*>
+
+    On the one hand, <math|f*\<psi\>\<in\>L<rsup|2>> thanks to
+    <math|f<rsub|n>> being uniformly bounded, and the <math|L<rsup|2>> weak
+    convergence <math|G<rsub|n>\<rightharpoonup\>G> then yields
+
+    <\equation*>
+      B<rsub|n>=<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>-G|)>*f*\<psi\>*\<mathd\>x\<rightarrow\>0.
+    </equation*>
+
+    On the other hand, we use Hölder's inequality and the fact that weakly
+    convergent sequences are bounded:
+
+    <\equation*>
+      A<rsub|n>\<leqslant\><around*|\<\|\|\>|G<rsub|n>|\<\|\|\>><rsub|2>*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>\<leqslant\>C*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>.
+    </equation*>
+
+    To estimate the integral <math|*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>>
+    we note that the sequence <math|f<rsub|n>*\<psi\>\<rightarrow\>f*\<psi\>>
+    in measure because <math|\<psi\>\<in\>L<rsup|2>> and the product of
+    sequences converging in measure (in a finite measure space) converges in
+    measure as well. Therefore <math|<around*|(|f<rsub|n>*\<psi\>-f*\<psi\>|)><rsup|2>\<rightarrow\>0>
+    in measure too and this last sequence is dominated by the function
+    <math|M*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|L<rsup|2>><rsup|2>>,
+    which is integrable because <math|<around*|\||\<Omega\>|\|>\<less\>\<infty\>>.
+    By the dominated convergence theorem:
+
+    <\equation*>
+      <big|int><rsub|\<Omega\>><around*|(|f<rsub|n>*\<psi\>-f*\<psi\>|)><rsup|2>*\<mathd\>x\<longrightarrow\>0,
+    </equation*>
+
+    and the proof is complete.
+  </proof>
+
   <section|<math|\<Gamma\>>-convergence via maps>
 
   To handle the difficulty of multiple domains of definition of the energies
@@ -6170,6 +6251,7 @@
 
 <\references>
   <\collection>
+    <associate|above level sets|<tuple|A.5|?>>
     <associate|assumption:Q3-ess-bounded|<tuple|c|17>>
     <associate|assumption:W0-smooth|<tuple|a|17>>
     <associate|assumption:domain-S|<tuple|3.7|58>>
@@ -6183,11 +6265,11 @@
     <associate|auto-15|<tuple|2|18>>
     <associate|auto-16|<tuple|2.1|21>>
     <associate|auto-17|<tuple|2.1|23>>
-    <associate|auto-18|<tuple|2.2|37>>
-    <associate|auto-19|<tuple|2.3|45>>
+    <associate|auto-18|<tuple|2.1.1|37>>
+    <associate|auto-19|<tuple|2.2|45>>
     <associate|auto-2|<tuple|1|5>>
-    <associate|auto-20|<tuple|2.4|46>>
-    <associate|auto-21|<tuple|2.5|51>>
+    <associate|auto-20|<tuple|2.3|46>>
+    <associate|auto-21|<tuple|2.4|51>>
     <associate|auto-22|<tuple|2.2|51>>
     <associate|auto-23|<tuple|3|56>>
     <associate|auto-24|<tuple|3.1|56>>
@@ -6208,9 +6290,10 @@
     <associate|auto-38|<tuple|A.4|85>>
     <associate|auto-39|<tuple|A.5|91>>
     <associate|auto-4|<tuple|1.1.1|5>>
-    <associate|auto-40|<tuple|A.5.1|93>>
-    <associate|auto-41|<tuple|B|?>>
+    <associate|auto-40|<tuple|A.6|93>>
+    <associate|auto-41|<tuple|A.6.1|?>>
     <associate|auto-42|<tuple|B|?>>
+    <associate|auto-43|<tuple|B|?>>
     <associate|auto-5|<tuple|1.2|6>>
     <associate|auto-6|<tuple|1.2.1|9>>
     <associate|auto-7|<tuple|1.2.2|10>>
@@ -6253,9 +6336,11 @@
     <associate|def:Q-bar|<tuple|2.3|17>>
     <associate|def:Q-bar-theta|<tuple|2.5|17>>
     <associate|def:finite-scaled-energy-lki|<tuple|2.11|23>>
-    <associate|def:gamma-convergence-via-maps|<tuple|A.9|81>>
+    <associate|def:gamma-convergence-via-maps|<tuple|A.11|81>>
+    <associate|def:mackey-convergence|<tuple|A.9|?>>
     <associate|def:scaled-in-out-of-plane-displacements|<tuple|2.6|18>>
     <associate|def:scaled-in-out-of-plane-displacements-theta|<tuple|2.7|19>>
+    <associate|dominated convergence theorem|<tuple|A.13|?>>
     <associate|eq:D2-at-0|<tuple|A.12|88>>
     <associate|eq:Gh-bounded|<tuple|2.12|24>>
     <associate|eq:Poincaré-convex|<tuple|3.8|58>>
@@ -6397,18 +6482,19 @@
     <associate|footnr-A.2|<tuple|A.2|85>>
     <associate|footnr-A.3|<tuple|A.3|86>>
     <associate|lem:Q3-Q2-psd-conv-anti|<tuple|A.3|77>>
-    <associate|lem:approx-rotations|<tuple|A.11|81>>
+    <associate|lem:approx-rotations|<tuple|A.13|81>>
     <associate|lem:convergence-in-distribution-of-det|<tuple|2.12|42>>
-    <associate|lem:gâteaux-fréchet|<tuple|A.14|84>>
-    <associate|lem:gâteaux-fréchet-second|<tuple|A.15|84>>
-    <associate|lem:identification-limiting-strain|<tuple|A.12|82>>
+    <associate|lem:gâteaux-fréchet|<tuple|A.16|84>>
+    <associate|lem:gâteaux-fréchet-second|<tuple|A.17|84>>
+    <associate|lem:identification-limiting-strain|<tuple|A.14|82>>
     <associate|lem:korn-poincaré|<tuple|3.10|64>>
-    <associate|lem:mean-value-gâteaux|<tuple|A.13|83>>
+    <associate|lem:mean-value-gâteaux|<tuple|A.15|83>>
     <associate|lem:momenta-of-M|<tuple|3.5|52>>
     <associate|lem:proj-q2-symgrad|<tuple|3.9|63>>
     <associate|lem:q2-scalar-product|<tuple|A.4|79>>
-    <associate|lem:rec-seq-dense-set|<tuple|A.10|81>>
+    <associate|lem:rec-seq-dense-set|<tuple|A.12|81>>
     <associate|lem:relaxation-Q3|<tuple|A.2|76>>
+    <associate|lem:using-mackey-convergence|<tuple|A.10|?>>
     <associate|lem:vanishing-strain-isometry|<tuple|2.11|42>>
     <associate|main-assumptions|<tuple|2.1|17>>
     <associate|pro:effective-q2bar|<tuple|3.3|51>>
@@ -6416,11 +6502,13 @@
     <associate|pro:qf-lower-upper-bounds|<tuple|6|75>>
     <associate|pro:qf-psd-iff-conv|<tuple|4|75>>
     <associate|pro:qf-psd-over-ker-orth|<tuple|5|75>>
+    <associate|product with an Lp function|<tuple|A.11|?>>
     <associate|property:energy-well-growth-below|<tuple|f|18>>
     <associate|property:frame invariance|<tuple|e|17>>
-    <associate|sec:gamma-convergence-hierarchy|<tuple|2.3|23>>
-    <associate|sec:gamma-convergence-interpolation|<tuple|2.4|37>>
+    <associate|sec:gamma-convergence-hierarchy|<tuple|2.2|23>>
+    <associate|sec:gamma-convergence-interpolation|<tuple|2.3|37>>
     <associate|sec:notation|<tuple|B|?>>
+    <associate|squares converge in measure|<tuple|A.12|?>>
     <associate|th:implicit-function|<tuple|3.8|58>>
     <associate|th:korn1|<tuple|A.8|80>>
     <associate|th:korn2|<tuple|A.7|80>>
