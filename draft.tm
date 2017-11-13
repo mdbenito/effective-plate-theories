@@ -6315,6 +6315,7 @@
     <associate|footnote-1.12|<tuple|1.12|14>>
     <associate|footnote-1.13|<tuple|1.13|?>>
     <associate|footnote-1.14|<tuple|1.14|?>>
+    <associate|footnote-1.15|<tuple|1.15|?>>
     <associate|footnote-1.2|<tuple|1.2|6>>
     <associate|footnote-1.3|<tuple|1.3|6>>
     <associate|footnote-1.4|<tuple|1.4|7>>
@@ -6358,6 +6359,7 @@
     <associate|footnr-1.12|<tuple|1.12|14>>
     <associate|footnr-1.13|<tuple|1.13|?>>
     <associate|footnr-1.14|<tuple|1.14|?>>
+    <associate|footnr-1.15|<tuple|1.15|?>>
     <associate|footnr-1.2|<tuple|1.2|6>>
     <associate|footnr-1.3|<tuple|1.3|6>>
     <associate|footnr-1.4|<tuple|1.4|7>>
@@ -6519,9 +6521,9 @@
 
       friesecke_hierarchy_2006
 
-      fonseca_modern_2007
-
       schmidt_plate_2007
+
+      fonseca_modern_2007
 
       friesecke_hierarchy_2006
 
