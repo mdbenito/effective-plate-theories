@@ -411,21 +411,24 @@
   <math|y<around*|(|x|)>=x+w<around*|(|x|)>>. Throughout we employ
   <dfn|Lagrangian coordinates>, i.e. wrt. <math|\<Omega\>>.
 
-  The fundamental assumption is that of <dfn|hyperelasticity>, namely that
-  any deformation which is not a <dfn|rigid body movement> (the composition
-  of a translation and a rotation) stores <dfn|elastic energy> into the body
-  which can be released after the extraneous conditions disappear. This
-  release will bring the body back to its <dfn|reference configuration>
-  <math|\<Omega\>>, without inducing any permanent modification to
-  it.<\footnote>
+  The fundamental assumption is that any deformation which is not a
+  <dfn|rigid body movement> (the composition of a translation and a rotation)
+  stores <dfn|elastic energy> into the body which can be released after the
+  extraneous conditions disappear. This release will bring the body back to
+  its <dfn|reference configuration> <math|\<Omega\>>, without inducing any
+  permanent modification to it.<\footnote>
     In case the properties of the body are changed after the forces disappear
     one speaks of <dfn|plastic> behaviour.
-  </footnote> The elastic energy is the integral of a <dfn|stored energy
-  density> <math|W>, which under mild assumptions turns out to be a function
-  only of the position <math|x\<in\>\<Omega\>> and the gradient of the
-  deformation <math|\<nabla\>y<around*|(|x|)>>. This function expresses the
-  relationship between <dfn|strains> (elongations and compressions in each
-  direction) and <dfn|stresses> (internal forces induced by the strains).
+  </footnote> If the reference configuration has zero elastic energy, we
+  speak of a <dfn|natural state>. The elastic energy is the integral over
+  <math|\<Omega\>> of a <dfn|stored energy density> <math|W>, which under
+  mild assumptions turns out to be a function only of the position
+  <math|x\<in\>\<Omega\>> and the gradient of the deformation
+  <math|\<nabla\>y<around*|(|x|)>>. When this is the case we speak of a
+  <dfn|hyperelastic> material. The function <math|W> expresses the
+  relationship between <dfn|strains> (local elongations and compressions in
+  each direction) and <dfn|stresses> (internal forces induced by the
+  strains).
 
   The strain is often modeled by the change in metric in the body wrt. the
   flat one due to the map <math|y>, via the so-called <dfn|Green -
@@ -453,10 +456,11 @@
   <dfn|linearly elastic> materials. In order to define <math|Q<rsub|3>> in
   terms of the gradients <math|\<nabla\>w> one needs so-called
   <dfn|constitutive relations> between stresses and strains, which may take
-  into account properties like <dfn|isotropy> (independence of axis along
-  which forces are exherted) and <dfn|homogeneity> (independence of constants
-  wrt. <math|x\<in\>\<Omega\>>). When isotropy is present, the symmetries
-  arising imply that the <math|Q<rsub|3>> has the form
+  into account properties like <dfn|isotropy> (the body exhibits no
+  \Ppreferred direction\Q along which responses are different) and
+  <dfn|homogeneity> (the body has the same behaviour at any
+  <math|x\<in\>\<Omega\>>). When isotropy occurs, the symmetries arising
+  imply that <math|Q<rsub|3>> has the form
 
   <\equation*>
     Q<rsub|3><around*|(|F|)>=\<lambda\>*tr<rsup|2>
