@@ -378,7 +378,8 @@
 
     <item><strong|Historical remarks> (?)
 
-    Euler-Bernoulli, Kirchhoff, von Kármán (biography somewhere)
+    Euler-Bernoulli, Kirchhoff, von Kármán (biography somewhere, also see
+    Antman's chapter on him)
   </enumerate>
 
   <strong|Don't forget>
@@ -504,19 +505,20 @@
   </equation*>
 
   (although it does satisfy the growth condition from above for <math|p=2>).
-  It was therefore of interest to relax conditions <eqref|eq:p-growth> in
-  some way, as was done in e.g. <cite|dal_maso_linearized_2002>.\ 
+  It is therefore of interest to relax conditions <eqref|eq:p-growth> in some
+  way, as was done in e.g. <cite|dal_maso_linearized_2002>.
+
+  Our framework considers\ 
 
   <todo|what about mine>
 
   Note that <todo|frame indifference implies>
   (<cite-detail|ciarlet_mathematical_1988|Ex 3.7 and Thm 4.8-1>) that
-  <math|W> cannot be convex, so that the problem of minimising the funtionals
-  <math|I<rsub|h>> under, say, Dirichlet boundary conditions, may have no
-  solution. The fact that this is not relevant for
-  <math|\<Gamma\>>-convergence, because it is only required that we have a
-  \Pdiagonally infimizing sequence\Q is, <todo|as already mentioned> one of
-  the key advantages of this method.
+  <math|W> cannot be convex, so that the problem of minimising the energy
+  under, say, Dirichlet boundary conditions, may have no solution. The fact
+  that this is not relevant for <math|\<Gamma\>>-convergence, because it is
+  only required that we have a \Pdiagonally infimizing sequence\Q is,
+  <todo|as already mentioned> one of the key advantages of this method.
 
   <section|Dimension reduction>
 
@@ -525,8 +527,12 @@
   no analytic solutions and unknown properties. It is true however that many
   physical applications exhibit a particularly simple structure, where one or
   two of the dimensions of the domain are relatively much larger than the
-  other, or where loads are mainly exherted along some principal axis or
-  plane. Here we focus on a particular class of them:<\footnote>
+  other; in the former cased one talks of <em|plates> and <em|shells> and in
+  the other of <em|ribbons> and <em|rods>. Additionally loads may be mainly
+  exherted along some principal axis or plane, thus allowing for additional
+  suppositions to be made with regard to the structure of strains, stresses
+  and their relationship. Here we focus on a particular class of
+  models:<\footnote>
     The following paragraphs follow Ÿ20.2 of the plates course <todo|by...>
   </footnote>
 
@@ -604,10 +610,12 @@
   rigorous estimates of the error made, nor rigorous procedures to assess
   their validity in specific applications. Also numerical methods, which in
   principle greatly benefit from the reduced number of degrees of freedom,
-  need to be adapted to avoid issues like <em|locking>. <todo|see section on
-  locking>
+  need to be adapted to avoid issues like <em|locking> and lack of
+  convergence due to bogus translation of boundary conditions from the
+  physical to the discrete domain (the <todo|Babushka, fix the name> paradox)
+  <todo|see section on numerical analysis>.
 
-  <paragraph|Fundamental questions for low-dimensional models>
+  <subsection|Fundamental questions for low-dimensional models>
 
   From the standpoint of applications, the first question to address is that
   of designing the right model for any given problem, i.e. of choosing the
@@ -615,9 +623,9 @@
   a given elastic object. This is of course a problem pervasive to all of
   mathematical modeling, but it is certainly acute for plate theories, where
   choices abound and application domains have to be determined with
-  heuristics: <em|how thin is this plate>, <em|what kinds of loads is it
-  subjected to>, <em|what are the maximal deformations expected>, <em|can we
-  assume that the strain-stress law is linear>, etc.<\footnote>
+  complicated heuristics: <em|how thin is this plate>, <em|what kinds of
+  loads is it subjected to>, <em|what are the maximal deformations expected>,
+  <em|can we assume that the strain-stress law is linear>, etc.<\footnote>
     Furthermore, even when the models are assumed given and one must only
     choose, many of the same questions arise, for instance if determining the
     validity of linear elastic approximations (as opposed to nonlinear or
@@ -627,10 +635,11 @@
 
   At the core of both classical and current engineering approaches for the
   derivation of lower dimensional models it the technique of making
-  principled a priori assumptions that the admissible displacement or stress
-  fields are of some particular form. By this means theories like e.g.
-  Bernoulli and Timoshenko beams, (linear / nonlinear) Kirchhoff-Love,
-  Reissner and Midlin and von Kármán plate theories have been obtained.
+  principled a priori assumptions about the structure of admissible
+  displacement and stress fields. Through great physical intuition, theories
+  like e.g. Bernoulli and Timoshenko beams, (linear / nonlinear)
+  Kirchhoff-Love, Reissner and Midlin and von Kármán plate theories were
+  developed and have been in use for over a century.
 
   From a mathematician's point of view and starting from the classical
   equations of continuum mechanics at least two classical approaches for the
@@ -640,7 +649,8 @@
   <\itemize-dot>
     <item>Direct estimation of the difference between 3D solutions and some
     given 2D solution by means of embeddings or restrictions. This was done
-    in the context of linear elasticity around the 1950-1970s.
+    in the context of linear elasticity around the 1950-1970s. <todo|what is
+    this?>
 
     <item>Formal asymptotic method: starting from a weak formulation of the
     equations, in a (formal) series expansion of 3D displacements in terms of
