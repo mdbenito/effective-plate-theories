@@ -5229,11 +5229,13 @@
 
   To handle the difficulty of multiple domains of definition of the energies
   we employ a simple technical device of defining infimizing and recovery
-  sequences for <math|\<Gamma\>>-convergence via special maps. We state the
-  definition and essential properties next. We say that a functional
-  \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>> is <dfn|proper> if
-  <math|F\<nequiv\>+\<infty\>> and <math|F<around*|(|w|)>\<gtr\>-\<infty\>>
-  always.
+  sequences for <math|\<Gamma\>>-convergence via special maps. Even though
+  this is not conceptually novel, it highlights and simultaneously gets rid
+  of the issue. We state the definition and essential properties next.
+
+  We say that a functional \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
+  is <dfn|proper> if <math|F\<nequiv\>+\<infty\>> and
+  <math|F<around*|(|w|)>\<gtr\>-\<infty\>> always.
 
   <\definition>
     <dueto|<cite|jerrard_critical_2009>><label|def:gamma-convergence-via-maps>Let
@@ -5288,6 +5290,8 @@
     maps <math|Q<rsup|h>> on a dense subset
     <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>>.
   </lemma>
+
+  <todo|Fundamental theorem about minimisers with this definition.>
 
   <section|Compactness and identification of limiting strain>
 
