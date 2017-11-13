@@ -470,9 +470,52 @@
 
   where <math|F=F<around*|(|\<nabla\>w|)>\<in\>\<bbb-R\><rsup|3\<times\>3>>
   is the strain tensor and <math|\<lambda\>,\<mu\>> are the <dfn|Lamé
-  constants>.
+  constants> of the material.
+
+  There are several other physically meaningful magnitudes related to these
+  constants, among which we mention <dfn|Young's modulus> <math|E> and
+  <dfn|Poisson's ratio> <math|\<nu\>> <todo|since we use them in the
+  simulations>. On the one hand, <math|E> is a measure of how the body reacts
+  to tensile or compressive stresses along the direction they are made in and
+  is roughly the quotient of stresses over strains. Since strains are
+  dimensionless, it has units of pressure <math|N/m<rsup|2>> or <math|Pa>. On
+  the other, <math|\<nu\>> is a measure of the tendency of materials to
+  compress in directions perpendicular to the direction of elongation (think
+  rubber) and is roughly the quotient of transverse strain to axial strain.
 
   <subsection|Some remarks on the conditions on the energy density>
+
+  Stored elastic energies require additional conditions to be physically
+  relevant. Most essential is <dfn|frame invariance>, which expresses the
+  fundamental property that properties of physical processes should not
+  depend on the observer. It is encoded as an invariance of the energy under
+  maps in <math|SO<around*|(|3|)>>
+
+  <\equation*>
+    W<around*|(|F|)>=W<around*|(|R*F|)><text| for all
+    >R\<in\>SO<around*|(|3|)>.
+  </equation*>
+
+  Note that frame invariance implies that <math|W> cannot be
+  convex,<\footnote>
+    See e.g. <cite-detail|ciarlet_mathematical_1988|Ex 3.7 and Thm 4.8-1>.
+  </footnote> so that the problem of minimising the energy under, say,
+  Dirichlet boundary conditions, may have no solution. This is however not
+  relevant for proofs using <math|\<Gamma\>>-convergence because it is only
+  required that we have a \Pdiagonally infimizing sequence\Q, which is one
+  very convenient feature of the method.
+
+  A second condition, particular to continuum mechanics is that of
+  <dfn|non-interpenetration> of matter, encoded as the requirement that the
+  energy be infinite whenever the deformation gradient <math|F> inverts the
+  orientation of a region: \ <math|W<around*|(|F|)>=\<infty\>> whenever
+  <math|det F\<leqslant\>0>. To further avoid infinite compression of volumes
+  it is actually required that
+
+  <\equation*>
+    W<around*|(|F|)>\<rightarrow\>\<infty\><text| as >det
+    <around*|\||F|\|>\<rightarrow\>0.
+  </equation*>
 
   As mentioned above, the simplest family of nonlinear hyperelastic models
   are the so-called <strong|Green - St.Venant> materials. In this model the
@@ -486,11 +529,8 @@
   </equation*>
 
   This choice of <math|W> has the ugly property of violating
-  non-interpenetration (since it does not hold that
-  <math|W<around*|(|F|)>\<rightarrow\>\<infty\>> as <math|det
-  <around*|\||F|\|>\<rightarrow\>0>) but has instead the good one of
-  satisfying natural (from the technical point of view) <dfn|<math|p>-growth
-  conditions>:
+  non-interpenetration but has instead the good one of satisfying natural
+  (from the technical point of view) <dfn|<math|p>-growth conditions>:
 
   <\equation>
     <label|eq:p-growth><choice|<tformat|<table|<row|<cell|W<around*|(|F|)>>|<cell|\<geqslant\>>|<cell|\<alpha\>*<around*|\||F|\|><rsup|p>-\<beta\>,>>|<row|<cell|W<around*|(|F|)>>|<cell|\<leqslant\>>|<cell|C*<around*|(|1+<around*|\||F|\|><rsup|p>|)>.>>>>>
@@ -505,24 +545,26 @@
 
   <\equation*>
     W<around*|(|F|)>=c<rsub|1>*<around*|\||sym
-    F|\|><rsup|2>+c<rsub|2>*<around*|(|tr F|)><rsup|2>
+    F|\|><rsup|2>+c<rsub|2>*<around*|(|tr F|)><rsup|2>,
   </equation*>
 
-  (although it does satisfy the growth condition from above for <math|p=2>).
-  It is therefore of interest to relax conditions <eqref|eq:p-growth> in some
+  although it does satisfy the growth condition from above for <math|p=2>. It
+  is therefore of interest to relax conditions <eqref|eq:p-growth> in some
   way, as was done in e.g. <cite|dal_maso_linearized_2002>.
 
-  Our framework considers\ 
+  Our framework essentially requires <math|W> to be frame invariant and
+  bounded below by the distance to <math|SO<around*|(|3|)>>:
 
-  <todo|what about mine>
+  <\equation*>
+    W<around*|(|x<rsub|3>;F|)>\<geqslant\>C*dist<rsup|2>
+    <around*|(|F,SO<around*|(|3|)>|)>,
+  </equation*>
 
-  Note that <todo|frame indifference implies>
-  (<cite-detail|ciarlet_mathematical_1988|Ex 3.7 and Thm 4.8-1>) that
-  <math|W> cannot be convex, so that the problem of minimising the energy
-  under, say, Dirichlet boundary conditions, may have no solution. The fact
-  that this is not relevant for <math|\<Gamma\>>-convergence, because it is
-  only required that we have a \Pdiagonally infimizing sequence\Q is,
-  <todo|as already mentioned> one of the key advantages of this method.
+  plus some other technical conditions related to the fact that <math|W>
+  depends on the third spatial component. This places us in the non-convex
+  setting, but with the potential to add non-intepenetration to the models if
+  required (however, given the small slope regimes we are interested in, this
+  is not very relevant for now)
 
   <section|Dimension reduction>
 
