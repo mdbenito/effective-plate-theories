@@ -2398,11 +2398,10 @@
 
   <\notation>
     Throughout this section, <math|Y\<assign\>X<rsub|u>\<times\>X<rsub|v>>
-    with the weak topologies as before. <math|\<theta\>\<gtr\>0> will denote
-    a positive parameter. For brevity we write
+    with the weak topologies. For brevity we write
     <math|A<rsub|\<theta\>>\<assign\><grs>
     u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>>
-    for the internal strain.
+    for the internal strain. <math|\<theta\>\<gtr\>0> as before.
   </notation>
 
   We now set to prove that the theory of von Kármán type with parameter
@@ -2410,8 +2409,7 @@
   <math|\<theta\>> approaches infinity, the optimal energy configurations
   approach those of the linearised Kirchhoff model, whereas as
   <math|\<theta\>> tends to zero they approach the linearised von Kármán
-  model. Our fist theorem in this direction is the following compactness
-  result:
+  model. Our fist theorem in this direction is the following result:
 
   <\theorem>
     <label|thm:compactness-interpolating><dueto|Compactness>Let
@@ -5812,7 +5810,7 @@
   And in the same manner as above we conclude that this expression yields the
   derivative <math|\<partial\><rsub|v>I<around*|(|u,v,\<theta\>|)>>.
 
-  <appendix|Notation>
+  <appendix|Notation><label|sec:notation>
 
   <todo|format all this>:
 
@@ -5848,8 +5846,8 @@
   <math|2\<times\>2> gradient or Jacobi matrix of <math|y> wrt. the first two
   variables.
 
-  <math|<grs> u=<frac|1|2><around*|(|\<nabla\>u+\<nabla\><rsup|\<Tau\>>
-  u|)>>, the symmetrised gradient of <math|u>.
+  <math|<grs> u=<frac|1|2><around*|(|\<nabla\>u+\<nabla\><rsup|\<top\>>
+  u|)>>, the symmetrised gradient of <math|u:\<bbb-R\><rsup|2>\<rightarrow\>\<bbb-R\><rsup|2>>.
 
   <math|\<nabla\><rsub|h> y=<around*|(|\<partial\><rsub|1>
   y,\<partial\><rsub|2> y,<frac*|1|h>*\<partial\><rsub|3>y|)>> with
