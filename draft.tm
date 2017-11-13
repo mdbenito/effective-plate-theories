@@ -748,7 +748,7 @@
 
   The literature on the derivation of effective theories via
   <math|\<Gamma\>>-convergence is vast, so we will focus on a few cornerstone
-  papers, and briefly mention others.
+  papers related to plate theories, while briefly mentioniong related ones.
 
   <subsubsection|Linear models>
 
@@ -789,7 +789,7 @@
   <math|J<rsub|h>=<frac|1|h>*J>)
 
   <\equation*>
-    J<rsup|\<beta\>><rsub|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>+1>>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|\<nabla\>y|)>
+    J<rsup|\<beta\>><rsub|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>+1>>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|\<nabla\>y|)>.
   </equation*>
 
   <paragraph*|<math|\<beta\>=0>><cite|le_dret_nonlinear_1995> is the first
@@ -819,26 +819,48 @@
   theory of pure bending under an isometry constraint. This estimate is at
   the core of most of the later developments in this area.
 
-  The study of prestrained plates in this regime begins in
-  <cite|schmidt_minimal_2007> using the techniques in
+  <paragraph*|<math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>>In their seminal
+  paper <cite|friesecke_hierarchy_2006>, the authors exploit the quantitative
+  geometric rigidity estimate of <cite|friesecke_theorem_2002> in a
+  systematic investigation of limits for the whole range of scalings
+  <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>. They also provide a
+  thorough (albeit succint) overview of the state of the art around 2006.
+
+  <subsubsection|Prestrained models>
+
+  The focus in this thesis is on materials whose reference configuration is
+  subjected to stresses (one speaks of <dfn|prestrained> or <dfn|prestressed>
+  bodies). Examples of this situations are heated materials, cristalisations
+  on top of a substrate or multilayered plates. Some of the previous work,
+  again sorted by scaling regime follows:
+
+  <paragraph*|<math|\<beta\>=2>>The study of prestrained plates in this
+  regime begins in <cite|schmidt_minimal_2007> using the techniques in
   <cite|friesecke_hierarchy_2006|pakzad_sobolev_2004>. The essential ansätze
   are that the stored energies are given either as
-  <math|W<around*|(|x<rsub|3>;F|)>=W<rsub|0><around*|(|a<rsub|0><around*|(|x<rsub|3>|)><rsup|-1>*F|)>>
-  or as <math|W<around*|(|x<rsub|3>;F|)>=W<rsub|0><around*|(|<around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>/h|)>|)><rsup|-1>*F|)>>
-  with <math|\<alpha\>=1> (the full range <math|\<alpha\>\<geqslant\>0> is
-  studied in <cite|vestner_effective_2012>), which can be thought to model
-  respectively thermal stress on a single material and stresses in
-  multilayered films due to mismatching energy wells. Notice that the second
-  energy is minimal whenever <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
-  and <math|W<rsub|0>> does not depend on the out-of-plane coordinate so that
-  elastic parameters remain constant along this direction. We observe three
-  important facts:
 
-  <\enumerate>
-    <item>The induced changes in the elastic constants are of \Ponly one
-    kind\Q and of first order. This might be used to model thermal effects
-    but not different materials stacked on top of one another, since this
-    requires multiple energy wells. This can be seen in the
+  <\equation*>
+    W<around*|(|x<rsub|3>;F|)>=W<rsub|0><around*|(|a<rsub|0><around*|(|x<rsub|3>|)><rsup|-1>*F|)>
+  </equation*>
+
+  or as
+
+  <\equation*>
+    W<around*|(|x<rsub|3>;F|)>=W<rsub|0><around*|(|<around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>/h|)>|)><rsup|-1>*F|)>
+  </equation*>
+
+  with <math|\<alpha\>=1> (the full range <math|\<alpha\>\<gtr\>0> is
+  partially studied in <cite|vestner_effective_2012>), which can be thought
+  to model respectively thermal stress on a single material and stresses in
+  multilayered films due to mismatching energy wells <todo|really? make up
+  your mind>. Notice that the second energy is minimal whenever
+  <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
+  and <math|W<rsub|0>> does not depend on the out-of-plane coordinate so that
+  the induced changes in the elastic constants are of \Ponly one kind\Q and
+  of first order. This might be used to model thermal effects but not
+  different materials stacked on top of one another, since this requires
+  multiple energy wells <todo|But I just said we have mismatching energy
+  wells!, this text is old, maybe I'm wrong here>. This can be seen in the
     <math|\<Gamma\>>-limit
 
     <\equation*>
@@ -846,44 +868,34 @@
     </equation*>
 
     with <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
-    explicitly given. This is a \Pspherical\Q or isotropic perturbation of
-    the shape tensor <math|II> (the second fundamental form of <math|y>) in
-    the bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>, which is
-    caused (determined) by the <math|x<rsub|3>> dependency in
-    <math|W<rsub|0>>.
+  explicitly given. This is a \Pspherical\Q or isotropic perturbation of the
+  shape tensor <math|II> (the second fundamental form of <math|y>) in the
+  bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>, which is caused
+  (determined) by the <math|x<rsub|3>> dependency in <math|W<rsub|0>>.
 
-    <item>For instance, this could model stationary heating from below with a
-    monotone <math|f>. The top layer would have a smaller factor inducing it
-    to contract (with a scaling of <math|h<rsup|\<alpha\>>>), while the lower
+  For instance, this could model stationary heating from below with a
+  monotone <math|f>. The top layer would have a smaller factor inducing it to
+  contract (with a scaling of <math|h<rsup|\<alpha\>>>), while the lower
     layer would tend to contract (again with a scaling of
-    <math|h<rsup|\<alpha\>>>). This would induce a curving of the material
-    into a slightly U-shaped figure.
+  <math|h<rsup|\<alpha\>>>). This would induce a curving of the material into
+  a slightly U-shaped figure.
 
     <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00002cm|<tuple|53111tmpt|130624tmpt>>|gr-geometry|<tuple|geometry|0.540428par|0.390322par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-transformation|<tuple|<tuple|1.0|0.0|0.0|0.0>|<tuple|0.0|0.980066577841242|-0.198669330795061|0.0>|<tuple|0.0|0.198669330795061|0.980066577841242|0.0>|<tuple|0.0|0.0|0.0|1.0>>|gr-arrow-end|\<gtr\>|gr-line-width|0.5ln|<graphics||<with|arrow-end|\<gtr\>|<line|<point|4.7|0.6>|<point|4.0|0.6>>>|<with|arrow-end|\<gtr\>|<line|<point|0.3|0.6>|<point|1.0|0.6>>>|<with|arrow-end|\<gtr\>|<line|<point|1|-0.7>|<point|0.3|-0.7>>>|<with|arrow-end|\<gtr\>|<line|<point|4|-0.7>|<point|4.7|-0.7>>>|<line|<point|-0.1|0>|<point|0.1|0.0>>|<math-at|0|<point|-0.36273|-0.12161>>|<math-at|<frac*|-h|2>|<point|-0.7908353571842|-1.1187620127991>>|<math-at|<frac*|h|2>|<point|-0.558426986557584|0.88547784774618>>|<math-at|x<rsub|3>|<point|0.10562299907395|2.05530376372536>>|<cline|<point|0|1>|<point|0.0|-1.0>|<point|5.0|-1.0>|<point|5.0|1.0>>|<with|dash-style|10|<line|<point|0|-2>|<point|0.0|-1.0>>>|<with|arrow-end|\<gtr\>|dash-style|10|<line|<point|0|1>|<point|0.0|2.0>>>|<math-at|\<Omega\>|<point|2.45749|-0.150034>>|<math-at|\<sim\>h<rsup|\<alpha\>>|<point|4.45771711954095|1.70732687210821>>|<with|arrow-end|\<gtr\>|dash-style|10|line-width|0.5ln|<spline|<point|4.32965|1.57927>|<point|4.23547698973095|1.26282803895954>|<point|4.27874268924024|0.6>>>|<with|arrow-end|\<gtr\>|dash-style|10|line-width|0.5ln|<spline|<point|4.32965|1.57927>|<point|3.71160683280142|0.135713458899013>|<point|4.29529302443778|-0.7>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|1|-2>|<point|0.9|-1.8>|<point|1.1|-1.4>|<point|1.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|2.0|-2.0>|<point|1.9|-1.8>|<point|2.1|-1.4>|<point|2.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|3.0|-2.0>|<point|2.9|-1.8>|<point|3.1|-1.4>|<point|3.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|4.0|-2.0>|<point|3.9|-1.8>|<point|4.1|-1.4>|<point|4.0|-1.1>>>>>|<label|fig:thermal-stress>Thermal
-    stresses (decreasing <math|f<around*|(|x<rsub|3>|)>>) induce
-    displacements of order <math|\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>>.>
+  stresses (decreasing <math|f<around*|(|x<rsub|3>|)>>) induce displacements
+  of order <math|\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>>.>
 
-    <item>In this situation the ground state <math|y<around*|(|x|)>=x> has
-    non-vanishing ground energy (e.g. due to the thermal stresses):
-    <math|\<nabla\>y=Id,II<around*|(|y|)>=0
-    <above|\<Rightarrow\>|<around*|(|\<ldots\>|)>>
+  In this situation the ground state <math|y<around*|(|x|)>=x> has
+  non-vanishing energy and <math|\<nabla\>y=Id,II<around*|(|y|)>=0
+  \<Rightarrow\><around*|(|\<ldots\>|)>\<Rightarrow\>
     Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>\<neq\>0>. In other words
     <math|F=Id\<nin\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>.
-  </enumerate>
 
-  \;
-
-  As a natural continuation, <cite|schmidt_plate_2007> extends this work with
-  stored energy densities depending on the out-of-plane coordinate
+  As a natural continuation of this work, <cite|schmidt_plate_2007> extends
+  it with stored energy densities depending on the out-of-plane coordinate
   <math|W<around*|(|x<rsub|3>;F|)>=W<around*|(|x<rsub|3>;F*<around*|(|I+h*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>>,
-  thus enabling models of true multilayered materials.
-
-  <paragraph*|<math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>>In their seminal
-  paper <cite|friesecke_hierarchy_2006>, the authors exploit the quantitative
-  geometric rigidity estimate of <cite|friesecke_theorem_2002> in a
-  systematic investigation of limits for the whole range of scalings
-  <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>. They also provide a
-  thorough (albeit succint) overview of the state of the art around 2006.
+  thus enabling models of true multilayered materials <todo|what about above,
+  do we have this or not by shifting the argument by
+  <math|<around*|(|1+h<rsup|\<alpha\>>f|)>?>>.
 
   <paragraph*|<math|\<beta\>=4>>Very closely related to our work in an
   interpolating theory (see <todo|Chapter...>), <cite|lewicka_foppl-von_2011>
