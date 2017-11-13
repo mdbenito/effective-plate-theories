@@ -976,57 +976,50 @@
 
   <section|The setting>
 
-  <\notation*>
-    For any matrix <math|A\<in\>\<bbb-R\><rsup|2\<times\>2>> or
-    <math|\<bbb-R\><rsup|3\<times\>2>> we write <math|<wide|A|^>> to denote
-    its completion by zeros to a square <math|3\<times\>3> matrix. For
-    vectors in <math|\<bbb-R\><rsup|2>> this means embedding in
-    <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>\<simeq\>\<bbb-R\><rsup|3>>.
-    If <math|A\<in\>\<bbb-R\><rsup|3\<times\>3>>, then
-    <math|<wide|A|\<check\>>> is its first <math|2\<times\>2> minor. A
-    subindex <math|s> denotes symmetrisation,
-    <math|A<rsub|s>\<assign\><around*|(|A+A<rsup|\<top\>>|)>/2>, while
-    <math|A<rsub|a>\<assign\><around*|(|A-A<rsup|\<top\>>|)>/2>. Vectors
-    <math|x\<in\>\<bbb-R\><rsup|3>> are decomposed as
-    <math|x=<around*|(|x<rprime|'>,x<rsub|3>|)>,x<rprime|'>=<around*|(|x<rsub|1>,x<rsub|2>|)>\<in\>\<bbb-R\><rsup|2>>.
-    <math|\<nabla\>> denotes differentiation wrt. <math|x<rprime|'>> and
-    <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,<frac|1|h>*\<partial\><rsub|3>|)>>.
+  <\note*>
+    See <inactive|<reference|sec:notation>> for notation.
+  </note*>
+
     We define <math|\<Omega\><rsub|1>\<assign\>S\<times\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<in\>\<bbb-R\><rsup|3>>
-    with <math|S> a bounded, simply connected <todo|?>, Lipschitz domain and
+  with <math|S\<subset\>\<bbb-R\><rsup|2>> a bounded, Lipschitz domain and
     set
 
     <\equation*>
       Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>,
     </equation*>
 
-    <\equation*>
-      X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|S;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|S;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|S;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
-    </equation*>
-
-    always with the weak topologies <todo|restriction to bounded subset,
-    where weak top metrisable...><\footnote>
-      Because the weak topology is not 1st countable, for
-      <math|\<Gamma\>>-convergence one argues that one may consider bounded
-      sets, where it is metrisable. E.g. for the lower bound one must
-      consider arbitrary sequences but it is easy to show that in fact one
-      may consider finite energy sequences.<todo|Do this and change the
-      definitions accordingly>
-    </footnote>, where
+  the space of deformations in the reference configuration. For
 
     <\equation*>
-      W<rsup|2,2><rsub|s\<nospace\>h><around*|(|S|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|S,\<bbb-R\>|)>:det
-      \<nabla\><rsup|2>v=0<text| a.e.>|}>.
+    \<alpha\>\<in\><around*|(|2,\<infty\>|)>,<text|<space|1em>>\<beta\>=2*\<alpha\>-2,
     </equation*>
 
-    Finally:
+  define the space of <dfn|admissible displacements>
 
     <\equation*>
-      \<alpha\>\<in\><around*|(|2,\<infty\>|)>,<text|<space|1em>>\<beta\>=2*\<alpha\>-2.
+    X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|S;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|S;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|S;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
     </equation*>
-  </notation*>
 
-  For all deformations <math|y\<in\>Y>, define the <dfn|scaled elastic
-  energies> per unit volume<\footnote>
+  where
+
+    <\equation*>
+    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|S|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|S,\<bbb-R\>|)>:det
+    \<nabla\><rsup|2>v=0<text| a.e.>|}>.
+    </equation*>
+
+  We consider always the weak topologies <todo|restriction to bounded subset,
+  where weak top metrisable...><\footnote>
+    Because the weak topology is not 1st countable, for
+    <math|\<Gamma\>>-convergence one argues that one may consider bounded
+    sets, where it is metrisable. E.g. for the lower bound one must consider
+    arbitrary sequences but it is easy to show that in fact one may consider
+    finite energy sequences.<todo|Do this and change the definitions
+    accordingly>
+  </footnote>,\ 
+
+  For any fixed scaling <math|\<alpha\>> and all deformations
+  <math|y\<in\>Y>, define the <dfn|scaled elastic energy> per unit
+  volume<\footnote>
     If we start with the energy per unit volume
 
     <\equation*>
@@ -1042,88 +1035,19 @@
   </footnote>:
 
   <\equation>
-    <label|eq:energies-lki>\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+    <label|eq:energies-lki>\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
     y<around*|(|x|)>|)>*\<mathd\>x,
   </equation>
 
   with energy density given by
 
   <\equation*>
-    W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>,
+    W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
   </equation*>
 
-  and <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>,
-  <math|W<rsub|0>> fulfilling Assumptions <reference|main-assumptions> below.
-  The Hessian
-
-  <\equation*>
-    Q<rsub|3><around*|(|t;F|)>\<assign\>D<rsup|2>
-    W<rsub|0><around*|(|t;I|)><around*|[|F,F|]>=<frac|\<partial\><rsup|2>
-    W<rsub|0><around*|(|t;I|)>|\<partial\>
-    F<rsub|i\<nocomma\>j>*\<partial\>*F<rsub|i\<nocomma\>j>>
-    F<rsub|i\<nocomma\>j>*F\<nocomma\><rsub|i\<nocomma\>j>,
-  </equation*>
-
-  for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,F\<in\>\<bbb-R\><rsup|3\<times\>3>>
-  is the quadratic form of linear elasticity theory, which results after a
-  linearisation of <math|W<rsub|0>> around the identity. Define
-  <math|Q<rsub|2>> to be the quadratic form on
-  <math|\<bbb-R\><rsup|2\<times\>2>> obtained by relaxation of
-  <math|Q<rsub|3>> among stretches in the <math|x<rsub|3>> direction:
-
-  <\equation*>
-    Q<rsub|2><around*|(|t;G|)>\<assign\><below|min|c\<in\>\<bbb-R\><rsup|3>>
-    Q<rsub|3><around*|(|t;<wide|G|^>+c\<otimes\>e<rsub|3>|)><text|, for
-    >t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,G\<in\>\<bbb-R\><rsup|2\<times\>2>,
-  </equation*>
-
-  where <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard
-  basis vectors. These maps are positive semidefinite, convex and vanish on
-  antisymmetric matrices (Lemma <reference|lem:Q3-Q2-psd-conv-anti>) and
-  there exists a continuous map <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
-  such that (Lemma <reference|lem:relaxation-Q3>):
-
-  <\equation*>
-    Q<rsub|2><around*|(|t;G|)>=Q<rsub|3><around*|(|t;<wide|G|^>+\<cal-L\><around*|(|t;G|)>\<otimes\>e<rsub|3>|)>.
-  </equation*>
-
-  Finally define for <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>>:
-
-  <\equation>
-    <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
-  </equation>
-
-  <\equation>
-    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
-  </equation>
-
-  and the relaxation
-
-  <\equation>
-    <label|eq:q2bar><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
-    <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
-  </equation>
-
-  Note that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> is Borel
-  measurable and bounded below by <math|0> and therefore
-  <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>\<circ\>F\<in\>L<rsup|1><around*|(|S|)>>
-  for all <math|F\<in\>L<rsup|p><around*|(|S|)>,p\<geqslant\>1>
-  <cite-detail|fonseca_modern_2007|Remark 5.3 p.329>. It is furthermore
-  convex<\footnote>
-    To see this, let <math|f<around*|(|F,A|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;A-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>
-    so that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>=min<rsub|A>
-    f<around*|(|F,A|)>> and let <math|F<rsub|1>,F<rsub|2>> and
-    <math|A<rsub|1>,A<rsub|2>> be arbitrary and
-    <math|\<lambda\>\<in\><around*|(|0,1|)>>. Then minimise the following
-    expression over <math|A<rsub|1>> and over <math|A<rsub|2>> to obtain the
-    result:
-
-    <\equation*>
-      <wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>|)>=<below|min|A>
-      f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,A|)>\<leqslant\>f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,\<lambda\>*A<rsub|1>+<around*|(|1-\<lambda\>|)>*A<rsub|2>|)>\<leqslant\>\<lambda\>*f<around*|(|F<rsub|1>,A<rsub|1>|)>+<around*|(|1-\<lambda\>|)>*f<around*|(|F<rsub|2>,A<rsub|2>|)>.
-    </equation*>
-  </footnote> and l.s.c. Our assumptions for the energy <math|W<rsub|0>> and
-  the internal misfit <math|B<rsup|h>> are:
+  Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
+  describes the <dfn|internal misfit> and <math|W<rsub|0>> the stored energy
+  density of the reference configuration. Our assumptions these are:
 
   <\assumptions>
     <label|main-assumptions>(<cite-detail|schmidt_plate_2007|Assumption 1.1>)
@@ -1196,8 +1120,8 @@
 
   We note in passing that these assumptions imply that the energy
   <math|W<rsub|0>> grows at most quadratically in a neighbourhood of
-  <math|SO<around*|(|3|)>>, i.e. for <math|<around*|\||F|\|>\<simeq\><sqrt|3>>
-  it holds that:<\footnote>
+  <math|SO<around*|(|3|)>>, i.e. for <math|<around*|\||F|\|>\<ll\>1> it holds
+  that:<\footnote>
     Indeed, by definition <math|dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>\<geqslant\><around*|\||I+F-I|\|><rsup|2>=<around*|\||F|\|><rsup|2>>
     and by Assumption <reference|assumption:W0-smooth> for <math|F>
     sufficiently close to <math|SO<around*|(|3|)>> we can do a Taylor
@@ -1217,8 +1141,81 @@
     <label|eq:quadratic-growth>W<rsub|0><around*|(|t;I+F|)>\<leqslant\>C*dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>.
   </equation>
 
-  For each <math|\<alpha\>\<in\><around*|(|2,\<infty\>|)>> we define the
-  <dfn|scaled and averaged in-plane> and <dfn|out-of-plane displacements>
+  The Hessian
+
+  <\equation*>
+    Q<rsub|3><around*|(|t;F|)>\<assign\>D<rsup|2>
+    W<rsub|0><around*|(|t;I|)><around*|[|F,F|]>=<frac|\<partial\><rsup|2>
+    W<rsub|0><around*|(|t;I|)>|\<partial\>
+    F<rsub|i\<nocomma\>j>*\<partial\>*F<rsub|i\<nocomma\>j>>
+    F<rsub|i\<nocomma\>j>*F\<nocomma\><rsub|i\<nocomma\>j>,
+  </equation*>
+
+  for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,F\<in\>\<bbb-R\><rsup|3\<times\>3>>
+  is the quadratic form of linear elasticity theory, which results after a
+  linearisation of <math|W<rsub|0>> around the identity. Define
+  <math|Q<rsub|2>> to be the quadratic form on
+  <math|\<bbb-R\><rsup|2\<times\>2>> obtained by relaxation of
+  <math|Q<rsub|3>> among stretches in the <math|x<rsub|3>> direction:
+
+  <\equation*>
+    Q<rsub|2><around*|(|t;G|)>\<assign\><below|min|c\<in\>\<bbb-R\><rsup|3>>
+    Q<rsub|3><around*|(|t;<wide|G|^>+c\<otimes\>e<rsub|3>|)><text|, for
+    >t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,G\<in\>\<bbb-R\><rsup|2\<times\>2>,
+  </equation*>
+
+  where <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard
+  basis vectors. These maps are positive semidefinite, convex and vanish on
+  antisymmetric matrices (Lemma <reference|lem:Q3-Q2-psd-conv-anti>) and
+  there exists a continuous map <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
+  such that (Lemma <reference|lem:relaxation-Q3>):
+
+  <\equation*>
+    Q<rsub|2><around*|(|t;G|)>=Q<rsub|3><around*|(|t;<wide|G|^>+\<cal-L\><around*|(|t;G|)>\<otimes\>e<rsub|3>|)>.
+  </equation*>
+
+  For <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>> define the effective form
+
+  <\equation>
+    <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
+  </equation>
+
+  and its relaxation
+
+  <\equation>
+    <label|eq:q2bar><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
+    <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
+  </equation>
+
+  Note that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> is Borel
+  measurable and bounded below by <math|0> and therefore
+  <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>\<circ\>F\<in\>L<rsup|1><around*|(|S|)>>
+  for all <math|F\<in\>L<rsup|p><around*|(|S|)>,p\<geqslant\>1>
+  <cite-detail|fonseca_modern_2007|Remark 5.3 p.329>. It is furthermore
+  convex<\footnote>
+    To see this, let <math|f<around*|(|F,A|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;A-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>
+    so that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>=min<rsub|A>
+    f<around*|(|F,A|)>> and let <math|F<rsub|1>,F<rsub|2>> and
+    <math|A<rsub|1>,A<rsub|2>> be arbitrary and
+    <math|\<lambda\>\<in\><around*|(|0,1|)>>. Then minimise the following
+    expression over <math|A<rsub|1>> and over <math|A<rsub|2>> to obtain the
+    result:
+
+    <\equation*>
+      <wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>|)>=<below|min|A>
+      f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,A|)>\<leqslant\>f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,\<lambda\>*A<rsub|1>+<around*|(|1-\<lambda\>|)>*A<rsub|2>|)>\<leqslant\>\<lambda\>*f<around*|(|F<rsub|1>,A<rsub|1>|)>+<around*|(|1-\<lambda\>|)>*f<around*|(|F<rsub|2>,A<rsub|2>|)>.
+    </equation*>
+  </footnote> and l.s.c. For the case <math|\<alpha\>=3>, define also the
+  effective form
+
+  <\equation>
+    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
+  </equation>
+
+  parametrised by <math|\<theta\>\<gtr\>0>.
+
+  Finally, we define the <dfn|scaled and averaged in-plane> and
+  <dfn|out-of-plane displacements>
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>>>>>>|\<nobracket\>>
@@ -1230,8 +1227,8 @@
     \<gamma\>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|2*<around*|(|\<alpha\>-2|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|]>,>>|<row|<cell|\<alpha\>-1>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
   </equation*>
 
-  \ In the case <math|\<alpha\>=3> we introduce an additional parameter
-  <math|\<theta\>\<gtr\>0> and consider the displacements
+  In the case <math|\<alpha\>=3> we introduce again the additional parameter
+  <math|\<theta\>\<gtr\>0> and consider the scaled displacements
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements-theta><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>.>>>>>|\<nobracket\>>
