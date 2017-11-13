@@ -1237,23 +1237,14 @@
   Our first goal is to prove that in this setting one has a hierarchy of
   plate models <em|à la> <cite|friesecke_hierarchy_2006>. The proof is split
   into several theorems in Section <reference|sec:gamma-convergence-hierarchy>.
+  For notation and details on <math|\<Gamma\>>-convergence via maps, see
+  <inactive|<reference|>>.
 
   <\theorem>
-    <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>,
-    we define continuous mappings
-
-    <\equation*>
-      P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>v<rsub|\<alpha\>><rsup|h>
-    </equation*>
-
-    using the scaled and averaged out-of-plane displacements
-    <math|v<rsup|h><rsub|\<alpha\>>> from
-    <eqref|def:scaled-in-out-of-plane-displacements>, as well as recovery
-    mappings <math|Q<rsup|h>:X<rsub|\<alpha\>>\<rightarrow\>Y>, given in
-    Theorem <reference|thm:upper-bound-lki>. Then the elastic energies
-    <eqref|eq:energies-lki> <math|\<Gamma\>>-converge via the maps
-    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> to the
-    limiting energy
+    <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>
+    the elastic energies <eqref|eq:energies-lki> <math|\<Gamma\>>-converge
+    via suitable maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>
+    to the limiting energy
 
     <\equation*>
       \<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|S><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
@@ -1264,19 +1255,9 @@
     where <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>> is defined in
     <eqref|eq:q2bar>.
 
-    If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0>, we \ define
-    continuous mappings
-
-    <\equation*>
-      P<rsub|\<theta\>><rsup|h>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsub|\<theta\>><rsup|h>\<assign\><around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>
-    </equation*>
-
-    using the scaled and averaged in-plane and out-of-plane displacements
-    from <eqref|def:scaled-in-out-of-plane-displacements>, as well as
-    recovery mappings <math|Q<rsup|h>:X<rsub|\<alpha\>>\<rightarrow\>Y> in
-    Theorem <reference|thm:upper-bound-vk>. Then the energies
+    If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
     <math|\<cal-I\><rsub|\<theta\>,\<alpha\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>><rsup|h>>
-    <math|\<Gamma\>>-converge via the maps
+    <math|\<Gamma\>>-converge via suitable maps
     <math|P<rsub|\<theta\>><rsup|h>,Q<rsub|\<theta\>><rsup|h>> to
 
     <\equation*>
@@ -1288,17 +1269,8 @@
     where <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>>> is defined in
     <eqref|def:Q-bar-theta>.\ 
 
-    Finally, if <math|\<alpha\>\<gtr\>3>,we define continuous mappings
-
-    <\equation*>
-      P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsup|h>\<assign\><around*|(|u<rsup|h>,v<rsup|h>|)>
-    </equation*>
-
-    using the scaled and averaged in-plane and out-of-plane displacements
-    from <eqref|def:scaled-in-out-of-plane-displacements>, as well as
-    recovery mappings <math|Q<rsup|h>:X<rsub|\<alpha\>>\<rightarrow\>Y> in
-    Theorem <reference|thm:upper-bound-lvk>. Then the energies
-    <eqref|eq:energies-lki> <math|\<Gamma\>>-converge via the maps
+    Finally, if <math|\<alpha\>\<gtr\>3> then the energies
+    <eqref|eq:energies-lki> <math|\<Gamma\>>-converge via suitable maps
     <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> to
 
     <\equation*>
@@ -1380,12 +1352,6 @@
 
   <section|The limit for linear internal mismatch>
 
-  <\notation*>
-    From now on, the domains and integrals are bidimensional, so we write
-    <math|I=I<rsub|2>\<in\>\<bbb-R\><rsup|2\<times\>2>> and drop the primes
-    to denote the first components.
-  </notation*>
-
   We choose now
 
   <\equation>
@@ -1397,72 +1363,55 @@
 
   <paragraph*|<math|Q<rsub|2>> independent of <math|t>>Assume first that
   <math|Q<rsub|2><around*|(|t,\<cdot\>|)>=Q<rsub|2><around*|(|\<cdot\>|)>>.
-  Recalling the definition of <math|<wide|Q|\<wide-bar\>><rsub|\<theta\>>>
-  from <eqref|def:Q-bar> we can compute
+  Recalling the definition of <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>>
+  from <eqref|def:Q-bar-theta> we can compute
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|\<theta\>><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<mathd\>t*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*\<mathd\>t|\<wide-squnderbrace\>><rsub|=0>>*Q<rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<frac|1|12>*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.<eq-number><label|eq:Q-btI>>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<mathd\>t*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*\<mathd\>t|\<wide-squnderbrace\>><rsub|=0>>*Q<rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<frac|1|12>*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.<eq-number><label|eq:Q-btI>>>>>
   </eqnarray*>
 
-  Therefore with <math|I<rsup|\<theta\>>,G<rsub|0>,G<rsub|1>> as in Theorem
-  <reference|th:liminf> and Lemma <reference|lem:identification-limiting-strain>
-  the limit energy is
+  Therefore the limit energy is
 
-  <\eqnarray*>
-    <tformat|<table|<row|<cell|I<rsup|\<theta\>><around*|(|u,v|)>>|<cell|=>|<cell|<frac|1|2*\<theta\>>*<big|int><rsub|S>Q<rsub|2><around*|(|sym
-    G<rsub|0>|)>+<frac|1|24*\<theta\>>*<big|int><rsub|S>Q<rsub|2><around*|(|G<rsub|1>+<sqrt|\<theta\>>*I|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|S>Q<rsub|2><around|(|<value|grs>
+  <\equation>
+    <label|eq:energy-btI>\<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|S>Q<rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|24>*<big|int><rsub|S>Q<rsub|2><around*|(|\<nabla\><rsup|2>
-    v-I|)>.<eq-number><label|eq:energy-btI>>>>>
-  </eqnarray*>
+    v-I|)>
+  </equation>
 
   This functional, where the elastic coefficients don't depend on the
   out-of-plane component, can model a monolayer material under thermal
-  stress, see Figure <reference|fig:thermal-stress>. We will be studying this
-  energy as a function of <math|\<theta\>>. When this parameter is set to
-  zero,<\footnote>
-    Before the computation of the <math|\<Gamma\>>-limit! The two limit
-    processes <math|\<theta\>\<rightarrow\>0> and <math|h\<rightarrow\>0>
-    cannot be swapped.
-  </footnote> there is no internal mismatch contributing to the energy
-  density <eqref|eq:energy>. Since there are no external loads and the
-  internal stresses are zero in this situation, the unique minimizer is the
-  flat configuration. But then it is unnecessary to resort to von Kármán
-  theory, which provides \Pinfinitesimal\Q detail (via the blowups
-  <math|u<rsup|h>=h<rsup|-2>*<big|int>\<ldots\>> and
-  <math|v<rsup|h>=h<rsup|-1>*<big|int>\<ldots\>>), since there is as a matter
-  of fact no detail to be seen. For this reason, the \Pcoarser\Q linearised
-  theory, with energy <math|<big|int>Q<rsub|2><around*|(|\<nabla\><rsup|2>
-  v|)>> is perfectly adequate and we may indeed consider this as the
-  \Plimit\Q theory as <math|\<theta\>\<rightarrow\>0>.
+  stress, see Figure <reference|fig:thermal-stress> and the discussion
+  leading to it. We will be studying this energy as a function of
+  <math|\<theta\>>.
 
-  <paragraph|Separate variables in <math|Q<rsub|2>>>Assume now that
+  <paragraph*|Separate variables in <math|Q<rsub|2>>>Assume now that
   <math|Q<rsub|2><around*|(|t,A|)>=f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|A|)>>
   for some <em|even> function <math|f>. Then
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|\<theta\>><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>*<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>*<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
   </eqnarray*>
 
   And the limit energy is essentially the same as in the first case:
 
   <\equation*>
-    I<rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|S><wide|Q|~><rsub|2><around|(|<value|grs>
+    \<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|S><wide|Q|~><rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|C<rsub|2>|2>*<big|int><rsub|S><wide|Q|~><rsub|2><around*|(|\<nabla\><rsup|2>
     v-I|)>.
   </equation*>
 
-  <paragraph|General <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>>If we do not
+  <paragraph*|General <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>>If we do not
   assume anything about the dependency of <math|Q<rsub|2>> on <math|t>, all
   we can say is:
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|\<theta\>><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t,F+<sqrt|\<theta\>>*I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*Q<rsub|2><around*|[|t,E,F+<sqrt|\<theta\>>*I|]>*\<mathd\>t.>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t,F+<sqrt|\<theta\>>*I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*Q<rsub|2><around*|[|t,E,F+<sqrt|\<theta\>>*I|]>*\<mathd\>t.>>>>
   </eqnarray*>
 
   So that the limit energy is
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|I<rsup|\<theta\>><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|S><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around|(|t;<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|S><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around|(|t;<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|2>*<big|int><rsub|S><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t;\<nabla\><rsup|2>
     v-I|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|int><rsub|S><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*Q<rsub|2><around*|[|t;<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
@@ -1471,14 +1420,14 @@
 
   A particular case of this situation is the following:
 
-  <paragraph|Juxtaposition of plates>Suppose that we have a piecewise
+  <paragraph*|Juxtaposition of plates>Suppose that we have a piecewise
   constant (wrt. <math|t>) form <math|Q<rsub|2><around*|(|t,A|)>=<big|sum><rsub|j=1><rsup|m><value|chi*><rsub|<around*|[|a<rsub|j-1>,a<rsub|j>|)>><around*|(|t|)>*Q<rsub|2><rsup|j><around*|(|A|)>>,
   where the <math|Q<rsub|2><rsup|j>> are positive semidefinite quadratic
   forms in <math|\<bbb-R\><rsup|2\<times\>2>> which vanish on antisymmetric
   matrices. By the previous computation the limit energy will be
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|I<rsup|\<theta\>><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|S><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|S><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|S>\<alpha\><rsub|j>*Q<rsub|2><rsup|j><around*|(|\<nabla\><rsup|2>
     v-I|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|<sqrt|\<theta\>>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|S>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\><rsup|2>
@@ -1519,9 +1468,15 @@
 
   <\theorem>
     <label|thm:lower-bound><dueto|Lower bounds>Let
-    <math|P<rsup|h><rsub|\<alpha\>>,P<rsup|h><rsub|\<theta\>>> be as in
-    Theorem <reference|thm:gamma-hierarchy>. Let
-    <math|\<alpha\>\<in\><around*|(|2,3|)>>. If
+    <math|\<alpha\>\<in\><around*|(|2,3|)>> and define continuous mappings
+
+    <\equation*>
+      P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>v<rsub|\<alpha\>><rsup|h>
+    </equation*>
+
+    using the scaled and averaged out-of-plane displacements
+    <math|v<rsup|h><rsub|\<alpha\>>> from
+    <eqref|def:scaled-in-out-of-plane-displacements>. If
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> is a sequence
     <math|P<rsup|h><rsub|\<alpha\>>>-converging to
     <math|v\<in\>X<rsub|\<alpha\>>>, then
@@ -1530,8 +1485,16 @@
       <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)><rsup|>.
     </equation*>
 
-    Now let <math|\<alpha\>=3>. If <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
-    is a sequence <math|P<rsup|h><rsub|\<theta\>>>-converging to
+    Now let <math|\<alpha\>=3> and define continuous mappings
+
+    <\equation*>
+      P<rsub|\<theta\>><rsup|h>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsub|\<theta\>><rsup|h>\<assign\><around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>
+    </equation*>
+
+    using the scaled and averaged in-plane and out-of-plane displacements
+    from <eqref|def:scaled-in-out-of-plane-displacements>. If
+    <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> is a sequence
+    <math|P<rsup|h><rsub|\<theta\>>>-converging to
     <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>>, then for all
     <math|\<theta\>\<gtr\>0>
 
@@ -1539,7 +1502,14 @@
       <below|linf|h\<rightarrow\>0> <frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)><rsup|>.
     </equation*>
 
-    Finally, let <math|\<alpha\>\<gtr\>3>. If
+    Finally, let <math|\<alpha\>\<gtr\>3> and define continuous mappings
+
+    <\equation*>
+      P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsup|h>\<assign\><around*|(|u<rsup|h>,v<rsup|h>|)>
+    </equation*>
+
+    using the scaled and averaged in-plane and out-of-plane displacements
+    from <eqref|def:scaled-in-out-of-plane-displacements>. If
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> is a sequence
     <math|P<rsup|h><rsub|\<alpha\>>>-converging to
     <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>>, then
@@ -1814,7 +1784,7 @@
     regime>Let <math|\<alpha\>\<in\><around*|(|2,3|)>>,
     <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|S|)>> and
     <math|P<rsup|h><rsub|\<alpha\>>> be given as in Theorem
-    <reference|thm:gamma-hierarchy>. There exists a sequence
+    <reference|thm:lower-bound>. There exists a sequence
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> which
     <math|P<rsup|h><rsub|\<alpha\>>>-converges to <math|v> such that
 
@@ -2114,7 +2084,7 @@
     <label|thm:upper-bound-vk><dueto|Upper bound, von Kármán regime>Let
     <math|\<alpha\>=3>, <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>=3>> and
     <math|P<rsup|h><rsub|\<theta\>>> be given as in Theorem
-    <reference|thm:gamma-hierarchy>. There exists a sequence
+    <reference|thm:lower-bound>. There exists a sequence
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> which
     <math|P<rsup|h><rsub|\<theta\>>>-converges to <math|<around*|(|u,v|)>>
     such that
@@ -2124,7 +2094,7 @@
     </equation*>
 
     with <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> defined as in
-    Theorem <reference|thm:lower-bound>. This defines a recovery map
+    Theorem <reference|thm:gamma-hierarchy>. This defines a recovery map
 
     <\equation*>
       Q<rsup|h>:X<rsub|\<alpha\>>\<rightarrow\>Y,<around*|(|u,v|)>\<mapsto\>y<rsup|h>.
@@ -2341,7 +2311,9 @@
   <\theorem>
     <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kármán
     regime>Let <math|\<alpha\>\<gtr\>3> and
-    <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>>. There exists a sequence
+    <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>> and
+    <math|P<rsub|\<alpha\>><rsup|h>> \ be given as in Theorem
+    <reference|thm:lower-bound>. There exists a sequence
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> which
     <math|P<rsup|h><rsub|\<alpha\>>>-converges to <math|<around*|(|u,v|)>>
     such that
