@@ -389,38 +389,103 @@
 
   <chapter|Lower dimensional models in elasticity>
 
-  <section|Elasticity 101>
+  <section|Elasticity, in a rush>
 
-  <todo|Very quick intro to fix notation and nomenclature on elasticity.
-  Continuum mechanics, hyperelastic materials, linear and nonlinear
-  constitutive relations, variational approach.>
+  With the purpose of fixing notation and nomenclature, we quickly review
+  some fundamental notions in elasticity.<\footnote>
+    A thorough introduction to elasticity can be found in
+    <cite|ciarlet_mathematical_1988>, a gentle one from the perspective of
+    differential geometry by <cite|ciarlet_introduction_2005> and a deeper
+    one by <cite|marsden_mathematical_1994>. For a very good exposition of
+    continuum mechanics, with elasticity as an application see
+    <cite|temam_mathematical_2005>.
+  </footnote>
+
+  The object of study is a three dimensional <dfn|body> identified with an
+  open, bounded and Lipschitz set <math|\<Omega\>\<subset\>\<bbb-R\><rsup|3>>
+  and its <dfn|deformation> <math|y:\<Omega\>\<rightarrow\>\<bbb-R\><rsup|3>>
+  under external forces or boundary conditions. When deformations are very
+  small it is more convenient to use instead <dfn|displacements>
+  <math|w:\<Omega\>\<rightarrow\>\<bbb-R\><rsup|3>>, defined by
+  <math|y<around*|(|x|)>=x+w<around*|(|x|)>>. Throughout we employ
+  <dfn|Lagrangian coordinates>, i.e. wrt. <math|\<Omega\>>.
+
+  The fundamental assumption is that of <dfn|hyperelasticity>, namely that
+  any deformation which is not a <dfn|rigid body movement> (the composition
+  of a translation and a rotation) stores <dfn|elastic energy> into the body
+  which can be released after the extraneous conditions disappear. This
+  release will bring the body back to its <dfn|reference configuration>
+  <math|\<Omega\>>, without inducing any permanent modification to
+  it.<\footnote>
+    In case the properties of the body are changed after the forces disappear
+    one speaks of <dfn|plastic> behaviour.
+  </footnote> The elastic energy is the integral of a <dfn|stored energy
+  density> <math|W>, which under mild assumptions turns out to be a function
+  only of the position <math|x\<in\>\<Omega\>> and the gradient of the
+  deformation <math|\<nabla\>y<around*|(|x|)>>. This function expresses the
+  relationship between <dfn|strains> (elongations and compressions in each
+  direction) and <dfn|stresses> (internal forces induced by the strains).
+
+  The strain is often modeled by the change in metric in the body wrt. the
+  flat one due to the map <math|y>, via the so-called <dfn|Green -
+  St.Venant's tensor> <math|E<around*|(|\<nabla\>y|)>=<frac|1|2>*<around*|(|\<nabla\><rsup|\<top\>>y*\<nabla\>y-I|)>>.
+  In terms of displacements this is <math|E<around*|(|\<nabla\>w|)>=<frac|1|2>*<around*|(|\<nabla\><rsup|\<top\>>w+\<nabla\>w+\<nabla\><rsup|\<top\>>w*\<nabla\>w|)>>
+  and under the assumptions that displacements are \Pinfinitesimally
+  smaller\Q than the characteristic dimensions of the body, <math|E> is
+  approximated by the <dfn|linear strain tensor>
+  <math|e<around*|(|\<nabla\>w|)>=<value|grs>w> and one speaks of
+  <dfn|geometrically linear> elasticity.
+
+  Assuming a smooth energy density and small displacement gradient
+  <math|<around*|\<\|\|\>|\<nabla\>w|\<\|\|\>>\<ll\>1>, one can linearise the
+  energy around the identity
+
+  <\eqnarray*>
+    <tformat|<table|<row|<cell|W<around*|(|\<nabla\>y|)>>|<cell|=>|<cell|W<around*|(|I+\<nabla\>w|)>>>|<row|<cell|>|<cell|=>|<cell|W<around*|(|I|)>+D
+    W<around*|(|I|)><around*|[|\<nabla\>w|]>+D<rsup|2>W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>+h.o.t.>>|<row|<cell|>|<cell|\<approx\>>|<cell|D<rsup|2>
+    W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>>>|<row|<cell|>|<cell|=:>|<cell|Q<rsub|3><around*|(|\<nabla\>w|)>,>>>>
+  </eqnarray*>
+
+  where we used that <math|W> vanishes on rigid body movements so, in
+  particular <math|W<around*|(|I|)>> and <math|D W<around*|(|I|)>> are zero,
+  and <math|Q<rsub|3>> is the <dfn|quadratic form of linear elasticity> or of
+  <dfn|linearly elastic> materials. In order to define <math|Q<rsub|3>> in
+  terms of the gradients <math|\<nabla\>w> one needs so-called
+  <dfn|constitutive relations> between stresses and strains, which may take
+  into account properties like <dfn|isotropy> (independence of axis along
+  which forces are exherted) and <dfn|homogeneity> (independence of constants
+  wrt. <math|x\<in\>\<Omega\>>). When isotropy is present, the symmetries
+  arising imply that the <math|Q<rsub|3>> has the form
+
+  <\equation*>
+    Q<rsub|3><around*|(|F|)>=\<lambda\>*tr<rsup|2>
+    F+2*\<mu\>*<around*|\||F<rsub|sym>|\|><rsup|2>=\<lambda\>*tr<rsup|2>
+    F+2*\<mu\>*tr <around*|(|F<rsup|2>|)>,
+  </equation*>
+
+  where <math|F=F<around*|(|\<nabla\>w|)>\<in\>\<bbb-R\><rsup|3\<times\>3>>
+  is the strain tensor and <math|\<lambda\>,\<mu\>> are the <dfn|Lamé
+  constants>.
 
   <subsection|Some remarks on the conditions on the energy density>
 
-  The simplest family of non linear hyperelastic models are the so-called
-  <strong|Green - St-Venant> materials. In this model the strain law is not
-  linearized, so that one uses Green - St-Venant's tensor
-  <math|E<around*|(|\<nabla\>y|)>=<frac|1|2>*<around*|(|\<nabla\><rsup|\<top\>>y*\<nabla\>y-I|)>>,
-  a measure of how much the metric in the deformed manifold differs from the
-  flat one. In terms of displacements this is
-  <math|E<around*|(|\<nabla\>u|)>=<frac|1|2>*<around*|(|\<nabla\><rsup|\<top\>>u+\<nabla\>u+\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>>.
-  The stress-strain relations are instead kept linear, e.g.
-  <math|\<sigma\><rsub|i\<nocomma\>j>=a<rsub|i\<nocomma\>j\<nocomma\>k\<nocomma\>l>*E<rsub|k\<nocomma\>l><around*|(|u|)>>.
-  In particular, for the isotropic case, this means a stored energy density
-  of
+  As mentioned above, the simplest family of nonlinear hyperelastic models
+  are the so-called <strong|Green - St.Venant> materials. In this model the
+  strain law is not linearized, so that one uses Green - St.Venant's tensor,
+  but the stress-strain relations are kept linear. For the isotropic case in
+  particular, this means a stored energy density of
 
   <\equation*>
-    W<around*|(|\<nabla\>u|)>=<frac|\<lambda\>|2>*<around*|[|tr<rsup|2>
-    E*<around*|(|\<nabla\>u|)>|]>+2*\<mu\>*tr
-    E<around*|(|\<nabla\>u|)><rsup|2>.
+    W<around*|(|\<nabla\>w|)>=\<lambda\>*tr<rsup|2>
+    E*<around*|(|\<nabla\>w|)>+2*\<mu\>*tr E<around*|(|\<nabla\>w|)><rsup|2>.
   </equation*>
 
-  This particular choice of <math|W> has the ugly property of violating
+  This choice of <math|W> has the ugly property of violating
   non-interpenetration (since it does not hold that
-  <math|W<around*|(|F|)>\<rightarrow\>\<infty\>> as
-  <math|<around*|\||F|\|>\<rightarrow\>\<infty\>>) but has instead the good
-  one of satisfying natural (from the technical point of view)
-  <dfn|<math|p>-growth conditions>:
+  <math|W<around*|(|F|)>\<rightarrow\>\<infty\>> as <math|det
+  <around*|\||F|\|>\<rightarrow\>0>) but has instead the good one of
+  satisfying natural (from the technical point of view) <dfn|<math|p>-growth
+  conditions>:
 
   <\equation>
     <label|eq:p-growth><choice|<tformat|<table|<row|<cell|W<around*|(|F|)>>|<cell|\<geqslant\>>|<cell|\<alpha\>*<around*|\||F|\|><rsup|p>-\<beta\>,>>|<row|<cell|W<around*|(|F|)>>|<cell|\<leqslant\>>|<cell|C*<around*|(|1+<around*|\||F|\|><rsup|p>|)>.>>>>>
