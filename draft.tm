@@ -983,22 +983,21 @@
 
   <section|Outline>
 
-  The main contribution of this thesis is an extension of
+  In <todo|<inactive|<reference|chap:hierarchy>>> we present the main
+  contribution of this thesis, which is an extension of
   <cite|schmidt_plate_2007> to the whole hierarchy of models for
   <math|\<beta\>\<geqslant\>2>, \ built upon the core results in
-  <cite|friesecke_hierarchy_2006>, see <todo|Chapter ...>.
+  <cite|friesecke_hierarchy_2006>. There we also prove the existence of an
+  intermediate von Kármán regime at <math|\<beta\>=4> parametrised by a
+  scalar <math|\<theta\>\<geqslant\>0> interpolating the neighbouring ones
+  <math|\<beta\>\<less\>4> (linearised Kirchhoff) and <math|\<beta\>\<gtr\>4>
+  (linearised von Kármán). In the simplest case of
+  <math|x<rsub|3>>-independent stored energy density and linear internal
+  mismatch, the functional obtained is (see
+  <todo|<inactive|<reference|app:notation>>>)
 
-  We also prove the existence of an intermediate von Kármán regime at
-  <math|\<beta\>=4> parametrised by a scalar <math|\<theta\>\<geqslant\>0>
-  interpolating the neighbouring ones <math|\<beta\>\<less\>4> (linearised
-  Kirchhoff) and <math|\<beta\>\<gtr\>4> (linearised von Kármán). In the
-  simplest case of <math|x<rsub|3>>-independent stored energy density and
-  linear internal mismatch, the functional obtained is (see <todo|Notation>)
-
-  <\equation*>
-    \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x,
-  </equation*>
+  <equation-lab|<label|eq:intro:interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
+  u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x,|<math|\<star\>>>
 
   where <math|Q<rsub|2>> is the quadratic form of linear
   elasticity.<\footnote>
@@ -1007,13 +1006,23 @@
   </footnote> As can be seen, this incorporates both membrane and bending
   energy terms so that one expects the parameter <math|\<theta\>> to
   \Pswitch\Q between minimising configurations for one and the other at some
-  critical value <math|\<theta\><rsub|c>\<gtr\>0>. In <todo|Section ...> we
-  characterise minimisers for <math|\<beta\>\<less\>4> and
-  <math|\<beta\>\<gtr\>4> and are able to prove uniqueness in the case
-  <math|\<beta\>=4> under the assumption that we are \Pclose\Q
-  (<math|\<theta\>\<ll\>1>) to the linearised regime <math|\<beta\>\<gtr\>4>.
-  To provide some empirical evidence of this switching behaviour we conduct
-  numerical experiments, detailed in <todo|Chapter >.
+  critical value <math|\<theta\><rsub|c>\<gtr\>0>. In <todo|Chapter
+  <inactive|<reference|chap:minimisers>>> we characterise minimisers for
+  <math|\<beta\>\<less\>4> and <math|\<beta\>\<gtr\>4> and are able to prove
+  uniqueness in the case <math|\<beta\>=4> under the assumption that we are
+  \Pclose\Q (<math|\<theta\>\<ll\>1>) to the linearised regime
+  <math|\<beta\>\<gtr\>4>.
+
+  Finally, <todo|<inactive|<reference|chap:numerics>>> seeks to provide some
+  empirical evidence of this switching behaviour via numerical experiments.
+  We implement a non-conforming discretisation and <todo|prove its
+  <math|\<Gamma\>>-convergence> to the continuous interpolating energy
+  <eqref|eq:intro:interpolating-functional>. To compute (local) minimisers we
+  use vanilla gradient descent. Even though this yields results which are
+  acceptable in practice, it is not completely satisfactory because
+  <math|\<Gamma\>>-convergence of the discresations only implies convergence
+  of global minimisers, so we don't have actual guarantees that the discrete
+  local minimisers correspond to continuous local minimisers.
 
   <chapter|A hierarchy of multilayer plate models>
 
@@ -1023,7 +1032,7 @@
   <section|The setting>
 
   <\note*>
-    See <inactive|<reference|sec:notation>> for notation.
+    See <todo|<inactive|<reference|app:notation>>> for notation.
   </note*>
 
   We define <math|\<Omega\><rsub|1>\<assign\>S\<times\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<in\>\<bbb-R\><rsup|3>>
@@ -6270,6 +6279,7 @@
     <associate|eq:ident-strain-cond-Rh|<tuple|<with|mode|<quote|math>|\<star\>>|82>>
     <associate|eq:ident-strain-conv-Ah|<tuple|A.5|82>>
     <associate|eq:identification-matrix-vector|<tuple|3.1|53>>
+    <associate|eq:intro:interpolating-functional|<tuple|<with|mode|<quote|math>|\<star\>>|?>>
     <associate|eq:korn2|<tuple|A.4|80>>
     <associate|eq:lem:proj-q2-symgrad-1|<tuple|\<star\>|64>>
     <associate|eq:linear-internal-stresses|<tuple|2.8|21>>
@@ -6649,7 +6659,7 @@
 
       <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
         <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|<quote|left>>
-          <yes-indent><resize|1.1|||22.5pt|>Elasticity 101
+          <yes-indent><resize|1.1|||22.5pt|>Elasticity, in a rush
           <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
           </with>
       </cell>|<cell|<pageref|auto-3>>>>>>
