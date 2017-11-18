@@ -7260,10 +7260,7 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
-    <associate|page-border|attached>
-    <associate|page-medium|paper>
-    <associate|page-offset|1>
-    <associate|page-packet|2>
+    <associate|page-medium|papyrus>
     <associate|page-screen-margin|false>
     <associate|page-type|b5>
     <associate|page-width-margin|true>
