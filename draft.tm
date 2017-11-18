@@ -3273,31 +3273,28 @@
 
   <section|Approximation and representation theorems>
 
-  A key ingredient in the proofs of the upper bounds for
-  <math|\<Gamma\>>-convergence of the elastic energies is the density of
-  smooth functions in the space where the energy is minimized. In particular,
-  for the case <math|\<alpha\>\<in\><around*|(|2,3|)>> we have the following
-  result:
+  A key ingredient in the proofs of the upper bounds is the density of smooth
+  functions in the space where the energy is minimized. In particular, for
+  the case <math|\<alpha\>\<in\><around*|(|2,3|)>> we have the following
+  result proving density of <math|C<rsup|\<infty\>>> functions in the set of
+  <math|W<rsup|2,2>> maps with singular Hessian.
 
   <\theorem>
-    <label|thm:density-singular-hessian>Let
-    <math|\<omega\>\<in\>\<bbb-R\><rsup|2>> be a bounded, simply connected
-    (convex?), Lipschitz domain. Then the set
+    <label|thm:density-singular-hessian>Let <math|S\<in\>\<bbb-R\><rsup|2>>
+    be a bounded, simply connected (convex?), Lipschitz domain. Then the set
     <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>.
   </theorem>
 
   <\remark>
-    In <cite-detail|friesecke_hierarchy_2006|Theorem 7>, isometries
-    <math|y=<around*|(|id+u,v|)>> are built from maps
-    <math|v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>> with <math|det
-    \<nabla\><rsup|2>v=0>, under the condition that
-    <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>1>.
-    This additional requirement for the existence of a map
+    In <cite-detail|friesecke_hierarchy_2006|Theorem 7>, maps
     <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>> with
     <math|det \<nabla\>u\<gtr\>0> such that
     <math|\<nabla\><rsup|\<top\>>u*\<nabla\>u+\<nabla\>v\<otimes\>\<nabla\>v=I>
-    is <strong|necessary>. Indeed
+    are built from maps <math|v\<in\>W<rsub|s\<nospace\>h><rsup|2,2><around*|(|\<omega\>|)>>
+    under the condition that <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>1>.
+    This additional requirement for the existence of the isometries
+    <math|y=<around*|(|id+u,v|)>> is necessary: Indeed
 
     <\equation*>
       det \<nabla\>u\<gtr\>0\<Rightarrow\>det
@@ -3306,42 +3303,55 @@
     </equation*>
 
     but one can easily compute <math|det <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>>
-    and the conclusion follows. One way to see this intuitively is that it
-    shouldn't be possible to construct isometries from vertical displacement
-    fields <math|v> with huge gradients.<\footnote>
-      A complentary view to have is that any linear map with matrix
-      <math|e\<otimes\>e> is a projection onto the vector <math|e>, and has
-      eigenvectors <math|e> and <math|e<rsup|\<perp\>>>, with respective
-      eigenvalues <math|<around*|\||e|\|><rsup|2>> and <math|0>, as can be
-      readily checked. This means that <math|<around*|\||e|\|>> must be
-      <math|\<less\>1> or <math|I-e\<otimes\>e> will have one negative (or
-      zero) eigenvalue, hence negative (or zero) determinant.
-    </footnote>
-
-    The consequence which concerns us is the fact that we can't directly
-    apply the density results of <cite|pakzad_sobolev_2004> or
-    <todo|Hornung...> to prove density of <math|C<rsup|\<infty\>>> functions
-    in the set of <math|W<rsup|2,2>> maps with singular Hessian. The \Peasy\Q
-    (and incorrect) way would be to assume first that
-    <math|v\<in\>W<rsup|2,2>> has <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>1>
-    and construct isometries with <cite-detail|friesecke_hierarchy_2006|Theorem
-    7> which then we approximate with <cite-detail|pakzad_sobolev_2004|Theorem
-    I>, to then recover smooth maps <math|v<rsub|m>\<rightarrow\>v> in
-    <math|W<rsup|2,2>>. After this is done, one could try (but would fail) to
-    relax the assumption to <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>C>
-    in order to use the result of approximation of <math|W<rsup|2,2>>
-    functions by <math|W<rsup|2,2>\<cap\>W<rsup|1,\<infty\>>> functions
-    <cite-detail|friesecke_hierarchy_2006|Theorem 10>.
+    and the conclusion follows.<\footnote>
+      One way to see this intuitively is that it shouldn't be possible to
+      construct isometries from vertical displacement fields <math|v> with
+      huge gradients.. A complentary view to have is that any linear map with
+      matrix <math|e\<otimes\>e> is a projection onto the vector <math|e>,
+      and has eigenvectors <math|e> and <math|e<rsup|\<perp\>>>, with
+      respective eigenvalues <math|<around*|\||e|\|><rsup|2>> and <math|0>,
+      as can be readily checked. This means that <math|<around*|\||e|\|>>
+      must be <math|\<less\>1> or <math|I-e\<otimes\>e> will have one
+      negative (or zero) eigenvalue, hence negative (or zero) determinant.
+    </footnote> As we see next, it is possible to exploit this results reduce
+    the proof to the approximation of isometries by smooth functions.
   </remark>
 
   <\proof>
-    <todo|...>
+    Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    and fix <math|\<varepsilon\>\<gtr\>0>. By
+    <cite-detail|friesecke_hierarchy_2006|Theorem 10>, there exists some
+    <math|k<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>> and functions
+    <math|v<rsub|k>\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    with <math|<around*|\||\<nabla\>v<rsub|k>|\|>\<leqslant\>k> a.e. in
+    <math|\<omega\>> such that for all <math|k\<gtr\>k<around*|(|\<varepsilon\>|)>>
+    one has <math|<around*|\<\|\|\>|v<rsub|k>-v|\<\|\|\>>\<leqslant\>\<varepsilon\>/2>.
+
+    Then the functions <math|<wide|v|~><rsub|k>\<assign\><around*|(|2*k|)><rsup|-1>*v<rsub|k>>
+    have <math|<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|k>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>1/2>
+    and one can apply <cite-detail|friesecke_hierarchy_2006|Theorem 7> to
+    construct an isometry <math|y<rsub|k>> whose out-of-plane component is
+    precisely <math|<wide|v|~><rsub|k>>. By
+    <cite-detail|pakzad_sobolev_2004|Theorem I>, there exists
+    <math|n<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>> and smooth isometries
+    <math|y<rsub|k,n>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>|)>> such
+    that for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>>,
+    <math|<around*|\<\|\|\>|y<rsub|k,n>-y<rsub|k>|\<\|\|\>>\<leqslant\>\<varepsilon\>/2>.
+    Their out-of-plane components <math|v<rsub|k,n>> fulfill then
+    <math|<around*|\<\|\|\>|v<rsub|k,n>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
+    which means that <math|<around*|\<\|\|\>|2*k*v<rsub|k,n>-v<rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
+    for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>>. But then
+
+    <\equation*>
+      <around*|\<\|\|\>|v-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,n>|\<\|\|\>>\<leqslant\>\<varepsilon\>.
+    </equation*>
   </proof>
 
-  The essential tool for the construction of the recovery sequences for
+  Once one can work with smooth functions, the essential tool for the
+  construction of the recovery sequences for
   <math|\<alpha\>\<in\><around*|(|2,3|)>> and <math|\<alpha\>\<gtr\>3> is the
-  following representation theorem and its corollary, both closely following
-  <cite|schmidt_plate_2007>.
+  following representation theorem and its corollary, both very closely
+  following <cite|schmidt_plate_2007>.
 
   <\theorem>
     <label|thm:representation-matrix>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
@@ -3358,13 +3368,12 @@
   </theorem>
 
   <\proof>
-    <dueto|<cite|schmidt_plate_2007>>A connected maximal subdomain of
-    <math|\<omega\>> where <math|\<nabla\>v> is constant and <math|v> is
-    affine whose boundary contains more than two segments inside
-    <math|\<omega\>> is called a <dfn|body>. A <dfn|leading curve> is a curve
-    orthogonal to the preimages of <math|\<nabla\>v> on the open regions
-    where <math|\<nabla\>v> is not constant, parametrised by arc-length. We
-    define an <dfn|arm> to be a maximal subdomain
+    A connected maximal subdomain of <math|\<omega\>> where <math|\<nabla\>v>
+    is constant and <math|v> is affine whose boundary contains more than two
+    segments inside <math|\<omega\>> is called a <dfn|body>. A <dfn|leading
+    curve> is a curve orthogonal to the preimages of <math|\<nabla\>v> on the
+    open regions where <math|\<nabla\>v> is not constant, parametrised by
+    arc-length. We define an <dfn|arm> to be a maximal subdomain
     <math|\<omega\><around*|(|\<gamma\>|)>> which is <dfn|covered>
     (parametrised) by some leading curve <math|\<gamma\>> as follows:
 
