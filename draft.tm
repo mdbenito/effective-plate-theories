@@ -9084,7 +9084,7 @@
   <\collection>
     <associate|assumption:Q3-ess-bounded|<tuple|c|20>>
     <associate|assumption:W0-smooth|<tuple|a|20>>
-    <associate|assumption:domain-S|<tuple|3.7|62>>
+    <associate|assumption:domain-S|<tuple|3.7|60>>
     <associate|assumption:modulus|<tuple|d|20>>
     <associate|auto-1|<tuple|1|5>>
     <associate|auto-10|<tuple|1.2.3.2|13>>
@@ -9099,205 +9099,205 @@
     <associate|auto-19|<tuple|2.3|40>>
     <associate|auto-2|<tuple|1.1|5>>
     <associate|auto-20|<tuple|2.4|48>>
-    <associate|auto-21|<tuple|2.1|50>>
-    <associate|auto-22|<tuple|3|55>>
-    <associate|auto-23|<tuple|3.1|55>>
-    <associate|auto-24|<tuple|3.2|61>>
-    <associate|auto-25|<tuple|3.2.1|61>>
-    <associate|auto-26|<tuple|3.2.2|70>>
-    <associate|auto-27|<tuple|3.1|74>>
-    <associate|auto-28|<tuple|4|77>>
-    <associate|auto-29|<tuple|4.1|78>>
+    <associate|auto-21|<tuple|2.1|49>>
+    <associate|auto-22|<tuple|3|53>>
+    <associate|auto-23|<tuple|3.1|53>>
+    <associate|auto-24|<tuple|3.2|59>>
+    <associate|auto-25|<tuple|3.2.1|59>>
+    <associate|auto-26|<tuple|3.2.2|68>>
+    <associate|auto-27|<tuple|3.1|72>>
+    <associate|auto-28|<tuple|4|75>>
+    <associate|auto-29|<tuple|4.1|76>>
     <associate|auto-3|<tuple|1.1.1|7>>
-    <associate|auto-30|<tuple|4.2|78>>
-    <associate|auto-31|<tuple|4.2.1|78>>
-    <associate|auto-32|<tuple|4.3|78>>
-    <associate|auto-33|<tuple|4.4|78>>
-    <associate|auto-34|<tuple|A|81>>
-    <associate|auto-35|<tuple|A.1|81>>
-    <associate|auto-36|<tuple|A.2|83>>
-    <associate|auto-37|<tuple|A.2.1|83>>
-    <associate|auto-38|<tuple|A.1|83>>
-    <associate|auto-39|<tuple|A.2|84>>
+    <associate|auto-30|<tuple|4.2|76>>
+    <associate|auto-31|<tuple|4.2.1|76>>
+    <associate|auto-32|<tuple|4.3|76>>
+    <associate|auto-33|<tuple|4.4|76>>
+    <associate|auto-34|<tuple|A|79>>
+    <associate|auto-35|<tuple|A.1|79>>
+    <associate|auto-36|<tuple|A.2|81>>
+    <associate|auto-37|<tuple|A.2.1|81>>
+    <associate|auto-38|<tuple|A.1|81>>
+    <associate|auto-39|<tuple|A.2|82>>
     <associate|auto-4|<tuple|1.1|8>>
-    <associate|auto-40|<tuple|A.2.2|84>>
-    <associate|auto-41|<tuple|A.2.3|86>>
-    <associate|auto-42|<tuple|A.3|87>>
-    <associate|auto-43|<tuple|A.3.1|87>>
-    <associate|auto-44|<tuple|A.3.2|87>>
-    <associate|auto-45|<tuple|A.3.3|88>>
-    <associate|auto-46|<tuple|A.4|88>>
-    <associate|auto-47|<tuple|A.4.1|89>>
-    <associate|auto-48|<tuple|A.4.2|89>>
-    <associate|auto-49|<tuple|A.5|89>>
+    <associate|auto-40|<tuple|A.2.2|82>>
+    <associate|auto-41|<tuple|A.2.3|84>>
+    <associate|auto-42|<tuple|A.3|85>>
+    <associate|auto-43|<tuple|A.3.1|85>>
+    <associate|auto-44|<tuple|A.3.2|85>>
+    <associate|auto-45|<tuple|A.3.3|86>>
+    <associate|auto-46|<tuple|A.4|86>>
+    <associate|auto-47|<tuple|A.4.1|87>>
+    <associate|auto-48|<tuple|A.4.2|87>>
+    <associate|auto-49|<tuple|A.5|87>>
     <associate|auto-5|<tuple|1.2|8>>
-    <associate|auto-50|<tuple|A.5.1|90>>
-    <associate|auto-51|<tuple|A.5.2|90>>
-    <associate|auto-52|<tuple|A.5.3|91>>
-    <associate|auto-53|<tuple|A.5.4|91>>
-    <associate|auto-54|<tuple|A.5.5|91>>
-    <associate|auto-55|<tuple|A.3|92>>
-    <associate|auto-56|<tuple|A.5.6|92>>
-    <associate|auto-57|<tuple|A.4|92>>
-    <associate|auto-58|<tuple|A.5.7|93>>
-    <associate|auto-59|<tuple|A.5|93>>
+    <associate|auto-50|<tuple|A.5.1|88>>
+    <associate|auto-51|<tuple|A.5.2|88>>
+    <associate|auto-52|<tuple|A.5.3|89>>
+    <associate|auto-53|<tuple|A.5.4|89>>
+    <associate|auto-54|<tuple|A.5.5|89>>
+    <associate|auto-55|<tuple|A.3|90>>
+    <associate|auto-56|<tuple|A.5.6|90>>
+    <associate|auto-57|<tuple|A.4|90>>
+    <associate|auto-58|<tuple|A.5.7|91>>
+    <associate|auto-59|<tuple|A.5|91>>
     <associate|auto-6|<tuple|1.2.1|10>>
-    <associate|auto-60|<tuple|A.6|93>>
-    <associate|auto-61|<tuple|A.6|94>>
-    <associate|auto-62|<tuple|A.7|95>>
-    <associate|auto-63|<tuple|A.8|95>>
-    <associate|auto-64|<tuple|A.7|95>>
-    <associate|auto-65|<tuple|A.7.1|95>>
-    <associate|auto-66|<tuple|A.7.2|98>>
-    <associate|auto-67|<tuple|A.7.3|98>>
-    <associate|auto-68|<tuple|A.8|98>>
-    <associate|auto-69|<tuple|A.8.1|99>>
+    <associate|auto-60|<tuple|A.6|91>>
+    <associate|auto-61|<tuple|A.6|92>>
+    <associate|auto-62|<tuple|A.7|93>>
+    <associate|auto-63|<tuple|A.8|93>>
+    <associate|auto-64|<tuple|A.7|93>>
+    <associate|auto-65|<tuple|A.7.1|93>>
+    <associate|auto-66|<tuple|A.7.2|96>>
+    <associate|auto-67|<tuple|A.7.3|96>>
+    <associate|auto-68|<tuple|A.8|96>>
+    <associate|auto-69|<tuple|A.8.1|97>>
     <associate|auto-7|<tuple|1.2.2|12>>
-    <associate|auto-70|<tuple|A.8.2|99>>
-    <associate|auto-71|<tuple|A.8.3|99>>
-    <associate|auto-72|<tuple|A.9|100>>
-    <associate|auto-73|<tuple|A.9.1|100>>
-    <associate|auto-74|<tuple|A.9.2|102>>
-    <associate|auto-75|<tuple|A.9.3|103>>
-    <associate|auto-76|<tuple|A.9.4|104>>
-    <associate|auto-77|<tuple|B|107>>
-    <associate|auto-78|<tuple|B.1|107>>
-    <associate|auto-79|<tuple|B.1.1|107>>
+    <associate|auto-70|<tuple|A.8.2|97>>
+    <associate|auto-71|<tuple|A.8.3|97>>
+    <associate|auto-72|<tuple|A.9|98>>
+    <associate|auto-73|<tuple|A.9.1|98>>
+    <associate|auto-74|<tuple|A.9.2|100>>
+    <associate|auto-75|<tuple|A.9.3|101>>
+    <associate|auto-76|<tuple|A.9.4|102>>
+    <associate|auto-77|<tuple|B|105>>
+    <associate|auto-78|<tuple|B.1|105>>
+    <associate|auto-79|<tuple|B.1.1|105>>
     <associate|auto-8|<tuple|1.2.3|12>>
-    <associate|auto-80|<tuple|B.1.2|111>>
-    <associate|auto-81|<tuple|B.1.2.1|113>>
-    <associate|auto-82|<tuple|B.1.2.2|115>>
-    <associate|auto-83|<tuple|B.2|116>>
-    <associate|auto-84|<tuple|B.1|120>>
-    <associate|auto-85|<tuple|B.3|120>>
-    <associate|auto-86|<tuple|B.4|122>>
-    <associate|auto-87|<tuple|B.5|123>>
-    <associate|auto-88|<tuple|B.6|125>>
-    <associate|auto-89|<tuple|B.7|127>>
+    <associate|auto-80|<tuple|B.1.2|109>>
+    <associate|auto-81|<tuple|B.1.2.1|111>>
+    <associate|auto-82|<tuple|B.1.2.2|113>>
+    <associate|auto-83|<tuple|B.2|114>>
+    <associate|auto-84|<tuple|B.1|118>>
+    <associate|auto-85|<tuple|B.3|118>>
+    <associate|auto-86|<tuple|B.4|120>>
+    <associate|auto-87|<tuple|B.5|121>>
+    <associate|auto-88|<tuple|B.6|123>>
+    <associate|auto-89|<tuple|B.7|125>>
     <associate|auto-9|<tuple|1.2.3.1|13>>
-    <associate|auto-90|<tuple|B.7.1|129>>
-    <associate|auto-91|<tuple|C|135>>
-    <associate|auto-92|<tuple|C|137>>
-    <associate|bib-acerbi_thin_1988|<tuple|ABP88|137>>
-    <associate|bib-acerbi_variational_1991|<tuple|ABP91|137>>
-    <associate|bib-agostiniani_linear_2012|<tuple|ADD12|137>>
-    <associate|bib-alnaes_fenics_2015|<tuple|ABH+15|137>>
-    <associate|bib-anzellotti_dimension_1994|<tuple|ABP94|137>>
-    <associate|bib-arnold_range_2002|<tuple|AMZ02|137>>
-    <associate|bib-babuska_plate_1990|<tuple|BP90|137>>
-    <associate|bib-bartels_numerical_2015|<tuple|Bar15|137>>
-    <associate|bib-braides_homogenization_1998|<tuple|BD98|137>>
-    <associate|bib-brenner_$c^0$_2005|<tuple|BS05|137>>
-    <associate|bib-brenner_mathematical_2008|<tuple|BS08|137>>
-    <associate|bib-ciarlet_introduction_2005|<tuple|Cia05|138>>
-    <associate|bib-ciarlet_mathematical_1988|<tuple|Cia88|138>>
-    <associate|bib-ciarlet_mathematical_1997|<tuple|Cia97|138>>
-    <associate|bib-conti_new_2005|<tuple|CFM05|137>>
-    <associate|bib-conti_rigidity_2006|<tuple|CS06|138>>
-    <associate|bib-dal_maso_linearized_2002|<tuple|DNP02|138>>
-    <associate|bib-falach_justification_2015|<tuple|FPP15|138>>
-    <associate|bib-fonseca_modern_2007|<tuple|FL07|138>>
-    <associate|bib-friesecke_hierarchy_2006|<tuple|FJM06|138>>
-    <associate|bib-friesecke_theorem_2002|<tuple|FJM02|138>>
-    <associate|bib-girault_hermite_2002|<tuple|GS02|138>>
-    <associate|bib-grossmann_numerical_2007|<tuple|GRS07|138>>
-    <associate|bib-jerrard_critical_2009|<tuple|JS09|138>>
-    <associate|bib-jesenko_closure_2013|<tuple|JS13|138>>
-    <associate|bib-le_dret_nonlinear_1995|<tuple|LR95|138>>
-    <associate|bib-lewicka_foppl-von_2011|<tuple|LMP11|138>>
-    <associate|bib-lewicka_infinite_2009|<tuple|LP09|138>>
-    <associate|bib-lewicka_models_2014|<tuple|LMP14|138>>
-    <associate|bib-logg_automated_2012|<tuple|LMW12|138>>
-    <associate|bib-marsden_mathematical_1994|<tuple|MH94|139>>
-    <associate|bib-olgaard_optimizations_2010|<tuple|ØW10|139>>
-    <associate|bib-ornstein_non-inequality_1962|<tuple|Orn62|139>>
-    <associate|bib-pakzad_sobolev_2004|<tuple|Pak04|139>>
-    <associate|bib-paroni_justification_2007|<tuple|PPT07|139>>
-    <associate|bib-paroni_linear_2017|<tuple|PT17|139>>
-    <associate|bib-paroni_variational_2015|<tuple|PP15|139>>
-    <associate|bib-payne_optimal_1960|<tuple|PW60|139>>
-    <associate|bib-prathap_finite_2001|<tuple|Pra01|139>>
-    <associate|bib-quarteroni_numerical_2009|<tuple|Qua09|139>>
-    <associate|bib-schmidt_derivation_2009|<tuple|Sch09|139>>
-    <associate|bib-schmidt_minimal_2007|<tuple|Sch07a|139>>
-    <associate|bib-schmidt_plate_2007|<tuple|Sch07b|139>>
-    <associate|bib-solin_partial_2006|<tuple|Sol06|139>>
-    <associate|bib-temam_mathematical_2005|<tuple|TM05|139>>
-    <associate|bib-vestner_effective_2012|<tuple|Ves12|139>>
-    <associate|cor:lki-homogeneous|<tuple|3.4|56>>
-    <associate|cor:representation-matrix-minimizer|<tuple|2.19|53>>
-    <associate|def:G0|<tuple|B.13|127>>
-    <associate|def:G1|<tuple|B.12|127>>
+    <associate|auto-90|<tuple|B.7.1|127>>
+    <associate|auto-91|<tuple|C|133>>
+    <associate|auto-92|<tuple|C|135>>
+    <associate|bib-acerbi_thin_1988|<tuple|ABP88|135>>
+    <associate|bib-acerbi_variational_1991|<tuple|ABP91|135>>
+    <associate|bib-agostiniani_linear_2012|<tuple|ADD12|135>>
+    <associate|bib-alnaes_fenics_2015|<tuple|ABH+15|135>>
+    <associate|bib-anzellotti_dimension_1994|<tuple|ABP94|135>>
+    <associate|bib-arnold_range_2002|<tuple|AMZ02|135>>
+    <associate|bib-babuska_plate_1990|<tuple|BP90|135>>
+    <associate|bib-bartels_numerical_2015|<tuple|Bar15|135>>
+    <associate|bib-braides_homogenization_1998|<tuple|BD98|135>>
+    <associate|bib-brenner_$c^0$_2005|<tuple|BS05|135>>
+    <associate|bib-brenner_mathematical_2008|<tuple|BS08|135>>
+    <associate|bib-ciarlet_introduction_2005|<tuple|Cia05|136>>
+    <associate|bib-ciarlet_mathematical_1988|<tuple|Cia88|136>>
+    <associate|bib-ciarlet_mathematical_1997|<tuple|Cia97|136>>
+    <associate|bib-conti_new_2005|<tuple|CFM05|135>>
+    <associate|bib-conti_rigidity_2006|<tuple|CS06|136>>
+    <associate|bib-dal_maso_linearized_2002|<tuple|DNP02|136>>
+    <associate|bib-falach_justification_2015|<tuple|FPP15|136>>
+    <associate|bib-fonseca_modern_2007|<tuple|FL07|136>>
+    <associate|bib-friesecke_hierarchy_2006|<tuple|FJM06|136>>
+    <associate|bib-friesecke_theorem_2002|<tuple|FJM02|136>>
+    <associate|bib-girault_hermite_2002|<tuple|GS02|136>>
+    <associate|bib-grossmann_numerical_2007|<tuple|GRS07|136>>
+    <associate|bib-jerrard_critical_2009|<tuple|JS09|136>>
+    <associate|bib-jesenko_closure_2013|<tuple|JS13|136>>
+    <associate|bib-le_dret_nonlinear_1995|<tuple|LR95|136>>
+    <associate|bib-lewicka_foppl-von_2011|<tuple|LMP11|136>>
+    <associate|bib-lewicka_infinite_2009|<tuple|LP09|136>>
+    <associate|bib-lewicka_models_2014|<tuple|LMP14|136>>
+    <associate|bib-logg_automated_2012|<tuple|LMW12|136>>
+    <associate|bib-marsden_mathematical_1994|<tuple|MH94|137>>
+    <associate|bib-olgaard_optimizations_2010|<tuple|ØW10|137>>
+    <associate|bib-ornstein_non-inequality_1962|<tuple|Orn62|137>>
+    <associate|bib-pakzad_sobolev_2004|<tuple|Pak04|137>>
+    <associate|bib-paroni_justification_2007|<tuple|PPT07|137>>
+    <associate|bib-paroni_linear_2017|<tuple|PT17|137>>
+    <associate|bib-paroni_variational_2015|<tuple|PP15|137>>
+    <associate|bib-payne_optimal_1960|<tuple|PW60|137>>
+    <associate|bib-prathap_finite_2001|<tuple|Pra01|137>>
+    <associate|bib-quarteroni_numerical_2009|<tuple|Qua09|137>>
+    <associate|bib-schmidt_derivation_2009|<tuple|Sch09|137>>
+    <associate|bib-schmidt_minimal_2007|<tuple|Sch07a|137>>
+    <associate|bib-schmidt_plate_2007|<tuple|Sch07b|137>>
+    <associate|bib-solin_partial_2006|<tuple|Sol06|137>>
+    <associate|bib-temam_mathematical_2005|<tuple|TM05|137>>
+    <associate|bib-vestner_effective_2012|<tuple|Ves12|137>>
+    <associate|cor:lki-homogeneous|<tuple|3.4|54>>
+    <associate|cor:representation-matrix-minimizer|<tuple|2.19|52>>
+    <associate|def:G0|<tuple|B.13|124>>
+    <associate|def:G1|<tuple|B.12|124>>
     <associate|def:Q-bar|<tuple|2.3|21>>
     <associate|def:Q-bar-theta|<tuple|2.5|22>>
     <associate|def:finite-scaled-energy-lki|<tuple|2.11|26>>
-    <associate|def:gamma-convergence-via-maps|<tuple|B.21|123>>
-    <associate|def:mackey-convergence|<tuple|B.19|122>>
+    <associate|def:gamma-convergence-via-maps|<tuple|B.21|121>>
+    <associate|def:mackey-convergence|<tuple|B.19|120>>
     <associate|def:scaled-in-out-of-plane-displacements|<tuple|2.6|22>>
     <associate|def:scaled-in-out-of-plane-displacements-theta|<tuple|2.7|22>>
-    <associate|distance properties|<tuple|B.9|112>>
-    <associate|eq:D2-at-0|<tuple|B.16|132>>
+    <associate|distance properties|<tuple|B.9|110>>
+    <associate|eq:D2-at-0|<tuple|B.16|130>>
     <associate|eq:Gh-bounded|<tuple|2.12|27>>
-    <associate|eq:Poincaré-convex|<tuple|3.8|62>>
+    <associate|eq:Poincaré-convex|<tuple|3.8|60>>
     <associate|eq:Q-btI|<tuple|2.9|24>>
-    <associate|eq:bounds-Q2|<tuple|3.7|62>>
-    <associate|eq:cauchy-q2|<tuple|B.6|120>>
+    <associate|eq:bounds-Q2|<tuple|3.7|60>>
+    <associate|eq:cauchy-q2|<tuple|B.6|118>>
     <associate|eq:convergence-Ah|<tuple|2.13|29>>
     <associate|eq:convergence-vk-li:1|<tuple|2.21|43>>
-    <associate|eq:def-lki-a0|<tuple|3.2|59>>
-    <associate|eq:def-lki-f0|<tuple|3.3|59>>
-    <associate|eq:def-lki-q2star|<tuple|3.4|59>>
-    <associate|eq:delta-property|<tuple|A.3|83>>
-    <associate|eq:der=0|<tuple|B.5|118>>
-    <associate|eq:domain-condition-injectivity|<tuple|3.6|62>>
+    <associate|eq:def-lki-a0|<tuple|3.2|57>>
+    <associate|eq:def-lki-f0|<tuple|3.3|57>>
+    <associate|eq:def-lki-q2star|<tuple|3.4|57>>
+    <associate|eq:delta-property|<tuple|A.3|81>>
+    <associate|eq:der=0|<tuple|B.5|116>>
+    <associate|eq:domain-condition-injectivity|<tuple|3.6|60>>
     <associate|eq:energies-lki|<tuple|2.1|20>>
     <associate|eq:energy-btI|<tuple|2.10|24>>
-    <associate|eq:eps-cauchy-q2|<tuple|B.7|120>>
+    <associate|eq:eps-cauchy-q2|<tuple|B.7|118>>
     <associate|eq:est-hA|<tuple|3|28>>
-    <associate|eq:euler-bernoulli|<tuple|A.7|90>>
-    <associate|eq:first-directional-derivative|<tuple|B.14|130>>
+    <associate|eq:euler-bernoulli|<tuple|A.7|88>>
+    <associate|eq:first-directional-derivative|<tuple|B.14|128>>
     <associate|eq:first-est|<tuple|2.14|29>>
-    <associate|eq:hermite-first-derivatives|<tuple|A.5|85>>
-    <associate|eq:hermite-second-derivatives|<tuple|A.6|86>>
-    <associate|eq:hermite-transform|<tuple|A.4|85>>
-    <associate|eq:ident-strain-cond-I|<tuple|<with|mode|<quote|math>|\<dagger\>>|126>>
-    <associate|eq:ident-strain-cond-Rh|<tuple|<with|mode|<quote|math>|\<star\>>|126>>
-    <associate|eq:ident-strain-conv-Ah|<tuple|B.9|126>>
-    <associate|eq:identification-matrix-vector|<tuple|3.1|57>>
+    <associate|eq:hermite-first-derivatives|<tuple|A.5|83>>
+    <associate|eq:hermite-second-derivatives|<tuple|A.6|84>>
+    <associate|eq:hermite-transform|<tuple|A.4|83>>
+    <associate|eq:ident-strain-cond-I|<tuple|<with|mode|<quote|math>|\<dagger\>>|124>>
+    <associate|eq:ident-strain-cond-Rh|<tuple|<with|mode|<quote|math>|\<star\>>|124>>
+    <associate|eq:ident-strain-conv-Ah|<tuple|B.9|124>>
+    <associate|eq:identification-matrix-vector|<tuple|3.1|55>>
     <associate|eq:intro:interpolating-functional|<tuple|<with|mode|<quote|math>|\<star\>>|16>>
-    <associate|eq:korn2|<tuple|B.8|121>>
-    <associate|eq:lem:proj-q2-symgrad-1|<tuple|\<star\>|68>>
+    <associate|eq:korn2|<tuple|B.8|119>>
+    <associate|eq:lem:proj-q2-symgrad-1|<tuple|\<star\>|66>>
     <associate|eq:linear-internal-stresses|<tuple|2.8|24>>
-    <associate|eq:linear-kirchhoff-weak-el|<tuple|A.9|99>>
-    <associate|eq:linear-problem|<tuple|A.1|81>>
-    <associate|eq:linear-system|<tuple|A.2|82>>
-    <associate|eq:lki-effective-functional|<tuple|3.5|59>>
-    <associate|eq:minimizer-rescaled-shifted-I|<tuple|3.11|70>>
+    <associate|eq:linear-kirchhoff-weak-el|<tuple|A.9|97>>
+    <associate|eq:linear-problem|<tuple|A.1|79>>
+    <associate|eq:linear-system|<tuple|A.2|80>>
+    <associate|eq:lki-effective-functional|<tuple|3.5|57>>
+    <associate|eq:minimizer-rescaled-shifted-I|<tuple|3.11|68>>
     <associate|eq:p-growth|<tuple|1.1|7>>
     <associate|eq:q2bar|<tuple|2.4|21>>
     <associate|eq:quadratic-growth|<tuple|2.2|21>>
-    <associate|eq:representation for G|<tuple|B.11|127>>
-    <associate|eq:second-variation-limit-energy|<tuple|B.15|131>>
-    <associate|eq:th:implicit-function:equiv-eqs|<tuple|3.9|64>>
-    <associate|eq:thm:compactness-interpolating-1|<tuple|2.20|42>>
-    <associate|eq:thm:compactness-interpolating-2|<tuple|2.20|42>>
+    <associate|eq:representation for G|<tuple|B.11|124>>
+    <associate|eq:second-variation-limit-energy|<tuple|B.15|129>>
+    <associate|eq:th:implicit-function:equiv-eqs|<tuple|3.9|62>>
+    <associate|eq:thm:compactness-interpolating-1|<tuple|2.20|41>>
+    <associate|eq:thm:compactness-interpolating-2|<tuple|2.20|41>>
     <associate|eq:thm:lki:fh|<tuple|2.18|34>>
     <associate|eq:thm:lki:grad|<tuple|2.16|33>>
     <associate|eq:thm:lki:grad2|<tuple|2.17|33>>
     <associate|eq:thm:lki:recovery|<tuple|2.15|32>>
     <associate|eq:thm:loc-min-are-glob:1|<\tuple>
       \<dagger\>
-    </tuple|73>>
-    <associate|eq:thm:loc-min-are-glob:2|<tuple|\<star\>|73>>
-    <associate|eq:thm:loc-min-are-glob:3|<tuple|\<ddagger\>|74>>
-    <associate|eq:thm:repr-matrix:hessian|<tuple|2.22|51>>
-    <associate|eq:thm:repr-matrix:lambda|<tuple|2.23|51>>
+    </tuple|71>>
+    <associate|eq:thm:loc-min-are-glob:2|<tuple|\<star\>|71>>
+    <associate|eq:thm:loc-min-are-glob:3|<tuple|\<ddagger\>|72>>
+    <associate|eq:thm:repr-matrix:hessian|<tuple|2.22|50>>
+    <associate|eq:thm:repr-matrix:lambda|<tuple|2.23|50>>
     <associate|eq:thm:upper-bound-vk-to-lki|<tuple|\<dagger\>|46>>
-    <associate|eq:tr-ineq-dist|<tuple|B.1|111>>
+    <associate|eq:tr-ineq-dist|<tuple|B.1|109>>
     <associate|eq:vK-Ansatz|<tuple|2.19|36>>
-    <associate|eq[th:ift]:injectivity|<tuple|3.10|66>>
-    <associate|fig:cost-naive-dirichlet-hermite|<tuple|A.8|95>>
-    <associate|fig:reference-triangle|<tuple|A.1|83>>
+    <associate|eq[th:ift]:injectivity|<tuple|3.10|64>>
+    <associate|fig:cost-naive-dirichlet-hermite|<tuple|A.8|93>>
+    <associate|fig:reference-triangle|<tuple|A.1|81>>
     <associate|fig:thermal-stress|<tuple|1.2|15>>
     <associate|footnote-1.1|<tuple|1.1|5>>
     <associate|footnote-1.10|<tuple|1.10|11>>
@@ -9316,11 +9316,11 @@
     <associate|footnote-1.8|<tuple|1.8|10>>
     <associate|footnote-1.9|<tuple|1.9|10>>
     <associate|footnote-2.1|<tuple|2.1|19>>
-    <associate|footnote-2.10|<tuple|2.10|44>>
-    <associate|footnote-2.11|<tuple|2.11|47>>
-    <associate|footnote-2.12|<tuple|2.12|49>>
-    <associate|footnote-2.13|<tuple|2.13|50>>
-    <associate|footnote-2.14|<tuple|2.14|53>>
+    <associate|footnote-2.10|<tuple|2.10|43>>
+    <associate|footnote-2.11|<tuple|2.11|46>>
+    <associate|footnote-2.12|<tuple|2.12|48>>
+    <associate|footnote-2.13|<tuple|2.13|49>>
+    <associate|footnote-2.14|<tuple|2.14|52>>
     <associate|footnote-2.2|<tuple|2.2|20>>
     <associate|footnote-2.3|<tuple|2.3|21>>
     <associate|footnote-2.4|<tuple|2.4|22>>
@@ -9329,30 +9329,30 @@
     <associate|footnote-2.7|<tuple|2.7|31>>
     <associate|footnote-2.8|<tuple|2.8|33>>
     <associate|footnote-2.9|<tuple|2.9|34>>
-    <associate|footnote-3.1|<tuple|3.1|57>>
-    <associate|footnote-3.2|<tuple|3.2|57>>
-    <associate|footnote-3.3|<tuple|3.3|61>>
-    <associate|footnote-3.4|<tuple|3.4|65>>
-    <associate|footnote-3.5|<tuple|3.5|66>>
-    <associate|footnote-3.6|<tuple|3.6|67>>
-    <associate|footnote-3.7|<tuple|3.7|70>>
-    <associate|footnote-A.1|<tuple|A.1|81>>
-    <associate|footnote-A.10|<tuple|A.10|96>>
-    <associate|footnote-A.11|<tuple|A.11|96>>
-    <associate|footnote-A.12|<tuple|A.12|97>>
-    <associate|footnote-A.2|<tuple|A.2|81>>
-    <associate|footnote-A.3|<tuple|A.3|82>>
-    <associate|footnote-A.4|<tuple|A.4|82>>
-    <associate|footnote-A.5|<tuple|A.5|82>>
-    <associate|footnote-A.6|<tuple|A.6|84>>
-    <associate|footnote-A.7|<tuple|A.7|87>>
-    <associate|footnote-A.8|<tuple|A.8|88>>
-    <associate|footnote-A.9|<tuple|A.9|89>>
-    <associate|footnote-B.1|<tuple|B.1|108>>
-    <associate|footnote-B.2|<tuple|B.2|124>>
-    <associate|footnote-B.3|<tuple|B.3|126>>
-    <associate|footnote-B.4|<tuple|B.4|129>>
-    <associate|footnote-B.5|<tuple|B.5|130>>
+    <associate|footnote-3.1|<tuple|3.1|55>>
+    <associate|footnote-3.2|<tuple|3.2|55>>
+    <associate|footnote-3.3|<tuple|3.3|59>>
+    <associate|footnote-3.4|<tuple|3.4|63>>
+    <associate|footnote-3.5|<tuple|3.5|64>>
+    <associate|footnote-3.6|<tuple|3.6|65>>
+    <associate|footnote-3.7|<tuple|3.7|68>>
+    <associate|footnote-A.1|<tuple|A.1|79>>
+    <associate|footnote-A.10|<tuple|A.10|94>>
+    <associate|footnote-A.11|<tuple|A.11|94>>
+    <associate|footnote-A.12|<tuple|A.12|95>>
+    <associate|footnote-A.2|<tuple|A.2|79>>
+    <associate|footnote-A.3|<tuple|A.3|80>>
+    <associate|footnote-A.4|<tuple|A.4|80>>
+    <associate|footnote-A.5|<tuple|A.5|80>>
+    <associate|footnote-A.6|<tuple|A.6|82>>
+    <associate|footnote-A.7|<tuple|A.7|85>>
+    <associate|footnote-A.8|<tuple|A.8|86>>
+    <associate|footnote-A.9|<tuple|A.9|87>>
+    <associate|footnote-B.1|<tuple|B.1|106>>
+    <associate|footnote-B.2|<tuple|B.2|122>>
+    <associate|footnote-B.3|<tuple|B.3|124>>
+    <associate|footnote-B.4|<tuple|B.4|127>>
+    <associate|footnote-B.5|<tuple|B.5|128>>
     <associate|footnr-1.1|<tuple|1.1|5>>
     <associate|footnr-1.10|<tuple|1.10|11>>
     <associate|footnr-1.11|<tuple|1.11|12>>
@@ -9370,11 +9370,11 @@
     <associate|footnr-1.8|<tuple|1.8|10>>
     <associate|footnr-1.9|<tuple|1.9|10>>
     <associate|footnr-2.1|<tuple|2.1|19>>
-    <associate|footnr-2.10|<tuple|2.10|44>>
-    <associate|footnr-2.11|<tuple|2.11|47>>
-    <associate|footnr-2.12|<tuple|2.12|49>>
-    <associate|footnr-2.13|<tuple|2.13|50>>
-    <associate|footnr-2.14|<tuple|2.14|53>>
+    <associate|footnr-2.10|<tuple|2.10|43>>
+    <associate|footnr-2.11|<tuple|2.11|46>>
+    <associate|footnr-2.12|<tuple|2.12|48>>
+    <associate|footnr-2.13|<tuple|2.13|49>>
+    <associate|footnr-2.14|<tuple|2.14|52>>
     <associate|footnr-2.2|<tuple|2.2|20>>
     <associate|footnr-2.3|<tuple|2.3|21>>
     <associate|footnr-2.4|<tuple|2.4|22>>
@@ -9383,103 +9383,103 @@
     <associate|footnr-2.7|<tuple|2.7|31>>
     <associate|footnr-2.8|<tuple|2.8|33>>
     <associate|footnr-2.9|<tuple|2.9|34>>
-    <associate|footnr-3.1|<tuple|3.1|57>>
-    <associate|footnr-3.2|<tuple|3.2|57>>
-    <associate|footnr-3.3|<tuple|3.3|61>>
-    <associate|footnr-3.4|<tuple|3.4|65>>
-    <associate|footnr-3.5|<tuple|3.5|66>>
-    <associate|footnr-3.6|<tuple|3.6|67>>
-    <associate|footnr-3.7|<tuple|3.7|70>>
-    <associate|footnr-A.1|<tuple|A.1|81>>
-    <associate|footnr-A.10|<tuple|A.10|96>>
-    <associate|footnr-A.11|<tuple|A.11|96>>
-    <associate|footnr-A.12|<tuple|A.12|97>>
-    <associate|footnr-A.2|<tuple|A.2|81>>
-    <associate|footnr-A.3|<tuple|A.3|82>>
-    <associate|footnr-A.4|<tuple|A.4|82>>
-    <associate|footnr-A.5|<tuple|A.5|82>>
-    <associate|footnr-A.6|<tuple|A.6|84>>
-    <associate|footnr-A.7|<tuple|A.7|87>>
-    <associate|footnr-A.8|<tuple|A.8|88>>
-    <associate|footnr-A.9|<tuple|A.9|89>>
-    <associate|footnr-B.1|<tuple|B.1|108>>
-    <associate|footnr-B.2|<tuple|B.2|124>>
-    <associate|footnr-B.3|<tuple|B.3|126>>
-    <associate|footnr-B.4|<tuple|B.4|129>>
-    <associate|footnr-B.5|<tuple|B.5|130>>
-    <associate|ineq-a|<tuple|a|114>>
-    <associate|ineq-b|<tuple|b|114>>
-    <associate|ineq-c|<tuple|c|114>>
-    <associate|lem:Q3-Q2-psd-conv-anti|<tuple|B.13|119>>
-    <associate|lem:almost mimizers have finite energy|<tuple|B.23|124>>
-    <associate|lem:approx-rotations|<tuple|B.25|125>>
-    <associate|lem:convergence of energies|<tuple|B.24|125>>
-    <associate|lem:convergence-in-distribution-of-det|<tuple|2.12|46>>
-    <associate|lem:distance-to-antisymmetric|<tuple|B.7|111>>
-    <associate|lem:exponential-antisymmetric|<tuple|B.8|112>>
-    <associate|lem:frobenius-norm-splitting|<tuple|B.5|110>>
-    <associate|lem:gâteaux-fréchet|<tuple|B.28|128>>
-    <associate|lem:gâteaux-fréchet-second|<tuple|B.29|128>>
-    <associate|lem:identification-limiting-strain|<tuple|B.26|126>>
-    <associate|lem:korn-poincaré|<tuple|3.10|69>>
-    <associate|lem:mean-value-gâteaux|<tuple|B.27|127>>
-    <associate|lem:momenta-of-M|<tuple|3.5|56>>
-    <associate|lem:proj-q2-symgrad|<tuple|3.9|67>>
-    <associate|lem:q2-scalar-product|<tuple|B.14|120>>
-    <associate|lem:rec-seq-dense-set|<tuple|B.22|124>>
-    <associate|lem:relaxation-Q3|<tuple|B.12|117>>
-    <associate|lem:using-mackey-convergence|<tuple|B.20|122>>
+    <associate|footnr-3.1|<tuple|3.1|55>>
+    <associate|footnr-3.2|<tuple|3.2|55>>
+    <associate|footnr-3.3|<tuple|3.3|59>>
+    <associate|footnr-3.4|<tuple|3.4|63>>
+    <associate|footnr-3.5|<tuple|3.5|64>>
+    <associate|footnr-3.6|<tuple|3.6|65>>
+    <associate|footnr-3.7|<tuple|3.7|68>>
+    <associate|footnr-A.1|<tuple|A.1|79>>
+    <associate|footnr-A.10|<tuple|A.10|94>>
+    <associate|footnr-A.11|<tuple|A.11|94>>
+    <associate|footnr-A.12|<tuple|A.12|95>>
+    <associate|footnr-A.2|<tuple|A.2|79>>
+    <associate|footnr-A.3|<tuple|A.3|80>>
+    <associate|footnr-A.4|<tuple|A.4|80>>
+    <associate|footnr-A.5|<tuple|A.5|80>>
+    <associate|footnr-A.6|<tuple|A.6|82>>
+    <associate|footnr-A.7|<tuple|A.7|85>>
+    <associate|footnr-A.8|<tuple|A.8|86>>
+    <associate|footnr-A.9|<tuple|A.9|87>>
+    <associate|footnr-B.1|<tuple|B.1|106>>
+    <associate|footnr-B.2|<tuple|B.2|122>>
+    <associate|footnr-B.3|<tuple|B.3|124>>
+    <associate|footnr-B.4|<tuple|B.4|127>>
+    <associate|footnr-B.5|<tuple|B.5|128>>
+    <associate|ineq-a|<tuple|a|112>>
+    <associate|ineq-b|<tuple|b|112>>
+    <associate|ineq-c|<tuple|c|112>>
+    <associate|lem:Q3-Q2-psd-conv-anti|<tuple|B.13|117>>
+    <associate|lem:almost mimizers have finite energy|<tuple|B.23|122>>
+    <associate|lem:approx-rotations|<tuple|B.25|123>>
+    <associate|lem:convergence of energies|<tuple|B.24|122>>
+    <associate|lem:convergence-in-distribution-of-det|<tuple|2.12|45>>
+    <associate|lem:distance-to-antisymmetric|<tuple|B.7|109>>
+    <associate|lem:exponential-antisymmetric|<tuple|B.8|110>>
+    <associate|lem:frobenius-norm-splitting|<tuple|B.5|108>>
+    <associate|lem:gâteaux-fréchet|<tuple|B.28|126>>
+    <associate|lem:gâteaux-fréchet-second|<tuple|B.29|126>>
+    <associate|lem:identification-limiting-strain|<tuple|B.26|124>>
+    <associate|lem:korn-poincaré|<tuple|3.10|67>>
+    <associate|lem:mean-value-gâteaux|<tuple|B.27|125>>
+    <associate|lem:momenta-of-M|<tuple|3.5|54>>
+    <associate|lem:proj-q2-symgrad|<tuple|3.9|65>>
+    <associate|lem:q2-scalar-product|<tuple|B.14|118>>
+    <associate|lem:rec-seq-dense-set|<tuple|B.22|121>>
+    <associate|lem:relaxation-Q3|<tuple|B.12|115>>
+    <associate|lem:using-mackey-convergence|<tuple|B.20|120>>
     <associate|lem:vanishing-strain-isometry|<tuple|2.11|45>>
     <associate|main-assumptions|<tuple|2.1|20>>
-    <associate|not an operator norm|<tuple|B.1|108>>
-    <associate|pro:effective-q2bar|<tuple|3.3|56>>
-    <associate|pro:elementary-quadratic-forms|<tuple|B.11|116>>
-    <associate|pro:qf-lower-upper-bounds|<tuple|6|117>>
-    <associate|pro:qf-psd-iff-conv|<tuple|4|117>>
-    <associate|pro:qf-psd-over-ker-orth|<tuple|5|117>>
-    <associate|pro:singular-value-decomposition|<tuple|B.6|110>>
-    <associate|prop:lower-bound|<tuple|B.3|112>>
-    <associate|prop:rotation-invariance|<tuple|B.2|112>>
+    <associate|not an operator norm|<tuple|B.1|106>>
+    <associate|pro:effective-q2bar|<tuple|3.3|54>>
+    <associate|pro:elementary-quadratic-forms|<tuple|B.11|114>>
+    <associate|pro:qf-lower-upper-bounds|<tuple|6|115>>
+    <associate|pro:qf-psd-iff-conv|<tuple|4|115>>
+    <associate|pro:qf-psd-over-ker-orth|<tuple|5|115>>
+    <associate|pro:singular-value-decomposition|<tuple|B.6|108>>
+    <associate|prop:lower-bound|<tuple|B.3|110>>
+    <associate|prop:rotation-invariance|<tuple|B.2|110>>
     <associate|property:energy-well-growth-below|<tuple|f|20>>
     <associate|property:frame invariance|<tuple|e|20>>
-    <associate|sec:H2-projection|<tuple|A.4.2|89>>
-    <associate|sec:ad-nodal-interpolation|<tuple|A.9.4|104>>
-    <associate|sec:bcs-implementation|<tuple|A.9.3|103>>
-    <associate|sec:fiat-implementation|<tuple|A.9.1|100>>
+    <associate|sec:H2-projection|<tuple|A.4.2|87>>
+    <associate|sec:ad-nodal-interpolation|<tuple|A.9.4|102>>
+    <associate|sec:bcs-implementation|<tuple|A.9.3|101>>
+    <associate|sec:fiat-implementation|<tuple|A.9.1|98>>
     <associate|sec:gamma-convergence-hierarchy|<tuple|2.2|26>>
     <associate|sec:gamma-convergence-interpolation|<tuple|2.3|40>>
-    <associate|sec:mackey|<tuple|B.4|122>>
-    <associate|sec:nodal-interpolant|<tuple|A.4.1|89>>
-    <associate|sec:notation|<tuple|C|135>>
-    <associate|sec:shape-implementation|<tuple|A.9.2|102>>
-    <associate|sec:tangent-space-so(n)|<tuple|B.1.2.2|115>>
-    <associate|th:implicit-function|<tuple|3.8|63>>
-    <associate|th:korn1|<tuple|B.18|121>>
-    <associate|th:korn2|<tuple|B.17|121>>
-    <associate|thm:compactness-interpolating|<tuple|2.9|41>>
+    <associate|sec:mackey|<tuple|B.4|120>>
+    <associate|sec:nodal-interpolant|<tuple|A.4.1|87>>
+    <associate|sec:notation|<tuple|C|133>>
+    <associate|sec:shape-implementation|<tuple|A.9.2|100>>
+    <associate|sec:tangent-space-so(n)|<tuple|B.1.2.2|113>>
+    <associate|th:implicit-function|<tuple|3.8|61>>
+    <associate|th:korn1|<tuple|B.18|119>>
+    <associate|th:korn2|<tuple|B.17|119>>
+    <associate|thm:compactness-interpolating|<tuple|2.9|40>>
     <associate|thm:density-singular-hessian|<tuple|2.16|48>>
     <associate|thm:gamma-hierarchy|<tuple|2.2|23>>
-    <associate|thm:lki-minimizers|<tuple|3.1|55>>
-    <associate|thm:loc-min-are-glob|<tuple|3.11|70>>
+    <associate|thm:lki-minimizers|<tuple|3.1|53>>
+    <associate|thm:loc-min-are-glob|<tuple|3.11|68>>
     <associate|thm:lower-bound|<tuple|2.4|26>>
-    <associate|thm:lower-bound-vk-to-lki|<tuple|2.10|42>>
+    <associate|thm:lower-bound-vk-to-lki|<tuple|2.10|41>>
     <associate|thm:lower-bound-vk-to-lvk|<tuple|2.14|47>>
-    <associate|thm:lvk-minimisers|<tuple|3.2|55>>
+    <associate|thm:lvk-minimisers|<tuple|3.2|53>>
     <associate|thm:representation-matrix|<tuple|2.18|49>>
     <associate|thm:upper-bound-lki|<tuple|2.5|31>>
     <associate|thm:upper-bound-lvk|<tuple|2.7|39>>
     <associate|thm:upper-bound-vk|<tuple|2.6|35>>
-    <associate|thm:upper-bound-vk-to-lki|<tuple|2.13|46>>
-    <associate|thm:upper-bound-vk-to-lvk|<tuple|2.15|48>>
-    <associate|trace of cyclic permutations|<tuple|4|108>>
-    <associate|trace of linear combination|<tuple|1|108>>
-    <associate|trace of product|<tuple|3|108>>
-    <associate|trace of product inequality|<tuple|3|109>>
-    <associate|trace of similarity transformation|<tuple|5|108>>
-    <associate|trace of the square root|<tuple|2|109>>
-    <associate|trace of the transpose|<tuple|2|108>>
-    <associate|trace positive for positive matrix|<tuple|1|109>>
-    <associate|trace-ineq|<tuple|B.4|113>>
+    <associate|thm:upper-bound-vk-to-lki|<tuple|2.13|45>>
+    <associate|thm:upper-bound-vk-to-lvk|<tuple|2.15|47>>
+    <associate|trace of cyclic permutations|<tuple|4|106>>
+    <associate|trace of linear combination|<tuple|1|106>>
+    <associate|trace of product|<tuple|3|106>>
+    <associate|trace of product inequality|<tuple|3|107>>
+    <associate|trace of similarity transformation|<tuple|5|106>>
+    <associate|trace of the square root|<tuple|2|107>>
+    <associate|trace of the transpose|<tuple|2|106>>
+    <associate|trace positive for positive matrix|<tuple|1|107>>
+    <associate|trace-ineq|<tuple|B.4|111>>
   </collection>
 </references>
 
@@ -9719,7 +9719,7 @@
       of order <with|mode|<quote|math>|\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>>.>|<pageref|auto-12>>
 
       <tuple|normal|<surround|<hidden|<tuple>>||The partition of
-      <with|mode|<quote|math>|S> into bodies and arms.
+      <with|mode|<quote|math>|\<omega\>> into bodies and arms.
       <with|mode|<quote|math>|\<nabla\>v> is constant in the bodies (colored)
       and along each of the straight lines making up the arms
       (white).>|<pageref|auto-21>>
