@@ -9335,6 +9335,8 @@
     <associate|footnote-2.12|<tuple|2.12|48>>
     <associate|footnote-2.13|<tuple|2.13|49>>
     <associate|footnote-2.14|<tuple|2.14|52>>
+    <associate|footnote-2.15|<tuple|2.15|?>>
+    <associate|footnote-2.16|<tuple|2.16|?>>
     <associate|footnote-2.2|<tuple|2.2|20>>
     <associate|footnote-2.3|<tuple|2.3|21>>
     <associate|footnote-2.4|<tuple|2.4|22>>
@@ -9389,6 +9391,8 @@
     <associate|footnr-2.12|<tuple|2.12|48>>
     <associate|footnr-2.13|<tuple|2.13|49>>
     <associate|footnr-2.14|<tuple|2.14|52>>
+    <associate|footnr-2.15|<tuple|2.15|?>>
+    <associate|footnr-2.16|<tuple|2.16|?>>
     <associate|footnr-2.2|<tuple|2.2|20>>
     <associate|footnr-2.3|<tuple|2.3|21>>
     <associate|footnr-2.4|<tuple|2.4|22>>
@@ -9618,15 +9622,11 @@
 
       friesecke_hierarchy_2006
 
-      pakzad_sobolev_2004
+      friesecke_hierarchy_2006
 
       friesecke_hierarchy_2006
 
       pakzad_sobolev_2004
-
-      friesecke_hierarchy_2006
-
-      schmidt_plate_2007
 
       schmidt_plate_2007
 
@@ -9725,62 +9725,56 @@
       friesecke_hierarchy_2006
     </associate>
     <\associate|figure>
-      <tuple|normal|<surround|<hidden|<tuple>>||Non convexity of
-      <with|mode|<quote|math>|W<rsub|0><around*|(|t;\<cdot\>|)>>.>|<pageref|auto-4>>
+      <tuple|normal|Non convexity of <with|mode|<quote|math>|W<rsub|0><around*|(|t;\<cdot\>|)>>.|<pageref|auto-4>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Thermal stresses (decreasing
+      <tuple|normal|Thermal stresses (decreasing
       <with|mode|<quote|math>|f<around*|(|x<rsub|3>|)>>) induce displacements
-      of order <with|mode|<quote|math>|\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>>.>|<pageref|auto-12>>
+      of order <with|mode|<quote|math>|\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>>.|<pageref|auto-12>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||The partition of
-      <with|mode|<quote|math>|\<omega\>> into bodies and arms.
-      <with|mode|<quote|math>|\<nabla\>v> is constant in the bodies (colored)
-      and along each of the straight lines making up the arms
-      (white).>|<pageref|auto-21>>
+      <tuple|normal|The partition of <with|mode|<quote|math>|\<omega\>> into
+      bodies and arms. <with|mode|<quote|math>|\<nabla\>v> is constant in the
+      bodies (colored) and along each of the straight lines making up the
+      arms (white).|<pageref|auto-21>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Minimizers
-      <with|mode|<quote|math>|<wide|w|~><rsub|\<theta\>>> in the
-      <move|<with|gr-mode|<quote|<tuple|group-edit|props>>|gr-frame|<quote|<tuple|scale|1cm|<tuple|0tmpt|0tmpt>>>|gr-geometry|<quote|<tuple|geometry|0.0200069par|0.0200058par|center>>|gr-fill-color|<quote|orange>|gr-opacity|<quote|30%>|gr-grid|<quote|<tuple|empty>>|gr-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|gr-edit-grid-aspect|<quote|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>>|gr-edit-grid|<quote|<tuple|empty>>|gr-edit-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|<graphics||<with|opacity|<quote|30%>|fill-color|<quote|orange>|<line|<point|0|0>|<point|0.0|0.3>|<point|0.3|0.3>|<point|0.3|0.0>|<point|0.0|0.0>>>>>||0.5ex>
+      <tuple|normal|Minimizers <with|mode|<quote|math>|<wide|w|~><rsub|\<theta\>>>
+      in the <move|<with|gr-mode|<quote|<tuple|group-edit|props>>|gr-frame|<quote|<tuple|scale|1cm|<tuple|0tmpt|0tmpt>>>|gr-geometry|<quote|<tuple|geometry|0.0200069par|0.0200058par|center>>|gr-fill-color|<quote|orange>|gr-opacity|<quote|30%>|gr-grid|<quote|<tuple|empty>>|gr-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|gr-edit-grid-aspect|<quote|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>>|gr-edit-grid|<quote|<tuple|empty>>|gr-edit-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|<graphics||<with|opacity|<quote|30%>|fill-color|<quote|orange>|<line|<point|0|0>|<point|0.0|0.3>|<point|0.3|0.3>|<point|0.3|0.0>|<point|0.0|0.0>>>>>||0.5ex>
       region are minimal at least in the <move|<with|gr-mode|<quote|<tuple|edit|line>>|gr-frame|<quote|<tuple|scale|1cm|<tuple|0.0199981gw|0.0100303gh>>>|gr-geometry|<quote|<tuple|geometry|0.0200069par|0.0266722par|center>>|gr-fill-color|<quote|pastel
       yellow>|gr-opacity|<quote|30%>|gr-grid|<quote|<tuple|empty>>|gr-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|gr-edit-grid-aspect|<quote|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>>|gr-edit-grid|<quote|<tuple|empty>>|gr-edit-grid-old|<quote|<tuple|cartesian|<point|0|0>|1>>|<graphics||<with|opacity|<quote|30%>|fill-color|<quote|pastel
       yellow>|<line|<point|0|0>|<point|0.0|0.3>|<point|0.3|0.3>|<point|0.3|0.0>|<point|0.0|0.0>>>>>||1ex>
-      region.>|<pageref|auto-27>>
+      region.|<pageref|auto-27>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||<with|color|<quote|dark
+      <tuple|normal|<with|color|<quote|dark
       red>|<datoms|<macro|x|<resize|<tabular|<tformat|<cwith|1|1|1|1|cell-background|pastel
       red>|<cwith|1|1|1|1|cell-lsep|0fn>|<cwith|1|1|1|1|cell-rsep|0fn>|<cwith|1|1|1|1|cell-bsep|<value|marked-padding>>|<cwith|1|1|1|1|cell-tsep|<value|marked-padding>>|<table|<row|<cell|<arg|x>>>>>>|<plus|1l|0fn>|<plus|1b|<value|marked-padding>>|<minus|1r|0fn>|<minus|1t|<value|marked-padding>>>>|[The
-      reference triangle and the mapping <with|mode|<quote|math>|\<b-x\>>...]>>>|<pageref|auto-38>>
+      reference triangle and the mapping <with|mode|<quote|math>|\<b-x\>>...]>>|<pageref|auto-38>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||The ten Hermite shape
-      functions over the reference triangle. Here
-      <with|mode|<quote|math>|<wide|\<varphi\>|^><rsub|0>> is depicted
-      last.>|<pageref|auto-39>>
+      <tuple|normal|The ten Hermite shape functions over the reference
+      triangle. Here <with|mode|<quote|math>|<wide|\<varphi\>|^><rsub|0>> is
+      depicted last.|<pageref|auto-39>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Clamped steel beam under the
-      effect of gravity alone.>|<pageref|auto-55>>
+      <tuple|normal|Clamped steel beam under the effect of gravity
+      alone.|<pageref|auto-55>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Cantilevered steel beam with
-      a weight hanging from the right endpoint.>|<pageref|auto-57>>
+      <tuple|normal|Cantilevered steel beam with a weight hanging from the
+      right endpoint.|<pageref|auto-57>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Simply supported steel beam
-      under the effect of gravity alone.>|<pageref|auto-59>>
+      <tuple|normal|Simply supported steel beam under the effect of gravity
+      alone.|<pageref|auto-59>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||A visual inspection of the
-      solutions isn't very revealing...>|<pageref|auto-61>>
+      <tuple|normal|A visual inspection of the solutions isn't very
+      revealing...|<pageref|auto-61>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||As expected, the relative
-      difference between the Lagrange and Hermite solutions decreases as the
-      grid resolution increases.>|<pageref|auto-62>>
+      <tuple|normal|As expected, the relative difference between the Lagrange
+      and Hermite solutions decreases as the grid resolution
+      increases.|<pageref|auto-62>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Enforcing essential boundary
-      conditions after assembly requires manipulation of the system matrix,
-      invalidating its sparsity pattern. The cost of a naive
-      <with|font-shape|<quote|italic>|a posteriori> modification in
-      <with|font-shape|<quote|small-caps>|Python> is exponential in the
-      number of degrees of freedom.>|<pageref|auto-63>>
+      <tuple|normal|Enforcing essential boundary conditions after assembly
+      requires manipulation of the system matrix, invalidating its sparsity
+      pattern. The cost of a naive <with|font-shape|<quote|italic>|a
+      posteriori> modification in <with|font-shape|<quote|small-caps>|Python>
+      is exponential in the number of degrees of freedom.|<pageref|auto-63>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||The proof of Lemma
-      <reference|lem:Q3-Q2-psd-conv-anti>.b.>|<pageref|auto-84>>
+      <tuple|normal|The proof of Lemma <reference|lem:Q3-Q2-psd-conv-anti>.b.|<pageref|auto-84>>
     </associate>
     <\associate|toc>
       <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
