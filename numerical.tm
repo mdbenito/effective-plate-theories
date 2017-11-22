@@ -1,63 +1,246 @@
 <TeXmacs|1.99.5>
 
-<style|<tuple|generic|extra-math>>
+<style|<tuple|generic|extra-math|claims>>
 
 <\body>
-  \ <chapter|Numerical experiments>
-
   <todo|Past approaches. Naive first order method and Bartel's semi-implicit
   decoupled gradient flow. Failure with DKTs. Mathematical preliminaries.>
 
-  As can only be expected from a topic originating in structural mechanics
-  and materials science, numerical methods for plate models are a huge
-  field...
+  Our goal in this section is to study the behaviour of minimisers in the
+  interpolating regime (see <todo|Section <inactive|<reference|>>>) for an
+  isotropic energy density, homogeneous along the out-of-plane component (see
+  Section <inactive|<reference|sec:limit-for-isotropic-energy>>)and
+  empirically test the conjectured existence of a critical value
+  <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
+  \Pstrongly\Q broken.
 
-  Here we describe a finite element method for the interpolating energy
+  As can only be expected from a topic originating in structural mechanics
+  and materials science, numerical methods for plate models are a vast field.
+  Most approaches however focus on the Euler-Lagrange equations or their
+  equivalent form in terms of the Airy stress function. The resulting system
+  is of fourth order and can be solved with conforming <math|H<rsup|2>>
+  elements like Argyris or dedicated ones. <todo|Some examples...>
+
+  A more recent line of work, upon which we heavily build, is that of
+  <cite|bartels_approximation_2013|bartels_numerical_2016>. Here discrete
+  gradient flows are used for the direct computation of minimisers of
+  non-linear problems and <math|\<Gamma\>>-convergence is used to prove the
+  convergence of discrete energies to continuous ones, as well as their
+  respective minimisers. The book <cite|bartels_numerical_2015> provides a
+  systematic and comprehensive introduction to the methods applied in those
+  papers and (in a modest fashion) here. In Section <inactive|<reference|>>
+  we describe our implementation of <cite|bartels_approximation_2013> and the
+  required Hermite finite elements in <name|FEniCS>.
+
+  <chapter|Discretisation>
+
+  As announced, we directly minimise the following energy functional:
 
   <\equation*>
-    \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>*\<mathd\>x
+    \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>*\<mathd\>x,
   </equation*>
 
-  using a conforming discretization with a penalty term to ensure that we
-  obtain gradients as outputs and and a conforming mixed formulation.
+  where <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+  and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant.
+  Specifically, we implement gradient descent in a non-conforming method
+  using <math|C<rsup|0>> Lagrange elements. The first step is to transform
+  the problem into a constrained minimisation problem: Find minimisers of
 
-  For fixed <math|\<varepsilon\>\<gtr\>0>, define a regular triangulation
+  <\equation>
+    <label|eq:vk-curl-energy>J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
+  </equation>
+
+  with <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> and
+
+  <\equation*>
+    z\<in\>Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+    \<zeta\>=0|}>.
+  </equation*>
+
+  We can now use <math|H<rsup|1>>-conforming elements (e.g. <math|P2>
+  <todo|but why did I use <math|P2>?>). However, for simplicity of
+  implementation, instead of adding the constraint into the discrete spaces
+  thus obtaining a truly conforming discretisation, we add a penalty term
+  <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
+  z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2>> to ensure that the solutions
+  <math|z<rsub|\<varepsilon\>>> are close to gradients.
+
+  Assume from now on that <math|\<omega\>> is a polygonal domain. For fixed
+  <math|\<varepsilon\>\<gtr\>0>, define a <dfn|shape-regular> triangulation
   <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>> with triangles
   <math|T> of uniformly bounded diameter <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>.
-  Define here the space of <todo|discontinuous...>
+  The discrete energy is
 
-  Define the nodal interpolant
+  <\equation>
+    <label|eq:discrete-vk-curl-energy>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+    z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,
+  </equation>
 
-  <\equation*>
-    <wide|\<cal-I\>|^><rsub|\<varepsilon\>><around*|(|v|)>=<big|sum>
-  </equation*>
-
-  and the <todo|discretisations>
-
-  <\equation*>
-    Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=
-  </equation*>
-
-  and
+  for <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+  with
 
   <\equation*>
-    \<cal-I\><rsup|\<theta\>><rsub|\<varepsilon\>,vK><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B<rsub|\<varepsilon\>>|)>*\<mathd\>x+\<mu\>*<big|int><rsub|\<omega\>><around*|\||curl
-    z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x.
+    V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|2><around*|(|T|)><rsup|2><text|
+    for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>
   </equation*>
 
-  The purpose of the penalty term <math|\<mu\>*<around*|\<\|\|\>|curl
-  z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2>> is to ensure that
-  <math|z<rsub|\<varepsilon\>>> represents a gradient. However we saw in the
-  experiments that one can set <math|\<mu\>=0> and still obtain minimisers
-  with vanishing <math|curl>. <todo|The reason this happens...>
+  being the standard Lagrange <math|P2> finite element space (<todo|see
+  Section whatever for the construction>). Because functions in this space
+  are Lipschitz on each compact triangle, they are globally Lipschitz and
+  <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+  However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> since we don't impose any
+  constraints. Notice also the presence of the interpolated quadratic forms
 
-  <section|Discretisation of the energy and <math|\<Gamma\>>-convergence>
+  <\equation*>
+    Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=\<cal-I\><rsup|\<varepsilon\>><around*|(|Q<rsub|2><around*|(|F|)>|)>,
+  </equation*>
 
-  <todo|Est: 1week> Discrete functionals <math|\<cal-I\><rsup|\<theta\>><rsub|\<varepsilon\>,vK>>.
-  <math|\<Gamma\>>-convergence as <math|\<varepsilon\>\<rightarrow\>0>.
-  Compactness.
+  where <math|\<cal-I\><rsup|\<varepsilon\>>:C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>
+  is the <dfn|nodal interpolant>
 
-  <paragraph*|Scaling of the Lamé constants>
+  <\equation>
+    <label|eq:nodal-interpolant>\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|q\<in\>\<cal-N\><rsub|\<varepsilon\>>><around*|(|v<rsub|1><around*|(|q|)>*\<varphi\><rsub|q>,v<rsub|2><around*|(|q|)>*\<varphi\><rsub|q>|)>.
+  </equation>
+
+  This interpolation is required for the numerical integration of
+  <math|Q<rsub|2><around*|(|F|)>> when <math|F> is not a linear function: in
+  that case <math|Q<rsub|2><around*|(|F|)>> is no longer a quadratic
+  polynomial and the quadrature rules used in our implementation are no
+  longer exact. In order to control the error made, we use the following
+  standard interpolation estimate:
+
+  <\lemma>
+    <label|lem:interpolation-estimate>Let
+    <math|v\<in\>W<rsup|3,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>.
+    Then
+
+    <\equation*>
+      <around*|\<\|\|\>|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|\<nabla\><around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|)>|\<\|\|\>><rsub|0,2>\<leqslant\>c*h<rsup|3>*<around*|\<\|\|\>|D<rsup|3>v|\<\|\|\>><rsub|0,2>.
+    </equation*>
+  </lemma>
+
+  <\proof>
+    Because <math|v\<mapsto\><around*|\<\|\|\>|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|0,2>>
+    and <math|v\<mapsto\><around*|\<\|\|\>|\<nabla\><around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|)>|\<\|\|\>><rsub|0,2>>
+    are both bounded linear functionals over
+    <math|W<rsup|3,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>,
+    this is a immediate application of the Bramble - Hilbert lemma,
+    <cite-detail|grossmann_numerical_2007|Lemma 4.25>.
+  </proof>
+
+  <\remark>
+    The penalty <math|\<mu\><rsub|\<varepsilon\>>=\<mu\><around*|(|\<varepsilon\>|)>>
+    needs to explode as <math|\<varepsilon\>\<rightarrow\>0> in order for the
+    functoinals to <math|\<Gamma\>>-converge (Theorem
+    <reference|thm:discrete-vk-gamma-convergence>). However
+    (<cite-detail|grossmann_numerical_2007|p.416>) large penalties often
+    affect negatively the condition number of the system, so that an adequate
+    choice for <math|\<mu\><rsub|\<varepsilon\>>> dependent on the mesh size
+    <math|\<varepsilon\>> is required. We have not explictly investigated how
+    this requirement interacts with the <math|\<Gamma\>>-convergence of the
+    functionals, but it <todo|is enough to have
+    <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>.> Additionally,
+    it is known that the condition number of elliptic problems grows as
+    <math|\<varepsilon\><rsup|-2>>. <todo|how is this relevant?>
+
+    Also, large values of <math|\<theta\>> will probably have a similar
+    effect. <todo|We conjecture> that this expresses itself in the observed
+    phenomenon of larger number if iterations required for convergence as
+    <math|\<theta\>> is increased.
+  </remark>
+
+  <\remark>
+    We observed experimentally that one can sometimes set <math|\<mu\>=0> and
+    still obtain minimisers with vanishing <math|curl>. However, setting the
+    tolerance to stop iterating at a lower value, revealed long energy
+    plateaus close to the (conjectured) critical value of <math|\<theta\>>
+    after which large, markedly non physical deformations would take place.
+  </remark>
+
+  <paragraph*|Scaling of the Lamé constants>In order to avoid additionally
+  deteriorating the conditioning of the system, one has to correctly scale
+  the elastic constants. <todo|In particular, ...>
+
+  <paragraph|Scaling of <math|\<theta\>>>It is not immediately evident what
+  represents a \Plarge\Q value of <math|\<theta\>> for the purposes of the
+  investigation. <todo|However, a heuristic analysis of the order of
+  magnitude of the energy can provide some insight>:
+
+  <section|<math|\<Gamma\>>-convergence>
+
+  <\lemma>
+    <label|lem:numerical-integration><dueto|Numerical integration>Let...
+    then...
+  </lemma>
+
+  <\proof>
+    Interpolation estimate Lemma <reference|lem:interpolation-estimate> and
+    standard computations <cite-detail|grossmann_numerical_2007|Ÿ4.5.3>.
+  </proof>
+
+  <\lemma>
+    <label|lem:curl-free-smooth-functions-dense><math|C<rsup|\<infty\>><around*|(|\<omega\>|)>\<cap\>Z>
+    is dense in <math|Z>.
+  </lemma>
+
+  <\proof>
+    The standard proof with mollifiers <math|\<rho\><rsub|\<varepsilon\>>>
+    (see e.g. <cite-detail|demengel_functional_2012|Proposition 2.12>)
+    carries over due to the linearity of the constraint: for any
+    <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<star\>z|)>=\<rho\><rsub|\<varepsilon\>>
+    \<star\> curl z>.
+  </proof>
+
+  <\theorem>
+    <label|thm:discrete-vk-gamma-convergence>Let
+    <math|J<rsup|\<theta\>>,J<rsup|\<theta\>><rsub|\<varepsilon\>>> be given
+    by <eqref|eq:vk-curl-energy> and <eqref|eq:discrete-vk-curl-energy>
+    respectively. Assume that <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|h<rsup|-3>|)>>
+    as <math|\<varepsilon\>\<rightarrow\>0>. Then
+    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><above|\<rightarrow\>|\<Gamma\>>J<rsup|\<theta\>>>
+    as <math|\<varepsilon\>\<rightarrow\>0>.
+  </theorem>
+
+  <\proof>
+    Note first that, because of Lemma <reference|lem:numerical-integration>,
+    under the assumption that <todo|energy + norm of <math|u,z>> is bounded,
+    we can substitute <math|Q<rsub|2>> for
+    <math|Q<rsub|2><rsup|\<varepsilon\>>> in
+    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
+
+    <\step|Upper bound>
+      By Lemmas <reference|lem:curl-free-smooth-functions-dense> and
+      <inactive|<reference|lem:gamma-convergence-dense-subset>> it is enough
+      to consider smooth functions. Let then
+      <math|<around*|(|u,z|)>\<in\>U\<times\>Z> and <math|C<rsup|\<infty\>>>
+      and define <math|u<rsub|\<varepsilon\>>\<assign\>\<cal-I\><rsup|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\>\<cal-I\><rsup|\<varepsilon\>><around*|(|z|)>>,
+      where <math|\<cal-I\><rsup|\<varepsilon\>>> is the nodal interpolant
+      defined in <eqref|eq:nodal-interpolant>. The interpolation estimate in
+      Lemma <reference|lem:interpolation-estimate> shows the strong
+      convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
+      and <math|z> as <math|\<varepsilon\>\<rightarrow\>0>. In particular
+      they are bounded and so are <math|Q<rsub|2><around*|(|<value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z\<otimes\>z|)>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|<value|grs>u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4>|)>\<leqslant\>C>
+      and <math|Q<rsub|2><around*|(|\<nabla\>z-B|)>>. By dominated convrgence
+      the first two integrals converge to the desired limit.
+
+      Finally, by the same interpolation estimate and the assumptions:
+      <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
+      <around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|z|)>-z|)>|\<\|\|\>><rsub|0,2>=o<around*|(|1|)>>
+      as <math|\<varepsilon\>\<rightarrow\>0>, so that
+
+      <\equation*>
+        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<rightarrow\>J<rsup|\<theta\>><around*|(|u,z|)>.
+      </equation*>
+    </step>
+
+    <step|Lower bound|Let <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+    converge weakly in <math|H<rsup|1>> to some
+    <math|<around*|(|u,z|)>\<in\>U\<times\>Z>>
+  </proof>
+
+  <\theorem>
+    Compactness
+  </theorem>
 
   <section|Discrete gradient flow>
 
@@ -137,11 +320,41 @@
   however that <todo|our simulations cannot suffer from this issue>.
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|2>
+    <\bib-list|7>
+      <bibitem*|Bar13><label|bib-bartels_approximation_2013>S.<nbsp>Bartels.<newblock>
+      Approximation of Large Bending Isometries with Discrete Kirchhoff
+      Triangles.<newblock> <with|font-shape|italic|SIAM Journal on Numerical
+      Analysis>, 51(1):516\U525, jan 2013.<newblock>
+
+      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören
+      Bartels.<newblock> <with|font-shape|italic|Numerical Methods for
+      Nonlinear Partial Differential Equations>,
+      <localize|volume><nbsp>47<localize| of
+      ><with|font-shape|italic|Springer Series in Computational
+      Mathematics>.<newblock> Springer International Publishing, Cham,
+      2015.<newblock>
+
+      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören
+      Bartels.<newblock> Numerical solution of a Foppl-von Karman
+      model.<newblock> 2016.<newblock>
+
       <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babu²ka<localize|
       and >J.<nbsp>Pitkäranta.<newblock> The plate paradox for hard and soft
       simple support.<newblock> <with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
+
+      <bibitem*|DD12><label|bib-demengel_functional_2012>Françoise
+      Demengel<localize| and >Gilbert Demengel.<newblock>
+      <with|font-shape|italic|Functional spaces for the theory of elliptic
+      partial differential equations>, <localize|volume><nbsp>8<localize| of
+      ><with|font-shape|italic|Universitext>.<newblock> Springer,
+      2012.<newblock>
+
+      <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
+      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.<newblock>
+      <with|font-shape|italic|Numerical treatment of partial differential
+      equations>.<newblock> Universitext. Springer Berlin Heidelberg, Berlin,
+      Heidelberg, 2007.<newblock>
 
       <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan
       Prathap.<newblock> Finite element analysis as computation.<newblock>
@@ -156,58 +369,90 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|?>>
-    <associate|auto-2|<tuple|1|?>>
+    <associate|auto-2|<tuple|3|?>>
     <associate|auto-3|<tuple|1|?>>
-    <associate|auto-4|<tuple|2|?>>
-    <associate|auto-5|<tuple|2.1|?>>
-    <associate|auto-6|<tuple|3|?>>
-    <associate|auto-7|<tuple|4|?>>
-    <associate|auto-8|<tuple|<with|mode|<quote|math>|\<bullet\>>|?>>
+    <associate|auto-4|<tuple|1|?>>
+    <associate|auto-5|<tuple|2|?>>
+    <associate|auto-6|<tuple|2.1|?>>
+    <associate|auto-7|<tuple|3|?>>
+    <associate|auto-8|<tuple|4|?>>
+    <associate|auto-9|<tuple|<with|mode|<quote|math>|\<bullet\>>|?>>
     <associate|bib-babuska_plate_1990|<tuple|BP90|?>>
+    <associate|bib-bartels_approximation_2013|<tuple|Bar13|?>>
+    <associate|bib-bartels_numerical_2015|<tuple|Bar15|?>>
+    <associate|bib-bartels_numerical_2016|<tuple|Bar16|?>>
+    <associate|bib-demengel_functional_2012|<tuple|DD12|?>>
+    <associate|bib-grossmann_numerical_2007|<tuple|GRS07|?>>
     <associate|bib-prathap_finite_2001|<tuple|Pra01|?>>
+    <associate|eq:discrete-vk-curl-energy|<tuple|2|?>>
+    <associate|eq:nodal-interpolant|<tuple|3|?>>
+    <associate|eq:vk-curl-energy|<tuple|1|?>>
+    <associate|lem:curl-free-smooth-functions-dense|<tuple|5|?>>
+    <associate|lem:interpolation-estimate|<tuple|1|?>>
+    <associate|lem:numerical-integration|<tuple|4|?>>
+    <associate|thm:discrete-vk-gamma-convergence|<tuple|6|?>>
   </collection>
 </references>
 
 <\auxiliary>
   <\collection>
     <\associate|bib>
+      bartels_approximation_2013
+
+      bartels_numerical_2016
+
+      bartels_numerical_2015
+
+      bartels_approximation_2013
+
+      grossmann_numerical_2007
+
+      grossmann_numerical_2007
+
+      grossmann_numerical_2007
+
+      demengel_functional_2012
+
       prathap_finite_2001
 
       babuska_plate_1990
     </associate>
     <\associate|toc>
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|1<space|2spc>Numerical
-      experiments> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|1fn>
-
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Discretisation
-      of the energy and <with|mode|<quote|math>|\<Gamma\>>-convergence>
+      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|1<space|2spc>Discretisation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-2><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|1fn>
 
       <with|par-left|<quote|4tab>|Scaling of the Lamé constants
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-2><vspace|0.15fn>>
+
+      <with|par-left|<quote|4tab>|Scaling of
+      <with|mode|<quote|math>|\<theta\>> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3><vspace|0.15fn>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc><with|mode|<quote|math>|\<Gamma\>>-convergence>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-4><vspace|0.5fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Discrete
       gradient flow> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.5fn>
+      <no-break><pageref|auto-5><vspace|0.5fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Caveat: Local and global
       minimisers <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-5>>
+      <no-break><pageref|auto-6>>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Experimental
       results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6><vspace|0.5fn>
+      <no-break><pageref|auto-7><vspace|0.5fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>Issues
       with discretizations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7><vspace|0.5fn>
+      <no-break><pageref|auto-8><vspace|0.5fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Bibliography>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8><vspace|0.5fn>
+      <no-break><pageref|auto-9><vspace|0.5fn>
     </associate>
   </collection>
 </auxiliary>
