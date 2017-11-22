@@ -3273,16 +3273,19 @@
 
   <section|Approximation and representation theorems>
 
+  <todo|Maybe add appendix with elementary facts about (smooth) isometric
+  immersions and how FJM06 generalises them to <math|W<rsup|2,2>>?,>
+
   A key ingredient in the proofs of the upper bounds is the density of smooth
   functions in the space where the energy is minimized. In particular, for
   the case <math|\<alpha\>\<in\><around*|(|2,3|)>> we have the following
-  result proving density of <math|C<rsup|\<infty\>>> functions in the set of
-  <math|W<rsup|2,2>> maps with singular Hessian.
+  result proving that <math|W<rsup|2,2>> maps with singular Hessian can be
+  approximated by smooth functions with the same property.
 
   <\theorem>
     <label|thm:density-singular-hessian>Let <math|S\<in\>\<bbb-R\><rsup|2>>
-    be a bounded, simply connected (convex?), Lipschitz domain. Then the set
-    <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    be a bounded, simply connected, Lipschitz domain. Then the set
+    <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>.
   </theorem>
 
@@ -3306,45 +3309,56 @@
     and the conclusion follows.<\footnote>
       One way to see this intuitively is that it shouldn't be possible to
       construct isometries from vertical displacement fields <math|v> with
-      huge gradients.. A complentary view to have is that any linear map with
-      matrix <math|e\<otimes\>e> is a projection onto the vector <math|e>,
-      and has eigenvectors <math|e> and <math|e<rsup|\<perp\>>>, with
-      respective eigenvalues <math|<around*|\||e|\|><rsup|2>> and <math|0>,
-      as can be readily checked. This means that <math|<around*|\||e|\|>>
-      must be <math|\<less\>1> or <math|I-e\<otimes\>e> will have one
-      negative (or zero) eigenvalue, hence negative (or zero) determinant.
-    </footnote> As we see next, it is possible to exploit this results reduce
-    the proof to the approximation of isometries by smooth functions.
+      large gradients.. A complentary view to have is that any linear map
+      with matrix <math|e\<otimes\>e> is a projection onto the vector
+      <math|e>, and has eigenvectors <math|e> and <math|e<rsup|\<perp\>>>,
+      with respective eigenvalues <math|<around*|\||e|\|><rsup|2>> and
+      <math|0>, as can be readily checked. This means that
+      <math|<around*|\||e|\|>> must be <math|\<less\>1> or
+      <math|I-e\<otimes\>e> will have one negative (or zero) eigenvalue,
+      hence negative (or zero) determinant.
+    </footnote> As we see next, it is possible to exploit this result to
+    reduce the proof to the approximation of isometries by smooth functions.
   </remark>
 
   <\proof>
     Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
     and fix <math|\<varepsilon\>\<gtr\>0>. By
-    <cite-detail|friesecke_hierarchy_2006|Theorem 10>, there exists some
-    <math|k<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>> and functions
+    <cite-detail|friesecke_hierarchy_2006|Theorem 10>, there exist functions
     <math|v<rsub|k>\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
     with <math|<around*|\||\<nabla\>v<rsub|k>|\|>\<leqslant\>k> a.e. in
-    <math|\<omega\>> such that for all <math|k\<gtr\>k<around*|(|\<varepsilon\>|)>>
-    one has <math|<around*|\<\|\|\>|v<rsub|k>-v|\<\|\|\>>\<leqslant\>\<varepsilon\>/2>.
+    <math|\<omega\>> such that for all <math|k\<gtr\>k<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>>
+    one has <math|<around*|\<\|\|\>|v<rsub|k>-v|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
+    and <math|det \<nabla\><rsup|2>v<rsub|k>=0>.
 
     Then the functions <math|<wide|v|~><rsub|k>\<assign\><around*|(|2*k|)><rsup|-1>*v<rsub|k>>
-    have <math|<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|k>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>1/2>
-    and one can apply <cite-detail|friesecke_hierarchy_2006|Theorem 7> to
-    construct an isometry <math|y<rsub|k>> whose out-of-plane component is
-    precisely <math|<wide|v|~><rsub|k>>. By
-    <cite-detail|pakzad_sobolev_2004|Theorem I>, there exists
-    <math|n<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>> and smooth isometries
-    <math|y<rsub|k,n>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>|)>> such
-    that for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>>,
-    <math|<around*|\<\|\|\>|y<rsub|k,n>-y<rsub|k>|\<\|\|\>>\<leqslant\>\<varepsilon\>/2>.
-    Their out-of-plane components <math|v<rsub|k,n>> fulfill then
-    <math|<around*|\<\|\|\>|v<rsub|k,n>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
+    have <math|<around*|\||\<nabla\><wide|v|~><rsub|k>|\|>\<leqslant\>1/2>
+    a.e. and one can apply <cite-detail|friesecke_hierarchy_2006|Theorem 7>
+    to construct an isometry <math|y<rsub|k>> whose out-of-plane component is
+    precisely <math|<wide|v|~><rsub|k>>.<\footnote>
+      and <math|<around*|\<\|\|\>|y<rprime|'><rsub|k>-id|\<\|\|\>><rsub|2,2>\<lesssim\>1+<around*|\<\|\|\>|\<nabla\><rsup|2><wide|v|~><rsub|k>|\<\|\|\>><rsub|0,2>>
+      <todo|so what?>.
+    </footnote> By <cite-detail|pakzad_sobolev_2004|Theorem I>, there exist
+    smooth isometries <math|y<rsub|k,n>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>|)>>
+    such that for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>\<in\>\<bbb-N\>>,
+    one has <math|<around*|\<\|\|\>|y<rsub|k,n>-y<rsub|k>|\<\|\|\>><rsub|W<rsup|1,2>\<times\>W<rsup|2,2>>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
+    and in particular their out-of-plane components <math|v<rsub|k,n>>
+    fulfill <math|<around*|\<\|\|\>|v<rsub|k,n>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
     which means that <math|<around*|\<\|\|\>|2*k*v<rsub|k,n>-v<rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
     for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>>. But then
 
     <\equation*>
-      <around*|\<\|\|\>|v-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,n>|\<\|\|\>>\<leqslant\>\<varepsilon\>.
+      <around*|\<\|\|\>|v-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>.
     </equation*>
+
+    It remains to show that the approximating smooth functions have singular
+    Hessian, but this follows from the fact that for any smooth isometric
+    immersion <math|y>, the second fundamental form <math|\<Iota\>\<Iota\>>
+    is singular and the identity <math|\<nabla\><rsup|2>y<rsub|k>=\<Iota\>\<Iota\>*n<rsub|k>>
+    holds for all <math|k>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
+      See <cite-detail|friesecke_hierarchy_2006|Proposition 6> for a proof
+      for <math|W<rsup|2,2>> maps.
+    </footnote>
   </proof>
 
   Once one can work with smooth functions, the essential tool for the
