@@ -2697,6 +2697,50 @@
   <section|<math|\<Gamma\>>-convergence of the interpolating
   theory><label|sec:gamma-convergence-interpolation>
 
+  We now set to prove that the theory of von Kármán type with parameter
+  <math|\<theta\>> interpolates between the two adjacent regimes. As
+  <math|\<theta\>> approaches infinity, we expect the optimal energy
+  configurations to approach those of the linearised Kirchhoff model, whereas
+  with <math|\<theta\>> tending to zero they should approach the linearised
+  von Kármán model.
+
+  For this section we must restrict ourselves to spaces where Korn-Poincaré
+  type inequalities hold:<\footnote>
+    Regarding the pointwise condition on <math|\<nabla\>v> for
+    <math|v\<in\>X<rsub|v>>: In order to have Poincaré's inequality for
+    <math|v\<in\>X<rsub|v>> we would need either zero mean or zero boundary
+    values, but the function <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>
+    wouldn't be in <math|X<rsub|v>>, so we consider instead the quotient over
+    <math|\<bbb-R\>>.
+  </footnote> <todo|why doesn't this affect the energies.?>
+
+  <todo|Is this ok?!?! <math|X<rsub|v>> needs to be
+  <math|W<rsup|2,2><rsub|sh>> below...>
+
+  <\definition>
+    <label|def:xu-xv-spaces>Let
+
+    <\equation*>
+      X<rsub|u>\<assign\><around*|{|u\<in\>H<rsup|1><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
+      u=0<text| and ><big|int><rsub|\<omega\>>u=0|}>,
+    </equation*>
+
+    and
+
+    <\equation*>
+      X<rsub|v>\<assign\><around*|{|v\<in\>H<rsup|2><around*|(|\<omega\>;\<bbb-R\>|)>:<big|int><rsub|\<omega\>>\<nabla\>
+      v=0<text| and >\<nabla\>v=0<text| a.e.> \<Rightarrow\>v=0
+      <text|a.e.>|}>.
+    </equation*>
+
+    The product <math|X<rsub|u>\<times\>X<rsub|v>> is a Banach space when
+    equipped with the product norm
+
+    <\equation*>
+      <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X<rsub|u>\<times\>X<rsub|v>>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,\<omega\>><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,\<omega\>><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>.
+    </equation*>
+  </definition>
+
   <\notation>
     Throughout this section, <math|Y\<assign\>X<rsub|u>\<times\>X<rsub|v>>
     with the weak topologies. For brevity we write
@@ -2705,12 +2749,8 @@
     for the internal strain. <math|\<theta\>\<gtr\>0> as before.
   </notation>
 
-  We now set to prove that the theory of von Kármán type with parameter
-  <math|\<theta\>> interpolates between the two adjacent regimes. As
-  <math|\<theta\>> approaches infinity, the optimal energy configurations
-  approach those of the linearised Kirchhoff model, whereas as
-  <math|\<theta\>> tends to zero they approach the linearised von Kármán
-  model. Our fist theorem in this direction is the following result:
+  Our fist theorem identifies the types of convergence required in order to
+  obtain precompactness of sequences of bounded energy.
 
   <\theorem>
     <label|thm:compactness-interpolating><dueto|Compactness>Let
@@ -2726,12 +2766,14 @@
     <\enumerate>
       <item>If <math|\<theta\>\<uparrow\>\<infty\>> and
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
-      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
-      is precompact in <math|X<rsub|v>>.
+      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
+      is precompact in <math|X<rsub|v>> <todo|but the weak limit need not be
+      in <math|X<rsub|v>?!>(same below)> and <math|u<rsub|\<theta\>>> is
+      precompact in <math|W<rsup|1,2>>.
 
       <item>If <math|\<theta\>\<downarrow\>0> and
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
-      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
+      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
       is precompact in <math|X<rsub|u>\<times\>X<rsub|v>>.
     </enumerate>
   </theorem>
@@ -2770,8 +2812,30 @@
     </equation*>
 
     in both cases <math|\<theta\>\<uparrow\>\<infty\>> and
-    <math|\<theta\>\<downarrow\>0>. This concludes the proof of the first
-    statement.
+    <math|\<theta\>\<downarrow\>0>. We can bound
+    <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> using the
+    strain <math|A<rsub|\<theta\>>> in the following manner. First, the bound
+    <eqref|eq:thm:compactness-interpolating-1> implies
+
+    <\equation>
+      <label|eq:convergence-vk-li:0><around*|\<\|\|\>|<grs>
+      u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>-<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<grs>
+      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<lesssim\>\<theta\><rsup|<frac*|-1|2>>\<longrightarrow\>0
+    </equation>
+
+    as <math|\<theta\>\<uparrow\>\<infty\>>. Then use a direct computation
+    and the Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>
+    to obtain
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>\<lesssim\><around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|1,2><rsup|2>\<leqslant\><around*|\<\|\|\>|v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2><rsup|2>\<leqslant\>C,
+    </equation*>
+
+    and consequently <math|<around*|\<\|\|\>|<grs>
+    u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C>. By an application of
+    Poincaré's inequality <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    is bounded in <math|W<rsup|1,2>>, hence contains a weakly convergent
+    subsequence and this concludes the proof of the first statement.
 
     For the second statement take <math|\<theta\>\<downarrow\>0>, consider
     <eqref|eq:thm:compactness-interpolating-1> and observe that with the
@@ -2836,41 +2900,18 @@
 
     <\equation*>
       <below|linf|\<theta\>\<nearrow\>\<infty\>>
-      I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>.
+      I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>,
     </equation*>
 
-    Then there exists some subsequence (not relabelled) such that
+    then there exists some subsequence (not relabelled) such that
 
     <\equation*>
-      sup<rsub|\<theta\>\<gtr\>0> I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C,
+      sup<rsub|\<theta\>\<gtr\>0> I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
     </equation*>
 
-    so by Theorem <reference|thm:compactness-interpolating> the sequence
-    <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is
-    uniformly bounded in the <math|W<rsup|2,2>> norm. We can also bound
-    <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> using the
-    strain <math|A<rsub|\<theta\>>> in the following manner. The bound
-    <eqref|eq:thm:compactness-interpolating-1> implies
-
-    <\equation*>
-      <around*|\<\|\|\>|<grs> u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>-<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<lesssim\>\<theta\><rsup|<frac*|-1|2>>\<longrightarrow\>0<text|
-      as >\<theta\>\<uparrow\>\<infty\>.
-    </equation*>
-
-    Now we use a direct computation and the Sobolev embedding
-    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|q>> for all
-    <math|q\<in\><around*|[|1,\<infty\>|)>> to obtain
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>\<lesssim\><around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|1,2><rsup|2>\<leqslant\><around*|\<\|\|\>|v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2><rsup|2>\<leqslant\>C,
-    </equation*>
-
-    and consequently <math|<around*|\<\|\|\>|<grs>
-    u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C>. By an application of
-    Poincaré's inequality <math|<around*|(|u<rsub|\<theta\>>|)>> is bounded
-    in <math|W<rsup|1,2>>. We may now choose
-    <math|<wide|u|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>,\<bbb-R\><rsup|2>|)>,<wide|v|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    By Theorem <reference|thm:compactness-interpolating> this subsequence is
+    bounded in <math|X<rsub|u>\<times\>X<rsub|v>> and we may choose
+    <math|<wide|u|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>,<wide|v|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     such that
 
     <\equation*>
@@ -2901,11 +2942,7 @@
     so again by the Sobolev embedding, <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,4>\<leqslant\>C>
     and consequently, by Hölder's inequality, the functions <math|det
     \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> are in <math|L<rsup|2>>:
-
-    <\equation*>
-      <around*|\<\|\|\>|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11><wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<wide|v|~><rsup|2><rsub|\<theta\>,12>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>+<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,12>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>\<leqslant\>C.
-    </equation*>
-
+    <math|<around*|\<\|\|\>|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11><wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<wide|v|~><rsup|2><rsub|\<theta\>,12>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>+<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,12>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>\<leqslant\>C>.
     The action of <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> on
     <math|H<rsup|2><rsub|0>> can therefore be identified with the scalar
     product in <math|L<rsup|2>>, so the convergence in <math|H<rsup|-2>>
@@ -2931,7 +2968,7 @@
       as <math|n\<rightarrow\>\<infty\>>. In our setting <math|f<rsub|n>=det
       \<nabla\><rsup|2><wide|v|~><rsub|n>>,
       <math|D=H<rsup|2><rsub|0>\<subset\>V=L<rsup|2>> and
-      <math|<around*|\<\|\|\>|g|\<\|\|\>>*<around*|(|f<rsub|n>,<frac*|g|<around*|\<\|\|\>|g|\<\|\|\>>>|)><rsub|0,2>\<rightarrow\>0>
+      <math|<around*|\<\|\|\>|g|\<\|\|\>>*<around*|(|f<rsub|n>,g/<around*|\<\|\|\>|g|\<\|\|\>>|)><rsub|0,2>\<rightarrow\>0>
       for all <math|g\<in\>D> by the convergence in <math|H<rsup|-2>> (which
       means <math|sup <around*|{|<around*|\<langle\>|f<rsub|n>,g|\<rangle\>><rsub|H<rsup|-2>>:g\<in\>H<rsup|2><rsub|0>,<around*|\<\|\|\>|g|\<\|\|\>><rsub|2,2>=1|}>\<rightarrow\>0>).
     </footnote>
@@ -2956,7 +2993,7 @@
     </contradiction>
 
     The proof is now complete except for <eqref|eq:convergence-vk-li:1>. We
-    wish to estimate
+    wish to estimate:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<around*|\<\|\|\>|<grs>
@@ -2965,79 +3002,18 @@
       u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<tfrac|1|2>*<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>.>>>>
     </eqnarray*>
 
-    For the first term, we note simply that
+    But for the first term, we note simply that
 
     <\equation*>
       <around*|\<\|\|\>|<grs> <wide|u|~><rsub|\<theta\>>-<grs>
-      u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|u|~><rsub|\<theta\>>-u<rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<longrightarrow\>0.
+      u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|u|~><rsub|\<theta\>>-u<rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<longrightarrow\>0,
     </equation*>
 
-    The second term is zero by construction, so only the third one is left.
-    Consider the quantity:
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|)>\<otimes\>\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>+v<rsub|\<theta\>>|)>|\<\|\|\>><rsub|0,2>.
-    </equation*>
-
-    On the one hand it is equal to
-
-    <\eqnarray*>
-      <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<application-space|3em><around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>-<around*|(|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<\|\|\>><rsub|0,2>>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>-<wide*|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>|\<wide-squnderbrace\>><rsub|<around*|(|\<star\>|)>>,>>>>
-    </eqnarray*>
-
-    and a direct computation shows that the term
-    <math|<around*|(|\<star\>|)>> is equal to:
-
-    <\equation*>
-      <around*|\<\|\|\>|<matrix|<tformat|<table|<row|<cell|0>|<cell|-\<nabla\>v<rsub|\<theta\>>\<cdot\>\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>>>|<row|<cell|\<nabla\>v<rsub|\<theta\>>\<cdot\>\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>>|<cell|0>>>>>|\<\|\|\>><rsub|0,2>=<sqrt|2>*<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<cdot\>\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>,
-    </equation*>
-
-    where <math|\<nabla\><rsup|\<perp\>>\<assign\><around*|(|-\<partial\><rsub|2>,\<partial\><rsub|1>|)>>.
-    Now, repeated applications of Cauchy-Schwarz in <math|\<bbb-R\><rsup|2>>
-    and <math|L<rsup|2>>, together with the Sobolev embedding
-    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|q>> for all
-    <math|q\<in\><around*|[|1,\<infty\>|)>> yield
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<cdot\>\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>|<cell|=>|<cell|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<cdot\><around*|(|\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|\<perp\>>v<rsub|\<theta\>>|)>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|\||\<nabla\>v<rsub|\<theta\>>|\|><rsup|2>*<around*|\||\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|\<perp\>>v<rsub|\<theta\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|\||\<nabla\>v<rsub|\<theta\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|<around*|\||\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|\<perp\>>v<rsub|\<theta\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|\<perp\>>v<rsub|\<theta\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|<wide*|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|1,2><rsup|<frac*|1|2>>|\<wide-squnderbrace\>><rsub|<text|bded.>>*<wide*|<around*|\<\|\|\>|\<nabla\><rsup|\<perp\>><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|\<perp\>>v<rsub|\<theta\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>,>>>>
-    </eqnarray*>
-
-    where the first term of the last line is uniformly bounded because
-    <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in <math|W<rsup|2,2>> and the
-    second goes to zero by construction of <math|<wide|v|~><rsub|\<theta\>>>.
-
-    On the other hand, set <math|f\<assign\><wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>>
-    and we have that <math|f<rsub|,i>\<in\>W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>
-    as above, or <math|f<rsub|,i><rsup|2>\<in\>L<rsup|2>> and
-    <math|<around*|\<\|\|\>|f<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>=<around*|\<\|\|\>|f<rsub|,i>|\<\|\|\>><rsup|4><rsub|0,4>\<lesssim\><around*|\<\|\|\>|f<rsub|,i>|\<\|\|\>><rsup|4><rsub|1,2>>
-    for <math|i\<in\><around*|{|1,2|}>>. Analogously, if
-    <math|g\<assign\><wide|v|~><rsub|\<theta\>>+v<rsub|\<theta\>>>, then
-    <math|g<rsub|,i><rsup|2>\<in\>L<rsup|2>> and
-    <math|<around*|\<\|\|\>|g<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|g<rsub|,i>|\<\|\|\>><rsup|4><rsub|1,2>>.
-    Therefore, by Hölder's inequality:
-
-    <\equation*>
-      <around*|\<\|\|\>|f<rsub|,i>*g<rsub|,j>|\<\|\|\>><rsub|0,2><rsup|2>=<around*|\<\|\|\>|f<rsup|2><rsub|,i>*g<rsup|2><rsub|,j>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|f<rsup|2><rsub|,i>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|g<rsup|2><rsub|,j>|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|f<rsub|,i>|\<\|\|\>><rsup|2><rsub|1,2>*<around*|\<\|\|\>|g<rsub|,j>|\<\|\|\>><rsup|2><rsub|1,2>
-    </equation*>
-
-    and
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|)>\<otimes\>\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>+v<rsub|\<theta\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><big|sum><rsub|i,j=1><rsup|2><wide*|<around*|\<\|\|\>|<around*|(|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|)><rsub|,i>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>*<wide*|<around*|\<\|\|\>|<around*|(|<wide|v|~><rsub|\<theta\>>+v<rsub|\<theta\>>|)><rsub|,j>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|<text|bded.>>\<longrightarrow\>0,
-    </equation*>
-
-    where the convergence of the first factor is by construction and the
-    second factor is bounded by the convergence of
-    <math|v<rsub|\<theta\>>\<rightharpoonup\>v> and
-    <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0>.
-    But then:
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|)>\<otimes\>\<nabla\><around*|(|<wide|v|~><rsub|\<theta\>>+v<rsub|\<theta\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>,>>|<row|<cell|>|<cell|\<longrightarrow\>>|<cell|0<text|
-      as >\<theta\>\<rightarrow\>\<infty\>,>>>>
-    </eqnarray*>
-
-    as desired.
+    whereas the second term vanishes by the estimate
+    <eqref|eq:convergence-vk-li:0> and the third one by Lemma
+    <reference|lem:nonlinear-membrane-strain-convergence> below, putting
+    <math|\<varepsilon\>=\<theta\><rsup|-1>,z=\<nabla\>v,z<rsub|\<varepsilon\>>=\<nabla\>v<rsub|\<varepsilon\>>,<wide|z|~><rsub|\<varepsilon\>>=\<nabla\><wide|v|~><rsub|\<varepsilon\>>>
+    and the proof is done.
   </proof>
 
   <\lemma>
@@ -3105,6 +3081,87 @@
 
   <\proof>
     <todo|CalcVar p.84?>
+  </proof>
+
+  <\lemma>
+    <label|lem:nonlinear-membrane-strain-convergence>Let
+    <math|z,z<rsub|\<varepsilon\>>,<wide|z|~><rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    be such that <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>
+    and <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> in
+    <math|W<rsup|1,2>> as <math|\<varepsilon\>\<rightarrow\>0>. Then
+
+    <\equation*>
+      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-z\<otimes\>z|\<\|\|\>><rsub|0,2>\<rightarrow\>0.
+    </equation*>
+  </lemma>
+
+  <\proof>
+    Consider the quantity:
+
+    <\equation*>
+      <around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>.
+    </equation*>
+
+    On the one hand it is equal to
+
+    <\eqnarray*>
+      <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<application-space|3em><around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-<around*|(|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>-<wide*|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>|\<wide-squnderbrace\>><rsub|<around*|(|\<star\>|)>>,>>>>
+    </eqnarray*>
+
+    and a direct computation shows that the term
+    <math|<around*|(|\<star\>|)>> is equal to:
+
+    <\equation*>
+      <around*|\<\|\|\>|<matrix|<tformat|<table|<row|<cell|0>|<cell|-z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>>>|<row|<cell|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>>|<cell|0>>>>>|\<\|\|\>><rsub|0,2>=<sqrt|2>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>,
+    </equation*>
+
+    where <math|z<rsup|\<perp\>>\<assign\><around*|(|-z<rsub|2>,z<rsub|1>|)>>.
+    Now, repeated applications of Cauchy-Schwarz in <math|\<bbb-R\><rsup|2>>
+    and <math|L<rsup|2>>, together with the Sobolev embedding
+    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|q>> for all
+    <math|q\<in\><around*|[|1,\<infty\>|)>> yield
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>|<cell|=>|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<cdot\><around*|(|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>*<around*|\||<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|<around*|\||<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|<wide*|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2><rsup|<frac*|1|2>>|\<wide-squnderbrace\>><rsub|<text|bded.>>*<wide*|<around*|\<\|\|\>|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>,>>>>
+    </eqnarray*>
+
+    where the first term of the last line is uniformly bounded because
+    <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>v> in <math|W<rsup|2,2>>
+    and the second goes to zero by construction of
+    <math|<wide|z|~><rsub|\<varepsilon\>>>.
+
+    On the other hand, set <math|f\<assign\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>>
+    and we have that <math|f<rsub|i>\<in\>W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>
+    as above, or <math|f<rsub|i><rsup|2>\<in\>L<rsup|2>> and
+    <math|<around*|\<\|\|\>|f<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>=<around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|4><rsub|0,4>\<lesssim\><around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|4><rsub|1,2>>
+    for <math|i\<in\><around*|{|1,2|}>>. Analogously, if
+    <math|g\<assign\><wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>>,
+    then <math|g<rsub|j><rsup|2>\<in\>L<rsup|2>> and
+    <math|<around*|\<\|\|\>|g<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|g<rsub|j>|\<\|\|\>><rsup|4><rsub|1,2>>
+    for <math|j\<in\><around*|{|1,2|}>>. Therefore, by Hölder's inequality:
+
+    <\equation*>
+      <around*|\<\|\|\>|f<rsub|i>*g<rsub|j>|\<\|\|\>><rsub|0,2><rsup|2>=<around*|\<\|\|\>|f<rsup|2><rsub|i>*g<rsup|2><rsub|j>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|f<rsup|2><rsub|i>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|g<rsup|2><rsub|j>|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|2><rsub|1,2>*<around*|\<\|\|\>|g<rsub|j>|\<\|\|\>><rsup|2><rsub|1,2>
+    </equation*>
+
+    and
+
+    <\equation*>
+      <around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><big|sum><rsub|i,j=1><rsup|2><wide*|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)><rsub|i>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>*<wide*|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)><rsub|j>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|<text|bded.>>\<longrightarrow\>0,
+    </equation*>
+
+    where the convergence of the first factor is by construction and the
+    second factor is bounded by the convergence of
+    <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> and
+    <math|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>.
+    But then:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>,>>|<row|<cell|>|<cell|\<longrightarrow\>>|<cell|0<text|
+      as >\<theta\>\<rightarrow\>\<infty\>,>>>>
+    </eqnarray*>
+
+    as desired.
   </proof>
 
   <\theorem>
@@ -4037,43 +4094,14 @@
   <math|\<cal-I\><rsup|\<theta\>><rsub|vK>> given by <eqref|eq:energy-btI>.
   For technical reasons that will be aparent later (namely the application of
   Poincaré's and Korn's inequalities) we must restrict the functions <math|w>
-  to lie in the following space:<\footnote>
-    Regarding the pointwise condition on <math|\<nabla\>v> for
-    <math|v\<in\>X<rsub|v>>: In order to have Poincaré's inequality for
-    <math|v\<in\>X<rsub|v>> we would need either zero mean or zero boundary
-    values, but the function <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>
-    wouldn't be in <math|X<rsub|v>>, so we consider instead the quotient over
-    <math|\<bbb-R\>>.
-  </footnote>
+  to lie in the Banach space
 
-  <\definition>
-    Let
+  <\equation*>
+    X\<assign\>X<rsub|u>\<times\>X<rsub|v>,
+  </equation*>
 
-    <\equation*>
-      X<rsub|u>\<assign\><around*|{|u\<in\>H<rsup|1><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
-      u=0<text| and ><big|int><rsub|\<omega\>>u=0|}>,
-    </equation*>
-
-    and
-
-    <\equation*>
-      X<rsub|v>\<assign\><around*|{|v\<in\>H<rsup|2><around*|(|\<omega\>;\<bbb-R\>|)>:<big|int><rsub|\<omega\>>\<nabla\>
-      v=0<text| and >\<nabla\>v=0<text| a.e.> \<Rightarrow\>v=0
-      <text|a.e.>|}>.
-    </equation*>
-
-    We define
-
-    <\equation*>
-      X\<assign\>X<rsub|u>\<times\>X<rsub|v>,
-    </equation*>
-
-    which is a Banach space when equipped with the product norm
-
-    <\equation*>
-      <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,\<omega\>><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,\<omega\>><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X.
-    </equation*>
-  </definition>
+  with <math|X<rsub|u>,X<rsub|v>> defined as in Definition
+  <reference|def:xu-xv-spaces>.
 
   We will in fact prove the existence of a point
   <math|<around*|(|u<rsub|0>,v<rsub|0>|)>\<in\>X> such that there exists a
@@ -5264,119 +5292,74 @@
   After very briefly reviewing the setting and notation for finite element
   approximations using cubic Hermite elements and the coordinate
   transformation they require, we detail some aspects of our implementation
-  for the FEniCS library <cite|alnaes_fenics_2015|logg_automated_2012> and
+  for the <name|FEniCS><\footnote>
+    We employ version <tt|2017.2.0.dev>.
+  </footnote> library <cite|alnaes_fenics_2015|logg_automated_2012> and
   finish with their application to Euler-Bernoulli beams and linear Kirchhoff
   plates.
 
   <section|Setting>
 
-  We fix a polygonal domain <math|\<Omega\>\<subset\>\<bbb-R\><rsup|2>> (the
-  <dfn|physical domain>) and a sufficiently regular triangulation<\footnote>
-    <em|\SA triangulation of a polygonal domain \<Omega\> is a subdivision
-    consisting of triangles having the property that no vertex of any
-    triangle lies in the interior of an edge of another triangle.\T>
-    <cite-detail|brenner_mathematical_2008|Ÿ3.3.11>.
-  </footnote> <math|\<cal-T\>=<around*|{|K<rsub|1>,\<ldots\>,K<rsub|N>|}>>.
-  Let <math|V> be a (not necessarily proper) subspace of
-  <math|H<rsup|2><around*|(|\<Omega\>|)>> and
-  <math|L:V\<rightarrow\>\<bbb-R\>> and <math|a:V\<times\>V\<rightarrow\>\<bbb-R\>>
-  respectively linear and bilinear forms. We consider the linear variational
-  problem:
+  We fix a polygonal domain <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> (the
+  <dfn|physical domain>) and a <dfn|triangulation>
+  <math|\<cal-T\><rsub|\<varepsilon\>>>, partitioning <math|\<omega\>> in
+  triangles such that no vertex lies in the interior of any edge
+  (<cite-detail|brenner_mathematical_2008|Ÿ3.3.11>). The triangulation is
+  assumed to be <dfn|shape-regular>, meaning that triangles are \Pnever too
+  pointy\Q in the sense that one has a lower bound
+  <math|\<rho\><rsub|\<varepsilon\>>\<gtr\>0> on the minimal radius of the
+  greatest circle that can be inscribed in a triangle.
 
-  <\em>
-    <\with|par-par-sep|1fn|par-sep|0fn>
-      Find <math|u\<in\>V> such that
+  In broad terms, given some function space <math|V>, the standard procedure
+  to build a corresponding finite element space <math|V<rsub|\<varepsilon\>>>
+  requires:
 
-      <\equation>
-        <label|eq:linear-problem>a<around*|(|v,u|)>=L<around*|(|v|)><text|<space|1em>for
-        every >v\<in\>V.
-      </equation>
-    </with>
-  </em>
-
-  Assuming coerciveness of <math|a>, this problem has a solution by the Lemma
-  of Lax-Milgram. The finite element method builds a suitable discretisation
-  <math|V<rsub|h>> of the space <math|V> and projects Problem
-  <eqref|eq:linear-problem> onto it for its numerical solution as a linear
-  system: More precisely, letting <math|<around*|{|\<varphi\><rsub|i>|}>> be
-  a basis for <math|V<rsub|h>>, a function
-  <math|u<rsub|h>=u<rsub|i>*\<varphi\><rsub|i>\<in\>V<rsub|h>> solves
-  <eqref|eq:linear-problem><\footnote>
-    We use implicit summation over repeated indices.
-  </footnote> iff
-
-  <\equation*>
-    a<around*|(|u<rsub|h>,\<varphi\><rsub|j>|)>=u<rsub|i>*a<around*|(|\<varphi\><rsub|i>,\<varphi\><rsub|j>|)>=L<around*|(|\<varphi\><rsub|j>|)><text|,
-    for every >\<varphi\><rsub|j>,
-  </equation*>
-
-  or, more succintly iff
-
-  <\equation>
-    <label|eq:linear-system>A*u<rsub|h>=b,
-  </equation>
-
-  where <math|A<rsub|j\<nocomma\>i>=a<around*|(|\<varphi\><rsub|i>,\<varphi\><rsub|j>|)>>
-  and <math|b<rsub|j>=L<around*|(|\<varphi\><rsub|j>|)>>.<\footnote>
-    Note the transposition: this can be a source of confusion when
-    implementing the discrete system.
-  </footnote> If one proves that <math|<around*|\<\|\|\>|u<rsub|h>-u|\<\|\|\>>\<rightarrow\>0>
-  as <math|h\<rightarrow\>0> in some norm, then \Pall\Q that is left is to
-  actually construct a suitable <math|V<rsub|h>> and solve the linear system
-  <eqref|eq:linear-system>.<\footnote>
-    The error between <math|u<rsub|h>> and <math|u> will be bounded above by
-    some constant multiple of the \Pbest approximation error\Q (see e.g.
-    Cea's lemma). One typically bounds the latter by the error made by an
-    interpolation operator, which in turn is bounded above by the norm of the
-    solution times some power of the grid size (cf.
-    <cite-detail|grossmann_numerical_2007|Ÿ4.4 and Ÿ3.3> for the conforming
-    case).
-  </footnote> In broad terms, the standard procedure to build
-  <math|V<rsub|h>> is to construct a polynomial space involving:
-
-  <\itemize-dot>
-    <item>The triangulation <math|\<cal-T\>>.
+  <\enumerate>
+    <item>The triangulation <math|\<cal-T\><rsub|\<varepsilon\>>>.
 
     <item>A reference simplex <math|<wide|K|^>\<subset\>\<bbb-R\><rsup|d>>
     with an associated set <math|<wide|\<cal-L\>|^>> of linear forms
-    (<em|degrees of freedom> or <em|dofs>) over
+    (<em|degrees of freedom> or <dfn|dofs>) over
     <math|P<rsub|p><around*|(|<wide|K|^>|)>>, the space of polynomials of
-    degree up to <math|p>, defining a (dual) local polynomial basis
-    <math|<wide|\<cal-V\>|^>> of <math|P<rsub|p><around*|(|<wide|K|^>|)>>
-    (<em|shape functions>).<\footnote>
-      In <name|FIAT>, the polynomials of <math|<wide|V|^>> are themselves
-      expressed in a fixed polynomial basis with good numerical properties.
-      In particular the one picked (<todo|Dubiner?>) yields much better
-      condition numbers for the mass matrices than e.g. the basis of
-      monomials <cite-detail|logg_automated_2012|Ÿ4.3.2>.
+    degree up to <math|p> over <math|<wide|K|^>>, defining a (dual) local
+    polynomial basis <math|<wide|\<cal-V\>|^>> of
+    <math|P<rsub|p><around*|(|<wide|K|^>|)>> (<em|shape
+    functions>).<\footnote>
+      The polynomials of <math|<wide|\<cal-V\>|^>> are themselves expressed
+      in a fixed polynomial basis with good numerical properties, in
+      particular better condition numbers for the stiffness matrices than
+      e.g. the basis of monomials <cite-detail|logg_automated_2012|Ÿ4.3.2>.
     </footnote>
 
     <item>A set of invertible affine maps
-    <math|<around*|{|\<b-x\><rsup|K>|}><rsub|K\<in\>\<cal-T\>>> between
-    <math|<wide|K|^>> and each simplex <math|K\<in\>\<cal-T\>>.
+    <math|<around*|{|\<b-x\><rsup|K>|}><rsub|K\<in\>\<cal-T\><rsub|\<varepsilon\>>>>
+    between <math|<wide|K|^>> and each simplex
+    <math|K\<in\>\<cal-T\><rsub|\<varepsilon\>>>.
 
     <item>A transformation <math|\<cal-F\><rsub|K>:<wide|\<cal-V\>|^><around*|(|P<rsub|p><around*|(|<wide|K|^>|)>|)>\<rightarrow\>\<cal-V\><around*|(|P<rsub|p><around*|(|K|)>|)>>
     preserving the duality property of <math|<wide|\<cal-V\>|^>> and
     <math|<wide|\<cal-L\>|^>>.
 
     <item>A <em|local-to-global dof mapping> <math|\<iota\><rsub|K>>,
-    assigning local dofs in each <math|K\<in\>\<cal-T\>> to global dofs in
-    <math|V<rsub|h>>.
-  </itemize-dot>
+    assigning local dofs in each <math|K\<in\>\<cal-T\><rsub|\<varepsilon\>>>
+    to global dofs in <math|V<rsub|\<varepsilon\>>>.
+  </enumerate>
 
-  Furthermore one requires methods to:
+  Furthermore one must design methods to:
 
-  <\itemize-dot>
-    <item>Interpolate functions <math|g\<in\>V> into <math|V<rsub|h>>, e.g.
-    <math|H<rsup|1>>-projection.
+  <\enumerate>
+    <item>Interpolate functions <math|g\<in\>V> into
+    <math|V<rsub|\<varepsilon\>>>, e.g. <math|H<rsup|1>>-projection.
 
-    <item>Compute integrals of linear forms defined over <math|V<rsub|h>>.
+    <item>Compute integrals of linear forms defined over
+    <math|V<rsub|\<varepsilon\>>>.
 
     <item>Set boundary conditions.
-  </itemize-dot>
+  </enumerate>
 
-  In this note we work in <math|d\<in\><around*|{|1,2|}>> dimensions, with
-  polynomials of degree <math|p=3> and a particular choice of degrees of
+  In this Appendix we will be concerned with items 2-4 in the first list and
+  1,3 of the second. We work in <math|d\<in\><around*|{|1,2|}>> dimensions,
+  with polynomials of degree <math|p=3> and a particular choice of degrees of
   freedom giving rise to the classic <em|Hermite finite element>. This
   element is a generalization of cubic Hermite interpolating polynomials in 1
   dimension which has been in the literature since at least
