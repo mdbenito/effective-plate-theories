@@ -928,11 +928,11 @@
 
   At the core of both classical and current engineering approaches for the
   derivation of lower dimensional models it the technique of making
-  principled a priori assumptions about the structure of admissible
-  displacement and stress fields. Through great physical intuition, theories
-  like e.g. Bernoulli and Timoshenko beams, (linear / nonlinear)
-  Kirchhoff-Love, Reissner and Midlin and von Kármán plate theories were
-  developed and have been in use for over a century.
+  principled a priori kinematical assumptions defining the structure of
+  admissible displacement and stress fields. Through great physical
+  intuition, theories like e.g. Bernoulli and Timoshenko beams, (linear /
+  nonlinear) Kirchhoff-Love, Reissner and Midlin and von Kármán plate
+  theories were developed and have been in use for over a century.
 
   From a mathematician's point of view and starting from the classical
   equations of continuum mechanics at least two classical approaches for the
@@ -1477,32 +1477,37 @@
     <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
 
-  Note that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> is Borel
-  measurable and bounded below by <math|0> and therefore
-  <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>\<circ\>F\<in\>L<rsup|1><around*|(|\<omega\>|)>>
-  for all <math|F\<in\>L<rsup|p><around*|(|\<omega\>|)>,p\<geqslant\>1>
-  <cite-detail|fonseca_modern_2007|Remark 5.3 p.329>. It is furthermore
-  convex<\footnote>
-    To see this, let <math|f<around*|(|F,A|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;A-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>
-    so that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>=min<rsub|A>
-    f<around*|(|F,A|)>> and let <math|F<rsub|1>,F<rsub|2>> and
-    <math|A<rsub|1>,A<rsub|2>> be arbitrary and
-    <math|\<lambda\>\<in\><around*|(|0,1|)>>. Then minimise the following
-    expression over <math|A<rsub|1>> and over <math|A<rsub|2>> to obtain the
-    result:
-
-    <\equation*>
-      <wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>|)>=<below|min|A>
-      f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,A|)>\<leqslant\>f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,\<lambda\>*A<rsub|1>+<around*|(|1-\<lambda\>|)>*A<rsub|2>|)>\<leqslant\>\<lambda\>*f<around*|(|F<rsub|1>,A<rsub|1>|)>+<around*|(|1-\<lambda\>|)>*f<around*|(|F<rsub|2>,A<rsub|2>|)>.
-    </equation*>
-  </footnote> and l.s.c. For the case <math|\<alpha\>=3>, define also the
-  effective form
+  For the case <math|\<alpha\>=3>, define also the effective form
 
   <\equation>
     <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
   </equation>
 
   parametrised by <math|\<theta\>\<gtr\>0>.
+
+  <\remark>
+    <label|rem:integrability-effective-forms><math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
+    is Borel measurable and bounded below by <math|0> and therefore
+    <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>\<in\>L<rsup|1><around*|(|\<omega\>|)>>
+    for all <math|F\<in\>L<rsup|p><around*|(|\<omega\>|)>,p\<geqslant\>1>
+    <cite-detail|fonseca_modern_2007|Remark 5.3 p.329>. It is furthermore
+    convex<\footnote>
+      To see this, let <math|f<around*|(|F,A|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;A-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>
+      so that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>=min<rsub|A>
+      f<around*|(|F,A|)>> and let <math|F<rsub|1>,F<rsub|2>> and
+      <math|A<rsub|1>,A<rsub|2>> be arbitrary and
+      <math|\<lambda\>\<in\><around*|(|0,1|)>>. Then minimise the following
+      expression over <math|A<rsub|1>> and over <math|A<rsub|2>> to obtain
+      the result:
+
+      <\equation*>
+        <wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>|)>=<below|min|A>
+        f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,A|)>\<leqslant\>f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,\<lambda\>*A<rsub|1>+<around*|(|1-\<lambda\>|)>*A<rsub|2>|)>\<leqslant\>\<lambda\>*f<around*|(|F<rsub|1>,A<rsub|1>|)>+<around*|(|1-\<lambda\>|)>*f<around*|(|F<rsub|2>,A<rsub|2>|)>.
+      </equation*>
+    </footnote> and l.s.c. <todo|An analogous statement holds> for
+    <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> and
+    <math|<wide|Q|\<wide-bar\>><rsub|2>>.
+  </remark>
 
   Finally, we define the <dfn|scaled and averaged in-plane> and
   <dfn|out-of-plane displacements>
