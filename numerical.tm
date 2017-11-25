@@ -486,22 +486,30 @@
   <math|\<kappa\>=\<theta\><rsub|,x>> is its curvature), and
   <math|b<around|(|x|)>=E<around|(|x|)>*I<around|(|x|)>> is the product of
   <dfn|Young's modulus> <math|E> and the <dfn|area moment of inertia>
-  <math|I> of the beam. This functional will recover the elementary beam
-  theory as the <dfn|shear rigidity> <math|\<alpha\>\<rightarrow\>\<infty\>>,
-  which happens as the beam becomes thinner, also enforcing the Kirchhoff
-  constraint that the <dfn|shear strain> at each point of <math|\<omega\>>:
+  <math|I> of the beam. Timoshenko beams allow for <dfn|shear>, i.e.
+  rotations <math|\<theta\>> of the normal to the midplane not equal to
+  <math|w<rsub|,x>>, which makes them suitable for the modelling of thick
+  beams. The deviation <math|\<gamma\>=\<theta\>-w<rsub|,x>> (<dfn|shear
+  strain>) is penalized by the <dfn|shear rigidity> <math|\<alpha\>>.
 
-  <\equation*>
-    \<gamma\>=\<theta\>-w<rsub|,x>,
-  </equation*>
+  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.533341par|0.313345par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
+  of a Timoshenko beam as depicted in <cite|quaglino_membrane_2012>. Shear
+  strain is given as the difference between the midplane's rotation and its
+  normal.>
 
-  be zero. Some computations substituting linear and quadratic polynomial
-  approximations <math|<wide|\<theta\>|^>> and <math|<wide|w|^>> tell us the
-  following (see <cite-detail|prathap_finite_2001|Ch. 5, 6> for the details):
+  The functional <eqref|eq:timoshenko-beam> will recover the elementary
+  Euler-Bernoulli beam theory as the shear rigidity
+  <math|\<alpha\>\<rightarrow\>\<infty\>>, which happens as the beam becomes
+  thinner, while also enforcing the pure bending Kirchhoff constraint that
+  <math|\<gamma\>=0> at every point of the beam. In our previous notation,
+  <math|t=\<alpha\><rsup|-1>>. Some computations substituting linear and
+  quadratic polynomial approximations <math|<wide|\<theta\>|^>> and
+  <math|<wide|w|^>> tell us the following (see
+  <cite-detail|prathap_finite_2001|Ch. 5, 6> for the details):
 
   <\itemize-dot>
     <item>If one uses linear elements for both quantities, then as
-    <math|\<alpha\>\<rightarrow\>\<infty\>>, both are asymptotocally locked
+    <math|\<alpha\>\<rightarrow\>\<infty\>>, both are asymptotically locked
     to <math|0>.
 
     <item>If quadratic elements are used instead, then a spurious constraint
@@ -518,17 +526,28 @@
   This simple example shows that finite element discretizations must pay
   special attention to the choice of function spaces for each of the unknown
   and any hidden (compatibility) constraints that may linger because of them.
+  Naively increasing the number of dofs is not sufficient since unexpected
+  effects can appear (point 2 above).
+
+  See <cite|quaglino_membrane_2012> for a detailed analysis of membrane
+  locking in this and many other models.
 
   <todo|Our particular choice of function spaces is safe because...>
 
   Another instance of unexpected behaviour is known as the Babu²ka paradox
-  <cite|babuska_plate_1990>, which can happen in e.g. the Kirchhoff model
-  when both vertical and tangential displacements are fixed at the boundaries
-  of a polygonal domain (so-called \Phard\Q support constraints). Note
-  however that <todo|our simulations cannot suffer from this issue>.
+  <cite|babuska_plate_1990>, another instance of lack of proper convergence,
+  which can happen in e.g. the Kirchhoff model when both vertical and
+  tangential displacements are fixed at the boundaries of a polygonal domain:
+  these so-called \Phard\Q support constraints<\footnote>
+    Cf. Section <inactive|<reference|sec:beams-blah-blah>> for the analogous
+    definition for boundary conditions in beam models.
+  </footnote> are not enforced in the same manner as in the continuous model
+  because of the approximated domain. \ Note however that our simulations
+  cannot suffer from this issue since we do not prescribe boundary
+  conditions.
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|7>
+    <\bib-list|9>
       <bibitem*|Bar13><label|bib-bartels_approximation_2013>S.<nbsp>Bartels.<newblock>
       Approximation of Large Bending Isometries with Discrete Kirchhoff
       Triangles.<newblock> <with|font-shape|italic|SIAM Journal on Numerical
@@ -551,6 +570,11 @@
       simple support.<newblock> <with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
+      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babu²ka<localize|
+      and >Manil Suri.<newblock> On Locking and Robustness in the Finite
+      Element Method.<newblock> <with|font-shape|italic|SIAM Journal on
+      Numerical Analysis>, 29(5):1261\U1293, 1992.<newblock>
+
       <bibitem*|DD12><label|bib-demengel_functional_2012>Françoise
       Demengel<localize| and >Gilbert Demengel.<newblock>
       <with|font-shape|italic|Functional spaces for the theory of elliptic
@@ -567,6 +591,11 @@
       <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan
       Prathap.<newblock> Finite element analysis as computation.<newblock>
       2001.<newblock>
+
+      <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio
+      Quaglino.<newblock> <with|font-shape|italic|Membrane locking in
+      discrete shell theories>.<newblock> Doctoral dissertation,
+      Georg-August-Universität Göttingen, Göttingen, may 2012.<newblock>
     </bib-list>
   </bibliography>
 </body>
