@@ -259,69 +259,226 @@
     <math|Q<rsub|2><rsup|\<varepsilon\>>> in
     <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
 
-    <\step|Upper bound>
+    We also set the shortcut notation: <math|A\<assign\><value|grs>u+<frac|1|2>*z\<otimes\>z>
+    and <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>.
+
+    <\step|Upper bound<\footnote>
+      In the notation of Definition <inactive|<reference|>>, we have
+      <math|X=W<rsup|1,2>,X<rsub|0>=Z,Y=Y<rsub|\<varepsilon\>>=V<rsub|\<varepsilon\>>>
+      and we build maps <math|Q<rsup|\<varepsilon\>>:X<rsub|0>\<rightarrow\>V<rsub|\<varepsilon\>>>
+      such that <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<assign\>P<rsup|\<varepsilon\>><around*|(|Q<rsup|\<varepsilon\>><around*|(|u,z|)>|)>\<rightarrow\><around*|(|u,z|)>>
+      in <math|W<rsup|1,2>\<times\>W<rsup|1,2>> and
+      <math|lsup<rsub|\<varepsilon\>\<rightarrow\>0>
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>J<rsup|\<theta\>><around*|(|u,z|)>>.
+    </footnote>>
       By Lemmas <reference|lem:curl-free-smooth-functions-dense> and
       <inactive|<reference|lem:gamma-convergence-dense-subset>> it is enough
       to consider smooth functions. Let then
-      <math|<around*|(|u,z|)>\<in\>U\<times\>Z> and <math|C<rsup|\<infty\>>>
-      and define <math|u<rsub|\<varepsilon\>>\<assign\>\<cal-I\><rsup|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\>\<cal-I\><rsup|\<varepsilon\>><around*|(|z|)>>,
-      where <math|\<cal-I\><rsup|\<varepsilon\>>> is the nodal interpolant
+      <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be <math|C<rsup|\<infty\>>>
+      and define <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
+      where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
       defined in <eqref|eq:nodal-interpolant>. The interpolation estimate in
       Lemma <reference|lem:interpolation-estimate> shows the strong
       convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
-      and <math|z> as <math|\<varepsilon\>\<rightarrow\>0>. In particular
-      they are bounded and so are <math|Q<rsub|2><around*|(|<value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z\<otimes\>z|)>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|<value|grs>u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4>|)>\<leqslant\>C>
-      and <math|Q<rsub|2><around*|(|\<nabla\>z-B|)>>. By dominated convrgence
-      the first two integrals converge to the desired limit.
+      and <math|z> and by Lemma <inactive|<reference|lem:nonlinear-membrane-strain-convergence>>
+      with <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z>, we know that
+      <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
+      in <math|L<rsup|2>>, so we have that
+      <math|A<rsub|\<varepsilon\>>\<rightarrow\>A> in <math|L<rsup|2>> and by
+      Cauchy's inequality for <math|Q<rsub|2>>, Lemma
+      <inactive|<reference|lem:q2-scalar-product>>, for fixed
+      <math|\<delta\>\<gtr\>0> we have
 
-      Finally, by the same interpolation estimate and the assumptions:
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<big|int><rsub|\<omega\>><around*|\||Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A|)>|\|>>|<cell|=>|<cell|<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>+A,A<rsub|\<varepsilon\>>-A|]>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<delta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>+A|)>+<frac|1|4*\<delta\>>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>-A|)>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<delta\>*2*<around*|\<\|\|\>|A|\<\|\|\>><rsub|0,2><rsup|2>+<tfrac|1|4*\<delta\>>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>-A|\<\|\|\>><rsub|0,2><rsup|2>,>>>>
+      </eqnarray*>
+
+      where we also used the elementary bound for <math|Q<rsub|2>> in
+      Proposition <inactive|<reference|pro:elementary-quadratic-forms>>. We
+      can always choose <math|\<varepsilon\><rsub|0>=\<varepsilon\><rsub|0><around*|(|\<delta\>|)>>
+      such that <math|<around*|\<\|\|\>|A<rsub|\<varepsilon\>>-A|\<\|\|\>><rsub|0,2>\<leqslant\>\<delta\><rsup|2>>
+      for all <math|\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|0>> and
+      consequently
+
+      <\equation*>
+        <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A|)>|\|>\<lesssim\>\<delta\>.
+      </equation*>
+
+      Since this can be done for all <math|\<delta\>\<gtr\>0>, we obtain
+
+      <\equation*>
+        <below|lim|\<varepsilon\>\<rightarrow\>0>
+        <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>u+<tfrac|1|2>*z\<otimes\>z|)>.
+      </equation*>
+
+      An analogous computation shows
+
+      <\equation*>
+        <below|lim|\<varepsilon\>\<rightarrow\>0>
+        <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>.
+      </equation*>
+
+      Finally, by the same interpolation estimate above and the assumption on
+      <math|\<mu\><rsub|\<varepsilon\>>> we have that
       <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
-      <around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|z|)>-z|)>|\<\|\|\>><rsub|0,2>=o<around*|(|1|)>>
-      as <math|\<varepsilon\>\<rightarrow\>0>, so that
+      <around*|(|<wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>-z|)>|\<\|\|\>><rsub|0,2>=o<around*|(|1|)>>
+      as <math|\<varepsilon\>\<rightarrow\>0>, and consequently
 
       <\equation*>
         J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<rightarrow\>J<rsup|\<theta\>><around*|(|u,z|)>.
       </equation*>
     </step>
 
-    <step|Lower bound|Let <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
-    converge weakly in <math|H<rsup|1>> to some
-    <math|<around*|(|u,z|)>\<in\>U\<times\>Z>>
+    <\step|Lower bound, finite case>
+      Let <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u,z<rsub|\<varepsilon\>>\<rightharpoonup\>z>
+      weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>Z>. By Lemma
+      <inactive|<reference|lem:nonlinear-membrane-strain-convergence>> with
+      <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z>, we know that
+      <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
+      in <math|L<rsup|2>>, so we have that
+      <math|A<rsub|\<varepsilon\>>\<rightharpoonup\>A> in <math|L<rsup|2>>.
+      Analogously <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z>
+      and <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> also in
+      <math|L<rsup|2>>. Now, for fixed <math|\<mu\><rsub|0>> we have that
+      <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>\<mu\><rsub|0>> for
+      <math|\<varepsilon\>> sufficiently small and by the w.s.l.s.c. of all
+      integrals involved (<math|Q<rsub|2>> being convex
+      <inactive|<cite|dacorogna_direct_2007>>, <todo|but move all these
+      statements about w.s.l.s.c. to a lemma somewhere>),
+
+      <\equation*>
+        <below|linf|\<varepsilon\>\<rightarrow\>0>
+        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<geqslant\><frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x+\<mu\><rsub|0>*<big|int><rsub|\<omega\>><around*|\||curl
+        z|\|><rsup|2>*\<mathd\>x
+      </equation*>
+
+      Letting <math|\<mu\><rsub|0>\<rightarrow\>\<infty\>> the result
+      follows:
+
+      <\equation*>
+        <below|linf|\<varepsilon\>\<rightarrow\>0>
+        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<geqslant\>J<rsup|\<theta\>><around*|(|u,z|)>.
+      </equation*>
+    </step>
+
+    <\step|Lower bound, infinite case>
+      Let <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u,z<rsub|\<varepsilon\>>\<rightharpoonup\>z>
+      weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>W<rsup|1,2>\\Z>.
+      Then, <math|curl z\<neq\>0> on a set of positive measure
+      <math|E\<subset\>\<omega\>> and <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
+      We need to show that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>
+      diverges. Suppose that there exists a subsequence, not relabeled, such
+      that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>C>
+      but still <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> in
+      <math|L<rsup|2>>. In particular, averages over sets should converge,
+      but <math|0\<equiv\><big|int><rsub|E>curl
+      z<rsub|\<varepsilon\>>\<rightarrow\><big|int><rsub|E>curl z\<neq\>0>, a
+      contradiction.<\footnote>
+        Alternatively: The <math|curl> operator is bounded from
+        <math|W<rsup|1,2>> to <math|L<rsup|2>>, so <math|Z> is (strongly)
+        closed and its complement <math|Z<rsup|c>=W<rsup|1,2>\\Z> (strongly)
+        open in the <math|L<rsup|2>> topology. Since
+        <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> in
+        <math|W<rsup|1,2>>, it converges strongly in <math|L<rsup|2>> and
+        consequently for all <math|\<varepsilon\>> small enough,
+        <math|z<rsub|\<varepsilon\>>\<in\>Z<rsup|c>> and
+        <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>=+\<infty\>>.
+      </footnote>
+    </step>
   </proof>
 
   <\theorem>
-    Compactness
+    <dueto|Compactness><label|thm:discrete-vk-compactness>Let...
   </theorem>
 
   <section|Discrete gradient flow>
 
-  <todo|Est: 3 days>
+  For each discrete problem, we compute local minimisers using gradient
+  descent. The basic result is the following,
+  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>:
 
-  <subsection|Caveat: Local and global minimisers>
+  <\theorem>
+    <dueto|Gradient descent>
+  </theorem>
 
-  <todo|There's a catch with using <math|\<Gamma\>>-convergence and gradient
-  descent...>
+  <\remark>
+    <dueto|Caveat: local and global minimisers> Even though we now know that
+    the discrete energies correctly approximate the continuous one, as well
+    any global minimisers, gradient descent on each discrete problem only is
+    guaranteed to converge to some local minimiser
+    <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>. Lacking some means of
+    tracking a particular <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> as
+    <math|\<varepsilon\>\<rightarrow\>0>, there isn't much one can do to
+    prove that our method actually approximates the true global minimisers of
+    <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>. One possibility would be to
+    test whether, given some sequence of local minimisers
+    <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>, there exists some fixed
+    radius <math|\<eta\>\<gtr\>0>, independent of <math|\<varepsilon\>>, such
+    that each <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> is a global
+    minimiser of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> over the ball
+    <math|B<rsub|\<eta\>><around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>>
+    <todo|wait, what? the center moves?> (setting the functional to
+    <math|+\<infty\>> outside it). Being bounded, a subsequence would
+    converge weakly to some <math|w<rsub|0><rsup|\<star\>>>, local minimiser
+    of <math|J<rsup|\<theta\>>> <todo|huh?>.
+  </remark>
 
   <section|Experimental results>
 
   Results for <math|\<theta\>=0> and <math|\<theta\>\<gg\>1>. Symmetry break.
   Nice plots.
 
-  <section|Issues with discretizations>
+  <section|Common issues with FEMs for plates><label|sec:fem-common-issues>
 
-  Discretizations for lower dimensional theories can face complications with
-  the infamous <em|locking phenomena>. In a nutshell, these mean that
-  discrete solutions \Plock\Q to stiff states of lower (even zero) bending or
-  shearing than the analytic ones, typically as one penalty parameter
-  increases. Historically they were first met as <math|C<rsup|0>>
-  discretizations became popular in the 70s for linear theories like
-  Timoshenko beams and they are best explained in this context.
+  Discretizations for lower dimensional theories can face complications due
+  to the infamous <em|locking phenomena>. In a nutshell, these mean that as
+  the thickness parameter goes to zero, discrete solutions \Plock\Q to stiff
+  states of lower, or even zero, bending or shearing than the analytic ones.
 
-  Consider the energy for a Timoshenko beam:
+  A first rigorous definition of locking was proposed by
+  <cite|babuska_locking_1992>, which can be (sloppily) rephrased as follows.
+  Consider a continuous problem <math|inf<rsub|w\<in\>W>
+  J<rsup|t><around*|(|w|)>> where <math|t\<rightarrow\>0> is a parameter like
+  thickness or some other physical quantity. For suitable conforming discrete
+  spaces <math|W<rsub|\<varepsilon\>>>, with
+  <math|\<varepsilon\>\<rightarrow\>0> being the mesh size, employ the
+  discretisation <math|inf<rsub|w<rsub|\<varepsilon\>>\<in\>W<rsub|\<varepsilon\>>>
+  J<rsup|t><rsub|\<varepsilon\>><around*|(|w<rsub|\<varepsilon\>>|)>>. This
+  discretisation is said to be <dfn|robust> when the solutions
+  <math|<around*|\<\|\|\>|w<rsub|\<varepsilon\>><rsup|t>-w<rsup|t>|\<\|\|\>><rsub|W>\<rightarrow\>0>
+  as <math|\<varepsilon\>\<rightarrow\>0>, <em|uniformly> in <math|t>. Non
+  robust discretisations exhibit locking: for fixed <math|\<varepsilon\>>, as
+  <math|t\<rightarrow\>0> the error increases.<\footnote>
+    Of course, if <math|t> is fixed <math|\<varepsilon\>> is further
+    decreased, the error will decrease again, and the asymptotic rate will be
+    recovered, albeit with a \Plag\Q.
+  </footnote>
 
-  <\equation*>
-    \<Pi\>=<big|int><rsub|0><rsup|L><around*|[|<tfrac|1|2>*b*\<theta\><rsub|,x><rsup|2>+<tfrac|1|2>*\<alpha\>*<around*|(|\<theta\>-w<rsub|,x>|)><rsup|2>-q*w|]>*\<mathd\>x,
-  </equation*>
+  A relevant note for our discretisation is made by
+  <cite|babuska_locking_1992>: typically models which allow for pure bending
+  are affected by locking, while those which are \Pgeometrically rigid\Q (in
+  the sense that no deformation of the midplane without it stretching is
+  possible) are not. Because our parameter <math|\<theta\>> moves us into the
+  pure bending regime as it increases, locking may (and seems to do) indeed
+  cause trouble.
+
+  Historically, locking in lower dimensional models was first encountered as
+  <math|C<rsup|0>> discretizations became popular in the 70s for linear
+  theories like Timoshenko beams (<cite|prathap_finite_2001>) and they can be
+  best explained from a modelling point of view in this context.<\footnote>
+    <cite|babuska_locking_1992> use the heat equation for an orthotropic
+    material with very different conductivity values (<math|1> and
+    <math|1/t>) in two perpendicular directions. For decreasing mesh size
+    <math|h> and constant polynomial degree <math|p> in a <math|H<rsup|1>>
+    conforming discretisation the error increases unexpectedly as
+    <math|t\<rightarrow\>0>. However, increasing <math|p> and fixing
+    <math|h>, while again <math|t\<rightarrow\>0> solves the issue.
+  </footnote> To this end, let us study the energy for a <dfn|Timoshenko
+  beam>:
+
+  <\equation>
+    <label|eq:timoshenko-beam>\<Pi\>=<big|int><rsub|0><rsup|L><around*|[|<tfrac|1|2>*b*\<theta\><rsub|,x><rsup|2>+<tfrac|1|2>*\<alpha\>*<around*|(|\<theta\>-w<rsub|,x>|)><rsup|2>-q*w|]>*\<mathd\>x,
+  </equation>
 
   where <math|w=w<around*|(|x|)>> is the <dfn|transverse deflection> and
   <math|\<theta\>=\<theta\><around*|(|x|)>> is the <dfn|face rotation>
