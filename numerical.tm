@@ -6,59 +6,89 @@
   <todo|Past approaches. Naive first order method and Bartel's semi-implicit
   decoupled gradient flow. Failure with DKTs. Mathematical preliminaries.>
 
-  Our goal in this section is to study the behaviour of minimisers in the
+  Our goal in this chapter is to study the behaviour of minimisers in the
   interpolating regime (see <todo|Section <inactive|<reference|>>>) for an
-  isotropic energy density, homogeneous along the out-of-plane component (see
-  Section <inactive|<reference|sec:limit-for-isotropic-energy>>)and
-  empirically test the conjectured existence of a critical value
+  isotropic energy density which is homogeneous along the out-of-plane
+  component (see Section <inactive|<reference|sec:limit-for-isotropic-energy>>),
+  and empirically test the conjectured existence of a critical value
   <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
   \Pstrongly\Q broken.
 
   As can only be expected from a topic originating in structural mechanics
-  and materials science, numerical methods for plate models are a vast field.
-  Most approaches however focus on the Euler-Lagrange equations or their
-  equivalent form in terms of the Airy stress function. The resulting system
-  is of fourth order and can be solved with conforming <math|H<rsup|2>>
-  elements like Argyris or dedicated ones. <todo|Some examples...>
+  and materials science, numerical methods for plate models are a vast field
+  and as such a comprehensive review falls well beyond the scope of this
+  thesis. However, many finite element approaches focus on the Euler-Lagrange
+  equations or their equivalent form in terms of the Airy stress function.
+  The resulting system is of fourth order and can be solved with conforming
+  <math|H<rsup|2>> elements like Argyris or dedicated ones. <todo|Some
+  examples...> To avoid the higher number of degrees of freedom,
+  non-conforming methods can be used, e.g. .. but a poor choice of finite
+  elements can suffer from <em|locking> (cf. Section
+  <reference|sec:fem-common-issues>). Classical successful methods employ
+  <math|C<rsup|0>>, discrete Kirchhoff triangles (DKT), which we apply to
+  some models in Section <inactive|<reference|sec:..>>.
 
-  A more recent line of work, upon which we heavily build, is that of
-  <cite|bartels_approximation_2013|bartels_numerical_2016>. Here discrete
-  gradient flows are used for the direct computation of minimisers of
-  non-linear problems and <math|\<Gamma\>>-convergence is used to prove the
-  convergence of discrete energies to continuous ones, as well as their
-  respective minimisers. The book <cite|bartels_numerical_2015> provides a
-  systematic and comprehensive introduction to the methods applied in those
-  papers and (in a modest fashion) here. In Section <inactive|<reference|>>
-  we describe our implementation of <cite|bartels_approximation_2013> and the
-  required Hermite finite elements in <name|FEniCS>.
+  A recent line of work, upon which we heavily build here, is that of
+  <cite|bartels_approximation_2013|bartels_numerical_2016>. The author
+  develops discrete gradient flows for the direct computation of minimisers
+  of non-linear Kirchhoff and von Kármán models and
+  <math|\<Gamma\>>-convergence and compactness results prove the convergence
+  of discrete energies to continuous ones, as well as their respective
+  minimisers. Crucially, <cite|bartels_numerical_2016> uses DKTs for the
+  discretisation of the out-of-plane displacements <math|v>. These allow for
+  a representation of derivatives at nodes in the mesh which is decoupled
+  from function values, enabling the computation of a discrete gradient
+  projecting <math|\<nabla\>v> into a standard <math|P2> space for the
+  gradient <math|\<nabla\><rsub|\<varepsilon\>>v<rsub|\<varepsilon\>>>. This
+  circumvents the lack of <math|C<rsup|1>> smoothness of DKTs which would
+  otherwise make them unsuitable to approximate solutions
+  <math|v\<in\>H<rsup|2>>.
+
+  The book <cite|bartels_numerical_2015> provides a systematic and
+  comprehensive introduction to the methods applied in those papers and (in a
+  modest fashion) here. In Section <inactive|<reference|>> we describe our
+  implementation of <cite|bartels_approximation_2013> and the required
+  Hermite and DKT elements in <name|FEniCS>.
 
   <chapter|Discretisation>
 
-  As announced, we directly minimise the following energy functional:
+  We wish to investigate minimal energy configurations of the following
+  energy functional:
 
   <\equation*>
     \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>*\<mathd\>x,
   </equation*>
 
   where <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
-  and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant.
-  Specifically, we implement gradient descent in a non-conforming method
-  using <math|C<rsup|0>> Lagrange elements. The first step is to transform
-  the problem into a constrained minimisation problem: Find minimisers of
+  and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant. We
+  implement gradient descent in a non-conforming method using
+  <math|C<rsup|0>> Lagrange elements.<\footnote>
+    Sadly, despite of significant advances in the integration of DKT elements
+    into <name|FEniCS>' framework (cf. Section <inactive|<reference|sec:>>),
+    lack of time prevented us from implementing a version of
+    <cite|bartels_numerical_2016> for our functional.
+  </footnote> The first step is to transform the problem into a constrained
+  minimisation problem:
 
-  <\equation>
-    <label|eq:vk-curl-energy>J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
-  </equation>
+  <\with|font-shape|italic>
+    Find minimisers of
 
-  with <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> and
+    <\equation>
+      <label|eq:vk-curl-energy>J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
+    </equation>
 
-  <\equation*>
-    z\<in\>Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
-    \<zeta\>=0|}>.
-  </equation*>
+    with <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    and
 
-  We can now use <math|H<rsup|1>>-conforming elements (e.g. <math|P2>
-  <todo|but why did I use <math|P2>?>). However, for simplicity of
+    <\equation*>
+      z\<in\>Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+      \<zeta\>=0|}>.
+    </equation*>
+
+    If <math|z\<nin\>Z>, then <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
+  </with>
+
+  We can now use <math|H<rsup|1>>-conforming elements but, for simplicity of
   implementation, instead of adding the constraint into the discrete spaces
   thus obtaining a truly conforming discretisation, we add a penalty term
   <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
@@ -66,7 +96,8 @@
   <math|z<rsub|\<varepsilon\>>> are close to gradients.
 
   Assume from now on that <math|\<omega\>> is a polygonal domain. For fixed
-  <math|\<varepsilon\>\<gtr\>0>, define a <dfn|shape-regular> triangulation
+  <math|\<varepsilon\>\<gtr\>0>, define a <dfn|shape-regular>
+  (<todo|Definition <inactive|<reference|>>>) triangulation
   <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>> with triangles
   <math|T> of uniformly bounded diameter <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>.
   The discrete energy is
@@ -84,87 +115,105 @@
     for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>
   </equation*>
 
-  being the standard Lagrange <math|P2> finite element space (<todo|see
-  Section whatever for the construction>). Because functions in this space
-  are Lipschitz on each compact triangle, they are globally Lipschitz and
-  <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
-  However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> since we don't impose any
-  constraints. Notice also the presence of the interpolated quadratic forms
+  being the standard Lagrange <math|P<rsub|2>> finite element space
+  (<todo|but why did I use <math|P2>?> <todo|see Section
+  <inactive|<reference|>> for the construction>). Quadrature rules will be
+  chosen to be exact for this polynomial degree. Because functions in this
+  space are Lipschitz over each compact triangle, they are globally Lipschitz
+  and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+  However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> since we do not impose
+  any constraints. Notice the presence of the interpolated quadratic forms
 
   <\equation*>
-    Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=\<cal-I\><rsup|\<varepsilon\>><around*|(|Q<rsub|2><around*|(|F|)>|)>,
+    Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=<wide|I|^><rsub|\<varepsilon\>><around*|(|Q<rsub|2><around*|(|F|)>|)>,
   </equation*>
 
-  where <math|\<cal-I\><rsup|\<varepsilon\>>:C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>
+  where <math|<wide|I|^><rsub|\<varepsilon\>>:C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>
   is the <dfn|nodal interpolant>
 
   <\equation>
-    <label|eq:nodal-interpolant>\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|q\<in\>\<cal-N\><rsub|\<varepsilon\>>><around*|(|v<rsub|1><around*|(|q|)>*\<varphi\><rsub|q>,v<rsub|2><around*|(|q|)>*\<varphi\><rsub|q>|)>.
+    <label|eq:nodal-interpolant><wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|q\<in\>\<cal-N\><rsub|\<varepsilon\>>>v<around*|(|q|)>*\<varphi\><rsub|q>.
   </equation>
 
   This interpolation is required for the numerical integration of
   <math|Q<rsub|2><around*|(|F|)>> when <math|F> is not a linear function: in
   that case <math|Q<rsub|2><around*|(|F|)>> is no longer a quadratic
   polynomial and the quadrature rules used in our implementation are no
-  longer exact. In order to control the error made, we use the following
-  standard interpolation estimate:
+  longer exact. In order to control the error incurred, one uses the
+  following standard interpolation estimate:
 
   <\lemma>
     <label|lem:interpolation-estimate>Let
-    <math|v\<in\>W<rsup|3,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>.
-    Then
+    <math|v\<in\>W<rsup|k,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
+    and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
+    triangulation of the polygonal domain
+    <math|<wide|\<omega\>|\<wide-bar\>>>. Let
+    <math|<wide|I|^><rsub|\<varepsilon\>>> be the nodal interpolation
+    operator onto <math|P<rsub|k-1>>. Then there exists some <math|C\<gtr\>0>
+    independent of <math|\<varepsilon\>> such that for every
+    <math|0\<leqslant\>r\<leqslant\>k>:
 
     <\equation*>
-      <around*|\<\|\|\>|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|\<nabla\><around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|)>|\<\|\|\>><rsub|0,2>\<leqslant\>c*h<rsup|3>*<around*|\<\|\|\>|D<rsup|3>v|\<\|\|\>><rsub|0,2>.
+      <around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,2>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,2>.
     </equation*>
   </lemma>
 
   <\proof>
-    Because <math|v\<mapsto\><around*|\<\|\|\>|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|0,2>>
-    and <math|v\<mapsto\><around*|\<\|\|\>|\<nabla\><around*|(|\<cal-I\><rsup|\<varepsilon\>><around*|(|v|)>-v|)>|\<\|\|\>><rsub|0,2>>
-    are both bounded linear functionals over
-    <math|W<rsup|3,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>,
-    this is a immediate application of the Bramble - Hilbert lemma,
-    <cite-detail|grossmann_numerical_2007|Lemma 4.25>.
+    This follows from a standard application of the Bramble - Hilbert lemma
+    <cite-detail|grossmann_numerical_2007|Lemma 4.25> to each triangle
+    <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> after an affine
+    transformation to the reference triangle <math|<wide|T|^>>. Thanks to the
+    assumption that <math|\<cal-T\><rsub|\<varepsilon\>>> is shape-regular,
+    all geometric quantities are uniformly bounded and summation over the
+    whole triangulation yields the desired estimate.
   </proof>
 
   <\remark>
-    The penalty <math|\<mu\><rsub|\<varepsilon\>>=\<mu\><around*|(|\<varepsilon\>|)>>
+    <dueto|Scaling of the penalty>The penalty
+    <math|\<mu\><rsub|\<varepsilon\>>=\<mu\><around*|(|\<varepsilon\>|)>>
     needs to explode as <math|\<varepsilon\>\<rightarrow\>0> in order for the
-    functoinals to <math|\<Gamma\>>-converge (Theorem
-    <reference|thm:discrete-vk-gamma-convergence>). However
-    (<cite-detail|grossmann_numerical_2007|p.416>) large penalties often
-    affect negatively the condition number of the system, so that an adequate
-    choice for <math|\<mu\><rsub|\<varepsilon\>>> dependent on the mesh size
-    <math|\<varepsilon\>> is required. We have not explictly investigated how
-    this requirement interacts with the <math|\<Gamma\>>-convergence of the
-    functionals, but it <todo|is enough to have
-    <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>.> Additionally,
-    it is known that the condition number of elliptic problems grows as
-    <math|\<varepsilon\><rsup|-2>>. <todo|how is this relevant?>
-
-    Also, large values of <math|\<theta\>> will probably have a similar
-    effect. <todo|We conjecture> that this expresses itself in the observed
-    phenomenon of larger number if iterations required for convergence as
-    <math|\<theta\>> is increased.
+    functionals to <math|\<Gamma\>>-converge (Theorem
+    <reference|thm:discrete-vk-gamma-convergence>). However, large penalties
+    often affect negatively the condition number of the system, so that an
+    adequate choice for <math|\<mu\><rsub|\<varepsilon\>>> dependent on the
+    mesh size <math|\<varepsilon\>> is required
+    (<cite-detail|grossmann_numerical_2007|p.416>). We have not explictly
+    investigated how this requirement interacts with the
+    <math|\<Gamma\>>-convergence of the functionals, but in our proof we
+    require only that <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>
+    not faster than <math|\<varepsilon\><rsup|-2>>.<\footnote>
+      Additionally, it is known that the condition number of elliptic
+      problems grows as <math|\<varepsilon\><rsup|-2>>. <todo|how is this
+      relevant?>
+    </footnote>
   </remark>
 
   <\remark>
-    We observed experimentally that one can sometimes set <math|\<mu\>=0> and
-    still obtain minimisers with vanishing <math|curl>. However, setting the
-    tolerance to stop iterating at a lower value, revealed long energy
-    plateaus close to the (conjectured) critical value of <math|\<theta\>>
-    after which large, markedly non physical deformations would take place.
+    <dueto|Scaling of <math|\<theta\>>>We have seen in the experiments that
+    large values of <math|\<theta\>> have a detrimental effect for
+    convergence. This can be an instance of lack of <em|robustness> of the
+    method, as defined below in Section <reference|sec:fem-common-issues>,
+    expressed as a worse condition number of the system.
+
+    It is also not clear what represents a \Plarge\Q value of
+    <math|\<theta\>> for the purposes of the investigation. <todo|However, a
+    heuristic analysis of the order of magnitude of the energy can provide
+    some insight>:
   </remark>
 
-  <paragraph*|Scaling of the Lamé constants>In order to avoid additionally
-  deteriorating the conditioning of the system, one has to correctly scale
-  the elastic constants. <todo|In particular, ...>
+  <\remark>
+    <dueto|Scaling of the Lamé constants>In order to avoid additionally
+    deteriorating the conditioning of the system, one has to correctly scale
+    the elastic constants. <todo|In particular, ...>
+  </remark>
 
-  <paragraph|Scaling of <math|\<theta\>>>It is not immediately evident what
-  represents a \Plarge\Q value of <math|\<theta\>> for the purposes of the
-  investigation. <todo|However, a heuristic analysis of the order of
-  magnitude of the energy can provide some insight>:
+  <\remark>
+    Experiments seemed to indicate that under some circumstances one can set
+    <math|\<mu\>=0> and still obtain minimisers with vanishing <math|curl>.
+    However, when <math|\<theta\>> is increased and approaches the
+    (conjectured) critical value, long energy plateaus are traversed after
+    which large, markedly non physical deformations take place.
+  </remark>
 
   <section|<math|\<Gamma\>>-convergence>
 
@@ -179,8 +228,10 @@
   </proof>
 
   <\lemma>
-    <label|lem:curl-free-smooth-functions-dense><math|C<rsup|\<infty\>><around*|(|\<omega\>|)>\<cap\>Z>
-    is dense in <math|Z>.
+    <label|lem:curl-free-smooth-functions-dense>The set
+    <math|C<rsup|\<infty\>><around*|(|\<omega\>|)>\<cap\>Z> is
+    <math|W<rsup|1,2>>-dense in <math|Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+    \<zeta\>=0|}>>.
   </lemma>
 
   <\proof>
@@ -195,7 +246,7 @@
     <label|thm:discrete-vk-gamma-convergence>Let
     <math|J<rsup|\<theta\>>,J<rsup|\<theta\>><rsub|\<varepsilon\>>> be given
     by <eqref|eq:vk-curl-energy> and <eqref|eq:discrete-vk-curl-energy>
-    respectively. Assume that <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|h<rsup|-3>|)>>
+    respectively. Assume that <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|\<varepsilon\><rsup|-2>|)>>
     as <math|\<varepsilon\>\<rightarrow\>0>. Then
     <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><above|\<rightarrow\>|\<Gamma\>>J<rsup|\<theta\>>>
     as <math|\<varepsilon\>\<rightarrow\>0>.
