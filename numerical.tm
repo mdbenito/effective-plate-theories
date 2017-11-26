@@ -102,10 +102,10 @@
   <math|T> of uniformly bounded diameter <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>.
   The discrete energy is
 
-  <\equation>
-    <label|eq:discrete-vk-curl-energy>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
-    z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,
-  </equation>
+  <\eqnarray*>
+    <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+    z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
+  </eqnarray*>
 
   for <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
   with
@@ -346,11 +346,11 @@
       <inactive|<cite|dacorogna_direct_2007>>, <todo|but move all these
       statements about w.s.l.s.c. to a lemma somewhere>),
 
-      <\equation*>
-        <below|linf|\<varepsilon\>\<rightarrow\>0>
-        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<geqslant\><frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x+\<mu\><rsub|0>*<big|int><rsub|\<omega\>><around*|\||curl
-        z|\|><rsup|2>*\<mathd\>x
-      </equation*>
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<below|linf|\<varepsilon\>\<rightarrow\>0>
+        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|\<geqslant\>>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|0>*<big|int><rsub|\<omega\>><around*|\||curl
+        z|\|><rsup|2>*\<mathd\>x>>>>
+      </eqnarray*>
 
       Letting <math|\<mu\><rsub|0>\<rightarrow\>\<infty\>> the result
       follows:
@@ -602,7 +602,19 @@
 
 <\initial>
   <\collection>
+    <associate|font|stix>
+    <associate|font-base-size|11>
+    <associate|global-author|Miguel de Benito Delgado>
+    <associate|global-subject|Numerics...>
     <associate|info-flag|detailed>
+    <associate|locus-color|#00007f>
+    <associate|math-font|math-stix>
+    <associate|page-medium|papyrus>
+    <associate|page-screen-margin|false>
+    <associate|page-type|b5>
+    <associate|page-width-margin|true>
+    <associate|preamble|false>
     <associate|save-aux|false>
+    <associate|visited-color|#00007f>
   </collection>
 </initial>
