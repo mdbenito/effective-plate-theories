@@ -425,8 +425,32 @@
 
   <section|Experimental results>
 
-  Results for <math|\<theta\>=0> and <math|\<theta\>\<gg\>1>. Symmetry break.
-  Nice plots.
+  For the implementation of the discretisation discussed, we employ a vanilla
+  <name|FEniCS> installation without the extensions described in the
+  appendices, since we do not require special finite elements.
+
+  We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a polygonal
+  approximation of the unit ball with <todo|number of nodes> and employ no
+  body forces nor boundary conditions and set several initial conditions. The
+  space <math|V<rsub|\<varepsilon\>>> has <todo|number of dofs>. For this
+  domain we use as a simple measure of symmetry the quotient of the lengths
+  of the principal axes.
+
+  The first initial configuration is the trivial deformation
+  <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
+  prestrained, the ground state is non-trivial and the plate \Pwants\Q to
+  reach a lower energy state.
+
+  The second initial condition tested is an orthotropically skewed
+  paraboloid. We then compute minimisers for increasing values of
+  <math|\<theta\>> and examine the symmetry of the final solution as well as
+  its energy <todo|but since <math|\<theta\>> increases linearly, it is
+  expected that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also does,
+  could I factor this out?>.
+
+  For the third initial condition we pick an undulating plane, akin to a
+  curtain, with the addition of a fixed side. <todo|It is expected that
+  wrinkles appear, etc... Will I see locking?>
 
   <section|Common issues with FEMs for plates><label|sec:fem-common-issues>
 
