@@ -1,56 +1,63 @@
 <TeXmacs|1.99.5>
 
-<style|<tuple|generic|extra-math|claims>>
+<style|<tuple|svmono|extra-math|claims>>
 
 <\body>
-  <todo|Past approaches. Naive first order method and Bartel's semi-implicit
-  decoupled gradient flow. Failure with DKTs. Mathematical preliminaries.>
+  <chapter|Discretisation of the interpolating theory>
 
-  Our goal in this chapter is to study the behaviour of minimisers in the
-  interpolating regime (see <todo|Section <inactive|<reference|>>>) for an
-  isotropic energy density which is homogeneous along the out-of-plane
-  component (see Section <inactive|<reference|sec:limit-for-isotropic-energy>>),
-  and empirically test the conjectured existence of a critical value
+  Our goal in this chapter is to study the qualitative behaviour of
+  minimisers in the interpolating regime (see <todo|Section
+  <inactive|<reference|>>>) for an isotropic energy density which is
+  homogeneous along the out-of-plane component (see Section
+  <inactive|<reference|sec:limit-for-isotropic-energy>>), and empirically
+  test the conjectured existence of a critical value
   <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
   \Pstrongly\Q broken.
 
   As can only be expected from a topic originating in structural mechanics
   and materials science, numerical methods for plate models are a vast field
   and as such a comprehensive review falls well beyond the scope of this
-  thesis. However, many finite element approaches focus on the Euler-Lagrange
-  equations or their equivalent form in terms of the Airy stress function.
-  The resulting system is of fourth order and can be solved with conforming
-  <math|H<rsup|2>> elements like Argyris or dedicated ones. <todo|Some
-  examples...> To avoid the higher number of degrees of freedom,
-  non-conforming methods can be used, e.g. .. but a poor choice of finite
-  elements can suffer from <em|locking> (cf. Section
-  <reference|sec:fem-common-issues>). Classical successful methods employ
-  <math|C<rsup|0>>, discrete Kirchhoff triangles (DKT), which we apply to
-  some models in Section <inactive|<reference|sec:..>>.
+  thesis. However, it can be said that many finite element approaches focus
+  on the Euler-Lagrange equations or their equivalent form in terms of the
+  Airy stress function. The resulting system is of fourth order and can be
+  solved with conforming <math|H<rsup|2>> elements like Argyris or taylored
+  ones. To avoid the higher number of degrees of freedom, non-conforming
+  methods can be used,<\footnote>
+    See <cite|mallik_conforming_2016|mallik_nonconforming_2016> for
+    particular instances of a conforming and a non-conforming method
+    respectively, as well as recent literature reviews.
+  </footnote> but a poor choice of finite elements can suffer from
+  <em|locking>, as briefly described in Section
+  <reference|sec:fem-common-issues>. Some classical successful methods employ
+  <math|C<rsup|0>>, Discrete Kirchhoff triangles (DKT), which we describe and
+  apply to some models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>.
 
-  A recent line of work, upon which we heavily build here, is that of
-  <cite|bartels_approximation_2013|bartels_numerical_2016>. The author
-  develops discrete gradient flows for the direct computation of minimisers
-  of non-linear Kirchhoff and von Kármán models and
-  <math|\<Gamma\>>-convergence and compactness results prove the convergence
-  of discrete energies to continuous ones, as well as their respective
-  minimisers. Crucially, <cite|bartels_numerical_2016> uses DKTs for the
-  discretisation of the out-of-plane displacements <math|v>. These allow for
-  a representation of derivatives at nodes in the mesh which is decoupled
-  from function values, enabling the computation of a discrete gradient
-  projecting <math|\<nabla\>v> into a standard <math|P2> space for the
-  gradient <math|\<nabla\><rsub|\<varepsilon\>>v<rsub|\<varepsilon\>>>. This
-  circumvents the lack of <math|C<rsup|1>> smoothness of DKTs which would
-  otherwise make them unsuitable to approximate solutions
-  <math|v\<in\>H<rsup|2>>.
+  A recent line of work, upon which we heavily build in this chapter, is that
+  of <cite|bartels_approximation_2013|bartels_numerical_2016>. Here the
+  author develops discrete gradient flows for the direct computation of
+  minimisers of non-linear Kirchhoff and von Kármán models and proves
+  <math|\<Gamma\>>-convergence and compactness results showing the
+  convergence of the discrete energies to the continuous ones, as well as
+  their respective minimisers.<\footnote>
+    Crucially, these papers use DKTs for the discretisation of the
+    out-of-plane displacements <math|v> (something we do not do in this
+    chapter). These allow for a representation of derivatives at nodes in the
+    mesh which is decoupled from function values, enabling e.g. the
+    imposition of an isometry constraint for the non-linear Kirchhoff model,
+    but also the computation of a discrete gradient
+    <math|\<nabla\><rsub|\<varepsilon\>>> projecting the true gradient
+    <math|\<nabla\>v<rsub|\<varepsilon\>>> into a standard <math|P<rsub|2>>
+    space. This operator has good properties circumventing the lack of
+    <math|C<rsup|1>> smoothness of DKTs which would otherwise make them
+    unsuitable to approximate solutions in <math|H<rsup|2>>. In Appendix
+    <inactive|<reference|app:>> we describe our implementation of a linear
+    Kirchhof model and the required Hermite and DKT elements in
+    <name|FEniCS>. <todo|Maybe \ <cite|bartels_approximation_2013> too if
+    time allows.>
+  </footnote> We refer to the book <cite|bartels_numerical_2015> for a
+  systematic and self-contained introduction to these methods.
 
-  The book <cite|bartels_numerical_2015> provides a systematic and
-  comprehensive introduction to the methods applied in those papers and (in a
-  modest fashion) here. In Section <inactive|<reference|>> we describe our
-  implementation of <cite|bartels_approximation_2013> and the required
-  Hermite and DKT elements in <name|FEniCS>.
-
-  <chapter|Discretisation>
+  <section|Discretisation>
 
   We wish to investigate minimal energy configurations of the following
   energy functional:
@@ -63,14 +70,15 @@
   and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant. We
   implement gradient descent in a non-conforming method using
   <math|C<rsup|0>> Lagrange elements.<\footnote>
-    Sadly, despite of significant advances in the integration of DKT elements
-    into <name|FEniCS>' framework (cf. Section <inactive|<reference|sec:>>),
-    lack of time prevented us from implementing a version of
-    <cite|bartels_numerical_2016> for our functional.
+    Alas, despite significant advances in the integration of DKT elements
+    into <name|FEniCS>' framework (cf. Section <inactive|<reference|sec:>>
+    and our code repositories <inactive|<cite|>>), we were not able to
+    implement a functioning version of <cite|bartels_numerical_2016> for
+    <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into a constrained
-  minimisation problem:
+  minimisation one:
 
-  <\with|font-shape|italic>
+  <\problem>
     Find minimisers of
 
     <\equation>
@@ -86,7 +94,7 @@
     </equation*>
 
     If <math|z\<nin\>Z>, then <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
-  </with>
+  </problem>
 
   We can now use <math|H<rsup|1>>-conforming elements but, for simplicity of
   implementation, instead of adding the constraint into the discrete spaces
@@ -100,29 +108,33 @@
   (<todo|Definition <inactive|<reference|>>>) triangulation
   <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>> with triangles
   <math|T> of uniformly bounded diameter <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>.
-  The discrete energy is
+  The goal is to solve
 
-  <\eqnarray*>
-    <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
-    z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
-  </eqnarray*>
+  <\problem>
+    <label|prob:discrete-vk>Compute minimisers for the discrete energy
 
-  for <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
-  with
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
+    </eqnarray*>
 
-  <\equation*>
-    V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|2><around*|(|T|)><rsup|2><text|
-    for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>
-  </equation*>
+    with <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+    and
 
-  being the standard Lagrange <math|P<rsub|2>> finite element space
-  (<todo|but why did I use <math|P2>?> <todo|see Section
-  <inactive|<reference|>> for the construction>). Quadrature rules will be
-  chosen to be exact for this polynomial degree. Because functions in this
-  space are Lipschitz over each compact triangle, they are globally Lipschitz
-  and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+    <\equation*>
+      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|2><around*|(|T|)><rsup|2><text|
+      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+    </equation*>
+  </problem>
+
+  Notice that <math|V<rsub|\<varepsilon\>>> is the standard Lagrange
+  <math|P<rsub|2>> finite element space (<todo|why <math|P<rsub|2>>?>).
+  Quadrature rules will be chosen to be exact for this polynomial degree.
+  Because functions in this space are Lipschitz over each compact triangle,
+  they are globally Lipschitz and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
   However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> since we do not impose
-  any constraints. Notice the presence of the interpolated quadratic forms
+  any constraints, so the method is not conforming. Notice also the presence
+  of the <dfn|interpolated quadratic forms>
 
   <\equation*>
     Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=<wide|I|^><rsub|\<varepsilon\>><around*|(|Q<rsub|2><around*|(|F|)>|)>,
@@ -177,7 +189,7 @@
     often affect negatively the condition number of the system, so that an
     adequate choice for <math|\<mu\><rsub|\<varepsilon\>>> dependent on the
     mesh size <math|\<varepsilon\>> is required
-    (<cite-detail|grossmann_numerical_2007|p.416>). We have not explictly
+    <cite-detail|grossmann_numerical_2007|p.416>. We have not explictly
     investigated how this requirement interacts with the
     <math|\<Gamma\>>-convergence of the functionals, but in our proof we
     require only that <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>
@@ -191,9 +203,10 @@
   <\remark>
     <dueto|Scaling of <math|\<theta\>>>We have seen in the experiments that
     large values of <math|\<theta\>> have a detrimental effect for
-    convergence. This can be an instance of lack of <em|robustness> of the
-    method, as defined below in Section <reference|sec:fem-common-issues>,
-    expressed as a worse condition number of the system.
+    convergence of the gradient descent. This can be an instance of lack of
+    <em|robustness> of the method, as defined below in Section
+    <reference|sec:fem-common-issues>, expressed as a worse condition number
+    of the system.
 
     It is also not clear what represents a \Plarge\Q value of
     <math|\<theta\>> for the purposes of the investigation. <todo|However, a
@@ -208,14 +221,23 @@
   </remark>
 
   <\remark>
-    Experiments seemed to indicate that under some circumstances one can set
-    <math|\<mu\>=0> and still obtain minimisers with vanishing <math|curl>.
-    However, when <math|\<theta\>> is increased and approaches the
-    (conjectured) critical value, long energy plateaus are traversed after
-    which large, markedly non physical deformations take place.
+    Experiments seemed to indicate that under some circumstances, in
+    particular not too bad initialisations, one can set <math|\<mu\>=0> and
+    still obtain minimisers with vanishing <math|curl>. However, when
+    <math|\<theta\>> is increased and approaches the (conjectured) critical
+    value, long energy plateaus are traversed after which large, markedly non
+    physical deformations take place. Because the constraint is part of the
+    discretisation, we did not further investigate this phenomenon.
   </remark>
 
   <section|<math|\<Gamma\>>-convergence>
+
+  The first step in the proof that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><above|\<rightarrow\>|\<Gamma\>>J<rsup|\<theta\>>>
+  is dispensing with the interpolation operators for numerical integration.
+  Due to the good properties of <math|<wide|I|^><rsub|\<varepsilon\>>>, we
+  can assume that we work with the true integrals
+  <math|<big|int>Q<rsub|2><around*|(|\<ldots\>|)>> instead of
+  <math|<big|int>Q<rsub|2><rsup|\<varepsilon\>><around*|(|\<ldots\>|)>>:
 
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let...
@@ -226,6 +248,9 @@
     Interpolation estimate Lemma <reference|lem:interpolation-estimate> and
     standard computations <cite-detail|grossmann_numerical_2007|Ÿ4.5.3>.
   </proof>
+
+  The second step is, as usual, to ensure that we can focus on smooth
+  functions for simplicity:
 
   <\lemma>
     <label|lem:curl-free-smooth-functions-dense>The set
@@ -238,8 +263,8 @@
     The standard proof with mollifiers <math|\<rho\><rsub|\<varepsilon\>>>
     (see e.g. <cite-detail|demengel_functional_2012|Proposition 2.12>)
     carries over due to the linearity of the constraint: for any
-    <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<star\>z|)>=\<rho\><rsub|\<varepsilon\>>
-    \<star\> curl z>.
+    <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<ast\>z|)>=\<rho\><rsub|\<varepsilon\>>\<ast\>
+    curl z>.
   </proof>
 
   <\theorem>
@@ -253,13 +278,15 @@
   </theorem>
 
   <\proof>
-    Note first that, because of Lemma <reference|lem:numerical-integration>,
-    under the assumption that <todo|energy + norm of <math|u,z>> is bounded,
-    we can substitute <math|Q<rsub|2>> for
-    <math|Q<rsub|2><rsup|\<varepsilon\>>> in
-    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
+    Because of Lemma <reference|lem:numerical-integration>, under the
+    assumption that <todo|energy + norm of <math|u,z>> is bounded, we can
+    substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>> in
+    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>. Also, by Lemmas
+    <reference|lem:curl-free-smooth-functions-dense> and
+    <inactive|<reference|lem:gamma-convergence-dense-subset>> it is enough to
+    consider smooth functions.
 
-    We also set the shortcut notation: <math|A\<assign\><value|grs>u+<frac|1|2>*z\<otimes\>z>
+    In this proof we abbreviate: <math|A\<assign\><value|grs>u+<frac|1|2>*z\<otimes\>z>
     and <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>.
 
     <\step|Upper bound<\footnote>
@@ -271,11 +298,9 @@
       <math|lsup<rsub|\<varepsilon\>\<rightarrow\>0>
       J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>J<rsup|\<theta\>><around*|(|u,z|)>>.
     </footnote>>
-      By Lemmas <reference|lem:curl-free-smooth-functions-dense> and
-      <inactive|<reference|lem:gamma-convergence-dense-subset>> it is enough
-      to consider smooth functions. Let then
-      <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be <math|C<rsup|\<infty\>>>
-      and define <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
+      Let <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be
+      <math|C<rsup|\<infty\>>> and define
+      <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
       where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
       defined in <eqref|eq:nodal-interpolant>. The interpolation estimate in
       Lemma <reference|lem:interpolation-estimate> shows the strong
@@ -330,8 +355,9 @@
     </step>
 
     <\step|Lower bound, finite case>
-      Let <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u,z<rsub|\<varepsilon\>>\<rightharpoonup\>z>
-      weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>Z>. By Lemma
+      Let <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>> be sequences
+      of smooth functions converging weakly in <math|W<rsup|1,2>> to
+      <math|u\<in\>U,z\<in\>Z> respectively. By Lemma
       <inactive|<reference|lem:nonlinear-membrane-strain-convergence>> with
       <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z>, we know that
       <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
@@ -342,7 +368,7 @@
       <math|L<rsup|2>>. Now, for fixed <math|\<mu\><rsub|0>> we have that
       <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>\<mu\><rsub|0>> for
       <math|\<varepsilon\>> sufficiently small and by the w.s.l.s.c. of all
-      integrals involved (<math|Q<rsub|2>> being convex
+      integrals involved (<math|Q<rsub|2>> being finite and convex
       <inactive|<cite|dacorogna_direct_2007>>, <todo|but move all these
       statements about w.s.l.s.c. to a lemma somewhere>),
 
@@ -387,35 +413,105 @@
     </step>
   </proof>
 
+  The final ingredient of this subsection is a proof that sequences with
+  bounded energy are precompact. An application of
+  <todo|<inactive|<reference|lem:>>> then provides convergence of global
+  minimisers.
+
   <\theorem>
-    <dueto|Compactness><label|thm:discrete-vk-compactness>Let...
+    <dueto|Compactness><label|thm:discrete-vk-compactness>Let
+    <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
+    be a sequence with bounded energy. Then there exist
+    <math|u\<in\>U,z\<in\>Z> such that <math|P<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>|)>\<rightharpoonup\>u>
+    and <math|P<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|z<rsub|\<varepsilon\>>|)>\<rightharpoonup\>z>.
+    <todo|sort of>
   </theorem>
+
+  <\proof>
+    \;
+  </proof>
 
   <section|Discrete gradient flow>
 
   For each discrete problem, we compute local minimisers using gradient
-  descent. The basic result is the following,
-  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>:
+  descent, for which the basic result is the following,
+  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>
 
   <\theorem>
-    <dueto|Gradient descent>
+    <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>\<subset\>\<cal-S\><rsup|<todo|1,2?>><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
+    and <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> be given as in Problem
+    <reference|prob:discrete-vk> and let <math|<around*|(|\<cdot\>,\<cdot\>|)><rsub|\<cal-S\>>>
+    be a scalar product on <math|\<cal-S\>>. The map
+    <math|F<rsub|\<varepsilon\>>:V<rsub|\<varepsilon\>>\<rightarrow\>V<rsub|\<varepsilon\>><rprime|'>>
+    given by
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)>>|<cell|\<assign\>>|<cell|\<theta\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around|[|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>,<value|grs>\<xi\><rsub|\<varepsilon\>>+<around*|(|z<rsub|\<varepsilon\>>\<otimes\>\<xi\>|)><rsub|s>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\>z<rsub|\<varepsilon\>>-B,\<nabla\>\<xi\><rsub|\<varepsilon\>>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>>curl
+      z<rsub|\<varepsilon\>>*curl \<xi\><rsub|\<varepsilon\>>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-gradient>>>>>
+    </eqnarray*>
+
+    is the Fréchet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
+    Given <math|w<rsub|\<varepsilon\>><rsup|0>\<in\>V<rsub|\<varepsilon\>>>,
+    the sequence defined as
+
+    <\equation*>
+      w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>
+    </equation*>
+
+    with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>\<cal-S\>> such that
+
+    <\equation*>
+      <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)><rsub|\<cal-S\>>=-F<rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
+      for all >\<xi\><rsub|\<varepsilon\>>\<in\>\<cal-S\>
+    </equation*>
+
+    and <math|\<alpha\><rsup|j>> determined with line search is energy
+    decreasing. Here, doing a line search means computing the maximal
+    <math|\<alpha\><rsub|j>\<in\><around*|{|2<rsup|-k>:k\<in\>\<bbb-N\>|}>>
+    such that
+
+    <\equation*>
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<rho\>*\<alpha\><rsub|j>*<around*|\<\|\|\>|d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|\<cal-S\>>,
+    </equation*>
+
+    where <math|\<rho\>\<in\><around*|(|0,1/2|)>> is the proverbial fudge
+    factor.
   </theorem>
+
+  <\proof>
+    \;
+
+    Computation of the gradient.
+
+    Energy decreasing.
+
+    <\equation*>
+      <frac|\<mathd\>|\<mathd\>\<alpha\>>
+      <around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=
+    </equation*>
+
+    Existence of <math|\<alpha\><rsub|j>\<gtr\>0>.
+  </proof>
 
   <\remark>
     <dueto|Caveat: local and global minimisers> Even though we now know that
     the discrete energies correctly approximate the continuous one, as well
-    any global minimisers, gradient descent on each discrete problem only is
-    guaranteed to converge to some local minimiser
+    as any global minimisers, gradient descent on each discrete problem is
+    only guaranteed to converge to some local minimiser
     <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>. Lacking some means of
     tracking a particular <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> as
     <math|\<varepsilon\>\<rightarrow\>0>, there isn't much one can do to
     prove that our method actually approximates the true global minimisers of
-    <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>. One possibility would be to
-    test whether, given some sequence of local minimisers
-    <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>, there exists some fixed
-    radius <math|\<eta\>\<gtr\>0>, independent of <math|\<varepsilon\>>, such
-    that each <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> is a global
-    minimiser of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> over the ball
+    <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>, even if it were known that a
+    global optimum existed (which we only know for <math|\<theta\>\<ll\>1>,
+    cf Theorem <todo|<inactive|<reference|>>>).
+
+    One workaround would be to test whether, given some sequence of local
+    minimisers <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>, there exists
+    some fixed radius <math|\<eta\>\<gtr\>0>, independent of
+    <math|\<varepsilon\>>, such that each
+    <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> is a global minimiser of
+    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> over the ball
     <math|B<rsub|\<eta\>><around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>>
     <todo|wait, what? the center moves?> (setting the functional to
     <math|+\<infty\>> outside it). Being bounded, a subsequence would
@@ -516,7 +612,7 @@
   beams. The deviation <math|\<gamma\>=\<theta\>-w<rsub|,x>> (<dfn|shear
   strain>) is penalized by the <dfn|shear rigidity> <math|\<alpha\>>.
 
-  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.533341par|0.313345par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
+  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.550276par|0.40649par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
   of a Timoshenko beam as depicted in <cite|quaglino_membrane_2012>. Shear
   strain is given as the difference between the midplane's rotation and its
   normal.>
@@ -633,7 +729,7 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
-    <associate|page-medium|papyrus>
+    <associate|page-medium|paper>
     <associate|page-screen-margin|false>
     <associate|page-type|b5>
     <associate|page-width-margin|true>
