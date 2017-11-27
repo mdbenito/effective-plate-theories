@@ -12,9 +12,9 @@
   <inactive|<reference|sec:limit-for-isotropic-energy>>), and empirically
   test the conjectured existence of a critical value
   <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
-  \Pstrongly\Q broken. It is not our purpose to develop a full theoretical
-  analysis, but instead provide some empirical evidence supporting our
-  qualitative claims about the structure of minimisers.
+  \Pstrongly\Q broken. We will not develop a full theoretical analysis, but
+  instead provide some empirical evidence supporting our qualitative claims
+  about the structure of minimisers.
 
   As can only be expected from a topic originating in structural mechanics,
   numerical methods for plate models are a vast field with and as such a
@@ -253,12 +253,13 @@
 
   <\remark>
     Experiments seemed to indicate that under some circumstances, in
-    particular not too bad initialisations, one can set <math|\<mu\>=0> and
-    still obtain minimisers with vanishing <math|curl>. However, when
-    <math|\<theta\>> is increased and approaches the (conjectured) critical
-    value, long energy plateaus are traversed after which large, markedly non
-    physical deformations take place. Because the constraint is part of the
-    discretisation, we did not further investigate this phenomenon.
+    particular not too unfavorauble initialisations, one can set
+    <math|\<mu\>=0> and still obtain minimisers with vanishing <math|curl>.
+    However, when <math|\<theta\>> is increased and approaches the
+    (conjectured) critical value, long energy plateaus are traversed after
+    which large, markedly non physical deformations take place. Because the
+    constraint is part of the discretisation, we did not further investigate
+    this phenomenon.
   </remark>
 
   <section|<math|\<Gamma\>>-convergence of the discrete energies>
@@ -271,30 +272,29 @@
 
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let
-    <math|A<rsub|\<varepsilon\>>\<in\>\<ldots\>> and
-    <math|Q<rsub|2><rsup|\<varepsilon\>>,Q<rsub|2>> as in ... Then:
+    <math|A<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>
+    be a bounded sequence and let <math|Q<rsub|2><rsup|\<varepsilon\>>,Q<rsub|2>>
+    as above. Then:
 
     <\equation*>
-      <around*|\||<big|int>Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-<big|int>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>\<rightarrow\>0<text|
-      as >h\<rightarrow\>0.
+      <around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,\<omega\>>=o<around*|(|\<varepsilon\>|)>.
     </equation*>
   </lemma>
 
   <\proof>
-    Interpolation estimate Lemma <reference|lem:interpolation-estimate> and
-    standard computations <cite-detail|grossmann_numerical_2007|Ÿ4.5.3>.
+    This follows from Lemma <reference|lem:interpolation-estimate>, Cauchy's
+    inequality for <math|Q<rsub|2>> and the inverse estimate in Lemma
+    <reference|lem:inverse-estimates>:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|D
       Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D
-      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|(|\<varepsilon\><rsup|2>*<around*|\<\|\|\>||\<\|\|\>>|)>>>>>
+      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|3>*<around*|\<\|\|\>|D
+      A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|(|\<varepsilon\>/4|)>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>>>>
     </eqnarray*>
 
-    <math|<around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,2>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,2>.>
-
-    \;
-
-    \;
+    Because <math|A<rsub|\<varepsilon\>>> is bounded in <math|W<rsup|1,2>>,
+    the proof is complete.
   </proof>
 
   The second step is, as usual, to ensure that we can focus on smooth
@@ -326,20 +326,20 @@
   </theorem>
 
   <\proof>
-    Because of Lemma <reference|lem:numerical-integration>, under the
-    assumption that <todo|energy + norm of <math|u,z>> is bounded, we can
-    substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>> in
+    Because of Lemma <reference|lem:numerical-integration> we can substitute
+    <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>> in
     <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>. Also, by Lemmas
     <reference|lem:curl-free-smooth-functions-dense> and
     <inactive|<reference|lem:gamma-convergence-dense-subset>> it is enough to
-    consider smooth functions.
+    consider smooth functions. Set
 
-    In this proof we abbreviate: <math|A\<assign\><value|grs>u+<frac|1|2>*z\<otimes\>z>
-    and <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>.
+    <\equation*>
+      A\<assign\><value|grs>u+<frac|1|2>*z\<otimes\>z<text|<space|1em>and<space|1em>>A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>.
+    </equation*>
 
     <\step|Upper bound<\footnote>
-      In the notation of Definition <inactive|<reference|>>, we have
-      <math|X=W<rsup|1,2>,X<rsub|0>=Z,Y=Y<rsub|\<varepsilon\>>=V<rsub|\<varepsilon\>>>
+      In the notation of Definition <inactive|<reference|def:gamma-convergence-via-maps>>,
+      we have <math|X=W<rsup|1,2>,X<rsub|0>=Z,Y=Y<rsub|\<varepsilon\>>=V<rsub|\<varepsilon\>>>
       and we build maps <math|Q<rsup|\<varepsilon\>>:X<rsub|0>\<rightarrow\>V<rsub|\<varepsilon\>>>
       such that <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<assign\>P<rsup|\<varepsilon\>><around*|(|Q<rsup|\<varepsilon\>><around*|(|u,z|)>|)>\<rightarrow\><around*|(|u,z|)>>
       in <math|W<rsup|1,2>\<times\>W<rsup|1,2>> and
@@ -463,8 +463,8 @@
 
   The final ingredient of this subsection is a proof that sequences with
   bounded energy are precompact. An application of
-  <todo|<inactive|<reference|lem:>>> then provides convergence of global
-  minimisers.
+  <todo|<inactive|<reference|lem:gamma-convergence-minimisers>>> then
+  provides convergence of global minimisers.
 
   <\theorem>
     <dueto|Compactness><label|thm:discrete-vk-compactness>Let
@@ -486,35 +486,36 @@
   <cite-detail|bartels_numerical_2015|Ÿ4.3.1>
 
   <\theorem>
-    <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>\<subset\>\<cal-S\><rsup|<todo|1,2?>><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
+    <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>=\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
     and <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> be given as in Problem
     <reference|prob:discrete-vk> and let <math|<around*|(|\<cdot\>,\<cdot\>|)><rsub|\<cal-S\>>>
     be a scalar product on <math|\<cal-S\>>. The map
-    <math|F<rsub|\<varepsilon\>>:V<rsub|\<varepsilon\>>\<rightarrow\>V<rsub|\<varepsilon\>><rprime|'>>
+    <math|F<rsub|\<varepsilon\>>:V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>\<rightarrow\><around*|(|V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>|)><rprime|'>>
     given by
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)>>|<cell|\<assign\>>|<cell|\<theta\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around|[|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>,<value|grs>\<xi\><rsub|\<varepsilon\>>+<around*|(|z<rsub|\<varepsilon\>>\<otimes\>\<xi\>|)><rsub|s>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\>z<rsub|\<varepsilon\>>-B,\<nabla\>\<xi\><rsub|\<varepsilon\>>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>>curl
-      z<rsub|\<varepsilon\>>*curl \<xi\><rsub|\<varepsilon\>>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-gradient>>>>>
+      <tformat|<table|<row|<cell|F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|]><around*|(|\<varphi\><rsub|\<varepsilon\>>,\<psi\><rsub|\<varepsilon\>>|)>>|<cell|\<assign\>>|<cell|\<theta\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around|[|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>,<value|grs>\<varphi\><rsub|\<varepsilon\>>+<around*|(|z<rsub|\<varepsilon\>>\<otimes\>\<psi\>|)><rsub|s>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\>z<rsub|\<varepsilon\>>-B,\<nabla\>\<psi\><rsub|\<varepsilon\>>|]>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>>curl
+      z<rsub|\<varepsilon\>>*curl \<psi\><rsub|\<varepsilon\>>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-gradient>>>>>
     </eqnarray*>
 
     is the Fréchet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
-    Given <math|w<rsub|\<varepsilon\>><rsup|0>\<in\>V<rsub|\<varepsilon\>>>,
+    Given <math|w<rsub|\<varepsilon\>><rsup|0>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
     the sequence defined as
 
     <\equation*>
       w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>
     </equation*>
 
-    with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>\<cal-S\>> such that
+    with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>\<times\>\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
+    such that
 
     <\equation*>
       <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)><rsub|\<cal-S\>>=-F<rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
-      for all >\<xi\><rsub|\<varepsilon\>>\<in\>\<cal-S\>
+      for all >\<xi\><rsub|\<varepsilon\>>\<in\>\<cal-S\><rsup|2>\<times\>\<cal-S\><rsup|2>
     </equation*>
 
     and <math|\<alpha\><rsup|j>> determined with line search is energy
-    decreasing. Here, doing a line search means computing the maximal
+    decreasing. A line search means computing the maximal
     <math|\<alpha\><rsub|j>\<in\><around*|{|2<rsup|-k>:k\<in\>\<bbb-N\>|}>>
     such that
 
@@ -527,15 +528,13 @@
   </theorem>
 
   <\proof>
-    \;
-
-    Computation of the gradient.
-
-    Energy decreasing.
+    For the computation of <math|F<rsup|\<theta\>><rsub|\<varepsilon\>>> see
+    Appendix <inactive|<reference|sec:>>, where we work with analogous
+    functionals. To see that the iteration is energy decreasing, compute
 
     <\equation*>
       <frac|\<mathd\>|\<mathd\>\<alpha\>>
-      <around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=
     </equation*>
 
     Existence of <math|\<alpha\><rsub|j>\<gtr\>0>.
@@ -585,6 +584,9 @@
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
+  <big-figure||Initialising with zero deformation.
+  <math|\<theta\>=,\<mu\>=>.>
+
   The second initial condition tested is an orthotropically skewed
   paraboloid. We then compute minimisers for increasing values of
   <math|\<theta\>> and examine the symmetry of the final solution as well as
@@ -592,17 +594,33 @@
   expected that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also does,
   could I factor this out?>.
 
+  <big-figure|<image|img/vk-theta100-curl1-dirichlet1cell-elementp1.eps|1par|||>|A
+  pringle. <math|\<theta\>=100,\<mu\>=1>, one cell fixed, <math|P<rsub|1>>
+  elements. <math|Q<rsub|2><around*|(|F|)>=<around*|\||F|\|><rsup|2>>.>
+
   For the third initial condition we pick an undulating plane, akin to a
   curtain, with the addition of a fixed side. <todo|It is expected that
   wrinkles appear, etc... Will I see locking?>
+
+  <subsection|The critical value of <math|\<theta\>>>
+
+  To explore this, we select the second initial condition and measure
+  symmetry as described. The evolution as <math|\<theta\>> grows is depicted
+  in Figure <inactive|<reference|>>.
+
+  <big-figure||Symmetry of the minimiser as a function of <math|\<theta\>>.
+  <math|\<mu\>> is set to <math|\<theta\>/100>.>
+
+  <big-figure||Deviation from the constraint as a function of
+  <math|\<theta\>>.>
 
   <section|Common issues with finite element methods for
   plates><label|sec:fem-common-issues>
 
   Discretizations for lower dimensional theories can face complications due
   to the infamous <em|locking phenomena>. In a nutshell, these mean that as
-  the thickness parameter goes to zero, discrete solutions \Plock\Q to stiff
-  states of lower, or even zero, bending or shearing than the analytic ones.
+  some parameter goes to zero, discrete solutions \Plock\Q to stiff states of
+  lower, or even vanishing, bending or shearing than the analytic ones.
 
   A first rigorous definition of locking was proposed by
   <cite|babuska_locking_1992>, which can be (sloppily) rephrased as follows.
@@ -626,21 +644,25 @@
   A relevant note for our discretisation is made in the same paper: typically
   models which allow for pure bending are affected by locking, while those
   which are \Pgeometrically rigid\Q (in the sense that no deformation of the
-  midplane without it stretching is possible) are not. Because our parameter
-  <math|\<theta\>> moves us into the pure bending regime as it increases,
-  locking may (and seems to do) indeed cause trouble.
+  midplane without it simultaneously stretching is possible) are not. Because
+  our parameter <math|\<theta\>> moves us into a constrained pure bending
+  regime as it increases, locking may be an issue.
 
   Historically, locking in lower dimensional models was first encountered as
-  <math|C<rsup|0>> discretizations became popular in the 70s for linear
-  theories like Timoshenko beams (<cite|prathap_finite_2001>) and they can be
-  best explained from a modelling point of view in this context.<\footnote>
+  <math|C<rsup|0>> discretizations became popular in the 70s for
+  Kirchhoff-Love plates. We will discuss instead Timoshenko beams
+  <cite|prathap_finite_2001> as they are easier to explain from a modelling
+  point of view in this context.<\footnote>
     <cite|babuska_locking_1992> use the heat equation for an orthotropic
     material with very different conductivity values (<math|1> and
     <math|1/t>) in two perpendicular directions. For decreasing mesh size
     <math|h> and constant polynomial degree <math|p> in a <math|H<rsup|1>>
     conforming discretisation the error increases unexpectedly as
     <math|t\<rightarrow\>0>. However, increasing <math|p> and fixing
-    <math|h>, while again <math|t\<rightarrow\>0> solves the issue.
+    <math|h>, while again <math|t\<rightarrow\>0> solves the issue. This
+    motivates us to work in <math|\<cal-S\><rsup|2>>, although it is known
+    that this does not always solve the problem for plates
+    <cite|prathap_finite_2001>.
   </footnote> To this end, let us study the energy for a <dfn|Timoshenko
   beam>:
 
@@ -676,10 +698,10 @@
   <cite-detail|prathap_finite_2001|Ch. 5, 6> for the details):
 
   <\itemize-dot>
-    <item>If one uses linear elements for both quantities, then as
+    <item>If one uses linear elements for these quantities, then, as
     <math|\<alpha\>\<rightarrow\>\<infty\>>, both predict values several
     orders of magnitude below the analytic solution. As a matter of fact, an
-    inverse dependence on the number of elements appears.
+    inverse dependence on the number of elements is observed.
 
     <item>If quadratic elements are used instead, then a spurious constraint
     on the bending strain <math|<wide|\<kappa\>|^>> appears which locks it to
@@ -698,10 +720,11 @@
   Naively increasing the number of dofs is not sufficient since unexpected
   effects can appear, like stress oscillations (point 2 above).
 
-  See <cite|quaglino_membrane_2012> for a detailed analysis of membrane
+  The investigation of all the incarnations and ramifications of this and
+  related phenomena can (and does) fill volumes, and we do not pretend to
+  advance it here. As an introduction to the topic, the thesis
+  <cite|quaglino_membrane_2012> provides a thorough and detailed analysis of
   locking in this and many other models.
-
-  <todo|Our particular choice of function spaces is safe because...>
 
   Another instance of unexpected behaviour is known as the Babu²ka paradox
   <cite|babuska_plate_1990>, again a failure to converge as expected, which
@@ -711,60 +734,94 @@
     Cf. Section <inactive|<reference|sec:beams-blah-blah>> for the analogous
     definition for boundary conditions in beam models.
   </footnote> are not enforced in the same manner as in the continuous model
-  because of the approximated domain. \ Note however that our simulations
-  cannot suffer from this issue since we do not prescribe boundary
-  conditions.
+  because of the approximated domain.
+
+  <subsection|Consequences for our discretisation>
+
+  <todo|Doubtful: Our particular choice of function spaces is safe
+  because...>Since we are only interested in the displacements and not the
+  stresses, we try to alleviate any possible locking by using quadratic
+  elements <todo|does this even make any sense?>. What about Lagrange
+  multiplier stuff, see the fenics shells stuff.
+
+  Note however that our simulations cannot suffer from Babu²ka's paradox
+  since we do not prescribe boundary conditions.
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|9>
-      <bibitem*|Bar13><label|bib-bartels_approximation_2013>S.<nbsp>Bartels.<newblock>
-      Approximation of Large Bending Isometries with Discrete Kirchhoff
-      Triangles.<newblock> <with|font-shape|italic|SIAM Journal on Numerical
-      Analysis>, 51(1):516\U525, jan 2013.<newblock>
+    <\bib-list|13>
+      <bibitem*|Bar13><label|bib-bartels_approximation_2013>S.<nbsp>Bartels.
+      <newblock>Approximation of Large Bending Isometries with Discrete
+      Kirchhoff Triangles. <newblock><with|font-shape|italic|SIAM Journal on
+      Numerical Analysis>, 51(1):516\U525, jan 2013.<newblock>
 
-      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören
-      Bartels.<newblock> <with|font-shape|italic|Numerical Methods for
-      Nonlinear Partial Differential Equations>,
-      <localize|volume><nbsp>47<localize| of
-      ><with|font-shape|italic|Springer Series in Computational
-      Mathematics>.<newblock> Springer International Publishing, Cham,
-      2015.<newblock>
+      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören Bartels.
+      <newblock><with|font-shape|italic|Numerical Methods for Nonlinear
+      Partial Differential Equations>, <localize|volume><nbsp>47<localize| of
+      ><with|font-shape|italic|Springer Series in Computational Mathematics>.
+      <newblock>Springer International Publishing, Cham, 2015.<newblock>
 
-      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören
-      Bartels.<newblock> Numerical solution of a Foppl-von Karman
-      model.<newblock> 2016.<newblock>
+      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören Bartels.
+      <newblock>Numerical solution of a Foppl-von Karman model.
+      <newblock>2016.<newblock>
 
       <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babu²ka<localize|
-      and >J.<nbsp>Pitkäranta.<newblock> The plate paradox for hard and soft
-      simple support.<newblock> <with|font-shape|italic|SIAM Journal on
+      and >J.<nbsp>Pitkäranta. <newblock>The plate paradox for hard and soft
+      simple support. <newblock><with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
       <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babu²ka<localize|
-      and >Manil Suri.<newblock> On Locking and Robustness in the Finite
-      Element Method.<newblock> <with|font-shape|italic|SIAM Journal on
+      and >Manil Suri. <newblock>On Locking and Robustness in the Finite
+      Element Method. <newblock><with|font-shape|italic|SIAM Journal on
       Numerical Analysis>, 29(5):1261\U1293, 1992.<newblock>
 
+      <bibitem*|CL90><label|bib-ciarlet_finite_1990>Philippe<nbsp>G.<nbsp>Ciarlet<localize|
+      and >Jacques<nbsp>Louis Lions. <newblock><with|font-shape|italic|Finite
+      Element Methods (Part 1)>, <localize|volume><nbsp>2<localize| of
+      ><with|font-shape|italic|Handbook of numerical analysis>.
+      <newblock>Elsevier Science, 1st<localize| edition>, feb 1990.<newblock>
+
       <bibitem*|DD12><label|bib-demengel_functional_2012>Françoise
-      Demengel<localize| and >Gilbert Demengel.<newblock>
-      <with|font-shape|italic|Functional spaces for the theory of elliptic
-      partial differential equations>, <localize|volume><nbsp>8<localize| of
-      ><with|font-shape|italic|Universitext>.<newblock> Springer,
+      Demengel<localize| and >Gilbert Demengel.
+      <newblock><with|font-shape|italic|Functional spaces for the theory of
+      elliptic partial differential equations>,
+      <localize|volume><nbsp>8<localize| of
+      ><with|font-shape|italic|Universitext>. <newblock>Springer,
       2012.<newblock>
 
+      <bibitem*|Geo08><label|bib-georgoulis_inverse-type_2008>Emmanuil
+      Georgoulis. <newblock>Inverse-type estimates on
+      \<#210E\>\<#1D45D\>-finite element spaces and applications.
+      <newblock><with|font-shape|italic|Mathematics of Computation>,
+      77(261):201\U219, 2008.<newblock>
+
       <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
-      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.<newblock>
-      <with|font-shape|italic|Numerical treatment of partial differential
-      equations>.<newblock> Universitext. Springer Berlin Heidelberg, Berlin,
-      Heidelberg, 2007.<newblock>
+      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.
+      <newblock><with|font-shape|italic|Numerical treatment of partial
+      differential equations>. <newblock>Universitext. Springer Berlin
+      Heidelberg, Berlin, Heidelberg, 2007.<newblock>
 
-      <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan
-      Prathap.<newblock> Finite element analysis as computation.<newblock>
-      2001.<newblock>
+      <bibitem*|MN16a><label|bib-mallik_nonconforming_2016>Gouranga
+      Mallik<localize| and >Neela Nataraj. <newblock>A Nonconforming Finite
+      Element Approximation for the von Karman equations.
+      <newblock><with|font-shape|italic|ESAIM: Mathematical Modelling and
+      Numerical Analysis>, 50(2):433\U454, mar 2016. <newblock>Citecount:
+      00000.<newblock>
 
-      <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio
-      Quaglino.<newblock> <with|font-shape|italic|Membrane locking in
-      discrete shell theories>.<newblock> Doctoral dissertation,
-      Georg-August-Universität Göttingen, Göttingen, may 2012.<newblock>
+      <bibitem*|MN16b><label|bib-mallik_conforming_2016>Gouranga
+      Mallik<localize| and >Neela Nataraj. <newblock>Conforming finite
+      element methods for the von Kármán equations.
+      <newblock><with|font-shape|italic|Advances in Computational
+      Mathematics>, 42(5):1031\U1054, oct 2016. <newblock>Citecount:
+      00000.<newblock>
+
+      <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan Prathap.
+      <newblock>Finite element analysis as computation.
+      <newblock>2001.<newblock>
+
+      <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio Quaglino.
+      <newblock><with|font-shape|italic|Membrane locking in discrete shell
+      theories>. <newblock>Doctoral dissertation, Georg-August-Universität
+      Göttingen, Göttingen, may 2012.<newblock>
     </bib-list>
   </bibliography>
 </body>
@@ -778,7 +835,7 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
-    <associate|page-medium|paper>
+    <associate|page-medium|papyrus>
     <associate|page-screen-margin|false>
     <associate|page-type|b5>
     <associate|page-width-margin|true>
