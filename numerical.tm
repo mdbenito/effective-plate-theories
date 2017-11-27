@@ -12,17 +12,19 @@
   <inactive|<reference|sec:limit-for-isotropic-energy>>), and empirically
   test the conjectured existence of a critical value
   <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
-  \Pstrongly\Q broken.
+  \Pstrongly\Q broken. It is not our purpose to develop a full theoretical
+  analysis, but instead provide some empirical evidence supporting our
+  qualitative claims about the structure of minimisers.
 
-  As can only be expected from a topic originating in structural mechanics
-  and materials science, numerical methods for plate models are a vast field
-  and as such a comprehensive review falls well beyond the scope of this
-  thesis. However, it can be said that many finite element approaches focus
-  on the Euler-Lagrange equations or their equivalent form in terms of the
-  Airy stress function. The resulting system is of fourth order and can be
-  solved with conforming <math|H<rsup|2>> elements like Argyris or taylored
-  ones. To avoid the higher number of degrees of freedom, non-conforming
-  methods can be used,<\footnote>
+  As can only be expected from a topic originating in structural mechanics,
+  numerical methods for plate models are a vast field with and as such a
+  comprehensive review falls well beyond the scope of this thesis. However,
+  it can be said a significant swathe of finite element approaches focus on
+  the Euler-Lagrange equations in their equivalent form in terms of the Airy
+  stress function. The resulting system is of fourth order and can be solved
+  with conforming <math|H<rsup|2>> elements like Argyris or specifically
+  taylored ones. To avoid the higher number of degrees of freedom,
+  non-conforming methods can be used,<\footnote>
     See <cite|mallik_conforming_2016|mallik_nonconforming_2016> for
     particular instances of a conforming and a non-conforming method
     respectively, as well as recent literature reviews.
@@ -30,15 +32,15 @@
   <em|locking>, as briefly described in Section
   <reference|sec:fem-common-issues>. Some classical successful methods employ
   <math|C<rsup|0>>, Discrete Kirchhoff triangles (DKT), which we describe and
-  apply to some models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>.
+  apply to simpler models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>.
 
   A recent line of work, upon which we heavily build in this chapter, is that
   of <cite|bartels_approximation_2013|bartels_numerical_2016>. Here the
   author develops discrete gradient flows for the direct computation of
-  minimisers of non-linear Kirchhoff and von Kármán models and proves
-  <math|\<Gamma\>>-convergence and compactness results showing the
-  convergence of the discrete energies to the continuous ones, as well as
-  their respective minimisers.<\footnote>
+  (local) minimisers of non-linear Kirchhoff and von Kármán models.
+  <math|\<Gamma\>>-convergence and compactness results are also proved
+  showing the convergence of the discrete energies to the continuous ones, as
+  well as their respective minimisers.<\footnote>
     Crucially, these papers use DKTs for the discretisation of the
     out-of-plane displacements <math|v> (something we do not do in this
     chapter). These allow for a representation of derivatives at nodes in the
@@ -46,16 +48,16 @@
     imposition of an isometry constraint for the non-linear Kirchhoff model,
     but also the computation of a discrete gradient
     <math|\<nabla\><rsub|\<varepsilon\>>> projecting the true gradient
-    <math|\<nabla\>v<rsub|\<varepsilon\>>> into a standard <math|P<rsub|2>>
-    space. This operator has good properties circumventing the lack of
-    <math|C<rsup|1>> smoothness of DKTs which would otherwise make them
-    unsuitable to approximate solutions in <math|H<rsup|2>>. In Appendix
-    <inactive|<reference|app:>> we describe our implementation of a linear
-    Kirchhof model and the required Hermite and DKT elements in
-    <name|FEniCS>. <todo|Maybe \ <cite|bartels_approximation_2013> too if
-    time allows.>
+    <math|\<nabla\>v<rsub|\<varepsilon\>>> into a standard piecewise
+    <math|P<rsub|2>> space. This operator has good interpolation properties
+    circumventing the lack of <math|C<rsup|1>> smoothness of DKTs which would
+    otherwise make them unsuitable to approximate solutions in
+    <math|H<rsup|2>>. In Appendix <inactive|<reference|app:>> we describe our
+    implementation of a linear Kirchhof model and the required Hermite and
+    DKT elements in <name|FEniCS>. <todo|Maybe
+    \ <cite|bartels_approximation_2013> too if time allows.>
   </footnote> We refer to the book <cite|bartels_numerical_2015> for a
-  systematic and self-contained introduction to these methods.
+  systematic and mostly self-contained introduction to these methods.
 
   <section|Discretisation>
 
@@ -69,7 +71,7 @@
   where <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
   and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant. We
   implement gradient descent in a non-conforming method using
-  <math|C<rsup|0>> Lagrange elements.<\footnote>
+  <math|C<rsup|0>> quadratic Lagrange elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
     into <name|FEniCS>' framework (cf. Section <inactive|<reference|sec:>>
     and our code repositories <inactive|<cite|>>), we were not able to
@@ -105,10 +107,11 @@
 
   Assume from now on that <math|\<omega\>> is a polygonal domain. For fixed
   <math|\<varepsilon\>\<gtr\>0>, define a <dfn|shape-regular>
-  (<todo|Definition <inactive|<reference|>>>) triangulation
-  <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>> with triangles
-  <math|T> of uniformly bounded diameter <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>.
-  The goal is to solve
+  (<todo|Definition <inactive|<reference|>>> <todo|or should I use
+  quasi-uniform?>) triangulation <math|\<cal-T\><rsub|\<varepsilon\>>> of
+  <math|\<omega\>> with triangles <math|T> of uniformly bounded diameter
+  <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>. The goal is to
+  solve
 
   <\problem>
     <label|prob:discrete-vk>Compute minimisers for the discrete energy
@@ -128,7 +131,7 @@
   </problem>
 
   Notice that <math|V<rsub|\<varepsilon\>>> is the standard Lagrange
-  <math|P<rsub|2>> finite element space (<todo|why <math|P<rsub|2>>?>).
+  <math|P<rsub|2>> finite element space <math|\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>.
   Quadrature rules will be chosen to be exact for this polynomial degree.
   Because functions in this space are Lipschitz over each compact triangle,
   they are globally Lipschitz and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
@@ -152,11 +155,11 @@
   that case <math|Q<rsub|2><around*|(|F|)>> is no longer a quadratic
   polynomial and the quadrature rules used in our implementation are no
   longer exact. In order to control the error incurred, one uses the
-  following standard interpolation estimate:
+  following standard estimates:
 
   <\lemma>
-    <label|lem:interpolation-estimate>Let
-    <math|v\<in\>W<rsup|k,2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
+    <dueto|Interpolation estimate><label|lem:interpolation-estimate>Let
+    <math|v\<in\>W<rsup|k,p><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>,1\<leqslant\>p\<leqslant\>\<infty\>>
     and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
     triangulation of the polygonal domain
     <math|<wide|\<omega\>|\<wide-bar\>>>. Let
@@ -166,7 +169,7 @@
     <math|0\<leqslant\>r\<leqslant\>k>:
 
     <\equation*>
-      <around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,2>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,2>.
+      <around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,p>.
     </equation*>
   </lemma>
 
@@ -231,11 +234,10 @@
 
   <\remark>
     <dueto|Scaling of <math|\<theta\>>>We have seen in the experiments that
-    large values of <math|\<theta\>> have a detrimental effect for
-    convergence of the gradient descent. This can be an instance of lack of
-    <em|robustness> of the method, as defined below in Section
-    <reference|sec:fem-common-issues>, expressed as a worse condition number
-    of the system.
+    large values of <math|\<theta\>> have a detrimental effect on
+    convergence. This can be an instance of lack of <em|robustness> of the
+    method, as defined below in Section <reference|sec:fem-common-issues>,
+    expressed as a worse condition number of the system.
 
     It is also not clear what represents a \Plarge\Q value of
     <math|\<theta\>> for the purposes of the investigation. <todo|However, a
@@ -259,23 +261,40 @@
     discretisation, we did not further investigate this phenomenon.
   </remark>
 
-  <section|<math|\<Gamma\>>-convergence>
+  <section|<math|\<Gamma\>>-convergence of the discrete energies>
 
   The first step in the proof that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><above|\<rightarrow\>|\<Gamma\>>J<rsup|\<theta\>>>
-  is dispensing with the interpolation operators for numerical integration.
-  Due to the good properties of <math|<wide|I|^><rsub|\<varepsilon\>>>, we
-  can assume that we work with the true integrals
-  <math|<big|int>Q<rsub|2><around*|(|\<ldots\>|)>> instead of
-  <math|<big|int>Q<rsub|2><rsup|\<varepsilon\>><around*|(|\<ldots\>|)>>:
+  is dispensing with the interpolation operators for numerical integration:
+  due to the good properties of <math|<wide|I|^><rsub|\<varepsilon\>>>, we
+  can assume that we work with the true integrals <math|<big|int>Q<rsub|2>>
+  instead of <math|<big|int>Q<rsub|2><rsup|\<varepsilon\>>>.
 
   <\lemma>
-    <label|lem:numerical-integration><dueto|Numerical integration>Let...
-    then...
+    <label|lem:numerical-integration><dueto|Numerical integration>Let
+    <math|A<rsub|\<varepsilon\>>\<in\>\<ldots\>> and
+    <math|Q<rsub|2><rsup|\<varepsilon\>>,Q<rsub|2>> as in ... Then:
+
+    <\equation*>
+      <around*|\||<big|int>Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-<big|int>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>\<rightarrow\>0<text|
+      as >h\<rightarrow\>0.
+    </equation*>
   </lemma>
 
   <\proof>
     Interpolation estimate Lemma <reference|lem:interpolation-estimate> and
     standard computations <cite-detail|grossmann_numerical_2007|Ÿ4.5.3>.
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|D
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D
+      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|(|\<varepsilon\><rsup|2>*<around*|\<\|\|\>||\<\|\|\>>|)>>>>>
+    </eqnarray*>
+
+    <math|<around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,2>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,2>.>
+
+    \;
+
+    \;
   </proof>
 
   The second step is, as usual, to ensure that we can focus on smooth
@@ -352,7 +371,7 @@
       can always choose <math|\<varepsilon\><rsub|0>=\<varepsilon\><rsub|0><around*|(|\<delta\>|)>>
       such that <math|<around*|\<\|\|\>|A<rsub|\<varepsilon\>>-A|\<\|\|\>><rsub|0,2>\<leqslant\>\<delta\><rsup|2>>
       for all <math|\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|0>> and
-      consequently
+      consequently:
 
       <\equation*>
         <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A|)>|\|>\<lesssim\>\<delta\>.
@@ -535,7 +554,7 @@
     global optimum existed (which we only know for <math|\<theta\>\<ll\>1>,
     cf Theorem <todo|<inactive|<reference|>>>).
 
-    One workaround would be to test whether, given some sequence of local
+    One workaround would be to test whether given some sequence of local
     minimisers <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>, there exists
     some fixed radius <math|\<eta\>\<gtr\>0>, independent of
     <math|\<varepsilon\>>, such that each
@@ -577,7 +596,8 @@
   curtain, with the addition of a fixed side. <todo|It is expected that
   wrinkles appear, etc... Will I see locking?>
 
-  <section|Common issues with FEMs for plates><label|sec:fem-common-issues>
+  <section|Common issues with finite element methods for
+  plates><label|sec:fem-common-issues>
 
   Discretizations for lower dimensional theories can face complications due
   to the infamous <em|locking phenomena>. In a nutshell, these mean that as
@@ -603,13 +623,12 @@
     recovered, albeit with a \Plag\Q.
   </footnote>
 
-  A relevant note for our discretisation is made by
-  <cite|babuska_locking_1992>: typically models which allow for pure bending
-  are affected by locking, while those which are \Pgeometrically rigid\Q (in
-  the sense that no deformation of the midplane without it stretching is
-  possible) are not. Because our parameter <math|\<theta\>> moves us into the
-  pure bending regime as it increases, locking may (and seems to do) indeed
-  cause trouble.
+  A relevant note for our discretisation is made in the same paper: typically
+  models which allow for pure bending are affected by locking, while those
+  which are \Pgeometrically rigid\Q (in the sense that no deformation of the
+  midplane without it stretching is possible) are not. Because our parameter
+  <math|\<theta\>> moves us into the pure bending regime as it increases,
+  locking may (and seems to do) indeed cause trouble.
 
   Historically, locking in lower dimensional models was first encountered as
   <math|C<rsup|0>> discretizations became popular in the 70s for linear
@@ -658,8 +677,9 @@
 
   <\itemize-dot>
     <item>If one uses linear elements for both quantities, then as
-    <math|\<alpha\>\<rightarrow\>\<infty\>>, both are asymptotically locked
-    to <math|0>.
+    <math|\<alpha\>\<rightarrow\>\<infty\>>, both predict values several
+    orders of magnitude below the analytic solution. As a matter of fact, an
+    inverse dependence on the number of elements appears.
 
     <item>If quadratic elements are used instead, then a spurious constraint
     on the bending strain <math|<wide|\<kappa\>|^>> appears which locks it to
@@ -667,16 +687,16 @@
     <math|<wide|\<gamma\>|^>>.
 
     <item>If instead <math|<wide|\<theta\>|^>> is assumed linear and
-    <math|<wide|w|^>> quadratic, the shear strain <math|<wide|\<gamma\>|^>>
-    is linear and not artificially constrained anymore, so that no locking
-    happens.
+    <math|<wide|w|^>> quadratic (with some compatibility constraints), the
+    shear strain <math|<wide|\<gamma\>|^>> is linear and not artificially
+    constrained anymore, so that no locking happens.
   </itemize-dot>
 
   This simple example shows that finite element discretizations must pay
   special attention to the choice of function spaces for each of the unknown
   and any hidden (compatibility) constraints that may linger because of them.
   Naively increasing the number of dofs is not sufficient since unexpected
-  effects can appear (point 2 above).
+  effects can appear, like stress oscillations (point 2 above).
 
   See <cite|quaglino_membrane_2012> for a detailed analysis of membrane
   locking in this and many other models.
@@ -684,10 +704,10 @@
   <todo|Our particular choice of function spaces is safe because...>
 
   Another instance of unexpected behaviour is known as the Babu²ka paradox
-  <cite|babuska_plate_1990>, another instance of lack of proper convergence,
-  which can happen in e.g. the Kirchhoff model when both vertical and
-  tangential displacements are fixed at the boundaries of a polygonal domain:
-  these so-called \Phard\Q support constraints<\footnote>
+  <cite|babuska_plate_1990>, again a failure to converge as expected, which
+  can happen in e.g. the Kirchhoff model when both vertical and tangential
+  displacements are fixed at the boundaries of a polygonal domain: these
+  so-called \Phard\Q support constraints<\footnote>
     Cf. Section <inactive|<reference|sec:beams-blah-blah>> for the analogous
     definition for boundary conditions in beam models.
   </footnote> are not enforced in the same manner as in the continuous model
