@@ -180,6 +180,35 @@
     whole triangulation yields the desired estimate.
   </proof>
 
+  The following fact is also classical, see e.g. <cite|ciarlet_finite_1990>
+  for a more general result and <cite|bartels_numerical_2015> for a proof in
+  <math|m=1>. We say that the mesh <math|\<cal-T\><rsub|\<varepsilon\>>> is
+  <dfn|quasi-uniform> if there exists <math|c\<gtr\>0> such that
+  <math|c<rsup|-1>*\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>
+  for all <math|\<varepsilon\>\<gtr\>0> and all
+  <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>.<\footnote>
+    \ Note that this does not allow for arbitrary local refinements or
+    grading (a different scaling of simplices as
+    <math|\<varepsilon\>\<rightarrow\>0> along different directions). For
+    even more general results, allowing for highly anisotropic, power- or
+    geometrically graded meshes see <cite|georgoulis_inverse-type_2008>. This
+    can be of interest in full 3D models of thin bodies, precisely to account
+    for the different scalings of in-plane and out-of-plane deformations.
+  </footnote>
+
+  <\lemma>
+    <label|lem:inverse-estimates><dueto|Inverse estimates>Let
+    <math|v<rsub|\<varepsilon\>>\<in\>\<cal-S\><rsup|m><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
+    with <math|\<cal-T\><rsub|\<varepsilon\>>> quasi-uniform and
+    <math|1\<leqslant\>r,p\<leqslant\>\<infty\>>. Then <todo|fix this: result
+    for general <math|m,p> unclear, find reference>
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<nabla\>v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>>|<cell|\<lesssim\>>|<cell|h<rsup|-1>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>,>>|<row|<cell|<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>>|<cell|\<lesssim\>>|<cell|h<rsup|min<around*|{|0,2*<around*|(|r-p|)>/<around*|(|p*r|)>|}>>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,r,\<omega\>>,>>|<row|<cell|<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|\<infty\>,\<omega\>>>|<cell|\<lesssim\>>|<cell|log
+      h<rsup|-1>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2,\<omega\>>.>>>>
+    </eqnarray*>
+  </lemma>
+
   <\remark>
     <dueto|Scaling of the penalty>The penalty
     <math|\<mu\><rsub|\<varepsilon\>>=\<mu\><around*|(|\<varepsilon\>|)>>
