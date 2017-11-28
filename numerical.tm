@@ -33,8 +33,8 @@
   <reference|sec:fem-common-issues>. Some classical successful methods employ
   <math|C<rsup|0>>, Discrete Kirchhoff triangles (DKT), which we describe and
   apply to simpler models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>,
-  but it is also possible to employ penalty methods with Lagrange elements
-  <cite|brenner_interior_2017>.
+  but it is also possible to employ standard Lagrange elements with penalty
+  methods <cite|brenner_interior_2017>.
 
   A recent line of work, upon which we heavily build in this chapter, is that
   of <cite|bartels_approximation_2013|bartels_numerical_2016>. Here the
