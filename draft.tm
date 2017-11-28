@@ -623,8 +623,8 @@
 
   <section|Elasticity, in a rush>
 
-  With the purpose of fixing notation and nomenclature, we quickly review
-  some fundamental notions in elasticity.<\footnote>
+  With the purpose of fixing notation and nomenclature, we begin by quickly
+  reviewing some fundamental notions in elasticity.<\footnote>
     A thorough introduction to elasticity can be found in
     <cite|ciarlet_mathematical_1988>, a gentle one from the perspective of
     differential geometry by <cite|ciarlet_introduction_2005> and a deeper
@@ -671,12 +671,12 @@
   <math|e<around*|(|\<nabla\>w|)>=<value|grs>w> and one speaks of
   <dfn|geometrically linear> elasticity.
 
-  Assuming a smooth energy density and small displacement gradient
-  <math|<around*|\<\|\|\>|\<nabla\>w|\<\|\|\>>\<ll\>1>, one can linearise the
-  energy around the identity
+  Assuming a smooth energy density and a small displacement gradient
+  <math|<around*|\<\|\|\>|\<nabla\>w|\<\|\|\>>\<ll\>1> with <math|y=id+w>,
+  one can linearise the energy around the identity
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|W<around*|(|\<nabla\>y|)>>|<cell|=>|<cell|W<around*|(|I+\<nabla\>w|)>>>|<row|<cell|>|<cell|=>|<cell|W<around*|(|I|)>+D
+    <tformat|<table|<row|<cell|W<around*|(|\<nabla\>y|)>>|<cell|=>|<cell|W<around*|(|I|)>+D
     W<around*|(|I|)><around*|[|\<nabla\>w|]>+D<rsup|2>W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>+h.o.t.>>|<row|<cell|>|<cell|\<approx\>>|<cell|D<rsup|2>
     W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>>>|<row|<cell|>|<cell|=:>|<cell|Q<rsub|3><around*|(|\<nabla\>w|)>,>>>>
   </eqnarray*>
@@ -705,23 +705,23 @@
 
   There are several other physically meaningful magnitudes related to these
   constants, among which we mention <dfn|Young's modulus> <math|E> and
-  <dfn|Poisson's ratio> <math|\<nu\>> <todo|since we use them in the
-  simulations>. On the one hand, <math|E> is a measure of how the body reacts
-  to tensile or compressive stresses along the direction they are made in and
-  is roughly the quotient of stresses over strains. Since strains are
+  <dfn|Poisson's ratio> <math|\<nu\>> since they are relevant in the
+  discretisations. On the one hand, <math|E> is a measure of how the body
+  reacts to tensile or compressive stresses along the direction they are made
+  in and is roughly the quotient of stresses over strains. Since strains are
   dimensionless, it has units of pressure <math|N/m<rsup|2>> or <math|Pa>. On
   the other, <math|\<nu\>> is a measure of the tendency of materials to
   compress in directions perpendicular to the direction of elongation (think
-  rubber) and is roughly the quotient of transverse strain to axial strain.
-  <todo|Typical values are...>
+  of rubber) and is roughly the quotient of transverse strain to axial
+  strain. <todo|Typical values are...>
 
   <subsection|Some remarks on the energy density>
 
   Stored elastic energies require additional conditions to be physically
-  relevant. Most essential is <dfn|frame invariance>, which expresses the
-  fundamental property that properties of physical processes should not
-  depend on the observer. It is encoded as an invariance of the energy under
-  maps in <math|SO<around*|(|3|)>>
+  relevant. An essential one is <dfn|frame invariance>, which expresses the
+  fundamental idea that properties of physical processes should not depend on
+  the observer. It is encoded as an invariance of the energy under maps in
+  <math|SO<around*|(|3|)>>
 
   <\equation*>
     W<around*|(|F|)>=W<around*|(|R*F|)><text| for all
@@ -733,9 +733,9 @@
     See e.g. <cite-detail|ciarlet_mathematical_1988|Ex 3.7 and Thm 4.8-1>.
   </footnote> so that the problem of minimising the energy under, say,
   Dirichlet boundary conditions, may have no solution. This is however not
-  relevant for proofs using <math|\<Gamma\>>-convergence because it is only
-  required that we have a \Pdiagonally infimizing sequence\Q, which is one
-  very convenient feature of the method.
+  relevant for limiting theories using <math|\<Gamma\>>-convergence because
+  in the proofs it is only required that we have a \Pdiagonally infimizing
+  sequence\Q, which is one very convenient feature of the method.
 
   A second condition common in all of continuum mechanics is that of
   <dfn|non-interpenetration> of matter, encoded as the requirement that the
@@ -752,11 +752,12 @@
     >W<around*|(|F|)>\<rightarrow\>\<infty\><text| as >det F\<rightarrow\>0.
   </equation*>
 
-  As mentioned above, the simplest family of nonlinear hyperelastic models
-  are the so-called <strong|Green - St.Venant> materials. In this model the
-  strain law is not linearized, so that one uses Green - St.Venant's tensor,
-  but the stress-strain relations are kept linear. For the isotropic case in
-  particular, this means a stored energy density of
+  The simplest family of nonlinear hyperelastic models are the so-called
+  <strong|Green - St.Venant> materials. In these models the strain law is not
+  linearized, so that one uses Green - St.Venant's tensor, but the
+  stress-strain relations are kept linear. For the isotropic case in
+  particular, this means a stored energy density (in terms of displacements)
+  of
 
   <\equation*>
     W<around*|(|\<nabla\>w|)>=\<lambda\>*tr<rsup|2>
@@ -764,8 +765,9 @@
   </equation*>
 
   This choice of <math|W> has the ugly property of violating
-  non-interpenetration but has instead the good one of satisfying natural
-  (from the technical point of view) <dfn|<math|p>-growth conditions>:
+  non-interpenetration but has instead the desirable one of satisfying
+  natural (from the technical point of view) <dfn|<math|p>-growth
+  conditions>:
 
   <\equation>
     <label|eq:p-growth><choice|<tformat|<table|<row|<cell|W<around*|(|F|)>>|<cell|\<geqslant\>>|<cell|\<alpha\>*<around*|\||F|\|><rsup|p>-\<beta\>,>>|<row|<cell|W<around*|(|F|)>>|<cell|\<leqslant\>>|<cell|C*<around*|(|1+<around*|\||F|\|><rsup|p>|)>.>>>>>
@@ -774,18 +776,18 @@
   These provide (pre-)compactness of minimizing sequences and are essential
   in many proofs of existence so they have been assumed throughout the
   literature. However they fail to be satisfied in other very important
-  cases. For instance <cite-detail|ciarlet_mathematical_1997|p. 349>
-  coercivity is <em|not> satisfied by the energy density of a linearly
-  elastic material
+  cases. For instance coercivity is <em|not> satisfied by the energy density
+  of a linearly elastic material
 
   <\equation*>
     W<around*|(|F|)>=c<rsub|1>*<around*|\||sym
     F|\|><rsup|2>+c<rsub|2>*<around*|(|tr F|)><rsup|2>,
   </equation*>
 
-  although it does satisfy the growth condition from above for <math|p=2>. It
-  is therefore of interest to relax conditions <eqref|eq:p-growth> in some
-  way, as was done in e.g. <cite|dalmaso_linearized_2002>.
+  although it does satisfy the growth condition from above for <math|p=2>
+  <cite-detail|ciarlet_mathematical_1997|p. 349>. It is therefore of interest
+  to relax conditions <eqref|eq:p-growth> in some way
+  \ <cite|dalmaso_linearized_2002>.
 
   Our framework essentially requires the energy <math|W<rsub|0>> to be frame
   invariant and bounded below by the distance to
@@ -810,22 +812,39 @@
   plus some other technical conditions related to the fact that <math|W>
   depends on the third spatial component. This places us in the non-convex
   setting, but with the potential to add non-intepenetration to the models if
-  required (however, given the small slope regimes we are interested in, this
-  is not very relevant for now)
+  required (however, given the small slope regimes that are typically
+  captured by plate models, this is of no consequence).
 
   <section|Dimension reduction>
 
-  Three-dimensional, non-linear elastic bodies under particular boundary
-  conditions can be governed by very complicated, high order equations with
-  no analytic solutions and unknown properties. It is true however that many
-  physical applications exhibit a particularly simple structure, where one or
-  two of the dimensions of the domain are relatively much larger than the
-  other; in the former cased one talks of <em|plates> and <em|shells> and in
-  the other of <em|ribbons> and <em|rods>. Additionally loads may be mainly
-  exherted along some principal axis or plane, thus allowing for additional
-  suppositions to be made with regard to the structure of strains, stresses
-  and their relationship. Here we focus on a particular class of
-  models:<\footnote>
+  Three-dimensional, non linearly elastic bodies under particular boundary
+  conditions can be governed by complicated, high order equations with no
+  analytic solutions. It is therefore fortunate that many physical
+  applications exhibit a particularly simple structure, where one or two of
+  the dimensions of the domain are relatively much larger than the other, or
+  where the internal characteristics of the bodies (isotropy, orthotropy,
+  ...) or the loads they are subjected to (planar, compressive, ...) are such
+  that kinematical and structural assumptions can be made which greatly
+  simplify the problem without sacrificing too much accuracy. This reduced
+  complexity can be translated to the equations, providing both ease of
+  <em|interpretation> and <em|computation>: often, applications require not
+  exact models, but <em|effective> ones, in the sense that they allow
+  predicting how materials and structures behave under load, within
+  acceptable error margins, with as little computation as possible and with a
+  reasonable understanding of what failure modes can be and why. For
+  centuries analytically simple models were employed, for which analytic
+  (approximate) solutions could be computed and owadays, even with vast
+  computing resources available (by today's standards anyway), many problems
+  remain technically unmanageable if their dimension is not
+  reduced.<\footnote>
+    Think e.g. of fully three dimensional multiscale problems in CFD or
+    electromagnetics which are tackled with sophisticated wavelet
+    multiresolution / multigrid methods.
+  </footnote>
+
+  Examples of two dimensional models are <em|plates> and <em|shells>, whereas
+  <em|ribbons> and <em|rods> are typical one-dimensional models. We will
+  focus on a particular class:<\footnote>
     The following paragraphs follow Ÿ20.2 of the plates course <todo|by...>
   </footnote>
 
@@ -835,53 +854,33 @@
   the other two).<\footnote>
     But not too much: extremely thin materials, like fabrics, are not
     modelled by the thin plate models.
-  </footnote> It is of great practical interest to learn how these bodies
-  (present e.g. in roofs, ship decks and bridges) behave under different
-  types of loads and conditions.<\footnote>
+  </footnote> Because these features are pervasive in engineering (e.g. in
+  roofs, ship decks and bridges to cite a few applications), it is of great
+  practical interest to learn how these bodies behave under different types
+  of loads and conditions.<\footnote>
     \ In this work we focus on the elastic regime for multilayered plates,
     leaving aside plastic, viscoelastic or any other effects.
   </footnote>
 
-  If external loads act on the same plane as the midplane, one talks of
-  <dfn|plane stress>: the stresses and strains remain planar and are
-  uniformly distributed. When the strain / stress relation remains linear
-  under the loads considered, so called <dfn|membrane models> are applicable.
-  If however, loads are transversal to the midplane, in particular normal,
-  the strains and stresses cease to be uniform across the midplane and so
-  called <dfn|bending phenomena> become relevant. The resulting bending can
-  occur without extension, i.e. no stretching or contraction of the midplane
+  If external loads act exclusively on the midplane, one talks of <dfn|plane
+  stress>: the stresses and strains remain planar and are uniformly
+  distributed. When the strain / stress relation remains linear under the
+  loads considered, so called <dfn|membrane models> are applicable. If
+  however, loads are transversal to the midplane, in particular normal, the
+  strains and stresses cease to be uniform across the midplane and so called
+  <dfn|bending phenomena> become relevant. The resulting bending can occur
+  without extension, i.e. no stretching or contraction of the midplane
   (<dfn|pure bending>) or with it (<dfn|membrane bending> or <dfn|shell-like>
   behaviour). An inmediate step further is to consider both in-plane and
   out-of-plane loads, leading to mixed membrane and bending behaviour,
-  present e.g. in von Kármán models, which we will focus upon in
-  <todo|sections ...>
+  present e.g. in von Kármán models, which we will focus upon in the coming
+  chapters.
 
-  These properties present the opportunity to pursue the development of lower
-  dimensional models capturing all the relevant behaviour (e.g. stress
-  distributions along a representative section of the body).
-
-  In other words, given a true (physical, three dimensional) problem
-  <math|P<rsub|r>>, the goal is to design a model, or <dfn|approximate
-  problem> <math|P<rsub|a>> in a one- or two-dimensional setting, which
-  within some parameter range and given accuracy approximates
-  <math|P<rsub|r>>, in the sense that any solution <math|u<rsub|a>> retains
-  the characteristics of solutions <math|u<rsub|r>> of <math|P<rsub|r>> which
-  are relevant to the application.
-
-  This reduced complexity provides both ease of <em|interpretation> and
-  <em|computation>. Often, applications require not exact models, but
-  <em|effective> ones, in the sense that they allow one to roughly predict
-  how materials and structures behave under load, with as little computation
-  as possible and with a reasonable understanding of what failure modes can
-  be and why. For centuries this meant that analytically simple models were
-  required, for which analytic (approximate) solutions could be computed.
-  Nowadays, even with vast computing resources available (by today's
-  standards anyway), many problems remain technically unmanageable if their
-  dimension is not reduced.<\footnote>
-    Think e.g. of fully three dimensional multiscale problems in CFD or
-    electromagnetics which are tackled with sophisticated wavelet
-    multiresolution / multigrid methods.
-  </footnote>
+  Given a true (physical, three dimensional) problem, the goal is to design a
+  model, or <dfn|approximate problem> in a one- or two-dimensional setting,
+  which within some parameter range and given accuracy approximates the
+  original problem in the sense that any approximate solution retains the
+  characteristics of the true one which are relevant to the application.
 
   An important mathematical feature of dimension reduction is that questions
   like existence and regularity, or characterisations of minimal energy
@@ -889,36 +888,36 @@
   dimensional counterparts have proven to be intractable. Take for instance
   nonlinearly elastic, clamped, St-Venant - Kirchhoff materials: because of
   the lack of convexity, minimisers are not known to exist in the general
-  case, whereas in the 2D limit of e.g. elastic membranes, existence is
-  guaranteed <todo|\Pfor free\Q thanks to <math|\<Gamma\>>-convergence and
-  infimizing sequences>. A related difficulty is the derivation of sufficient
-  conditions for minimisers to fulfill the Euler-Lagrange equations, again
-  often easier in 2D than in 3D. One plausible reason behind these general
-  facts is that lower dimensional models typically exhibit non-linearities in
-  lower order terms (they are <em|semi-linear>), whereas 3D models do in
-  higher order ones (<em|quasi-linear>).
+  case, whereas in the 2D limit of e.g. elastic membranes, existence can be
+  shown. A related difficulty is the derivation of sufficient conditions for
+  minimisers to fulfill the Euler-Lagrange equations, again often easier in
+  2D than in 3D. One plausible reason behind these general facts is that
+  lower dimensional models typically exhibit non-linearities in lower order
+  terms (they are <em|semi-linear>), whereas 3D models do in higher order
+  ones (<em|quasi-linear>).
 
-  There are of course drawbacks to lower dimensional models. Crucially they
+  There are of course drawbacks to lower dimensional models. Obviously they
   provide only approximations to the real problems and there are generally no
   rigorous estimates of the error made, nor rigorous procedures to assess
   their validity in specific applications. Also numerical methods, which in
   principle greatly benefit from the reduced number of degrees of freedom,
-  need to be adapted to avoid issues like <em|locking> and lack of
-  convergence due to bogus translation of boundary conditions from the
-  physical to the discrete domain (the Babu²ka paradox, cf.
-  <cite|babuska_plate_1990> and <todo|<inactive|<reference|chap:numerics>>>.
+  need to be adapted to avoid issues like <em|shear> and <em|membrane
+  locking> or lack of convergence due to bogus boundary conditions or
+  singularities in the solutions. We briefly discuss some of these in Section
+  <todo|<inactive|<reference|sec:numerics-issues>>>.
 
   <subsection|Fundamental questions for low-dimensional models>
 
   From the standpoint of applications, the first question to address is that
   of designing the right model for any given problem, i.e. of choosing the
   right set of equations and boundary conditions for some set of loadings on
-  a given elastic object. This is of course a problem pervasive to all of
-  mathematical modeling, but it is certainly acute for plate theories, where
-  choices abound and application domains have to be determined with
-  complicated heuristics: <em|how thin is this plate>, <em|what kinds of
-  loads is it subjected to>, <em|what are the maximal deformations expected>,
-  <em|can we assume that the strain-stress law is linear>, etc.<\footnote>
+  an elastic object of given properties. This is of course a problem
+  pervasive to all of mathematical modeling, but it is certainly acute for
+  plate theories, where choices abound and application domains have to be
+  determined with complicated heuristics: <em|how thin is this plate>,
+  <em|what kinds of loads is it subjected to>, <em|what are the maximal
+  deformations expected>, <em|can we assume that the strain-stress law is
+  linear>, etc.<\footnote>
     Furthermore, even when the models are assumed given and one must only
     choose, many of the same questions arise, for instance if determining the
     validity of linear elastic approximations (as opposed to nonlinear or
@@ -965,14 +964,17 @@
     under given potentials. From this discrete setting limits are computed
     which directly lead to many continuous theories. For a linear example see
     <cite|schmidt_derivation_2009>.
-  </footnote> At a high level, the task can be expressed as follows:\ 
+  </footnote>
+
+  <section|Justifying lower dimensional theories>
+
+  At a high level, the task can be expressed as follows:
 
   <\named-algorithm|(big picture)>
-    Given an approximate problem <math|P<rsub|a>> construct a sequence of
-    problems <math|<around*|(|P<rsub|h>|)><rsub|h\<rightarrow\>0>>,
-    converging to the lower dimensional limit problem
-    <math|P<rsub|0>=P<rsub|a>>, such that the solutions <math|u<rsub|h>> of
-    <math|P<rsub|h>> converge to the solution <math|u<rsub|0>> of
+    Given an approximate, lower dimensional problem <math|P<rsub|0>>
+    construct a sequence of problems <math|<around*|(|P<rsub|h>|)><rsub|h\<rightarrow\>0>>,
+    converging to <math|P<rsub|0>>, such that the solutions <math|u<rsub|h>>
+    of <math|P<rsub|h>> converge to the solution <math|u<rsub|0>> of
     <math|P<rsub|0>>.
   </named-algorithm>
 
@@ -985,10 +987,11 @@
   <math|P<rsub|h>> and <math|P<rsub|0>> are rewritten as minimisation
   problems, <math|\<Gamma\>>-convergence of <math|P<rsub|h>> to
   <math|P<rsub|0>> implies convergence of (approximate) minimisers
-  <math|u<rsub|h>> to the miminiser <math|u<rsub|0>>. Note however that this
-  does not provide any fine estimates on the proximity of <math|u<rsub|0>> to
-  <math|u<rsub|r>> (or of <math|P<rsub|0>> to <math|P<rsub|r>> for that
-  matter).<\footnote>
+  <math|u<rsub|h>> to the miminiser <math|u<rsub|0>>. Note however that, if
+  <math|P<rsub|0>> is an approximation to some \Preal\Q problem
+  <math|P<rsub|r>>, this method does not provide any fine estimates on the
+  proximity of <math|u<rsub|0>> to <math|u<rsub|r>> (or of <math|P<rsub|0>>
+  to <math|P<rsub|r>> for that matter).<\footnote>
     Other the following \Ptrivial\Q one: if the real problem <math|P<rsub|r>>
     is included in the sequence <math|<around*|(|P<rsub|h>|)><rsub|h\<rightarrow\>0>>,
     \ i.e. <math|r=h<rsup|<around*|(|r|)>>> for some
@@ -1004,9 +1007,13 @@
     sound.
   </footnote>
 
-  <subsection|A minimal setting>
+  We now set some basic notation and review relevant prior art and how it
+  relates to our contributions.
 
-  To fix ideas and notation, we will consider the following bare-bones setup:
+  <subsection|Previous work><label|sec:previous-work>
+
+  To be able to discuss the literature, we require the following bare-bones
+  setup:
 
   A domain <math|\<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\><rsup|3>>,
   the \P<dfn|physical plate>\Q is identified with a hyperelastic body of
@@ -1016,14 +1023,14 @@
     depending on applications.
   </footnote> The plane domain <math|\<omega\>\<times\><around*|{|0|}>\<subset\>\<bbb-R\><rsup|2>>
   constitutes the <dfn|mid-layer> of the plate. In order to avoid working on
-  a varying domain later, a rescaling <math|x<rsub|3>=z<rsub|3>/h> is
-  performed to obtain a fixed <math|\<Omega\><rsub|1>> and we consider
-  instead of a deformation <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>,
-  the <dfn|rescaled> ones <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>>.
+  a changing domain, a rescaling <math|x<rsub|3>=z<rsub|3>/h> is performed to
+  obtain a fixed <math|\<Omega\><rsub|1>> and we consider instead of a
+  deformation <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, the
+  <dfn|rescaled> ones <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>>.
   We assume that the body has a (possibly non-homogeneous) stored energy
   density <math|W> (precise conditions on <math|W> will be specified later)
   and total <dfn|energy per unit volume><\footnote>
-    We will mostly not consider body forces for simplicity.
+    We will not be considering body forces for simplicity.
   </footnote>
 
   <\equation*>
@@ -1033,11 +1040,9 @@
   where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>
   is the gradient operator resulting after the change of coordinates. We are
   therefore interested in minimal energy deformations for <math|J<rsub|h>>
-  and in their properties. By letting <math|h\<rightarrow\>0> it is hoped to
-  recover a lower dimensional functional whose minimisers solve the equations
-  of known or novel models <math|P<rsub|a>>.
-
-  <subsection|Previous work>
+  and in their properties. The hope is to recover a lower dimensional
+  functional in the <math|\<Gamma\>>-limit <math|h\<rightarrow\>0> whose
+  minimisers solve the equations of known or novel models.
 
   The literature on the derivation of effective theories via
   <math|\<Gamma\>>-convergence is vast, so we will focus on a few cornerstone
@@ -1053,7 +1058,7 @@
   indifferent) and consider energies particular to the embedding problem with
   an additional term for the surrounding body, they do not recover the
   classical Kirchhoff-Love limits nor strong convergence of solutions
-  (<cite-detail|ciarlet_mathematical_1997|Ÿ1.11>).
+  <cite-detail|ciarlet_mathematical_1997|Ÿ1.11>.
 
   Some of those issues were addressed later in
   <cite|anzellotti_dimension_1994>. Jumping to more recent results in the
@@ -1191,14 +1196,14 @@
   <math|<around*|(|1+h<rsup|\<alpha\>>f|)>?>>.
 
   <paragraph*|<math|\<beta\>=4>>Very closely related to our work in an
-  interpolating theory (see <todo|Chapter...>), <cite|lewicka_fopplvon_2011>
-  derive the von Kármán equations for prestressed plates. They assume the
-  domains <math|\<Omega\><rsub|h>> to \Pundergo a growth process\Q, described
-  by a smooth tensor <math|a<rsub|h>> with <math|det
-  a<rsub|h><around*|(|x|)>\<gtr\>0>. This tensor is postulated to be one of
-  the factors in a multiplicative decomposition of the deformation gradient:
-  <math|\<nabla\>y=F*a<rsub|h>> and to have the decomposition
-  <math|a<rsub|h><around*|(|x<rprime|'>,x<rsub|3>|)>=Id+h<rsup|2>*\<epsilon\><rsub|g><around*|(|x<rprime|'>|)>+h*x<rsub|3>*\<kappa\><rsub|g><around*|(|x<rprime|'>|)>>,
+  interpolating theory (see Chapter <reference|chap:hierarchy>),
+  <cite|lewicka_fopplvon_2011> derive the von Kármán equations for
+  prestressed plates. They assume the domains <math|\<Omega\><rsub|h>> to
+  \Pundergo a growth process\Q, described by a smooth tensor <math|a<rsub|h>>
+  with <math|det a<rsub|h><around*|(|x|)>\<gtr\>0>. This tensor is postulated
+  to be one of the factors in a multiplicative decomposition of the
+  deformation gradient: <math|\<nabla\>y=F*a<rsub|h>> and to have the
+  decomposition <math|a<rsub|h><around*|(|x<rprime|'>,x<rsub|3>|)>=Id+h<rsup|2>*\<epsilon\><rsub|g><around*|(|x<rprime|'>|)>+h*x<rsub|3>*\<kappa\><rsub|g><around*|(|x<rprime|'>|)>>,
   with the scalings relevant for the von Kármán regime: <math|h<rsup|2>> for
   in-plane and <math|h> for out-of-plane displacements. The stored energy
   density <math|W<around*|(|\<cdot\>|)>> is then taken to depend only on
@@ -1210,38 +1215,39 @@
   and for <math|h> small enough there exists
   <math|a<rsub|h>\<assign\><around*|(|Z<rsup|h>|)><rsup|-1>>.
 
-  <subsubsection|A remark on shell theories>
+  <subsection|A remark on shell theories>
 
   Although we will always work with flat reference configurations, it is
   noteworthy that the prestressed reference state that we consider, which is
   due to an energy well for the stored energy density which shifts with the
   out-of-plane coordinate, can be considered in the framework of
-  non-euclidean reference metrics or <dfn|shells>.
+  non-euclidean reference metrics for <dfn|shells>.
 
-  Shell models have of course attracted much attention and as a matter of
-  fact, most of the program described above has been carried through for them
-  as well. A complete reference in the spirit of
-  <cite|friesecke_hierarchy_2006>, is <cite|lewicka_infinite_2009>, which
+  Shell models add a thickness parameter along which the properties of the
+  material are allowed to change and the deformed object can compress or
+  stretch along this direction. Shells have of course attracted enormous
+  attention and as a matter of fact, most of the program described above has
+  been carried through for them as well. A complete reference in the spirit
+  of <cite|friesecke_hierarchy_2006>, is <cite|lewicka_infinite_2009>, which
   gathers known results for <math|\<beta\>\<geqslant\>2>. Closer to our
   interpolating theory, <cite|lewicka_models_2014> continue the work in
-  <cite|lewicka_fopplvon_2011> that we mentioned above and obtain a family
-  of theories for residually strained thin shells parametrized by an
-  additional \Pshallowness parameter\Q also in the von Kármán regime.
+  <cite|lewicka_fopplvon_2011> that we mentioned above and obtain a family of
+  theories for residually strained thin shells parametrized by an additional
+  \Pshallowness parameter\Q also in the von Kármán regime.
 
   <section|Outline>
 
-  In <todo|<inactive|<reference|chap:hierarchy>>> we present the main
-  contribution of this thesis, which is an extension of
-  <cite|schmidt_plate_2007> to the whole hierarchy of models for
-  <math|\<beta\>\<geqslant\>2>, \ built upon the core results in
-  <cite|friesecke_hierarchy_2006>. There we also prove the existence of an
-  intermediate von Kármán regime at <math|\<beta\>=4> parametrised by a
-  scalar <math|\<theta\>\<geqslant\>0> interpolating the neighbouring ones
-  <math|\<beta\>\<less\>4> (linearised Kirchhoff) and <math|\<beta\>\<gtr\>4>
-  (linearised von Kármán). In the simplest case of
+  In Chapter <reference|chap:hierarchy> we present the main contribution of
+  this thesis, which is an extension of <cite|schmidt_plate_2007> to the
+  whole hierarchy of models for <math|\<beta\>\<geqslant\>2>, \ built upon
+  the core results in <cite|friesecke_hierarchy_2006>. There we also prove
+  the existence of an intermediate von Kármán regime at <math|\<beta\>=4>
+  parametrised by a scalar <math|\<theta\>\<geqslant\>0> interpolating the
+  neighbouring ones <math|\<beta\>\<less\>4> (linearised Kirchhoff) and
+  <math|\<beta\>\<gtr\>4> (linearised von Kármán). In the simplest case of
   <math|x<rsub|3>>-independent stored energy density and linear internal
-  mismatch, the functional obtained is (see
-  <todo|<inactive|<reference|app:notation>>>)
+  mismatch, the functional obtained is (see Appendix <reference|app:notation>
+  for notation)
 
   <equation-lab|<label|eq:intro:interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x,|<math|\<star\>>>
@@ -1253,75 +1259,67 @@
   </footnote> As can be seen, this incorporates both membrane and bending
   energy terms so that one expects the parameter <math|\<theta\>> to
   \Pswitch\Q between minimising configurations for one and the other at some
-  critical value <math|\<theta\><rsub|c>\<gtr\>0>. In <todo|Chapter
-  <inactive|<reference|chap:minimisers>>> we characterise minimisers for
+  critical value <math|\<theta\><rsub|c>\<gtr\>0>. In Chapter
+  <reference|chap:minimisers> we characterise minimisers for
   <math|\<beta\>\<less\>4> and <math|\<beta\>\<gtr\>4> and are able to prove
   uniqueness in the case <math|\<beta\>=4> under the assumption that we are
   \Pclose\Q (<math|\<theta\>\<ll\>1>) to the linearised regime
   <math|\<beta\>\<gtr\>4>.
 
-  Finally, <todo|<inactive|<reference|chap:numerics>>> seeks to provide some
-  empirical evidence of this switching behaviour via numerical experiments.
-  We implement a non-conforming discretisation and <todo|prove its
-  <math|\<Gamma\>>-convergence> to the continuous interpolating energy
+  Finally, Chapter <reference|chap:numerics> seeks to provide some empirical
+  evidence of this switching behaviour via numerical experiments. We
+  implement a non-conforming discretisation with penalty and prove its
+  <math|\<Gamma\>>-convergence to the continuous interpolating energy
   <eqref|eq:intro:interpolating-functional>. To compute (local) minimisers we
-  use vanilla gradient descent. Even though this yields results which are
-  acceptable in practice, it is not completely satisfactory because
-  <math|\<Gamma\>>-convergence of the discresations only implies convergence
-  of global minimisers, so we don't have actual guarantees that the discrete
-  local minimisers correspond to continuous local minimisers.
+  use a standard discrete gradient flow <cite|bartels_numerical_2015>.
 
-  <chapter|A hierarchy of multilayer plate models>
+  <chapter|A hierarchy of multilayered plate models><label|chap:hierarchy>
 
-  <todo|Intro + setup. Hierarchy theorems. Proofs. Interpolating theory and
-  convergence.>
+  The focus of this section is the derivation via
+  <math|\<Gamma\>>-convergence of a complete hierarchy of effective plate
+  models with a <em|prestrained> ground state and inhomogeneous energy
+  density, for scalings ranging from the non-linear Kirchhoff regime to
+  linearised von Kármán. As mentioned in the introduction, with some
+  simplifications the interesting limit functional is of von Kármán type:
+
+  <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
+  u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.|<math|\<star\>>>
+
+  After obtaining this one and related functionals in Section
+  <reference|sec:gamma-convergence-hierarchy>, we show in Section
+  <reference|sec:gamma-convergence-interpolation> that in the limit
+  <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
+  bending energy and Kirchhoff's isometry constraint, whereas in the limit
+  <math|\<theta\>\<rightarrow\>0> the limit is an unconstrained linear
+  version of von Kármán theory <todo|isn't that rather linear Kirchhoff?>.
 
   <section|The setting>
 
   <\note*>
-    See <todo|<inactive|<reference|app:notation>>> for notation.
+    See Appendix <reference|app:notation> for notation.
   </note*>
 
-  We define <math|\<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<in\>\<bbb-R\><rsup|3>>
+  As described in Section <reference|sec:previous-work>, we consider a
+  sequence of increasingly thin domains <math|\<Omega\><rsub|h>\<assign\>\<omega\>\<times\><around*|(|-h/2,h/2|)>\<in\>\<bbb-R\><rsup|3>>
+  and rescale them to <math|\<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|-1/2,1/2|)>\<in\>\<bbb-R\><rsup|3>>
   with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, Lipschitz
-  domain and set
+  domain. Consequently, instead of deformations
+  <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, we consider the
+  <dfn|rescaled> ones <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>>,
+  living in
 
   <\equation*>
-    Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>,
+    Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>.
   </equation*>
 
-  the space of deformations in the reference configuration. For
+  For each <dfn|scaling>
 
   <\equation*>
     \<alpha\>\<in\><around*|(|2,\<infty\>|)>,<text|<space|1em>>\<beta\>=2*\<alpha\>-2,
   </equation*>
 
-  define the space of <dfn|admissible displacements>
-
-  <\equation*>
-    X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
-  </equation*>
-
-  where
-
-  <\equation*>
-    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
-    \<nabla\><rsup|2>v=0<text| a.e.>|}>.
-  </equation*>
-
-  We consider always the weak topologies <todo|restriction to bounded subset,
-  where weak top metrisable...><\footnote>
-    Because the weak topology is not 1st countable, for
-    <math|\<Gamma\>>-convergence one argues that one may consider bounded
-    sets, where it is metrisable. E.g. for the lower bound one must consider
-    arbitrary sequences but it is easy to show that in fact one may consider
-    finite energy sequences.<todo|Do this and change the definitions
-    accordingly>
-  </footnote>,\ 
-
-  For any fixed scaling <math|\<alpha\>> and all deformations
-  <math|y\<in\>Y>, define the <dfn|scaled elastic energy> per unit
-  volume<\footnote>
+  and for all deformations <math|y\<in\>Y>, define the <dfn|scaled elastic
+  energy> per unit volume<\footnote>
     If we start with the energy per unit volume
 
     <\equation*>
@@ -1341,7 +1339,8 @@
     y<around*|(|x|)>|)>*\<mathd\>x,
   </equation>
 
-  with energy density given by
+  where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>.
+  The energy density is given by
 
   <\equation*>
     W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
@@ -1349,10 +1348,11 @@
 
   Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
   describes the <dfn|internal misfit> and <math|W<rsub|0>> the stored energy
-  density of the reference configuration. Our assumptions these are:
+  density of the reference configuration. Our assumptions for these are those
+  of <cite-detail|schmidt_plate_2007|Assumption 1.1>:
 
   <\assumptions>
-    <label|main-assumptions>(<cite-detail|schmidt_plate_2007|Assumption 1.1>)
+    <label|main-assumptions>
   </assumptions>
 
   <\enumerate-alpha>
@@ -1408,7 +1408,7 @@
     <math|L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|3\<times\>3>|)>>.
   </enumerate-alpha>
 
-  We note in passing that these assumptions imply that the energy
+  We note in passing that these conditions imply that the energy
   <math|W<rsub|0>> grows at most quadratically in a neighbourhood of
   <math|SO<around*|(|3|)>>, i.e. for <math|<around*|\||F|\|>\<ll\>1> it holds
   that:<\footnote>
@@ -1443,8 +1443,10 @@
 
   for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,F\<in\>\<bbb-R\><rsup|3\<times\>3>>
   is the quadratic form of linear elasticity theory, which results after a
-  linearisation of <math|W<rsub|0>> around the identity. Define
-  <math|Q<rsub|2>> to be the quadratic form on
+  linearisation of <math|W<rsub|0>> around the identity.<\footnote>
+    In linear elasticity, its argument <math|F> would be the linear strain
+    tensor <math|e<around*|(|w|)>\<assign\><value|grs> w>.
+  </footnote> Define <math|Q<rsub|2>> to be the quadratic form on
   <math|\<bbb-R\><rsup|2\<times\>2>> obtained by relaxation of
   <math|Q<rsub|3>> among stretches in the <math|x<rsub|3>> direction:
 
@@ -1455,29 +1457,31 @@
   </equation*>
 
   where <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard
-  basis vectors. These maps are positive semidefinite, convex and vanish on
-  antisymmetric matrices (Lemma <reference|lem:Q3-Q2-psd-conv-anti>) and
-  there exists a continuous map <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
-  such that (Lemma <reference|lem:relaxation-Q3>):
+  basis vectors. This process effectively minimises away the effect of
+  transversal strain. The maps <math|Q<rsub|2><around*|(|t;\<cdot\>|)>> are
+  positive semidefinite, convex and vanish on antisymmetric matrices (Lemma
+  <reference|lem:Q3-Q2-psd-conv-anti>) and there exists a continuous map
+  <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
+  attaining the minimum (Lemma <reference|lem:relaxation-Q3>):
 
   <\equation*>
     Q<rsub|2><around*|(|t;G|)>=Q<rsub|3><around*|(|t;<wide|G|^>+\<cal-L\><around*|(|t;G|)>\<otimes\>e<rsub|3>|)>.
   </equation*>
 
-  For <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>> define the effective form
+  For regimes other than <math|\<alpha\>=3>, we define the effective form
 
   <\equation>
     <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
   </equation>
 
-  and its relaxation
+  with <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>>, and its relaxation
 
   <\equation>
     <label|eq:q2bar><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
     <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
 
-  For the case <math|\<alpha\>=3>, define also the effective form
+  For the case <math|\<alpha\>=3>, we have the following:
 
   <\equation>
     <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
@@ -1509,11 +1513,16 @@
     <math|<wide|Q|\<wide-bar\>><rsub|2>>.
   </remark>
 
-  Finally, we define the <dfn|scaled and averaged in-plane> and
-  <dfn|out-of-plane displacements>
+  An essential ingredient in arguments with <math|\<Gamma\>>-convergence is
+  the choice of sequential convergence to obtain (pre-)compactness. In
+  Definition <reference|def:gamma-convergence-via-maps> and the theorems
+  below, we choose to encode it in maps <math|P<rsup|h><rsub|\<alpha\>>>
+  which will basically be variations of the following <dfn|scaled and
+  averaged in-plane> and <dfn|out-of-plane displacements>: For
+  <math|\<alpha\>\<neq\>3> we set
 
   <\equation>
-    <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>>>>>>|\<nobracket\>>
+    <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
   </equation>
 
   for every <math|x<rprime|'>\<in\>\<omega\>>, where
@@ -1522,18 +1531,47 @@
     \<gamma\>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|2*<around*|(|\<alpha\>-2|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|]>,>>|<row|<cell|\<alpha\>-1>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
   </equation*>
 
-  In the case <math|\<alpha\>=3> we introduce again the additional parameter
-  <math|\<theta\>\<gtr\>0> and consider the scaled displacements
+  For <math|\<alpha\>=3> we introduce again the additional parameter
+  <math|\<theta\>\<gtr\>0> and define
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements-theta><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>.>>>>>|\<nobracket\>>
   </equation>
 
-  Our first goal is to prove that in this setting one has a hierarchy of
-  plate models <em|à la> <cite|friesecke_hierarchy_2006>. The proof is split
-  into several theorems in Section <reference|sec:gamma-convergence-hierarchy>.
-  For notation and details on <math|\<Gamma\>>-convergence via maps, see
-  <todo|<inactive|<reference|sec:gamma-convergence>>>.
+  Finally, we identify what the space of <dfn|admissible displacements> for
+  the limit theories will be:
+
+  <\equation*>
+    X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
+  </equation*>
+
+  where the space of out-of-plane displacements with singular Hessian
+
+  <\equation*>
+    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
+    \<nabla\><rsup|2>v=0<text| a.e.>|}>,
+  </equation*>
+
+  will be central in the linearised Kirchhoff theory. We will always assume
+  the weak topologies for <math|\<Gamma\>>-convergence by restricting
+  ourselves to bounded sets, where the weak topology is
+  metrisable.<\footnote>
+    Because the weak topology is not 1st countable, for
+    <math|\<Gamma\>>-convergence one argues that one may consider bounded
+    sets, where it is metrisable. E.g. for the lower bound one must consider
+    arbitrary sequences but it is easy to show that in fact one may consider
+    finite energy sequences.<todo|Do this and change the definitions
+    accordingly>
+  </footnote>
+
+  <section|Main results>
+
+  Our first goal is to prove that in the prestrained setting described above,
+  one has a hierarchy of plate models <em|à la>
+  <cite|friesecke_hierarchy_2006>. The proof is split into several theorems
+  in Section <reference|sec:gamma-convergence-hierarchy>. For notation and
+  details on <math|\<Gamma\>>-convergence via maps, see Appendix
+  <reference|sec:gamma-convergence-maps>.
 
   <\theorem>
     <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>
@@ -1607,6 +1645,22 @@
     </footnote>
   </theorem>
 
+  The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> models a
+  <dfn|linearised Kirchhof> regim, because the isometry constraint
+  <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> in Kirchhoff's model
+  (<math|\<alpha\>=2>) is replaced by its linearisation <math|det
+  \<nabla\><rsup|2>v=0>. The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  is a <dfn|von Kármán> type functional with in-plane and out-of-plane
+  strains interacting. For simple choices of <math|Q<rsub|2>> and
+  <math|B<rsup|h>>, one recovers the classical functional
+  <eqref|eq:simple-interpolating-functional>. The third limit
+  <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>, models a <dfn|linearised
+  von Kármán> regime is of a different kind than the one expected from the
+  hierarchy in <cite|friesecke_hierarchy_2006>, since it again features an
+  interplay between in-plane and out-of-plane components. However, if we pick
+  <math|Q<rsub|2>> independent of <math|t> and <math|B=0>, their functional
+  is obtained.
+
   Our second goal is to show that the limiting energy
   <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> interpolates between
   <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and
@@ -1655,19 +1709,30 @@
     <label|eq:linear-internal-stresses>B<around*|(|t|)>\<assign\>t*I<rsub|3>\<in\>\<bbb-R\><rsup|3\<times\>3>,
   </equation>
 
-  and consider three different choices of
-  <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>:
+  which models a linear internal misfit (e.g. <todo|uniform heating>), and
+  consider two different choices for <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>:
 
-  <paragraph*|<math|Q<rsub|2>> independent of <math|t>>Assume first that
-  <math|Q<rsub|2><around*|(|t,\<cdot\>|)>=Q<rsub|2><around*|(|\<cdot\>|)>>.
-  Recalling the definition of <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>>
-  from <eqref|def:Q-bar-theta> we can compute
+  <paragraph*|Separate variables in <math|Q<rsub|2>>>If we \ assume that
+  <math|Q<rsub|2><around*|(|t,A|)>=f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|A|)>>
+  for some <em|even> function <math|f>. Then, using the definition of
+  <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> from
+  <eqref|def:Q-bar-theta> we can compute
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<mathd\>t*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*\<mathd\>t|\<wide-squnderbrace\>><rsub|=0>>*Q<rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|Q<rsub|2><around*|(|E|)>+<frac|1|12>*Q<rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.<eq-number><label|eq:Q-btI>>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>*<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
   </eqnarray*>
 
-  Therefore the limit energy is
+  And the limit energy is then
+
+  <\equation*>
+    \<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around|(|<value|grs>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|C<rsub|2>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around*|(|\<nabla\><rsup|2>
+    v-I|)>.
+  </equation*>
+
+  A particular instance is having <em|<math|Q<rsub|2>> independent of
+  <math|t>>, i.e. <math|<wide|Q|~><rsub|2><around*|(|A|)>=Q<rsub|2><around*|(|A|)>>,
+  and <math|f\<equiv\>1>. Then
 
   <\equation>
     <label|eq:energy-btI>\<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
@@ -1679,25 +1744,8 @@
   out-of-plane component, can model a monolayer material under thermal
   stress, see Figure <reference|fig:thermal-stress> and the discussion
   leading to it. We will be mostly studying this energy (as a function of
-  <math|\<theta\>>) in the sequel, in particular in
-  <todo|<inactive|<reference|chap:minimisers>>> and
-  <todo|<inactive|<reference|chap:numerics>>>.
-
-  <paragraph*|Separate variables in <math|Q<rsub|2>>>Assume now that
-  <math|Q<rsub|2><around*|(|t,A|)>=f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|A|)>>
-  for some <em|even> function <math|f>. Then
-
-  <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>*<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
-  </eqnarray*>
-
-  And the limit energy is essentially the same as in the first case:
-
-  <\equation*>
-    \<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around|(|<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|C<rsub|2>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around*|(|\<nabla\><rsup|2>
-    v-I|)>.
-  </equation*>
+  <math|\<theta\>>) in the sequel, in particular in Chapters
+  <reference|chap:minimisers> and <reference|chap:numerics>.
 
   <paragraph*|General <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>>If we do not
   assume anything about the dependency of <math|Q<rsub|2>> on <math|t>, all
@@ -1717,13 +1765,10 @@
     v-I|]>.>>>>
   </eqnarray*>
 
-  A particular case of this situation is the following:
-
-  <paragraph*|Juxtaposition of plates>Suppose that we have a piecewise
-  constant (wrt. <math|t>) form <math|Q<rsub|2><around*|(|t,A|)>=<big|sum><rsub|j=1><rsup|m><value|chi*><rsub|<around*|[|a<rsub|j-1>,a<rsub|j>|)>><around*|(|t|)>*Q<rsub|2><rsup|j><around*|(|A|)>>,
-  where the <math|Q<rsub|2><rsup|j>> are positive semidefinite quadratic
-  forms in <math|\<bbb-R\><rsup|2\<times\>2>> which vanish on antisymmetric
-  matrices. By the previous computation the limit energy will be
+  A particular case of this situation is a bundle of plates modelled by a
+  piecewise constant (wrt. <math|t>) form
+  <math|Q<rsub|2><around*|(|t,A|)>=<big|sum><rsub|j=1><rsup|m><value|chi*><rsub|<around*|[|a<rsub|j-1>,a<rsub|j>|)>><around*|(|t|)>*Q<rsub|2><rsup|j><around*|(|A|)>>.
+  By the previous computation the limit energy will be
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
@@ -1735,6 +1780,10 @@
 
   where <math|\<alpha\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t<rsup|2>*\<mathd\>t>
   and <math|\<beta\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t*\<mathd\>t>.
+  Notice however the third, mixed term. Its presence makes establishing lower
+  bounds difficult without additional assumptions, thus precluding us from
+  showing e.g. uniqueness of minimisers in any range of <math|\<theta\>> (cf.
+  Chapter <reference|chap:minimisers>).
 
   <section|<math|\<Gamma\>>-convergence of the
   hierarchy><label|sec:gamma-convergence-hierarchy>
@@ -1761,13 +1810,12 @@
   <reference|lem:approx-rotations> provide this compactness.
 
   For the proof of our first theorem in this section we will also need Lemma
-  <reference|lem:identification-limiting-strain> (from
-  <cite|friesecke_hierarchy_2006> as well), which identifies the limiting
-  strain in the stretching term of the energy.
+  <reference|lem:identification-limiting-strain>, which identifies the
+  limiting strain in the stretching term of the energy.
 
   <\theorem>
     <label|thm:lower-bound><dueto|Lower bounds>Let
-    <math|\<alpha\>\<in\><around*|(|2,3|)>> and define continuous mappings
+    <math|\<alpha\>\<in\><around*|(|2,3|)>> and define
 
     <\equation*>
       P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>v<rsub|\<alpha\>><rsup|h>
@@ -1784,7 +1832,7 @@
       <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)><rsup|>.
     </equation*>
 
-    Now let <math|\<alpha\>=3> and define continuous mappings
+    Now let <math|\<alpha\>=3> and define
 
     <\equation*>
       P<rsub|\<theta\>><rsup|h>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsub|\<theta\>><rsup|h>\<assign\><around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>
@@ -1801,7 +1849,7 @@
       <below|linf|h\<rightarrow\>0> <frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)><rsup|>.
     </equation*>
 
-    Finally, let <math|\<alpha\>\<gtr\>3> and define continuous mappings
+    Finally, let <math|\<alpha\>\<gtr\>3> and define
 
     <\equation*>
       P<rsup|h><rsub|\<alpha\>>:Y\<rightarrow\>X<rsub|\<alpha\>>,y<rsup|h>\<mapsto\>w<rsup|h>\<assign\><around*|(|u<rsup|h>,v<rsup|h>|)>
@@ -1828,37 +1876,34 @@
     approximation by rotations above and work in adequate sets where there is
     control over higher order terms.
 
-    <\step|We may suppose that the sequence
-    <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> has finite scaled energy>
-      Indeed, by passing to a subsequence
-      <math|<around*|(|y<rsup|h<rprime|'>>|)>\<subset\><around*|(|y<rsup|h>|)>>,
-      we have\ 
+    Note that all mappings <math|P<rsub|\<alpha\>><rsup|h>> defined in the
+    statement are continuous as is required.
+
+    <\step|Correcting the deformations>
+      By Remark <reference|rem:assume-bounded-energy>, we may suppose that
+      the sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> has finite
+      scaled energy and, as a consequence, we may apply Lemma
+      <reference|lem:approx-rotations> to it and work instead with the
+      corrected deformations
 
       <\equation*>
-        <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=<below|lim|h<rprime|'>\<rightarrow\>0>
-        \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h<rprime|'>>|)>
+        <wide|y|~><rsup|h>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>.
       </equation*>
 
-      and since we want to show that the right hand side is greater or equal
-      than a finite value (the limit energy at <math|w>) we may assume that
-      there exists some <math|C\<gtr\>0> such that
-      <math|C\<gtr\>\<cal-I\><rsub|><rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>>
-      or the estimate is trivial.
-
-      As a consequence, we may apply Lemma <reference|lem:approx-rotations>
-      to <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> and assume that we
-      have the corrected sequence of deformations
-      <math|<around*|(|<wide|y|~><rsup|h>|)><rsub|h\<gtr\>0>> instead (notice
-      that the energy is not affected by this change). In particular, the
-      approximating rotations <math|R<rsup|h>> are close to the identity, as
-      required for the identification of the limiting strain in Lemma
-      <reference|lem:identification-limiting-strain>.
+      Notice that the energy is not affected by this change. We will not
+      relabel the sequence, but use again <math|y<rsup|h>> for these new
+      functions. Then, there exist rotations
+      <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>> (extended as
+      0 to <math|\<Omega\><rsub|1>> outside
+      <math|<around*|{|0|}>\<times\>\<omega\>>) which approximate
+      <math|\<nabla\><rsub|h> y<rsup|h>> in
+      <math|L<rsup|2><around*|(|\<Omega\><rsub|1>|)>> and are close to the
+      identity, as required for the identification of the limiting strain in
+      Lemma <reference|lem:identification-limiting-strain>.
     </step>
 
     <\step|Rewriting of the deformation gradient>
-      With <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
-      approximating <math|\<nabla\><rsub|h> y<rsup|h>> as in Lemma
-      <reference|lem:approx-rotations>, the functions
+      The functions
 
       <\equation*>
         G<rsup|h>\<assign\><frac|<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
@@ -1942,7 +1987,7 @@
       essentially bounded and <math|<value|chi*><rsup|h>\<rightarrow\>1> in
       measure in <math|\<Omega\><rsub|1>> (we say that the
       <math|<value|chi*><rsup|h>> <em|converge in the Mackey topology> to 1,
-      see <todo|<inactive|<reference|sec:mackey>>>). Indeed
+      see Appendix <reference|sec:mackey>. Indeed
       <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-\<varepsilon\>>|}>|\|>\<rightarrow\>0<text|
       as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C>
       uniformly. Consequently (Lemma <reference|lem:using-mackey-convergence>)
@@ -2571,7 +2616,7 @@
       (should follow from <math|Q<rsub|3>\<in\>L<rsup|\<infty\>>>)>:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|\<theta\>*<around*|\||d<around*|(|x<rprime|'>,x<rsub|3>|)>|\|>>|<cell|\<leqslant\>>|<cell|<big|int><rsub|0><rsup|x<rsub|3>><around*|\||\<cal-L\><around*|(|t;G<rsub|0>|)>|\|>+<around*|\||t*\<cal-L\><around*|(|t;G<rsub|1>|)>|\|>+<around*|\||\<cal-L\><around*|(|t;<sqrt|\<theta\>>*B<rsub|s><rsup|h><around*|(|t|)>|)>|\|>*\<mathd\>t>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\||x<rsub|3>|\|>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|\||G<rsub|0><around*|(|x<rprime|'>|)>|\|>+<frac|<around*|\||x<rsub|3><rsup|2>|\|>|2>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|\||G<rsub|1><around*|(|x<rprime|'>|)>|\|>+<around*|\||x<rsub|3>|\|>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|(|<around*|\<\|\|\>|B|\<\|\|\>><rsub|\<infty\>>+C|)>.>>>>
+        <tformat|<table|<row|<cell|\<theta\>*<around*|\||d<around*|(|x<rprime|'>,x<rsub|3>|)>|\|>>|<cell|\<leqslant\>>|<cell|<big|int><rsub|0><rsup|x<rsub|3>><around*|\||\<cal-L\><around*|(|t;G<rsub|0>|)>|\|>+<around*|\||t*\<cal-L\><around*|(|t;G<rsub|1>|)>|\|>+<around*|\||\<cal-L\><around*|(|t;<sqrt|\<theta\>>*B<rsub|s><rsup|h><around*|(|t|)>|)>|\|>*\<mathd\>t>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\||x<rsub|3>|\|>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|\||G<rsub|0><around*|(|x<rprime|'>|)>|\|>+<frac|<around*|\||x<rsub|3><rsup|2>|\|>|2>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|\||G<rsub|1><around*|(|x<rprime|'>|)>|\|>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<around*|\||x<rsub|3>|\|>*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|(|<around*|\<\|\|\>|B|\<\|\|\>><rsub|\<infty\>>+C|)>.>>>>
       </eqnarray*>
 
       Therefore:
@@ -2666,7 +2711,7 @@
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<frac|1|h<rsup|2*\<alpha\>-2>>*W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-      y<rsup|h>|)>>|<cell|=>|<cell|<dfrac|1|2*h<rsup|2*\<alpha\>-2>>*<around*|[|Q<rsub|3><around*|(|x<rsub|3>,<tfrac|1|2>*<around*|[|<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|]>|)>+o<around*|(|<around*|\||<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|\|><rsup|2>|)>|]>>>|<row|<cell|>|<cell|=>|<cell|<dfrac|1|2>*Q<rsub|3><around*|(|x<rsub|3>,F<rsub|s>+B<rsub|s><rsup|h>|)>+o<around*|(|1|)>.>>>>
+      y<rsup|h>|)>>|<cell|=>|<cell|<dfrac|1|2*h<rsup|2*\<alpha\>-2>>*<around*|[|Q<rsub|3><around*|(|x<rsub|3>,<around*|[|<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|]>/2|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<around*|\<nobracket\>|<application-space|1em>+o<around*|(|<around*|\||<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|\|><rsup|2>|)>|]>>>|<row|<cell|>|<cell|=>|<cell|<dfrac|1|2>*Q<rsub|3><around*|(|x<rsub|3>,F<rsub|s>+B<rsub|s><rsup|h>|)>+o<around*|(|1|)>.>>>>
     </eqnarray*>
 
     Picking <math|d> such that <math|<around*|(|\<partial\><rsub|3>d\<otimes\>e<rsub|3>|)><rsub|s>=<around*|(|\<cal-L\><around*|(|x<rsub|3>,<wide|F|\<check\>><rsub|s><around*|(|x<rsub|3>|)>+<wide|B|\<check\>><rsup|h><rsub|s><around*|(|x<rsub|3>|)>|)>|)><rsub|s>>,
@@ -3710,7 +3755,8 @@
     </equation*>
   </proof>
 
-  <chapter|Properties and characterisation of minimisers>
+  <chapter|Properties and characterisation of
+  minimisers><label|chap:minimisers>
 
   In this third part we first develop a characterisation of minimisers for
   the lower and upper range of scalings in the following two theorems.
@@ -5155,11 +5201,12 @@
     </step>
   </proof>
 
-  <chapter|Discretisation of the interpolating theory>
+  <chapter|Discretisation of the interpolating theory><label|chap:numerics>
 
   \;
 
-  <appendix|Coda: Discretization of classical beam and plate models>
+  <appendix|Coda: Discretization of classical beam and plate
+  models><label|app:classical-models>
 
   After very briefly reviewing the setting and notation for finite element
   approximations using cubic Hermite elements and the coordinate
@@ -5823,8 +5870,8 @@
 
   For the discretisation we use an interior penalty method which imposes weak
   continuity of the normal derivatives across facets and enables the use of
-  non-conforming spaces (see e.g. <cite|brenner_interior_2005>). <todo|Why does
-  this make any sense at all for Hermite elements?> This results in the
+  non-conforming spaces (see e.g. <cite|brenner_interior_2005>). <todo|Why
+  does this make any sense at all for Hermite elements?> This results in the
   following weak formulation:
 
   <\problem>
@@ -6611,7 +6658,7 @@
 
   \;
 
-  <appendix|Auxiliary results>
+  <appendix|Auxiliary results><label|app:auxiliary>
 
   <section|Some elementary matrix properties>
 
@@ -7797,7 +7844,8 @@
     and the proof is complete.
   </proof>
 
-  <section|<math|\<Gamma\>>-convergence via maps>
+  <section|<math|\<Gamma\>>-convergence via
+  maps><label|sec:gamma-convergence-maps>
 
   To handle the difficulty of multiple domains of definition of the energies
   we employ a simple technical device of defining infimizing and recovery
@@ -7864,6 +7912,25 @@
   </lemma>
 
   <todo|Fundamental theorem about minimisers with this definition.>
+
+  <\remark>
+    <label|rem:assume-bounded-energy>For the computation of the lower bound,
+    we may suppose that the sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>>
+    has finite energy. Indeed, by passing to a subsequence
+    <math|<around*|(|y<rsup|h<rprime|'>>|)>\<subset\><around*|(|y<rsup|h>|)>>,
+    we have\ 
+
+    <\equation*>
+      <below|linf|h\<rightarrow\>0> F<rsup|h><around*|(|y<rsup|h>|)>=<below|lim|h<rprime|'>\<rightarrow\>0>
+      F<rsup|h><around*|(|y<rsup|h<rprime|'>>|)>
+    </equation*>
+
+    and since we want to show that the right hand side is greater or equal
+    than a finite value (the limit energy at <math|w>) we may assume that
+    there exists some <math|C\<gtr\>0> such that
+    <math|C\<gtr\>F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>> or
+    the estimate is trivial.
+  </remark>
 
   <\notation*>
     In the remainder of this section we consider proper functionals
@@ -8490,7 +8557,7 @@
   And in the same manner as above we conclude that this expression yields the
   derivative <math|\<partial\><rsub|v>I<around*|(|u,v,\<theta\>|)>>.
 
-  <appendix|Notation><label|sec:notation>
+  <appendix|Notation><label|app:notation>
 
   <todo|format all this>:
 
@@ -8767,9 +8834,9 @@
       <newblock><with|font-shape|italic|ArXiv:0907.1585 [math]>, jul
       2009.<newblock>
 
-      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervé Le
-      Dret<localize| and >Annie Raoult. <newblock>The nonlinear membrane
-      model as variational limit of nonlinear three-dimensional elasticity.
+      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervé Le Dret<localize|
+      and >Annie Raoult. <newblock>The nonlinear membrane model as
+      variational limit of nonlinear three-dimensional elasticity.
       <newblock><with|font-shape|italic|Journal de mathématiques pures et
       appliquées>, 74(6):549\U578, 1995.<newblock>
 
@@ -8780,10 +8847,10 @@
       California Institute of Technology, Pasadena, Reprint of the 1983
       edition<localize| edition>, 1994.<newblock>
 
-      <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald
-      Ornstein. <newblock>A non-inequality for differential operators in the
-      $l\B1$ norm. <newblock><with|font-shape|italic|Archive for Rational
-      Mechanics and Analysis>, 11(1):40\U49, jan 1962.<newblock>
+      <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald Ornstein.
+      <newblock>A non-inequality for differential operators in the $l\B1$
+      norm. <newblock><with|font-shape|italic|Archive for Rational Mechanics
+      and Analysis>, 11(1):40\U49, jan 1962.<newblock>
 
       <bibitem*|ØW10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>Ølgaard<localize|
       and >Garth<nbsp>N.<nbsp>Wells. <newblock>Optimizations for Quadrature
