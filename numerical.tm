@@ -22,7 +22,7 @@
   it can be said a significant swathe of finite element approaches focus on
   the Euler-Lagrange equations in their equivalent form in terms of the Airy
   stress function. The resulting system is of fourth order and can be solved
-  with conforming <math|H<rsup|2>> elements like Argyris or specifically
+  with conforming <math|C<rsup|1>> elements like Argyris or specifically
   taylored ones. To avoid the higher number of degrees of freedom,
   non-conforming methods can be used,<\footnote>
     See <cite|mallik_conforming_2016|mallik_nonconforming_2016> for
@@ -32,7 +32,9 @@
   <em|locking>, as briefly described in Section
   <reference|sec:fem-common-issues>. Some classical successful methods employ
   <math|C<rsup|0>>, Discrete Kirchhoff triangles (DKT), which we describe and
-  apply to simpler models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>.
+  apply to simpler models in Section <todo|<inactive|<reference|sec:classical-beam-plate-theories>>>,
+  but it is also possible to employ penalty methods with Lagrange elements
+  <cite|brenner_interior_2017>.
 
   A recent line of work, upon which we heavily build in this chapter, is that
   of <cite|bartels_approximation_2013|bartels_numerical_2016>. Here the
@@ -194,7 +196,7 @@
     grading (a different scaling of simplices as
     <math|\<varepsilon\>\<rightarrow\>0> along different directions). For
     even more general results, allowing for highly anisotropic, power- or
-    geometrically graded meshes see <cite|georgoulis_inverse-type_2008>. This
+    geometrically graded meshes see <cite|georgoulis_inversetype_2008>. This
     can be of interest in full 3D models of thin bodies, precisely to account
     for the different scalings of in-plane and out-of-plane deformations.
   </footnote>
@@ -788,7 +790,7 @@
       ><with|font-shape|italic|Universitext>. <newblock>Springer,
       2012.<newblock>
 
-      <bibitem*|Geo08><label|bib-georgoulis_inverse-type_2008>Emmanuil
+      <bibitem*|Geo08><label|bib-georgoulis_inversetype_2008>Emmanuil
       Georgoulis. <newblock>Inverse-type estimates on
       \<#210E\>\<#1D45D\>-finite element spaces and applications.
       <newblock><with|font-shape|italic|Mathematics of Computation>,

@@ -785,7 +785,7 @@
 
   although it does satisfy the growth condition from above for <math|p=2>. It
   is therefore of interest to relax conditions <eqref|eq:p-growth> in some
-  way, as was done in e.g. <cite|dal_maso_linearized_2002>.
+  way, as was done in e.g. <cite|dalmaso_linearized_2002>.
 
   Our framework essentially requires the energy <math|W<rsub|0>> to be frame
   invariant and bounded below by the distance to
@@ -1063,7 +1063,7 @@
   <cite|paroni_linear_2017>.
 
   Finally, although not an example of lower dimensional theory,
-  <cite|dal_maso_linearized_2002> is interesting for obtaining 3D linear
+  <cite|dalmaso_linearized_2002> is interesting for obtaining 3D linear
   elasticity from the non linear case, using the geometric rigidity result
   from <cite|friesecke_theorem_2002> (see below). This is done under a strong
   coercivity assumption (<math|p=2>) which is relaxed later in
@@ -1085,7 +1085,7 @@
     J<rsup|\<beta\>><rsub|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>+1>>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|\<nabla\>y|)>.
   </equation*>
 
-  <paragraph*|<math|\<beta\>=0>><cite|le_dret_nonlinear_1995> is the first
+  <paragraph*|<math|\<beta\>=0>><cite|ledret_nonlinear_1995> is the first
   derivation of a nonlinear plate theory, inspired on the work in
   <cite|acerbi_variational_1991>: a <dfn|large deformation>,<\footnote>
     After de-scaling deformations are <math|\<cal-O\><around*|(|h|)>>.
@@ -1191,7 +1191,7 @@
   <math|<around*|(|1+h<rsup|\<alpha\>>f|)>?>>.
 
   <paragraph*|<math|\<beta\>=4>>Very closely related to our work in an
-  interpolating theory (see <todo|Chapter...>), <cite|lewicka_foppl-von_2011>
+  interpolating theory (see <todo|Chapter...>), <cite|lewicka_fopplvon_2011>
   derive the von Kármán equations for prestressed plates. They assume the
   domains <math|\<Omega\><rsub|h>> to \Pundergo a growth process\Q, described
   by a smooth tensor <math|a<rsub|h>> with <math|det
@@ -1224,7 +1224,7 @@
   <cite|friesecke_hierarchy_2006>, is <cite|lewicka_infinite_2009>, which
   gathers known results for <math|\<beta\>\<geqslant\>2>. Closer to our
   interpolating theory, <cite|lewicka_models_2014> continue the work in
-  <cite|lewicka_foppl-von_2011> that we mentioned above and obtain a family
+  <cite|lewicka_fopplvon_2011> that we mentioned above and obtain a family
   of theories for residually strained thin shells parametrized by an
   additional \Pshallowness parameter\Q also in the von Kármán regime.
 
@@ -5823,7 +5823,7 @@
 
   For the discretisation we use an interior penalty method which imposes weak
   continuity of the normal derivatives across facets and enables the use of
-  non-conforming spaces (see e.g. <cite|brenner_$c^0$_2005>). <todo|Why does
+  non-conforming spaces (see e.g. <cite|brenner_interior_2005>). <todo|Why does
   this make any sense at all for Hermite elements?> This results in the
   following weak formulation:
 
@@ -7718,7 +7718,7 @@
   </theorem>
 
   Finally, we note that Korn's inequality does not hold for <math|p=1>
-  (<cite|ornstein_non-inequality_1962>).
+  (<cite|ornstein_noninequality_1962>).
 
   <section|Using Mackey convergence><label|sec:mackey>
 
@@ -8640,7 +8640,7 @@
       simple support. <newblock><with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
-      <bibitem*|BS05><label|bib-brenner_$c^0$_2005>Susanne<nbsp>C.<nbsp>Brenner<localize|
+      <bibitem*|BS05><label|bib-brenner_interior_2005>Susanne<nbsp>C.<nbsp>Brenner<localize|
       and >Li-Yeng Sung. <newblock>$c\B0$ interior penalty methods for fourth
       order elliptic boundary value problems on polygonal domains.
       <newblock><with|font-shape|italic|Journal of Scientific Computing>,
@@ -8683,7 +8683,7 @@
       <newblock><with|font-shape|italic|Communications on Pure and Applied
       Mathematics>, 59(6):830\U868, jun 2006.<newblock>
 
-      <bibitem*|DNP02><label|bib-dal_maso_linearized_2002>G.<nbsp>Dal Maso,
+      <bibitem*|DNP02><label|bib-dalmaso_linearized_2002>G.<nbsp>Dal Maso,
       M.<nbsp>Negri<localize|, and >D.<nbsp>Percivale. <newblock>Linearized
       Elasticity as \<gamma\>-Limit of Finite Elasticity.
       <newblock><with|font-shape|italic|Set-Valued Analysis>,
@@ -8739,7 +8739,7 @@
       multi-well energy functionals. <newblock><with|font-shape|italic|ArXiv:1308.0963
       [cond-mat]>, aug 2013. <newblock>ArXiv: 1308.0963.<newblock>
 
-      <bibitem*|LMP11><label|bib-lewicka_foppl-von_2011>Marta Lewicka,
+      <bibitem*|LMP11><label|bib-lewicka_fopplvon_2011>Marta Lewicka,
       L.<nbsp>Mahadevan<localize|, and >Mohammad<nbsp>Reza Pakzad.
       <newblock>The Föppl-von Kármán equations for plates with incompatible
       strains. <newblock><with|font-shape|italic|Proceedings of the Royal
@@ -8767,7 +8767,7 @@
       <newblock><with|font-shape|italic|ArXiv:0907.1585 [math]>, jul
       2009.<newblock>
 
-      <bibitem*|LR95><label|bib-le_dret_nonlinear_1995>Hervé Le
+      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervé Le
       Dret<localize| and >Annie Raoult. <newblock>The nonlinear membrane
       model as variational limit of nonlinear three-dimensional elasticity.
       <newblock><with|font-shape|italic|Journal de mathématiques pures et
@@ -8780,7 +8780,7 @@
       California Institute of Technology, Pasadena, Reprint of the 1983
       edition<localize| edition>, 1994.<newblock>
 
-      <bibitem*|Orn62><label|bib-ornstein_non-inequality_1962>Donald
+      <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald
       Ornstein. <newblock>A non-inequality for differential operators in the
       $l\B1$ norm. <newblock><with|font-shape|italic|Archive for Rational
       Mechanics and Analysis>, 11(1):40\U49, jan 1962.<newblock>
