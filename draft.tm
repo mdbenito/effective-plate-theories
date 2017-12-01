@@ -1700,7 +1700,7 @@
   </theorem>
 
   <subsection|The limit of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
-  for linear internal mismatch>
+  for linear internal mismatch><label|sec:linear-misfit-interpolating>
 
   To give some concrete examples of how <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
   looks like, we choose now
@@ -3758,8 +3758,23 @@
   <chapter|Properties and characterisation of
   minimisers><label|chap:minimisers>
 
-  In this third part we first develop a characterisation of minimisers for
-  the lower and upper range of scalings in the following two theorems.
+  In this third Chapter we pursue two goals: First we develop a
+  characterisation of minimisers for the lower and upper range of scalings
+  <math|\<alpha\>\<in\><around*|(|2,4|)>> and <math|\<alpha\>\<gtr\>4> in
+  Theorems <reference|thm:lki-minimizers> and <reference|thm:lvk-minimisers>.
+  The results indicate that the characteristic shapes are roughly cylinders
+  and paraboloids respectively. Together with the interpolating property of
+  the regime <math|\<alpha\>=4> (Section <reference|sec:gamma-convergence-interpolation>)
+  this leads us to conjecture that minimisers in this regime will experience
+  a stark qualitatively change for a critical value
+  <math|\<theta\><rsub|c>\<gtr\>0> of the parameter. As first investigations
+  in this direction, Section <reference|sec:structure-minimisers-interpolating>
+  includes uniqueness and global minimisation proofs for certain ranges of
+  <math|\<theta\>>.\ 
+
+  <section|Optimal configurations in the linearised regimes>
+
+  This first section is devoted to the proof of the following two theorems.
 
   <\theorem>
     <label|thm:lki-minimizers>The minimisers of
@@ -3776,7 +3791,7 @@
       F=0|}>
     </equation*>
 
-    and <math|Q<rsub|2><rsup|\<ast\>>> is given by Proposition
+    and <math|Q<rsub|2><rsup|\<ast\>>,F<rsub|0>> are given in Proposition
     <reference|pro:effective-q2bar>.
   </theorem>
 
@@ -3792,24 +3807,22 @@
     are arbitrary.
   </theorem>
 
-  <todo|Because of these results, we conjecture that the minimisers for
-  <math|\<cal-I\><rsup|\<theta\>><rsub|vK>> will ...>
-
-  <section|Optimal configurations in the linearised regimes>
-
-  This first section is devoted to the proof of Theorem
-  <reference|thm:lki-minimizers> and Theorem <reference|thm:lvk-minimisers>.
-  Following <cite|schmidt_plate_2007>, we first seek to compute a
-  representation of the form <math|<wide|Q|\<wide-bar\>><rsub|2>> which
-  dispenses with the minimum.
+  Mimicking <cite-detail|schmidt_plate_2007|Proposition 3.5> we first seek to
+  compute a representation of the form <math|<wide|Q|\<wide-bar\>><rsub|2>>
+  which dispenses with the minimum:
 
   <\proposition>
-    <dueto|<cite-detail|schmidt_plate_2007|Proposition
-    3.5>><label|pro:effective-q2bar>Let <math|<wide|Q|\<wide-bar\>><rsub|2>>
-    be given as in <eqref|eq:q2bar>. There exist a strictly convex quadratic
-    form <math|Q<rsub|2><rsup|\<ast\>>> over
-    <math|\<bbb-R\><rsup|2\<times\>2><rsub|sym>> and constants
-    <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>
+    <label|pro:effective-q2bar>Let <math|<wide|Q|\<wide-bar\>><rsub|2>> be
+    given as in <eqref|eq:q2bar>:
+
+    <\equation*>
+      <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
+      <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
+    </equation*>
+
+    There exist a strictly convex quadratic form
+    <math|Q<rsub|2><rsup|\<ast\>>> over <math|\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    and constants <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>
     such that:
 
     <\equation*>
@@ -3818,9 +3831,9 @@
     </equation*>
   </proposition>
 
-  An immediate consequence is that in the homogeneous case under a linear
-  misfit the linearised Kirchhoff energy reduces to a bending energy term as
-  the one in the von Kármán functionals:
+  An immediate consequence is that in the homogeneous case, the linearised
+  Kirchhoff energy reduces to a bending energy term as the one in the von
+  Kármán functionals (cf. Section <reference|sec:linear-misfit-interpolating>):
 
   <\corollary>
     <label|cor:lki-homogeneous>If <math|Q<rsub|2><around*|(|t,F|)>=Q<rsub|2><around*|(|F|)>>
@@ -3839,6 +3852,9 @@
     </equation*>
   </corollary>
 
+  For the proof of Proposition <reference|pro:effective-q2bar> we require the
+  following:
+
   <\lemma>
     <label|lem:momenta-of-M>Let <math|M<around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
     be positive definite for all <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
@@ -3854,7 +3870,7 @@
   </lemma>
 
   <\proof>
-    Let first <math|\<delta\><around*|(|t|)>\<assign\>inf
+    Define first <math|\<delta\><around*|(|t|)>\<assign\>inf
     <frac|x<rsup|\<top\>>*M<around*|(|t|)>*x|<around*|\||x|\|><rsup|2>>>, a
     measurable function with <math|\<delta\><around*|(|t|)>\<gtr\>0> for
     every \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>. Then
@@ -3866,22 +3882,26 @@
     with <math|\<delta\><rsub|0>\<gtr\>0>. Analogously:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*M<around*|(|t|)>*\<mathd\>t*x>|<cell|\<geqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<big|int><rsub|<around*|{|<frac*|1|3>\<less\><around*|\||t|\|>\<less\><frac*|1|2>|}>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|9>*\<delta\><rsub|0>*<around*|\||x|\|><rsup|2>.>>>>
+      <tformat|<table|<row|<cell|x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*M<around*|(|t|)>*\<mathd\>t*x>|<cell|\<geqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<big|int><rsub|<around*|{|<frac*|1|3>\<less\><around*|\||t|\|>\<less\><frac*|1|2>|}>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|9>*\<delta\><rsub|1>*<around*|\||x|\|><rsup|2>,>>>>
     </eqnarray*>
 
-    We now claim that in order to prove the last statement of the theorem,
-    one can assume that <math|M<rsub|0>=I>. Indeed, suppose we have proved
+    for some <math|\<delta\><rsub|1>\<gtr\>0>, and this concludes the proof
+    for <math|M<rsub|0>> and <math|M<rsub|2>>. We now claim that in order to
+    prove that <math|M<rsup|\<ast\>>> is positive definite, one can assume
+    that <math|M<rsub|0>=I>. Indeed, suppose we have proved that for a map
+    <math|t\<mapsto\><wide|M|~><around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
+    with <math|<wide|M|~><rsub|0>=I> and <math|<wide|M|~><around*|(|t|)>\<geqslant\><wide|\<delta\>|~>*I>\<gtr\>0
+    for every <math|t>, one has
 
-    <\equation*>
-      <wide|M|~><rsub|2>-<wide|M|~><rsub|1>*<wide|M|~><rsub|1>\<geqslant\>0,
-    </equation*>
+    <equation-lab|<label|eq:lem:momenta:assume><wide|M|~><rsub|2>-<wide|M|~><rsub|1>*<wide|M|~><rsub|1>\<geqslant\>0.|\<dagger\>>
 
-    whenever <math|<wide|M|~><around*|(|t|)>\<geqslant\><wide|\<delta\>|~>*I>\<gtr\>0
-    for every <math|t> and <math|<wide|M|~><rsub|0>=I>. If now
-    <math|M<around*|(|t|)>\<geqslant\>\<delta\>*I\<gtr\>0> is any positive
-    definite matrix function, its first moment <math|M<rsub|0>> is by the
-    arguments above positive definite and its inverse has a square root.
-    Because matrix order is preserved by conjugation we have:
+    Now let <math|M<around*|(|t|)>\<geqslant\>\<delta\>*I\<gtr\>0> be any
+    positive definite matrix function: by the preceding argument its first
+    moment <math|M<rsub|0>> is positive definite, so it has an inverse
+    <math|M<rsub|0><rsup|-1>> which has a \ positive definite square root
+    <math|M<rsub|0><rsup|-<frac*|1|2>>> (Proposition
+    <reference|pro:properties-positive-matrices>). Because matrix order is
+    preserved by conjugation we have the following equivalences:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|M<rsub|2>>|<cell|\<geqslant\>>|<cell|M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>>>|<row|<cell|\<Leftrightarrow\><application-space|1em>M<rsub|0><rsup|<frac*|-1|2>>*M<rsub|2>*M<rsub|0><rsup|<frac*|-1|2>>>|<cell|\<geqslant\>>|<cell|M<rsub|0><rsup|<frac*|-1|2>>*M<rsub|1>*M<rsub|0><rsup|<frac*|-1|2>>*M<rsub|0><rsup|<frac*|-1|2>>*M<rsub|1>*M<rsub|0><rsup|<frac*|-1|2>>>>|<row|<cell|\<Leftrightarrow\><application-space|1em><wide|M|~><rsub|2>>|<cell|\<geqslant\>>|<cell|<wide|M|~><rsub|1>*<wide|M|~><rsub|1>,>>>>
@@ -3889,7 +3909,8 @@
 
     where we defined <math|<wide|M|~><around*|(|t|)>\<assign\>M<rsub|0><rsup|<frac*|-1|2>>*M<around*|(|t|)>*M<rsub|0><rsup|<frac*|-1|2>>\<gtr\>0>
     and its moments in the obvious manner. In particular,
-    <math|<wide|M|~><rsub|0>=I> and the inequalities hold.
+    <math|<wide|M|~><rsub|0>=I>, the inequalities hold and the proof is
+    concluded.
 
     Assume therefore that we have some <math|M<around*|(|t|)>> such that
     <math|M<rsub|0>=I>. Motivated by a standard proof of the Cauchy-Schwarz
@@ -3907,7 +3928,7 @@
     </eqnarray*>
 
     Choosing <math|\<Lambda\>=M<rsub|1>> and using <math|M<rsub|0>=I> we
-    obtain the desired inequality.<\footnote>
+    obtain <eqref|eq:lem:momenta:assume>.<\footnote>
       Here is an alternative proof (Bernd's): Let
       <math|x\<in\>\<bbb-R\><rsup|n>> <math|x<rsup|\<top\>>*M<rsub|2>*x-x<rsup|\<top\>>*M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>*x=\<ldots\>>
       <todo|(cf. papel [29.4.2016-2])>.
@@ -3919,12 +3940,12 @@
 
     <\equation*>
       <wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
-      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
+      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,<text|
+      for >F\<in\>\<bbb-R\><rsup|2\<times\>2>.
     </equation*>
 
-    for <math|F\<in\>\<bbb-R\><rsup|2\<times\>2>>. Because
-    <math|Q<rsub|2><around*|(|F|)>=Q<rsub|2><around*|(|F<rsub|s>|)>> we may
-    restrict our attention to <math|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>.
+    Because <math|Q<rsub|2><around*|(|F|)>=Q<rsub|2><around*|(|F<rsub|s>|)>>
+    we may restrict our attention to <math|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>.
     From now on, we identify matrices <math|E=<around*|(|E<rsub|i\<nocomma\>j>|)><rsub|i,j=1><rsup|2>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
     with vectors in <math|\<bbb-R\><rsup|3>> via
 
@@ -3945,25 +3966,25 @@
     as well as the vectors
 
     <\equation*>
-      b<rsub|1>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*b<around*|(|t|)>,<application-space|1em>b<rsub|2>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*b<around*|(|t|)>
+      b<rsub|1>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t,<application-space|1em>b<rsub|2>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t
     </equation*>
 
     and the scalar
 
     <\equation*>
-      \<beta\><rsub|0>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>b<around*|(|t|)>*M<around*|(|t|)>*b<around*|(|t|)>.
+      \<beta\><rsub|0>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>b<around*|(|t|)>*M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t.
     </equation*>
 
     By Lemma <reference|lem:momenta-of-M>, <math|M<rsub|0>> and
     <math|M<rsub|2>> are positive definite. Now, because <math|E,F> are
-    independent of <math|t>
+    independent of <math|t>:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>>|<cell|=>|<cell|
-      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t;E|)>+t<rsup|2>*Q<rsub|2><around*|(|t;F|)>+Q<rsub|2><around*|(|t;<wide|B|\<check\>><around*|(|t|)>|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*t*Q<rsub|2><around*|[|t;E,F|]>+2*Q<rsub|2><around*|[|t;E,<wide|B|\<check\>><around*|(|t|)>|]>+2*t*Q<rsub|2><around*|[|t;F,<wide|B|\<check\>><around*|(|t|)>|]>>>|<row|<cell|>|<cell|=>|<cell|e<rsup|\<top\>>*M<rsub|0>*e+f<rsup|\<top\>>*M<rsub|2>*f+\<beta\><rsub|0>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*e<rsup|\<top\>>*M<rsub|1>*f+2*e\<cdot\>b<rsub|1>+2*f\<cdot\>b<rsub|2>>>|<row|<cell|>|<cell|=:>|<cell|q<rsub|2><around*|(|e,f,b|)>.>>>>
+      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|{|Q<rsub|2><around*|(|t;E|)>+t<rsup|2>*Q<rsub|2><around*|(|t;F|)>+Q<rsub|2><around*|(|t;<wide|B|\<check\>><around*|(|t|)>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*t*Q<rsub|2><around*|[|t;E,F|]>+2*Q<rsub|2><around*|[|t;E,<wide|B|\<check\>><around*|(|t|)>|]>>>|<row|<cell|>|<cell|>|<cell|<around*|\<nobracket\>|<application-space|1em>+2*t*Q<rsub|2><around*|[|t;F,<wide|B|\<check\>><around*|(|t|)>|]>|}>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|e<rsup|\<top\>>*M<rsub|0>*e+f<rsup|\<top\>>*M<rsub|2>*f+\<beta\><rsub|0>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*e<rsup|\<top\>>*M<rsub|1>*f+2*e\<cdot\>b<rsub|1>+2*f\<cdot\>b<rsub|2>>>|<row|<cell|>|<cell|=:>|<cell|q<rsub|2><around*|(|e,f,b|)>.>>>>
     </eqnarray*>
 
-    Consequently
+    We can then write
 
     <\equation*>
       <wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>=<below|min|e\<in\>\<bbb-R\><rsup|3>>
@@ -3981,29 +4002,28 @@
     </equation*>
 
     Substituting the value of <math|e<rsub|m>> into this expression we can
-    complete the square: for some vector <math|f<rsub|0>> we have
+    complete the square: for some vector <math|f<rsub|0>\<in\>\<bbb-R\><rsup|3>>
+    we have
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>>|<cell|=>|<cell|f<rsup|\<top\>>*<wide*|<around*|(|M<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>|)>|\<wide-squnderbrace\>><rsub|=:M<rsup|\<ast\>>>*f-2*b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*M<rsub|1>*f+2*f\<cdot\>b<rsub|2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>-b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*b<rsub|1>+\<beta\><rsub|0>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f-f<rsub|0>|)><rsup|\<top\>>*M<rsup|\<ast\>>*<around*|(|f-f<rsub|0>|)>-f<rsub|0><rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>+2*f<rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>-2*b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*M<rsub|1>*f+2*f\<cdot\>b<rsub|2>-b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*b<rsub|1>+\<beta\><rsub|0>.>>>>
     </eqnarray*>
 
     The matrix <math|M<rsup|\<ast\>>> is positive definite by Lemma
-    <reference|lem:momenta-of-M>, hence invertible. Now, grouping all
-    constants together into
+    <reference|lem:momenta-of-M>, hence invertible so we can choose
 
     <\equation>
-      <label|eq:def-lki-a0>a<rsub|0>\<assign\>-f<rsub|0><rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>-b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*b<rsub|1>+\<beta\><rsub|0>,
+      <label|eq:def-lki-f0>f<rsub|0>\<assign\><around*|(|M<rsup|\<ast\>>|)><rsup|-1>*<around*|(|M<rsub|1>*M<rsub|0><rsup|-1>*b<rsub|1>+b<rsub|2>|)>,
     </equation>
 
-    and choosing <math|f<rsub|0>> such that
-    <math|2*f<rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>-2*b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*M<rsub|1>*f+2*f\<cdot\>b<rsub|2>=0>,
-    i.e.
+    so that <math|2*f<rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>-2*b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*M<rsub|1>*f+2*f\<cdot\>b<rsub|2>=0>.
+    Then, grouping all constants together into
 
     <\equation>
-      <label|eq:def-lki-f0>f<rsub|0>\<assign\>M<rsup|\<ast\>><rsup|-1>*<around*|(|M<rsub|1>*M<rsub|0><rsup|-1>*b<rsub|1>+b<rsub|2>|)>,
+      <label|eq:def-lki-a0>a<rsub|0>\<assign\>-f<rsub|0><rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>-b<rsub|1><rsup|\<top\>>*M<rsub|0><rsup|-1>*b<rsub|1>+\<beta\><rsub|0>
     </equation>
 
-    we obtain
+    we obtain:
 
     <\equation*>
       <wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>=<around*|(|f-f<rsub|0>|)><rsup|\<top\>>*M<rsup|\<ast\>>*<around*|(|f-f<rsub|0>|)>+a<rsub|0>.
@@ -4030,11 +4050,23 @@
 
   where <math|Q<rsub|2><rsup|\<ast\>>> is a strictly convex quadratic form
   and <math|F<rsub|0>,a<rsub|0>> are constant functions of the moments of
-  <math|Q<rsub|2>> and <math|B>. We can now proceed with:
+  <math|Q<rsub|2>> and <math|B>. We can now proceed with the proof of the
+  first main theorem. The main difficulty lies in excluding the possibility
+  of constructing a minimiser by piecing together functions whose Hessian
+  belongs to the set <math|\<cal-N\>>, all with minimal energy but
+  consequently lacking a nice global structure. A careful analysis using the
+  representation of the Hessian <eqref|eq:thm:repr-matrix:hessian> from
+  Theorem <reference|thm:representation-matrix> shows that it must be
+  constant over <math|\<omega\>>, so that minimisers are (up to an affine
+  transformation) cylindrical.
 
   <\render-proof|Proof of Theorem <reference|thm:lki-minimizers>>
-    <dueto|<cite-detail|schmidt_plate_2007|Proposition 4.2>>Observe first
-    that <math|v> is a minimiser of <eqref|eq:lki-effective-functional> iff
+    <dueto|<cite-detail|schmidt_plate_2007|Proposition 4.2>>We observe first
+    that the set <math|\<cal-N\>=argmin <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
+    F=0|}>> is not empty because <math|F\<mapsto\>Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>>
+    is non-negative and strictly convex, but it also need not consist of just
+    one point because of the constraint. Note next that <math|v> is a
+    minimiser of <eqref|eq:lki-effective-functional> iff
     <math|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>\<in\>\<cal-N\>> for all
     <math|x<rprime|'>\<in\>\<omega\>>: On the one hand, every minimiser has
     finite energy and thus <math|\<nabla\><rsup|2>v> must be pointwise a.e.
@@ -4052,9 +4084,11 @@
       Q<rsub|2><rsup|\<ast\>><around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<less\>\<lambda\>*Q<rsub|2><rsup|\<ast\>><around*|(|F|)>+<around*|(|1-\<lambda\>|)>*Q<rsub|2><rsup|\<ast\>><around*|(|G|)>=m,
     </equation*>
 
-    where <math|m=min \ <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
-    F=0|}>>. Hence <math|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G\<nin\>\<cal-N\>>
-    or else <math|F,G> would not be minimisers. Because
+    where the number <math|m\<assign\>min
+    \ <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
+    F=0|}>> exists and is unique by convexity. Hence
+    <math|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G\<nin\>\<cal-N\>> or else
+    <math|F,G> would not be minimisers. Because
     <math|Q<rsub|2><rsup|\<ast\>>> attains a lower value here we must have
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<neq\>0>.
     But then it cannot be that <math|G=\<rho\>*F> for any scalar
@@ -4062,35 +4096,44 @@
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>=det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*\<rho\>*F|)>=C*det
     F=0>, a contradiction.
 
-    Consequently, we have in particular <math|0\<nin\>\<cal-N\>>. This
-    implies that there cannot be any bodies in the partition of
-    <math|\<omega\>>, since here <math|\<nabla\>v> is constant and for a
-    minimiser <math|\<nabla\><rsup|2>v=0> is excluded. Consider next a
-    covered domain <math|\<omega\><around*|(|\<gamma\>|)>> and use the
-    representation <eqref|eq:thm:repr-matrix:hessian>. We just proved:
+    Consequently, we have in particular <math|0\<nin\>\<cal-N\>>. Let now
+    <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
+    <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and recall the
+    definition of a <em|body> and how <math|\<nabla\>v> <em|partitions>
+    <math|\<omega\>> in the proof of Theorem
+    <reference|thm:representation-matrix>. We claim that there cannot be any
+    bodies in the partition of <math|\<omega\>>, because in these,
+    <math|\<nabla\>v> is constant and for a minimiser the condition
+    <math|\<nabla\><rsup|2>v=0> is excluded as we just saw that
+    <math|0\<nin\>\<cal-N\>>. Consider next a <em|covered domain>
+    <math|\<omega\><around*|(|\<gamma\>|)>> and use the representation
+    <eqref|eq:thm:repr-matrix:hessian>. We have proved that, pointwise:
 
     <\equation*>
       0\<neq\>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
     </equation*>
 
     Assume now <math|\<kappa\><around*|(|t<rsub|0>|)>\<neq\>0> for some
-    <math|t<rsub|0>>. By varying <math|s> we obtain linearly dependent
-    matrices <math|\<nabla\><rsup|2>v<around*|(|t<rsub|0>,s<rsub|1>|)>> and
-    <math|\<nabla\><rsup|2>v<around*|(|t<rsub|0>,s<rsub|2>|)>>. Because
-    <math|\<nabla\><rsup|2>v\<in\>\<cal-N\>> pointwise this cannot be, so the
-    curvature <math|\<kappa\>> must vanish and consequently
+    <math|t<rsub|0>>. By varying <math|s> we obtain distinct, linearly
+    dependent matrices <math|\<nabla\><rsup|2>v<around*|(|t<rsub|0>,s<rsub|1>|)>>
+    and <math|\<nabla\><rsup|2>v<around*|(|t<rsub|0>,s<rsub|2>|)>>. Because
+    <math|\<nabla\><rsup|2>v\<in\>\<cal-N\>> pointwise, this cannot be, so
+    that such a <math|t<rsub|0>> does not exist: the curvature
+    <math|\<kappa\>> vanishes everywhere and consequently
     <math|\<gamma\><rprime|'>> must be constant. Analogously,
     <math|<wide|\<lambda\>|~>> is also constant or again we would have points
     at which <math|\<nabla\><rsup|2>v> is linearly dependent. Since this
     holds locally around every <math|x<rprime|'>=\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>>,
     we obtain <math|\<nabla\><rsup|2>v<around*|(|t,s|)>\<equiv\>F<rsub|\<gamma\>>>
     on <math|\<omega\><around*|(|\<gamma\>|)>>. Now, since there are no
-    bodies, the arms in <math|\<omega\>> share common sides, so that
-    <math|\<nabla\><rsup|2>v\<equiv\>F> over all of <math|\<omega\>>.
+    bodies, the <em|arms> in <math|\<omega\>> share common sides, so that
+    <math|\<nabla\><rsup|2>v\<equiv\>F\<in\>\<cal-N\>> over all of
+    <math|\<omega\>>.
   </render-proof>
 
-  The case <math|\<alpha\>\<gtr\>3> is much easier because one can (and
-  therefore must) minimise the inner integral pointwise:
+  Jumping now to the regime <math|\<alpha\>\<gtr\>3>, we have a much more
+  straighforward proof because we do not have the dificulties in the
+  characterisation of the set <math|\<cal-N\>> that we have above:
 
   <\render-proof|Proof of Theorem <reference|thm:lvk-minimisers>>
     Note that we always have:
@@ -4120,8 +4163,8 @@
       \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<frac|<around*|\||\<omega\>|\|>|2>*q.
     </equation*>
 
-    <todo|Because we have minimised pointwise, any other minimiser must agree
-    with <math|u,v> a.e.>
+    Because we have minimised pointwise, any other minimiser must agree with
+    <math|u,v> a.e. and the proof is complete.
   </render-proof>
 
   <section|The structure of minimisers for
@@ -4254,12 +4297,12 @@
     ><with|math-display|false|<big|int><rsub|\<omega\>>> u=0.
   </equation>
 
-  <todo|Convexity helps in providing more precise estimates and in particular
-  the concrete value in <eqref|eq:domain-condition-injectivity>, but it
-  should be straightforward to remove it. Furthermore, condition
+  Convexity helps in providing more precise estimates and in particular the
+  concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
+  straightforward to remove it. Furthermore, condition
   <eqref|eq:domain-condition-injectivity> as it stands will only be necessary
-  later: for the next theorem the factor <math|<frac*|4|5>> is irrelevant.
-  And most likely for the one later on too, but my estimates are too crude.>
+  later: for the next theorem the precise factor is irrelevant.<todo|And most
+  likely for the one later on too, but my estimates are too crude.>
 
   The symmetry condition ensures that <math|<big|int><rsub|\<omega\>>x=<big|int><rsub|\<omega\>>\<nabla\>v<rsub|0>=0>,
   hence <math|v<rsub|0><around*|(|x<rprime|'>|)>=<frac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>\<in\>X<rsub|v>>,
@@ -6768,20 +6811,37 @@
   We say that a symmetric matrix <math|A\<in\>\<bbb-R\><rsup|n\<times\>n>> is
   <dfn|positive semidefinite> if <math|x<rsup|\<top\>>*A*x\<geqslant\>0> for
   all <math|x\<neq\>0>, and that it is <dfn|positive definite> if
-  <math|x<rsup|\<top\>>*A*x\<gtr\>0> for all <math|x\<neq\>0>. With this
-  condition we can define a partial order
+  <math|x<rsup|\<top\>>*A*x\<gtr\>0> for all <math|x\<neq\>0>. A matrix
+  <math|A> has a <dfn|square root> if there exists some matrix <math|B> such
+  that <math|B<rsup|\<top\>>*B=A>. For positive semidefinite matrices we can
+  define a partial order
 
   <\equation*>
     A\<geqslant\>B<text| iff >A-B<text| is positive semidefinite>.
   </equation*>
 
-  As we will see below, the Frobenius norm is monotone wrt. this order. A
-  matrix is positive definite, resp. semidefinite, iff all of its eigenvalues
-  are positive, resp. non-negative. A positive semidefinite matrix has at
-  least one <dfn|square root> (i.e. a matrix <math|B> such that
-  <math|B<rsup|\<top\>>*B=A>) and exactly one which itself positive
-  semidefinite. A positive definite matrix is invertible and its inverse is
-  itself invertible
+  As we will see below, the Frobenius norm is monotone wrt. this order.
+  Further properties are:
+
+  <\proposition>
+    <label|pro:properties-positive-matrices>Positive (semi-) definite
+    matrices.
+
+    <\enumerate>
+      <item>A matrix is positive definite, resp. semidefinite, iff all of its
+      eigenvalues are positive, resp. non-negative.
+
+      <item>A positive semidefinite matrix has at least one square root and
+      exactly one which itself positive semidefinite.
+
+      <item> A positive definite matrix is invertible and its inverse is
+      itself invertible.
+    </enumerate>
+  </proposition>
+
+  <\proof>
+    <todo|...>
+  </proof>
 
   Finally, we define the <dfn|absolute value> of
   <math|A\<in\>\<bbb-R\><rsup|n\<times\>n>> as the symmetric matrix:
@@ -7373,7 +7433,8 @@
 
   We first collect a few very elementary properties of quadratic forms, then
   prove three lemmas related to the elastic energy densities that we consider
-  and their linearisations.
+  and their linearisations. A <dfn|quadratic form> is a polynomial function
+  in several variables whose terms have all degree 2.
 
   <\proposition>
     <label|pro:elementary-quadratic-forms>Let
