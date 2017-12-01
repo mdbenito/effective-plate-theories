@@ -202,7 +202,7 @@
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|3.2|||22.5pt|>The structure of minimisers for
-        <with|mode|math|\<cal-I\><rsup|\<theta\>><rsub|vK>>
+        <with|mode|math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       </with>
     </cell>|<cell|<pageref|auto-24>>>>>>
@@ -1249,7 +1249,7 @@
   mismatch, the functional obtained is (see Appendix <reference|app:notation>
   for notation)
 
-  <equation-lab|<label|eq:intro:interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
+  <equation-lab|<label|eq:intro:interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x,|<math|\<star\>>>
 
   where <math|Q<rsub|2>> is the quadratic form of linear
@@ -1282,7 +1282,7 @@
   linearised von Kármán. As mentioned in the introduction, with some
   simplifications the interesting limit functional is of von Kármán type:
 
-  <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
+  <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.|<math|\<star\>>>
 
   After obtaining this one and related functionals in Section
@@ -1758,7 +1758,7 @@
   So that the limit energy is
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around|(|t;<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around|(|t;<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t;\<nabla\><rsup|2>
     v-I|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*Q<rsub|2><around*|[|t;<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
@@ -1771,7 +1771,7 @@
   By the previous computation the limit energy will be
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<alpha\><rsub|j>*Q<rsub|2><rsup|j><around*|(|\<nabla\><rsup|2>
     v-I|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|<sqrt|\<theta\>>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\><rsup|2>
@@ -4125,7 +4125,25 @@
   </render-proof>
 
   <section|The structure of minimisers for
-  <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>>
+  <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>><label|sec:structure-minimisers-interpolating>
+
+  The second main contribution of this chapter is a first study of the
+  properties of minimisers in the interpolating regime, \Pclose\Q to the
+  linearised von Kármán model. Natural subsequent steps along this line of
+  work, which we do not take here, are considering the regime
+  <math|\<theta\>\<rightarrow\>\<infty\>> and investigating the existence of
+  the conjectured critical value <math|\<theta\><rsub|c>>.
+
+  The first goal is showing existence and uniqueness for
+  <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
+  minimisers at <math|\<theta\>=0> are not unique. \ Indeed,
+  <math|\<cal-I\><rsup|0><rsub|v\<nospace\>K>> has minima at every
+  <math|<around*|(|u,v<rsub|0>|)>> with <math|u> arbitrary and
+  <math|v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>, as
+  can be readily checked by substituting.
+
+  The second goal is proving that in fact these minimisers are global by an
+  application of a Taylor expansion for a judiciously perturbed functional.
 
   <subsection|Existence and uniqueness for <math|\<theta\>\<ll\>1>>
 
@@ -4133,14 +4151,14 @@
   <math|w=<around*|(|u,v|)>> to the equation
 
   <\equation*>
-    D<rsub|w>\<space\>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|w;\<theta\>|)>=0
+    D<rsub|w>\<space\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w;\<theta\>|)>=0
   </equation*>
 
   as a function of <math|\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>> with
-  <math|\<cal-I\><rsup|\<theta\>><rsub|vK>> given by <eqref|eq:energy-btI>.
-  For technical reasons that will be aparent later (namely the application of
-  Poincaré's and Korn's inequalities) we must restrict the functions <math|w>
-  to lie in the Banach space
+  <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> given by
+  <eqref|eq:energy-btI>. For technical reasons that will be aparent later
+  (namely the application of Poincaré's and Korn's inequalities) we must
+  restrict the functions <math|w> to lie in the Banach space
 
   <\equation*>
     X\<assign\>X<rsub|u>\<times\>X<rsub|v>,
@@ -4154,25 +4172,22 @@
   (locally) unique function <math|\<phi\><around*|(|\<theta\>|)>>, starting
   for <math|\<theta\>=0> at <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>, such
   that every <math|\<phi\><around*|(|\<theta\>|)>\<in\>X> is a critical point
-  for <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>. However, lack of uniqueness
-  of minimizers at <math|\<theta\>=0> will thwart a direct application of the
-  implicit function theorem: Indeed, <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>
-  has minima at every <math|<around*|(|u,v<rsub|0>;0|)>> with
-  <math|u\<in\>X<rsub|u>> arbitrary and <math|v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>,
-  as can be readily checked by substituting. Furthermore, this problem
+  for <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>. However, lack of
+  uniqueness of minimisers at <math|\<theta\>=0> will thwart what would be a
+  natural application of the implicit function theorem. This problem
   manifests itself as a lack of injectivity of the first derivative at
   <math|<around*|(|u,v|)>\<in\>X> for <math|\<theta\>=0>, which from
   <eqref|eq:first-directional-derivative> we know to be
 
   <\equation*>
-    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;0|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>|]>=<frac|-1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>,
+    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;0|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>|]>=<frac|-1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>,
   </equation*>
 
-  and this vanishes at the same points <math|u\<in\>X<rsub|u>,v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>.
+  and this vanishes at every <math|u\<in\>X<rsub|u>,v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>.
   Because of this the equation
 
   <\equation*>
-    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|w;\<theta\>|)>=0<text|
+    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w;\<theta\>|)>=0<text|
     in >\<cal-L\><around*|(|X,\<bbb-R\>|)>
   </equation*>
 
@@ -4184,22 +4199,22 @@
   equations
 
   <\equation*>
-    <around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)>=0,<space|1em>\<partial\><rsub|v>
-    \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)>=0.
+    <around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0,<space|1em>\<partial\><rsub|v>
+    \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0.
   </equation*>
 
   These equations are equivalent to <math|D<rsub|w>
-  \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v,\<theta\>|)>=0> for any
-  <math|\<theta\>\<gtr\>0> and by an application of the implicit function
-  theorem around a specific point <math|<around*|(|u<rsub|0>,v<rsub|0>,0|)>>
-  we determine the existence of a solution function
-  <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
+  \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v,\<theta\>|)>=0>
+  for any <math|\<theta\>\<gtr\>0> and by an application of the implicit
+  function theorem around a specific point
+  <math|<around*|(|u<rsub|0>,v<rsub|0>,0|)>> we determine the existence of a
+  solution function <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
   <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>,U\<times\>V\<subset\>X>
   open, <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> and
-  <math|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>,\<partial\><rsub|v>|)>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>.
-  Then we have <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>
+  <math|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>,\<partial\><rsub|v>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>.
+  Then we have <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>
   for <math|\<theta\>\<gtr\>0> because of the equivalence mentioned and
-  <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|\<phi\><around*|(|0|)>,0|)>=0>
+  <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|0|)>,0|)>=0>
   by the choice of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>.
 
   In the sequel we will need the following:
@@ -4259,7 +4274,7 @@
     <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
 
     <\equation*>
-      D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
+      D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
       for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>.
     </equation*>
   </theorem>
@@ -4284,28 +4299,28 @@
 
       <\equation*>
         <around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>
-        \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)><around*|[|\<varphi\>|]>=<around*|\<langle\>|<value|grs>
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)><around*|[|\<varphi\>|]>=<around*|\<langle\>|<value|grs>
         u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<grs>
         \<varphi\>|\<rangle\>>,
       </equation*>
 
       <\equation*>
-        \<partial\><rsub|v> \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)><around*|[|\<varphi\>|]>=\<theta\>*<around*|\<langle\>|<value|grs>
+        \<partial\><rsub|v> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)><around*|[|\<varphi\>|]>=\<theta\>*<around*|\<langle\>|<value|grs>
         u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
         v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.
       </equation*>
 
       Here the operator <math|<around*|(|<frac|1|\<theta\>>*\<partial\><rsub|u>|)>
-      \<cal-I\><rsup|\<theta\>><rsub|vK>> is independent of <math|\<theta\>>
-      and therefore (the right hand side) makes sense even if
-      <math|\<theta\>=0>. We observe first that, for any fixed value of
+      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is independent of
+      <math|\<theta\>> and therefore (the right hand side) makes sense even
+      if <math|\<theta\>=0>. We observe first that, for any fixed value of
       <math|\<theta\>\<geqslant\>0>, solving the system
 
       <\equation*>
         <choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>
-        \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)>>|<cell|=>|<cell|0,>|<cell|<text|in
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>>|<cell|=>|<cell|0,>|<cell|<text|in
         >\<cal-L\><around*|(|X<rsub|u>,\<bbb-R\>|)>,>>|<row|<cell|\<partial\><rsub|v>
-        \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)>>|<cell|=>|<cell|0,>|<cell|<text|in
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>>|<cell|=>|<cell|0,>|<cell|<text|in
         >\<cal-L\><around*|(|X<rsub|v>,\<bbb-R\>|)>,>>>>>
       </equation*>
 
@@ -4328,8 +4343,8 @@
 
       Finally, solving <math|f<around*|(|u,v;\<theta\>|)>=0> for
       <math|\<theta\>\<gtr\>0> is equivalent to solving <math|D<rsub|w>
-      \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u,v;\<theta\>|)>=0> as we
-      desired.
+      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
+      as we desired.
     </step>
 
     <\step|A zero and the derivative of <math|f>>
@@ -4834,20 +4849,20 @@
   derivative. We set
 
   <\equation*>
-    <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>\<assign\>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u<rsub|0>+<tfrac|u|\<theta\>>,v|)>
+    <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<tfrac|u|\<theta\>>,v|)>
   </equation*>
 
   and then <math|<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-  is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>> if and
-  only if <math|<around|(|u<rsub|0>+<wide|u|~><rsub|\<theta\>>/\<theta\>,<wide|v|~><rsub|\<theta\>>|)>>
-  is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>. In other
-  words, if <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>> is a
-  minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>, then
+  is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  if and only if <math|<around|(|u<rsub|0>+<wide|u|~><rsub|\<theta\>>/\<theta\>,<wide|v|~><rsub|\<theta\>>|)>>
+  is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>. In
+  other words, if <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>> is
+  a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, then
   <math|<wide|u|~><rsub|\<theta\>>=\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>>
   and <math|<wide|v|~><rsub|\<theta\>>=v<rsub|\<theta\>>> minimize
-  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>. For the specific case
-  of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the new minimizer for
-  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>
+  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>. For the
+  specific case of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the new
+  minimizer for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
 
   <\equation>
     <label|eq:minimizer-rescaled-shifted-I><wide|w|~><rsub|0>\<assign\><around*|(|<wide|u|~><rsub|0>,<wide|v|~><rsub|0>|)>=<around*|(|0,v<rsub|0>|)>.
@@ -4856,29 +4871,29 @@
   <\theorem>
     <label|thm:loc-min-are-glob>There exists <math|\<theta\><rsub|c>\<gtr\>0>
     such that for every <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>,
-    every minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>,
-    and consequently of <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>, is a
-    global minimizer.
+    every minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
+    and consequently of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>,
+    is a global minimizer.
   </theorem>
 
   <\proof>
     We proceed in three steps. First we prove that there exists some
     <math|\<theta\><rsub|c>\<gtr\>0> such that
-    <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>>,
+    <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>,
     with <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>> as defined in
     <eqref|eq:minimizer-rescaled-shifted-I> is positive definite for all
     <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> and we use this
     to determine a neighbourhood of <math|<wide|w|~><rsub|0>> where (local)
-    minimizers of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>> will be
-    global. Then we consider the case of points close to one such minimizer
-    and finally that of those far away. We will need the first two
-    derivatives of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>:
+    minimizers of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+    will be global. Then we consider the case of points close to one such
+    minimizer and finally that of those far away. We will need the first two
+    derivatives of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>:
 
-    By the chain rule, <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
+    By the chain rule, <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
     and:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|D\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|u,v|)><around*|[|\<varphi\>,\<psi\>|]>>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
+      <tformat|<table|<row|<cell|D\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)><around*|[|\<varphi\>,\<psi\>|]>>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
       u<rsub|0>+<tfrac|1|\<theta\>>*<grs>
       u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<value|grs>
       \<varphi\>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+\<theta\>*<around*|\<langle\>|<value|grs>
@@ -4892,7 +4907,7 @@
 
     <\eqnarray*>
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em><frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-      D\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|u+\<varepsilon\>*\<varphi\><rsub|2>,v+\<varepsilon\>*\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|=>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<around*|\<langle\>|<tfrac|1|\<theta\>>*<grs>
+      D\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u+\<varepsilon\>*\<varphi\><rsub|2>,v+\<varepsilon\>*\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|=>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<around*|\<langle\>|<tfrac|1|\<theta\>>*<grs>
       \<varphi\><rsub|2>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>,<value|grs>
       \<varphi\><rsub|1>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+<around*|\<langle\>|<grs>
       \<varphi\><rsub|2>+\<theta\>*<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>,|\<nobracket\>><around*|\<nobracket\>|<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|1>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+\<theta\>*<around*|\<langle\>|<grs>
@@ -4900,7 +4915,7 @@
       \<psi\><rsub|1>|\<rangle\>>.>>>>
     </eqnarray*>
 
-    <\step|<math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>>
+    <\step|<math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>
     is positive definite for <math|\<theta\>\<gtr\>0> small enough>
       Observe first that it is enough to prove the statement for arguments
       <math|\<Phi\>\<assign\><around*|(|\<varphi\>,\<psi\>|)>> such that
@@ -4909,17 +4924,17 @@
       show that there exists some <math|c<rsub|0>\<gtr\>0> such that
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>\<geqslant\>c<rsub|0>,
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>\<geqslant\>c<rsub|0>,
       </equation*>
 
       for all <math|\<theta\>> in some interval and all <math|\<Phi\>> of the
       given form. For general <math|\<Phi\>\<in\>X> the result follows by
       linearity. For brevity, we will sometimes write
-      <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>>.
+      <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>>.
       We start proving the preceding estimate by evaluating:
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<frac|1|\<theta\>>*<around*|\<langle\>|<grs>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<frac|1|\<theta\>>*<around*|\<langle\>|<grs>
         \<varphi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|a|)>>+<wide*|2*<around*|\<langle\>|<value|grs>
         \<varphi\>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|b|)>>+<wide*|\<theta\>*<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|c|)>><space|1em>>>|<row|<cell|>|<cell|>|<cell|<space|1em><wide*|+\<theta\>*<around*|\<langle\>|<value|grs>
         u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>,\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|d|)>>+<wide*|<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
@@ -4991,7 +5006,7 @@
       computations together we have:
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\><wide*|<around*|(|<frac|m|\<theta\>>-M|)>|\<wide-squnderbrace\>><rsub|<around*|(|1|)>>*K+<wide*|<frac|m|12>-M*<frac|d<rsup|4>|\<mathpi\><rsup|2>>|\<wide-squnderbrace\>><rsub|<around*|(|2|)>>-<frac|\<theta\>|4>*M*<around*|(|d<rsup|4>+C<rsub|s>|)>.
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\><wide*|<around*|(|<frac|m|\<theta\>>-M|)>|\<wide-squnderbrace\>><rsub|<around*|(|1|)>>*K+<wide*|<frac|m|12>-M*<frac|d<rsup|4>|\<mathpi\><rsup|2>>|\<wide-squnderbrace\>><rsub|<around*|(|2|)>>-<frac|\<theta\>|4>*M*<around*|(|d<rsup|4>+C<rsub|s>|)>.
       </equation*>
 
       In order to have a positive lower bound, the factor <math|(1)> leads to
@@ -5011,11 +5026,11 @@
       and we obtain a constant <math|c<rsub|0>\<gtr\>0>
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>,
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>,
       </equation*>
 
       uniformly in <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>.
-      Because <math|D<rsup|2>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>
+      Because <math|D<rsup|2>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
       is a continuous map <math|X\<rightarrow\>\<cal-L\><around*|(|X\<times\>X,\<bbb-R\>|)>>,
       there exists some <math|\<eta\>=\<eta\><around*|(|\<theta\><rsub|c>|)>\<gtr\>0>
       such that for all <math|w=<around*|(|u,v|)>\<in\>X> with
@@ -5023,12 +5038,12 @@
       one has
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>\<geqslant\>c<rsub|0>/2,
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\>c<rsub|0>/2,
       </equation*>
 
       for all <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>. From
       now on, we let <math|<wide|w|~><rsub|\<theta\>>=<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-      be a local minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>
+      be a local minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
       with
 
       <\equation-lab|<label|eq:thm:loc-min-are-glob:1><around*|\<\|\|\>|<wide|w|~><rsub|\<theta\>>-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<leqslant\>\<eta\>/3>
@@ -5047,15 +5062,15 @@
       With a Taylor expansion we see:
 
       <\equation*>
-        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>=<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<wide*|D\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>
-        <around*|[|w-<wide|w|~><rsub|\<theta\>>|]>|\<wide-squnderbrace\>><rsub|=\<space\>0>+<frac|1|2>*D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|z|)>\<space\><around*|[|w-<wide|w|~><rsub|\<theta\>>,w-<wide|w|~><rsub|\<theta\>>|]>,
+        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>=<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<wide*|D\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>
+        <around*|[|w-<wide|w|~><rsub|\<theta\>>|]>|\<wide-squnderbrace\>><rsub|=\<space\>0>+<frac|1|2>*D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<space\><around*|[|w-<wide|w|~><rsub|\<theta\>>,w-<wide|w|~><rsub|\<theta\>>|]>,
       </equation*>
 
       where <math|z\<in\><around*|{|\<alpha\>*w+<around*|(|1-\<alpha\>|)>*<wide|w|~><rsub|\<theta\>>:\<alpha\>\<in\><around*|[|0,1|]>|}>>.
       Notice that this segment is in the <math|\<eta\>>-ball around
       <math|<wide|w|~><rsub|\<theta\>>> since
       <math|<around*|\<\|\|\>|z-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>\<leqslant\><around*|\<\|\|\>|z-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>+<around*|\<\|\|\>|<wide|w|~><rsub|\<theta\>>-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<leqslant\><around*|\<\|\|\>|w-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>+\<eta\>/3\<leqslant\>\<eta\>>,
-      and consequently <math|D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|z|)>\<geqslant\>c<rsub|0>/2>.
+      and consequently <math|D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<geqslant\>c<rsub|0>/2>.
 
       <big-figure|<with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.450003gw|0.69998gh>>|gr-geometry|<tuple|geometry|0.632605par|0.382501par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
       yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>|Minimizers
@@ -5069,20 +5084,20 @@
       Substituting in the Taylor expansion above we obtain
 
       <\equation*>
-        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>\<geqslant\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<frac|c<rsub|0>|4>*<around*|\<\|\|\>|w-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X><rsup|2>\<gtr\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>,
+        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<frac|c<rsub|0>|4>*<around*|\<\|\|\>|w-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X><rsup|2>\<gtr\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>,
       </equation*>
 
       as desired. In terms of the original energy
-      <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>, this means:
+      <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, this means:
 
       <\equation*>
-        \<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u<rsub|0>+<tfrac|u|\<theta\>>,v|)>\<gtr\>\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u<rsub|0>+<tfrac|<wide|u|~><rsub|\<theta\>>|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>=:\<cal-I\><rsup|\<theta\>><rsub|vK><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>,
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<tfrac|u|\<theta\>>,v|)>\<gtr\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<tfrac|<wide|u|~><rsub|\<theta\>>|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>=:\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>,
       </equation*>
 
       where we know that <math|w<rsub|\<theta\>>=<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<assign\><around*|(|u<rsub|0>+<tfrac|<wide|u|~><rsub|\<theta\>>|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-      is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|vK>> because
-      <math|<wide|w|~><rsub|\<theta\>>=<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>=<around*|(|\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>,v<rsub|0>|)>>
-      is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>>.
+      is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      because <math|<wide|w|~><rsub|\<theta\>>=<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>=<around*|(|\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>,v<rsub|0>|)>>
+      is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>.
       Recalling that <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>>, we
       can rewrite condition <eqref|eq:thm:loc-min-are-glob:1> for the
       minimizer in terms of <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
@@ -5129,23 +5144,23 @@
       inequality <eqref|eq:Poincaré-convex>:
 
       <\equation*>
-        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>\<geqslant\><frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v-I|\<rangle\>>\<geqslant\><frac|m|24>*<around*|\<\|\|\>|\<nabla\><rsup|2><around*|(|v-v<rsub|0>|)>|\<\|\|\>><rsub|0><rsup|2>\<geqslant\>C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>.
+        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\><frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v-I|\<rangle\>>\<geqslant\><frac|m|24>*<around*|\<\|\|\>|\<nabla\><rsup|2><around*|(|v-v<rsub|0>|)>|\<\|\|\>><rsub|0><rsup|2>\<geqslant\>C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>.
       </equation*>
 
       To compare this with the energy at <math|<wide|w|~><rsub|0>> we add and
-      subtract <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>=<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
+      subtract <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>=<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
       u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>=C<around*|(|Q<rsub|2>,\<omega\>|)>>:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<frac|\<eta\><rsup|2>|9>-<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
-        u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>>>|<row|<cell|>|<cell|\<gtr\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>,<htab|5mm><text|for
-        >\<theta\><text| small enough,><htab|5mm>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>,>>>>
+        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<frac|\<eta\><rsup|2>|9>-<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
+        u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>>>|<row|<cell|>|<cell|\<gtr\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>,<htab|5mm><text|for
+        >\<theta\><text| small enough,><htab|5mm>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>,>>>>
       </eqnarray*>
 
       where the last line is due to the fact that
       <math|<wide|w|~><rsub|\<theta\>>> minimizes
-      <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>> over the ball
-      <math|B<rsub|<frac|2|3>*\<eta\>><around*|(|<wide|w|~><rsub|\<theta\>>|)>>.
+      <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> over the
+      ball <math|B<rsub|<frac|2|3>*\<eta\>><around*|(|<wide|w|~><rsub|\<theta\>>|)>>.
 
       <no-indent><with|font-shape|italic|Case 2:
       <math|<around*|\<\|\|\>|v-v<rsub|0>|\<\|\|\>><rsub|2>\<less\>\<eta\>/3>:>
@@ -5158,7 +5173,7 @@
       We can now estimate the energy for <math|w> as follows:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
+        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
         u<rsub|0>+<tfrac|1|\<theta\>>*<value|grs>
         u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|\<rangle\>>+<frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v-I|\<rangle\>>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2*\<theta\>>*<around*|\<langle\>|<value|grs>
         u|\<rangle\>>+<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
@@ -5186,18 +5201,18 @@
       </eqnarray*>
 
       Now plug this back into the previous estimate and insert
-      <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>=<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
+      <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>=<frac|\<theta\>|2>*<around*|\<langle\>|<value|grs>
       u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>=\<theta\>*C<around*|(|Q<rsub|2>,\<omega\>|)>>:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|w|)>>|<cell|\<geqslant\>>|<cell|<frac|1|4*\<theta\>>*<around*|\<langle\>|<value|grs>
-        u|\<rangle\>>-<frac|\<theta\>|2>*C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>/9>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*\<eta\><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*\<eta\><rsup|2>|)>-\<theta\>*C<around*|(|Q<rsub|2>,\<omega\>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*<around*|(|\<eta\><rsup|2>+1|)>|)>>>|<row|<cell|>|<cell|\<gtr\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|0>|)>,<htab|5mm><text|for
-        >\<theta\><text| small enough>,<htab|5mm>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>.>>>>
+        <tformat|<table|<row|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>|<cell|\<geqslant\>>|<cell|<frac|1|4*\<theta\>>*<around*|\<langle\>|<value|grs>
+        u|\<rangle\>>-<frac|\<theta\>|2>*C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>/9>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*\<eta\><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*\<eta\><rsup|2>|)>-\<theta\>*C<around*|(|Q<rsub|2>,\<omega\>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>+C<around*|(|Q<rsub|2>,\<omega\>|)>*<around*|(|<tfrac|1|\<theta\>>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1><rsup|2>-\<theta\>*<around*|(|\<eta\><rsup|2>+1|)>|)>>>|<row|<cell|>|<cell|\<gtr\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>,<htab|5mm><text|for
+        >\<theta\><text| small enough>,<htab|5mm>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>.>>>>
       </eqnarray*>
 
       As above, the last line holds because <math|<wide|w|~><rsub|\<theta\>>>
-      minimizes <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK>> in a
-      <math|<frac|2|3>*\<eta\>>-neighbourhood of itself.
+      minimizes <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      in a <math|<frac|2|3>*\<eta\>>-neighbourhood of itself.
     </step>
   </proof>
 
