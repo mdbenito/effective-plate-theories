@@ -7,10 +7,10 @@
 
   Our goal in this chapter is to study the qualitative behaviour of
   minimisers in the interpolating regime (see <todo|Section
-  <inactive|<reference|>>>) for an isotropic energy density which is
+  <inactive|<reference|sec:>>>) for an isotropic energy density which is
   homogeneous along the out-of-plane component (see Section
-  <inactive|<reference|sec:limit-for-isotropic-energy>>), and empirically
-  test the conjectured existence of a critical value
+  <inactive|<reference|sec:limit-for-isotropic-energy>>), and experimentally
+  evaluate the conjectured existence of a critical value
   <math|\<theta\><rsub|c>\<gtr\>0> for which the symmetry of minimisers is
   \Pstrongly\Q broken. We will not develop a full theoretical analysis, but
   instead provide some empirical evidence supporting our qualitative claims
@@ -19,12 +19,13 @@
   As can only be expected from a topic originating in structural mechanics,
   numerical methods for plate models are a vast field with and as such a
   comprehensive review falls well beyond the scope of this thesis. However,
-  it can be said a significant swathe of finite element approaches focus on
-  the Euler-Lagrange equations in their equivalent form in terms of the Airy
-  stress function. The resulting system is of fourth order and can be solved
-  with conforming <math|C<rsup|1>> elements like Argyris or specifically
-  taylored ones. To avoid the higher number of degrees of freedom,
-  non-conforming methods can be used,<\footnote>
+  it can be said that a significant swathe of finite element approaches focus
+  on the Euler-Lagrange equations in their equivalent form in terms of the
+  <em|Airy stress function> <cite-detail|howell_applied_2008|Ÿ2.6.2>. The
+  resulting system is of fourth order and can be solved with conforming
+  <math|C<rsup|1>> elements like Argyris or specifically taylored ones. To
+  avoid the higher number of degrees of freedom, non-conforming methods can
+  be used,<\footnote>
     See <cite|mallik_conforming_2016|mallik_nonconforming_2016> for
     particular instances of a conforming and a non-conforming method
     respectively, as well as recent literature reviews.
@@ -108,12 +109,20 @@
   <math|z<rsub|\<varepsilon\>>> are close to gradients.
 
   Assume from now on that <math|\<omega\>> is a polygonal domain. For fixed
-  <math|\<varepsilon\>\<gtr\>0>, define a <dfn|shape-regular>
-  (<todo|Definition <inactive|<reference|>>> <todo|or should I use
-  quasi-uniform?>) triangulation <math|\<cal-T\><rsub|\<varepsilon\>>> of
-  <math|\<omega\>> with triangles <math|T> of uniformly bounded diameter
-  <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>. The goal is to
-  solve
+  <math|\<varepsilon\>\<gtr\>0>, introduce a <dfn|shape-regular>
+  triangulation <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>>
+  with triangles <math|T> of uniformly bounded diameter
+  <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>. We assume
+  additionally that the mesh <math|\<cal-T\><rsub|\<varepsilon\>>> is
+  <dfn|quasi-uniform>: there exists <math|c\<gtr\>0> such that
+  <math|c<rsup|-1>*\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>
+  for all <math|\<varepsilon\>\<gtr\>0> and all
+  <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>.<\footnote>
+    \ Note that this does not allow for arbitrary local refinements or
+    grading (a different scaling of simplices as
+    <math|\<varepsilon\>\<rightarrow\>0> along different directions). However
+    the fact that this is suboptimal is not our concern here.
+  </footnote> The goal is to solve
 
   <\problem>
     <label|prob:discrete-vk>Compute minimisers for the discrete energy
@@ -185,17 +194,10 @@
     whole triangulation yields the desired estimate.
   </proof>
 
-  The following fact is also classical, see e.g. <cite|ciarlet_finite_1990>
-  for a more general result and <cite|bartels_numerical_2015> for a proof in
-  <math|m=1>. We say that the mesh <math|\<cal-T\><rsub|\<varepsilon\>>> is
-  <dfn|quasi-uniform> if there exists <math|c\<gtr\>0> such that
-  <math|c<rsup|-1>*\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>
-  for all <math|\<varepsilon\>\<gtr\>0> and all
-  <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>.<\footnote>
-    \ Note that this does not allow for arbitrary local refinements or
-    grading (a different scaling of simplices as
-    <math|\<varepsilon\>\<rightarrow\>0> along different directions). For
-    even more general results, allowing for highly anisotropic, power- or
+  The following fact is also classical. For a proof see e.g.
+  <cite|ciarlet_finite_1990> in a more general setting and
+  <cite|bartels_numerical_2015> for the case <math|m=1>.<\footnote>
+    For even more general results, allowing for highly anisotropic, power- or
     geometrically graded meshes see <cite|georgoulis_inversetype_2008>. This
     can be of interest in full 3D models of thin bodies, precisely to account
     for the different scalings of in-plane and out-of-plane deformations.
@@ -415,12 +417,19 @@
       <math|A<rsub|\<varepsilon\>>\<rightharpoonup\>A> in <math|L<rsup|2>>.
       Analogously <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z>
       and <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> also in
-      <math|L<rsup|2>>. Now, for fixed <math|\<mu\><rsub|0>> we have that
+      <math|L<rsup|2>>. <todo|WAIT: <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\>0> for
+      all <math|\<varepsilon\>>! What's with the <math|\<mu\><rsub|0>>? I can
+      just drop the term.>
+
+      Now, for fixed <math|\<mu\><rsub|0>> we have that
       <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>\<mu\><rsub|0>> for
       <math|\<varepsilon\>> sufficiently small and by the w.s.l.s.c. of all
-      integrals involved (<math|Q<rsub|2>> being finite and convex
-      <inactive|<cite|dacorogna_direct_2007>>, <todo|but move all these
-      statements about w.s.l.s.c. to a lemma somewhere>),
+      integrands involved (<math|Q<rsub|2>> being finite and convex
+      <cite|dacorogna_direct_2007>)<\footnote>
+        <todo|but move all these statements about w.s.l.s.c. to a lemma
+        somewhere>.
+      </footnote>,
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<below|linf|\<varepsilon\>\<rightarrow\>0>
@@ -464,21 +473,83 @@
   </proof>
 
   The final ingredient of this subsection is a proof that sequences with
-  bounded energy are precompact. An application of
-  <todo|<inactive|<reference|lem:gamma-convergence-minimisers>>> then
-  provides convergence of global minimisers.
+  bounded energy are (weakly) precompact. An application of Lemma
+  <inactive|<reference|lem:gamma-convergence-minimisers>> then provides
+  convergence of global minimisers. <todo|FIXME: change spaces above too?
+  change the implementation? Lagrange multipliers?> In order for this to
+  work, we need to assume conditions in the space which provide Korn and
+  Poincaré inequalities. We can do this using functions with zero mean, etc.
+  as we do in Section <inactive|<reference|sec:minimisers>>, but including
+  these conditions in the discrete spaces is not entirely evident. One way is
+  by using Lagrange multipliers,but <todo|I'm not sure about the theory
+  because the problem is not convex, so standard saddle-point theory won't
+  apply. Or will it?>
 
   <\theorem>
     <dueto|Compactness><label|thm:discrete-vk-compactness>Let
     <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
-    be a sequence with bounded energy. Then there exist
-    <math|u\<in\>U,z\<in\>Z> such that <math|P<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>|)>\<rightharpoonup\>u>
-    and <math|P<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|z<rsub|\<varepsilon\>>|)>\<rightharpoonup\>z>.
-    <todo|sort of>
+    be a sequence in <math|<around*|(|V<rsub|\<varepsilon\>>\<cap\><around*|{|g:<big|int>g=0|}>|)><rsup|2>>
+    with bounded energy. Then there exist <math|u\<in\>W<rsup|1,2>,z\<in\>Z>
+    such that <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u> and
+    <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z>. in <math|W<rsup|1,2>>.
   </theorem>
 
   <\proof>
-    \;
+    As above, let <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>,
+    and set <math|<around*|\<\|\|\>|F|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<assign\><big|int>Q<rsub|2><around*|(|F|)>>.
+    Making use of Lemma <reference|lem:numerical-integration>, we can also
+    substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>.
+    With this notation, the sequence having bounded energy means:
+
+    <\equation*>
+      <frac|\<theta\>|2>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+<frac|1|24>*<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\>C.
+    </equation*>
+
+    Now, all terms being non-negative, by the properties of <math|Q<rsub|2>>
+    (Lemma <inactive|<reference|lem:q2-scalar-product>>) we have
+    <math|<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>>\<leqslant\>C>,
+    and consequently, by Poincaré's inequality
+
+    <\equation*>
+      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<leqslant\>C.
+    </equation*>
+
+    We have then a subsequence (not relabeled) weakly converging in
+    <math|W<rsup|1,2>> to some <math|z\<in\>W<rsup|1,2>>. In particular
+    <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z> in
+    <math|L<rsup|2>> and <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl
+    z>. But also\ 
+
+    <\equation*>
+      \<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\>C\<Rightarrow\>curl
+      z<rsub|\<varepsilon\>>\<rightarrow\>0<text| in >L<rsup|2>,
+    </equation*>
+
+    and therefore <math|curl z=0>, i.e. <math|z\<in\>Z>. Analogously, for the
+    sequence <math|u<rsub|\<varepsilon\>>> we can use
+    <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>=<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4><rsup|4>>
+    to bound
+
+    <\equation*>
+      <around*|\<\|\|\>|<value|grs> u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>-<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|0,4>\<leqslant\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<leqslant\>C.
+    </equation*>
+
+    By Lemma <inactive|<reference|lem:chap3-korn-poincare>>, the Sobolev
+    embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> and the bound on
+    <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>> we
+    then have
+
+    <\equation*>
+      <around*|\<\|\|\>|u<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|1,2>\<lesssim\><around*|\<\|\|\>|<value|grs>
+      u<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\>1+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|0,4>\<lesssim\>1+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|1,2>\<leqslant\>C.
+    </equation*>
+
+    The sequence <math|<around*|(|u<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
+    is therefore also weakly precompact in
+    <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> and the proof
+    is complete.
   </proof>
 
   <section|Discrete gradient flow>
@@ -501,7 +572,7 @@
     </eqnarray*>
 
     is the Fréchet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
-    Given <math|w<rsub|\<varepsilon\>><rsup|0>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
+    Given <math|w<rsub|\<varepsilon\>><rsup|0>=<around*|(|u<rsub|\<varepsilon\>><rsup|0>,v<rsub|\<varepsilon\>><rsup|0>|)>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
     the sequence defined as
 
     <\equation*>
@@ -511,10 +582,10 @@
     with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>\<times\>\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
     such that
 
-    <\equation*>
-      <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)><rsub|\<cal-S\>>=-F<rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
+    <\equation>
+      <label|eq:discrete-gradient-descent><around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)><rsub|\<cal-S\>>=-F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
       for all >\<xi\><rsub|\<varepsilon\>>\<in\>\<cal-S\><rsup|2>\<times\>\<cal-S\><rsup|2>
-    </equation*>
+    </equation>
 
     and <math|\<alpha\><rsup|j>> determined with line search is energy
     decreasing. A line search means computing the maximal
@@ -532,14 +603,22 @@
   <\proof>
     For the computation of <math|F<rsup|\<theta\>><rsub|\<varepsilon\>>> see
     Appendix <inactive|<reference|sec:>>, where we work with analogous
-    functionals. To see that the iteration is energy decreasing, compute
+    functionals. To see that the iteration is energy decreasing use
+    <eqref|eq:discrete-gradient-descent> to compute
 
     <\equation*>
       <frac|\<mathd\>|\<mathd\>\<alpha\>>
-      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|d<rsub|\<varepsilon\>><rsup|j>|)>=-<around*|(|d<rsup|j><rsub|\<varepsilon\>>,d<rsup|j><rsub|\<varepsilon\>>|)><rsub|\<cal-S\>>\<leqslant\>0.
     </equation*>
 
-    Existence of <math|\<alpha\><rsub|j>\<gtr\>0>.
+    The existence of <math|\<alpha\><rsub|j>\<gtr\>0> is guaranteed as long
+    as <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>\<in\>C<rsup|2><around*|(|V<rsub|\<varepsilon\>><rsup|2>|)>>
+    because then we can perform a Taylor expansion and use again
+    <eqref|eq:discrete-gradient-descent>:
+
+    <\equation*>
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)>=J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<alpha\><rsub|j>*<around*|\<\|\|\>|d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|\<cal-S\>>+\<cal-O\><around*|(|\<alpha\><rsup|2>|)>.
+    </equation*>
   </proof>
 
   <\remark>
@@ -549,7 +628,7 @@
     only guaranteed to converge to some local minimiser
     <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>. Lacking some means of
     tracking a particular <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> as
-    <math|\<varepsilon\>\<rightarrow\>0>, there isn't much one can do to
+    <math|\<varepsilon\>\<rightarrow\>0>, there is not much one can do to
     prove that our method actually approximates the true global minimisers of
     <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>, even if it were known that a
     global optimum existed (which we only know for <math|\<theta\>\<ll\>1>,
@@ -571,38 +650,42 @@
   <section|Experimental results>
 
   For the implementation of the discretisation discussed, we employ a vanilla
-  <name|FEniCS> installation without the extensions described in the
+  <name|FEniCS> installation without our extensions described in the
   appendices, since we do not require special finite elements.
 
   We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a polygonal
-  approximation of the unit ball with <todo|number of nodes> and employ no
-  body forces nor boundary conditions and set several initial conditions. The
-  space <math|V<rsub|\<varepsilon\>>> has <todo|number of dofs>. For this
-  domain we use as a simple measure of symmetry the quotient of the lengths
-  of the principal axes.
+  approximation of the unit ball with <todo|number of nodes> and try several
+  initial conditions. We apply no body forces but fix one cell to interior
+  cell <todo|to force the value of the free constants>. The space
+  <math|V<rsub|\<varepsilon\>>> has <todo|number of dofs>. For this domain we
+  use as a simple measure of symmetry the quotient of the lengths of the
+  principal axes. We implement a general <math|Q<rsub|2>> for isotropic
+  homogeneous material with the two <todo|(scaled)> Lamé constants set to
+  those of steel at standard conditions. We compute minimisers for increasing
+  values of <math|\<theta\>> and examine the symmetry of the final solution
+  as well as its energy <todo|but since <math|\<theta\>> increases linearly,
+  it is expected that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also
+  does, could I factor this out?>
 
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
-  <big-figure||Initialising with zero deformation.
-  <math|\<theta\>=,\<mu\>=>.>
+  <big-figure|<inactive|<image|img/|1par|||>>|Initialising with zero
+  deformation.>
 
   The second initial condition tested is an orthotropically skewed
-  paraboloid. We then compute minimisers for increasing values of
-  <math|\<theta\>> and examine the symmetry of the final solution as well as
-  its energy <todo|but since <math|\<theta\>> increases linearly, it is
-  expected that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also does,
-  could I factor this out?>.
+  paraboloid.
 
-  <big-figure|<image|img/vk-theta100-curl1-dirichlet1cell-elementp1.eps|1par|||>|A
-  pringle. <math|\<theta\>=100,\<mu\>=1>, one cell fixed, <math|P<rsub|1>>
-  elements. <math|Q<rsub|2><around*|(|F|)>=<around*|\||F|\|><rsup|2>>.>
+  <big-figure|<inactive|<image|img/|1par|||>>|A pringle.>
 
   For the third initial condition we pick an undulating plane, akin to a
   curtain, with the addition of a fixed side. <todo|It is expected that
   wrinkles appear, etc... Will I see locking?>
+
+  <big-figure|<inactive|<image|img/|1par|||>>|Not your average household
+  curtain.>
 
   <subsection|The critical value of <math|\<theta\>>>
 
@@ -610,11 +693,12 @@
   symmetry as described. The evolution as <math|\<theta\>> grows is depicted
   in Figure <inactive|<reference|>>.
 
-  <big-figure||Symmetry of the minimiser as a function of <math|\<theta\>>.
-  <math|\<mu\>> is set to <math|\<theta\>/100>.>
+  <big-figure|<inactive|<image|img/|1par|||>>|Symmetry of the minimiser as a
+  function of <math|\<theta\>>. <math|\<mu\>> is set to
+  <math|\<theta\>/100>.>
 
-  <big-figure||Deviation from the constraint as a function of
-  <math|\<theta\>>.>
+  <big-figure|<inactive|<image|img/|1par|||>>|Deviation from the constraint
+  as a function of <math|\<theta\>>.>
 
   <section|Common issues with finite element methods for
   plates><label|sec:fem-common-issues>
@@ -740,11 +824,11 @@
 
   <subsection|Consequences for our discretisation>
 
-  <todo|Doubtful: Our particular choice of function spaces is safe
-  because...>Since we are only interested in the displacements and not the
-  stresses, we try to alleviate any possible locking by using quadratic
-  elements <todo|does this even make any sense?>. What about Lagrange
-  multiplier stuff, see the fenics shells stuff.
+  <todo|Doubtful: Our particular discretisation is safe because we don't
+  solve for displacements and their derivatives simultaneously>. We try to
+  alleviate any possible locking by using quadratic elements <todo|does this
+  even make any sense?>. <todo|What about Lagrange multiplier stuff, see the
+  fenics shells project>.
 
   Note however that our simulations cannot suffer from Babu²ka's paradox
   since we do not prescribe boundary conditions.
