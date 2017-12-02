@@ -1273,6 +1273,34 @@
   <eqref|eq:intro:interpolating-functional>. To compute (local) minimisers we
   use a standard discrete gradient flow <cite|bartels_numerical_2015>.
 
+  <section|Acknowledgements>
+
+  It is hard to show due gratitude without being cheesy, bear with me in this
+  few paragraphs.
+
+  First and foremost, I am deeply indebted to the mollifier, for being so
+  smooth. Only with its constant patience (equal to 1) and increasing focus
+  has it been possible to flatten the wrinkles in this work.
+
+  Then of course, I owe my advisor: for his unrelenting confidence since he
+  welcomed me in his group, for proposing such an interesting problem, for
+  his unassuming guidance and the many hours he has spent holding my
+  mathematical hand through this tortuous path, thanks. This is a debt that I
+  will never be able to repay. So I won't try, ha!
+
+  Many of the hard moments and feelings of despondency have also dissipated
+  thanks to the cheerfulness and healthy outlook of my colleagues, to whom I
+  am grateful for so many good moments and such an enjoyable workplace.
+
+  But it has been the unyielding support, the companionship and intellectual
+  crutches of Ana, my partner in life and everything which have kept me on
+  track, no matter what.
+
+  Also: <TeXmacs> rulez!
+
+  And special thanks to the nice folks at the <name|DFG>, who paid my bills
+  for two years. So long, and thanks for all the fish!
+
   <chapter|A hierarchy of multilayered plate models><label|chap:hierarchy>
 
   The focus of this section is the derivation via
