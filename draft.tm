@@ -1913,11 +1913,11 @@
       are uniformly bounded in <math|L<rsup|2>> by invariance of the norm by
       rotations:
 
-      <\equation>
-        <label|eq:Gh-bounded><around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>=h<rsup|1-\<alpha\>>*<around*|\<\|\|\>|<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
-        y<rsup|h>-I|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>=h<rsup|1-\<alpha\>>*<around*|\<\|\|\>|\<nabla\><rsub|h>
-        y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C.
-      </equation>
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>>|<cell|=>|<cell|h<rsup|1-\<alpha\>>*<around*|\<\|\|\>|<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
+        y<rsup|h>-I|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>>>|<row|<cell|>|<cell|=>|<cell|h<rsup|1-\<alpha\>>*<around*|\<\|\|\>|\<nabla\><rsub|h>
+        y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C.<eq-number><label|eq:Gh-bounded>>>>>
+      </eqnarray*>
 
       \ Now, by the frame invariance of <math|W<rsup|h><around*|(|x<rsub|3>,\<cdot\>|)>>
 
@@ -1989,7 +1989,7 @@
       <math|<value|chi*><rsup|h>> <em|converge in the Mackey topology> to 1,
       see Appendix <reference|sec:mackey>. Indeed
       <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-\<varepsilon\>>|}>|\|>\<rightarrow\>0<text|
-      as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C>
+      as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C>
       uniformly. Consequently (Lemma <reference|lem:using-mackey-convergence>)
       we have
 
@@ -2073,7 +2073,7 @@
       </equation*>
 
       But then, because <math|A<rsup|h>> converges weakly in
-      <math|L<rsup|2>>, we have <math|<around*|\<\|\|\>|<value|chi*><rsup|h>*A<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>><rsup|2>\<leqslant\>C>
+      <math|L<rsup|2>>, we have <math|<around*|\<\|\|\>|<value|chi*><rsup|h>*A<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>><rsup|2>\<leqslant\>C>
       and
 
       <\equation*>
@@ -2159,8 +2159,8 @@
       <math|<around*|\||\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>|\|>\<leqslant\><big|int><rsub|\<omega\>><big|int><rsub|I>Q<rsub|2><around*|(|x<rsub|3>,-<wide|B|\<check\>><rsub|s>-x<rsub|3>*\<nabla\><rsup|2>
       v+<wide|B|\<check\>><rsub|s>|)>\<leqslant\><big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,x<rsub|3>*\<nabla\><rsup|2>
       v|)>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
-      v|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
-      v|\<\|\|\>><rsub|2,\<omega\>>>, where we extended <math|v> by zero
+      v|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
+      v|\<\|\|\>><rsub|2,2,\<omega\>>>, where we extended <math|v> by zero
       outside <math|\<omega\>> and used the assumption that <math|Q<rsub|3>>
       is bounded uniformly in <math|x<rsub|3>> together with Proposition
       <reference|pro:elementary-quadratic-forms>.
@@ -2625,7 +2625,7 @@
         h*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|\||d<around*|(|x<rprime|'>,x<rsub|3>|)>|\|>*\<mathd\>x<rsub|3>\<leqslant\>h*C*<around*|\<\|\|\>|\<cal-L\>|\<\|\|\>><rsub|\<infty\>>*<around*|(|<around*|\||G<rsub|0><around*|(|x<rprime|'>|)>|\|>+<around*|\||G<rsub|1><around*|(|x<rprime|'>|)>|\|>+1|)>
       </equation*>
 
-      and we have <math|<around*|\<\|\|\>|u<rsup|h>-u|\<\|\|\>><rsub|0,\<omega\>>\<rightarrow\>0>
+      and we have <math|<around*|\<\|\|\>|u<rsup|h>-u|\<\|\|\>><rsub|0,2,\<omega\>>\<rightarrow\>0>
       because <math|G<rsub|i>\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>.
       Next, differentiating wrt. <math|x<rprime|'>> and using again that
       <math|\<cal-L\><around*|(|t;\<cdot\>|)>> is linear we see
@@ -2782,7 +2782,7 @@
     equipped with the product norm
 
     <\equation*>
-      <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X<rsub|u>\<times\>X<rsub|v>>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,\<omega\>><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,\<omega\>><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>.
+      <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X<rsub|u>\<times\>X<rsub|v>>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,2><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>.
     </equation*>
   </definition>
 
@@ -3283,7 +3283,7 @@
     </equation*>
 
     so that, using <eqref|eq:thm:upper-bound-vk-to-lki> and the fact that, by
-    the Sobolev embeddings <math|<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|L<rsup|2>>=<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|L<rsup|4>><rsup|2>>
+    the Sobolev embeddings <math|<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>>
     is bounded, we have
 
     <\eqnarray*>
@@ -4578,7 +4578,7 @@
       <math|X<rsub|v>> yields:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>|<cell|\<leqslant\>>|M*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>>|<row|<cell|>|<cell|<above|\<leqslant\>|<around*|(|\<ast\>|)>>>|<cell|2*M*<around*|\<\|\|\>|\<nabla\>v<rsub|0>|\<\|\|\>><rsub|\<infty\>,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|2*M*d<rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<frac|2*M*d<rsup|4>|\<mathpi\><rsup|2>>*<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
+        <tformat|<table|<row|<cell|<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>|<cell|\<leqslant\>>|M*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>>|<row|<cell|>|<cell|<above|\<leqslant\>|<around*|(|\<ast\>|)>>>|<cell|2*M*<around*|\<\|\|\>|\<nabla\>v<rsub|0>|\<\|\|\>><rsub|0,\<infty\>,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|2*M*d<rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<frac|2*M*d<rsup|4>|\<mathpi\><rsup|2>>*<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
       </eqnarray*>
 
       We plug these estimates into <eqref|eq[th:ift]:injectivity> to obtain
@@ -4697,9 +4697,9 @@
     is bounded below by Lemma <reference|lem:korn-poincaré>. Therefore it has
     an inverse over its range, <math|<value|grs><rsup|-1>:SG<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>,
     which is bounded because <math|<around*|\<\|\|\>|<grs>
-    u|\<\|\|\>><rsub|0>\<geqslant\>C*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1>=C*<around*|\<\|\|\>|<value|grs><rsup|-1>
-    <value|grs> u|\<\|\|\>><rsub|1>> for every <math|u\<in\>X<rsub|u>> and
-    then <math|<around*|\<\|\|\>|<value|grs><rsup|-1>u|\<\|\|\>><rsub|\<cal-L\><around*|(|\<omega\>G<rsub|u>,X<rsub|u>|)>>\<leqslant\>C<rsup|-1>>.
+    u|\<\|\|\>><rsub|0,2>\<geqslant\>c<rsub|0>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>=c<rsub|0>*<around*|\<\|\|\>|<value|grs><rsup|-1>
+    <value|grs> u|\<\|\|\>><rsub|1,2>> for every <math|u\<in\>X<rsub|u>> and
+    then <math|<around*|\<\|\|\>|<value|grs><rsup|-1>\<cdot\>|\<\|\|\>><rsub|\<cal-L\><around*|(|L<rsup|2><around*|(|\<omega\>|)>,X<rsub|u>|)>>\<leqslant\>c<rsub|0><rsup|-1>>.
     Let now <math|<value|grs> u<rsub|n>\<in\>SG<rsub|u>> converge to some
     <math|v> in <math|L<rsup|2>>. We have
     <math|u<rsub|n>=<value|grs><rsup|-1> <value|grs>
@@ -4961,8 +4961,8 @@
     is positive definite for <math|\<theta\>\<gtr\>0> small enough>
       Observe first that it is enough to prove the statement for arguments
       <math|\<Phi\>\<assign\><around*|(|\<varphi\>,\<psi\>|)>> such that
-      <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|1>=1> and
-      <math|<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2>=1>, i.e. we want to
+      <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|1,2>=1> and
+      <math|<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2,2>=1>, i.e. we want to
       show that there exists some <math|c<rsub|0>\<gtr\>0> such that
 
       <\equation*>
@@ -8139,7 +8139,7 @@
 
     <\equation*>
       <around*|\<\|\|\>|\<nabla\><rsub|h>
-      <wide|y|~><rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-1>.
+      <wide|y|~><rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-1>.
     </equation*>
 
     By the invariance of the norm by rotations this means
@@ -8153,7 +8153,7 @@
     Furthermore,
 
     <\equation*>
-      <around*|\<\|\|\>|R<rsup|h>-I|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-2>.
+      <around*|\<\|\|\>|R<rsup|h>-I|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-2>.
     </equation*>
 
     Finally there exists a subsequence (not relabelled) such that for the
@@ -8197,11 +8197,11 @@
     such that
 
     <equation-lab|<label|eq:ident-strain-cond-Rh><around*|\<\|\|\>|\<nabla\><rsub|h>
-    y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-1>|<math|\<star\>>>
+    y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-1>|<math|\<star\>>>
 
     and
 
-    <equation-lab|<label|eq:ident-strain-cond-I><around*|\<\|\|\>|R<rsup|h>-I|\<\|\|\>><rsub|0,\<Omega\><rsub|1>>\<leqslant\>C*h.|<math|\<dagger\>>>
+    <equation-lab|<label|eq:ident-strain-cond-I><around*|\<\|\|\>|R<rsup|h>-I|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C*h.|<math|\<dagger\>>>
 
     Then:
 
@@ -8705,8 +8705,7 @@
   bilinear form <math|Q<around*|[|\<cdot\>,\<cdot\>|]>>.
 
   <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|k,p,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|W<rsup|k,p><around*|(|\<Omega\>|)>>>.
-  We will omit the domain when it is clear from the context and sometimes the
-  exponent <math|p=2>. In particular <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|0,2,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|0,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|L<rsup|2><around*|(|\<Omega\>|)>>>.
+  We will omit the domain when it is clear from the context.
 
   <math|\<mu\>,\<lambda\>> are the Lamé constants of an isotropic
   hyperelastic material.
