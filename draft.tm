@@ -934,30 +934,30 @@
     elastic plate theories, see <cite|arnold_range_2002>.
   </footnote>
 
-  At the core of both classical and current engineering approaches for the
-  derivation of lower dimensional models it the technique of making
-  principled a priori kinematical assumptions defining the structure of
-  admissible displacement and stress fields. Through great physical
-  intuition, theories like e.g. Bernoulli and Timoshenko beams, (linear /
-  nonlinear) Kirchhoff-Love, Reissner and Midlin and von Kármán plate
-  theories were developed and have been in use for over a century.
+  There are essentially two methods to arrive at lower dimensional theories.
+  At the core of both classical and current engineering approaches is the
+  technique of making principled a priori kinematical assumptions defining
+  the structure of admissible displacement and stress fields. Through great
+  physical intuition, theories like e.g. Bernoulli and Timoshenko beams,
+  (linear / nonlinear) Kirchhoff-Love, Reissner and Midlin and von Kármán
+  plate theories were developed and have been in use for over a century.
 
-  From a mathematician's point of view and starting from the classical
-  equations of continuum mechanics at least two classical approaches for the
-  derivation of lower dimensional theories for plates exist
-  <cite|ciarlet_mathematical_1997>:
+  The other approach, perhaps more natural from a mathematician's point of
+  view is to derive the theories from the classical equations of continuum
+  mechanics. Within this mindset two classical techniqes for plates have been
+  used <cite|ciarlet_mathematical_1997>:
 
   <\itemize-dot>
     <item>Direct estimation of the difference between 3D solutions and some
     given 2D solution by means of embeddings or restrictions. This was done
     in the context of linear elasticity around the 1950-1970s.
 
-    <item>Formal asymptotic method: starting from a weak formulation of the
-    equations, in a (formal) series expansion of 3D displacements in terms of
-    the (dimensionless) thickness of the plate <math|h>, higher order terms
-    are discarded and <math|h> is sent to <math|0>. Then convergence of the
-    \Pleading term of the expansion\Q <math|u<rsub|h>\<rightarrow\>u> is
-    proved.
+    <item>Formal asymptotic method: starting from an Ansatz based on physical
+    intuition or existing theories in engineering, a (formal) series
+    expansion of 3D displacements in terms of the (dimensionless) thickness
+    of the plate <math|h> is made. Higher order terms are discarded and
+    <math|h> is sent to <math|0>. Then convergence of the \Pleading term of
+    the expansion\Q <math|u<rsub|h>\<rightarrow\>u> is proved.
   </itemize-dot>
 
   An obvious mathematical question is that of rigorous justification of
@@ -972,7 +972,8 @@
     under given potentials. From this discrete setting limits are computed
     which directly lead to many continuous theories. For a linear example see
     <cite|schmidt_derivation_2009>.
-  </footnote>
+  </footnote> This is the path followed in the recent literature and here as
+  well.
 
   <section|Justifying lower dimensional theories>
 
@@ -1000,9 +1001,10 @@
   <math|P<rsub|r>>, this method does not provide any fine estimates on the
   proximity of <math|u<rsub|0>> to <math|u<rsub|r>> (or of <math|P<rsub|0>>
   to <math|P<rsub|r>> for that matter).<\footnote>
-    Other the following \Ptrivial\Q one: if the real problem <math|P<rsub|r>>
-    is included in the sequence <math|<around*|(|P<rsub|h>|)><rsub|h\<rightarrow\>0>>,
-    \ i.e. <math|r=h<rsup|<around*|(|r|)>>> for some
+    Other than the following \Ptrivial\Q one: if the real problem
+    <math|P<rsub|r>> is included in the sequence
+    <math|<around*|(|P<rsub|h>|)><rsub|h\<rightarrow\>0>>, \ i.e.
+    <math|r=h<rsup|<around*|(|r|)>>> for some
     <math|h<rsup|<around*|(|r|)>>\<ll\>1>, then
     <math|<around*|\<\|\|\>|u<rsub|r>-u<rsub|0>|\<\|\|\>>\<leqslant\><around*|\<\|\|\>|u<rsub|r>-u<rsub|h<rsup|<around*|(|r|)>>>|\<\|\|\>>+<around*|\<\|\|\>|u<rsub|h<rsup|<around*|(|r|)>>>-u<rsub|0>|\<\|\|\>>=<around*|\<\|\|\>|u<rsub|h<rsup|<around*|(|r|)>>>-u<rsub|0>|\<\|\|\>>\<less\>\<varepsilon\>>
     if <math|h<rsup|<around*|(|r|)>>> is small enough.
