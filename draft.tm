@@ -5909,14 +5909,15 @@
   The final ingredient of this subsection is a proof that sequences with
   bounded energy are (weakly) precompact. The ideas of Appendix
   <reference|sec:gamma-convergence-maps> then show convergence of global
-  minimisers. <todo|FIXME: change spaces above too? change the
-  implementation? Lagrange multipliers?> In order for this to work, we need
-  to assume conditions in the space which provide Korn and Poincaré
-  inequalities. We can do this using functions with zero mean, etc. as we do
-  in Chapter <reference|chap:minimisers>, but including these conditions in
-  the discrete spaces is not entirely evident. One way is by using Lagrange
-  multipliers,but <todo|I'm not sure about the theory because the problem is
-  not convex, so standard saddle-point theory won't apply. Or will it?>
+  minimisers. In order for this to work, we need to assume conditions in the
+  space which provide Korn and Poincaré inequalities. We can do this using
+  functions with zero mean, etc. as we do in Chapter
+  <reference|chap:minimisers>, but including these conditions in the discrete
+  spaces is not entirely evident. <todo|FIXME: change spaces above too?
+  change the implementation? Lagrange multipliers? Quotient space over
+  <math|\<bbb-R\>>?> One way is by using Lagrange multipliers,but <todo|I'm
+  not sure about the theory because the problem is not convex, so standard
+  saddle-point theory won't apply. Or will it?>
 
   <\theorem>
     <dueto|Compactness><label|thm:discrete-vk-compactness>Let
@@ -6272,11 +6273,11 @@
   After very briefly reviewing the setting and notation for finite element
   approximations using cubic Hermite elements and the coordinate
   transformation they require, we detail some aspects of our implementation
-  for the <name|FEniCS><\footnote>
+  for the <name|FEniCS> library <cite|alnaes_fenics_2015|logg_automated_2012>
+  and finish with their application to Euler-Bernoulli beams and linear
+  Kirchhoff plates.<\footnote>
     We employ version <tt|2017.2.0.dev>.
-  </footnote> library <cite|alnaes_fenics_2015|logg_automated_2012> and
-  finish with their application to Euler-Bernoulli beams and linear Kirchhoff
-  plates.
+  </footnote>
 
   <section|Setting>
 
@@ -6284,7 +6285,7 @@
   <dfn|physical domain>) and a <dfn|triangulation>
   <math|\<cal-T\><rsub|\<varepsilon\>>>, partitioning <math|\<omega\>> in
   triangles such that no vertex lies in the interior of any edge
-  (<cite-detail|brenner_mathematical_2008|Ÿ3.3.11>). The triangulation is
+  <cite-detail|brenner_mathematical_2008|Ÿ3.3.11>. The triangulation is
   assumed to be <dfn|shape-regular>, meaning that triangles are \Pnever too
   pointy\Q in the sense that one has a lower bound
   <math|\<rho\><rsub|\<varepsilon\>>\<gtr\>0> on the minimal radius of the
@@ -6931,9 +6932,10 @@
 
   For the discretisation we use an interior penalty method which imposes weak
   continuity of the normal derivatives across facets and enables the use of
-  non-conforming spaces (see e.g. <cite|brenner_interior_2005>). <todo|Why
-  does this make any sense at all for Hermite elements?> This results in the
-  following weak formulation:
+  non-conforming spaces (see e.g. <cite|brenner_interior_2005> for a rigorous
+  analysis of interior penalty methods). <todo|Why does this make any sense
+  at all for Hermite elements?> This results in the following weak
+  formulation:
 
   <\problem>
     Let <math|V<rsub|h>> be a finite element space of Lagrange or Hermite
@@ -6961,9 +6963,11 @@
   the standard demo in the package, so that we can safely omit it here.
   Suffice to note that, as before, the only delicate point is the enforcement
   of the essential (Dirichlet) boundary conditions, where one must only fix
-  degrees of freedom related to Lagrange evaluations and not the Hermite ones
-  (see the comments in Figure <reference|fig:cost-naive-dirichlet-hermite>
-  regarding the efficiency of this process).
+  degrees of freedom related to Lagrange evaluations and not the Hermite
+  ones. This is done as detailed in Appendix
+  <reference|sec:bcs-implementation>, but see the comments in Figure
+  <reference|fig:cost-naive-dirichlet-hermite> regarding the efficiency of
+  the process.
 
   <big-figure|<image|img/biharmonic-solutions.eps|0.9par|||>|A visual
   inspection of the solutions isn't very revealing...>
@@ -6984,11 +6988,14 @@
 
   <section|Discrete gradients>
 
-  For our application of DKTs to the linear Kirchhoff model in Section
-  <reference|sec:discrete-linear-kirchhoff> we must make first a small detour
-  into an alternative way of computing gradients of discrete functions.
+  For our application of DKTs to the <todo|linearised von Kármán> model in
+  Section <reference|sec:discrete-linear-kirchhoff> we must make first a
+  small detour into an alternative way of computing gradients of discrete
+  functions. It will begin with an elementary example in the case of
+  <math|P<rsub|1>> function spaces, to then proceed to the real goal.
 
-  <subsection|Gradient of a piecewise linear function>
+  <subsection|Gradient of a piecewise linear
+  function><label|sec:discrete-gradient-P1>
 
   Let <math|u<rsub|h>> be a piecewise linear function over a mesh
   <math|\<cal-T\><rsub|h>>, that is <math|u<rsub|h>\<in\>V<rsub|h>=<math-up|span><around|{|\<phi\><rsup|i><rsub|h>|}>>,
@@ -7091,10 +7098,615 @@
     M<rsub|r*j>=\<phi\><rsub|h><rsup|\<iota\><rsub|r><around|(|j|)>*\<prime\>><around|(|z<rsub|j>|)>,j\<in\><around|[|d|]>.
   </equation*>
 
-  Here is a straightforward implementation of this procedure using <name|AIJ>
-  sparse matrices in <name|PETSc>, with <python|V> the source
-  <python|FunctionSpace> of type CG1 and <python|Vp> the target
-  (<python|vector>)<python|FunctionSpace> of type DG0:<\footnote>
+  Section <reference|sec:implementation-discrete-gradient-P1> contains a
+  simple implementation of these ideas.
+
+  <subsection|Discrete gradient for DKT><label|sec:discrete-gradient-dkt>
+
+  In the case of Discrete Kirchhoff Triangles, it is possible to define an
+  operator<\footnote>
+    See <cite-detail|bartels_numerical_2015|Ÿ8.2.1>, which we closely follow
+    here, for details on this construction.
+  </footnote>
+
+  <\equation*>
+    \<nabla\><rsub|\<varepsilon\>>:W<rsub|\<varepsilon\>>\<rightarrow\>\<Theta\><rsub|\<varepsilon\>>
+  </equation*>
+
+  for the <math|H<rsup|1>>-conforming spaces
+
+  <\equation*>
+    W<rsub|\<varepsilon\>>\<assign\><around*|{|w<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:w<rsub|\<varepsilon\>\|T>\<in\>P<rsub|3><rsup|red><around*|(|T|)>,\<forall\>T\<in\>\<cal-T\><rsub|\<varepsilon\>><text|
+    s.t. >\<nabla\>w<rsub|\<varepsilon\>><text| continuous at all
+    >z\<in\>\<cal-N\><rsub|\<varepsilon\>>|}>
+  </equation*>
+
+  and
+
+  <\equation*>
+    \<Theta\><rsub|\<varepsilon\>>\<assign\><around*|{|\<theta\><rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<theta\><rsub|\<varepsilon\>\|T>\<in\>P<rsub|2><around*|(|T|)><text|
+    for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+  </equation*>
+
+  Define <math|\<cal-S\><rsub|\<varepsilon\>>> to be the set of all sides of
+  triangles in <math|\<cal-T\><rsub|\<varepsilon\>>>. For each
+  <math|S\<in\>\<cal-S\><rsub|\<varepsilon\>>> define
+  <math|n<rsub|S>,t<rsub|S>\<in\>\<bbb-R\><rsup|2>> to be orthonormal and
+  such that <math|n<rsub|S>> is normal to <math|S>. Define also the endpoints
+  of <math|S> as <math|z<rsub|S><rsup|1>,z<rsub|S><rsup|2>\<in\>\<cal-N\><rsub|\<varepsilon\>>>
+  and the midpoint <math|z=<frac|1|2>*<around*|(|z<rsub|S><rsup|1>+z<rsub|S><rsup|2>|)>>.
+
+  <\definition>
+    <dueto|<cite-detail|bartels_numerical_2015|Definition 8.6>>The
+    <dfn|discrete gradient operator> <math|\<nabla\><rsub|\<varepsilon\>>:W<rsub|\<varepsilon\>>\<rightarrow\>\<Theta\><rsub|\<varepsilon\>>>
+    is defined as mapping each <math|w<rsub|\<varepsilon\>>\<in\>W<rsub|\<varepsilon\>>>
+    to the uniquely defined function <math|\<theta\><rsub|\<varepsilon\>>=\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>\<in\>\<Theta\><rsub|\<varepsilon\>>>
+    satisfying
+
+    <\equation*>
+      <tabular|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<table|<row|<cell|\<theta\><rsub|\<varepsilon\>><around*|(|z|)>=\<nabla\>w<rsub|\<varepsilon\>><around*|(|z|)>>|<cell|<text|for
+      all >z\<in\>\<cal-N\><rsub|\<varepsilon\>>,>>|<row|<cell|\<theta\><rsub|\<varepsilon\>><around*|(|z<rsub|S>|)>\<cdot\>n<rsub|S>=<tfrac|1|2>*<around*|(|\<nabla\>w<rsub|\<varepsilon\>><around*|(|z<rsub|S><rsup|1>|)>+\<nabla\>w<rsub|\<varepsilon\>><around*|(|z<rsub|S><rsup|2>|)>|)>\<cdot\>n<rsub|S>>|<cell|<text|for
+      all >S\<in\>\<cal-S\><rsub|\<varepsilon\>>,>>|<row|<cell|\<theta\><rsub|\<varepsilon\>><around*|(|z<rsub|S>|)>\<cdot\>t<rsub|S>=\<nabla\>w<rsub|\<varepsilon\>><around*|(|z<rsub|S>|)>\<cdot\>t<rsub|S>>|<cell|<text|for
+      all >S\<in\>\<cal-S\><rsub|\<varepsilon\>>.>>>>>
+    </equation*>
+  </definition>
+
+  It can be seen that the discrete gradient
+  <math|\<nabla\><rsub|\<varepsilon\>>> interpolates onto the space of
+  gradients of functions in <math|H<rsup|3><around*|(|\<omega\>|)>>, thanks
+  to estimates like
+
+  <\equation*>
+    C<rsup|-1>*<around*|\<\|\|\>|\<nabla\><rsup|l+1>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>\<leqslant\><around*|\<\|\|\>|\<nabla\><rsup|l>\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>\<leqslant\>C*<around*|\<\|\|\>|\<nabla\><rsup|l+1>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>,
+  </equation*>
+
+  for <math|C\<gtr\>0,l\<in\><around*|{|0,1|}>> and
+  <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>, and
+
+  <\equation*>
+    <around*|\<\|\|\>|\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>-\<nabla\>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>\<lesssim\>h<rsub|T>*<around*|\<\|\|\>|D<rsup|2>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>.
+  </equation*>
+
+  Furthermore we have the standard estimate:
+
+  <\equation*>
+    <around*|\<\|\|\>|\<nabla\><rsub|\<varepsilon\>>w-\<nabla\>w|\<\|\|\>><rsub|0,2,T>+h<rsub|T>*<around*|\<\|\|\>|\<nabla\>\<nabla\><rsub|\<varepsilon\>>w-D<rsup|2>w|\<\|\|\>><rsub|0,2,T>\<lesssim\><around*|\<\|\|\>|D<rsup|3>w|\<\|\|\>><rsub|0,2,T>,
+  </equation*>
+
+  for all <math|w\<in\>H<rsup|3>>, and finally it can be shown that
+  <math|w\<mapsto\><around*|\<\|\|\>|\<nabla\>\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>
+  defines a norm on <math|W<rsub|\<varepsilon\>>> under suitable Dirichlet
+  conditions as those for Poincaré inequalities. See
+  <cite-detail|bartels_numerical_2015|Lemma 8.1> for the details.
+
+  Next we are concerned with how <math|\<nabla\><rsub|\<varepsilon\>>> is
+  defined for functions cell-wise. One can see that
+  <math|\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>> can be
+  constructed on each cell by multyplication of the coefficients of
+  <math|w<rsub|\<varepsilon\>>> by the matrix<\footnote>
+    Because we are not using a hierarchical basis, the computations in
+    <cite-detail|bartels_numerical_2015|Chapter 8> don't apply verbatim and
+    our <math|<wide|T|~><rsub|S<rsub|l>>> differs by a constant
+    <math|+<tfrac|1|2>I<rsub|2>>.
+  </footnote>
+
+  <\equation>
+    M<rsub|T>=<around*|(|<tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|3|3|cell-halign|c>|<cwith|1|-1|4|4|cell-halign|c>|<cwith|1|-1|5|5|cell-halign|c>|<cwith|1|-1|6|6|cell-halign|c>|<cwith|1|-1|6|6|cell-rborder|0ln>|<table|<row|<cell|0>|<cell|I<rsub|2>>|<cell|0>|<cell|0>|<cell|0>|<cell|0>>|<row|<cell|0>|<cell|0>|<cell|0>|<cell|I<rsub|2>>|<cell|0>|<cell|0>>|<row|<cell|0>|<cell|0>|<cell|0>|<cell|0>|<cell|0>|<cell|I<rsub|2>>>|<row|<cell|0>|<cell|0>|<cell|<wide|t|~><rsub|S<rsub|1>>>|<cell|<wide|T|~><rsub|S<rsub|1>>>|<cell|-<wide|t|~><rsub|S<rsub|1>>>|<cell|<wide|T|~><rsub|S<rsub|1>>>>|<row|<cell|<wide|t|~><rsub|S<rsub|2>>>|<cell|<wide|T|~><rsub|S<rsub|2>>>|<cell|0>|<cell|0>|<cell|-<wide|t|~><rsub|S<rsub|2>>>|<cell|<wide|T|~><rsub|S<rsub|2>>>>|<row|<cell|<wide|t|~><rsub|S<rsub|3>>>|<cell|<wide|T|~><rsub|S<rsub|3>>>|<cell|-<wide|t|~><rsub|S<rsub|3>>>|<cell|<wide|T|~><rsub|S<rsub|3>>>|<cell|0>|<cell|0>>>>>|)>\<in\><with|math-font|Bbb|R><rsup|12\<times\>9>,
+  </equation>
+
+  with
+
+  <\equation*>
+    <wide|T|~><rsub|S<rsub|l>>=<tfrac|-3|4>t<rsub|S<rsub|l>>*t<rsub|S<rsub|l>><rsup|\<top\>>+<tfrac|1|2>I<rsub|2>,<space|1em><wide|t|~><rsub|S<rsub|l>>=<tfrac|-3|2<around|\||S<rsub|l>|\|>>t<rsub|S<rsub|l>>.
+  </equation*>
+
+  This enables incorporation of <math|\<nabla\><rsub|\<varepsilon\>>> into
+  forms in <name|FEniCS> during the assembly process, which then has to be
+  done manually. Being a costly operation, this has to be written in <c++>
+  code, thus losing some of the advantages of the <name|Python> interface.
+
+  The reason for this is that this operator requires geometrical information
+  to act on functions, so it seems unlikely that in can be easily integrated
+  into <name|ufl> for its use in <name|FEniCS>. Therefore it is limited to
+  manual assembly of the system matrix. This is possible for simpler problems
+  like the linear (and nonlinear) Kirchhoff models, but can quickly become
+  very cumbersome. One also needs to pay attention to parallelization issues
+  if integration into <name|FEniCS> is ever to be expected.
+
+  <section|The linear Kirchhoff model><label|sec:discrete-linear-kirchhoff>
+
+  <todo|FIXME: this is called linearised von Kármán in the text! Probably
+  because no nonlinearity is present>
+
+  <todo|intro stuff>, derivation, Classical Ansatz etc.?
+
+  <subsection|Energy minimisation>
+
+  As <todo|explained above> the problem can be recast as that of finding
+  minimal energy configurations of the vertical displacements <math|v> for
+  the energy
+
+  <\equation*>
+    \<cal-I\><rsub|Ki><around|(|v|)>=<frac|1|2>*<big|int><rsub|\<omega\>><around|\||D<rsup|2>*v|\|><rsup|2><math-up|d>x-<big|int><rsub|\<omega\>>f<rsub|3>*v<math-up|d>x
+  </equation*>
+
+  for some domain <math|\<omega\>\<subset\><with|math-font|Bbb|R><rsup|2>>
+  under homogeneous Dirichlet boundary conditions. This means finding
+  critical points by solving the weak Euler-Lagrange equations, i.e. the
+  linear problem
+
+  <\equation>
+    <label|eq:linear-kirchhoff-weak-el><around|(|D<rsup|2>*v,D<rsup|2>*w|)>=<around|(|f<rsub|3>,w|)>,
+  </equation>
+
+  for all <math|w\<in\>W>. Note that this is the weak form of the biharmonic
+  equation:
+
+  <\equation*>
+    \<nabla\><rsup|4>*v<around|(|x,y|)>=f<around|(|x,y|)>,
+  </equation*>
+
+  under Dirichlet boundary conditions. We already solved this with a penalty
+  method, but now we test instead the discrete gradient operator, for its
+  later application to the non-linear Kirchhoff functional.<\footnote>
+    Alas, lack of time meant that results were not available in time for this
+    thesis. The latest progress can be checked <todo|at our online
+    repository>.
+  </footnote>
+
+  Following <cite-detail|bartels_numerical_2015|Chapter 8.2>, we implement a
+  non-conforming discretisation of equation
+  <eqref|eq:linear-kirchhoff-weak-el>
+
+  <\equation*>
+    <around|(|\<nabla\>*\<nabla\><rsub|h>*v<rsub|h>,\<nabla\>*\<nabla\><rsub|h>*v<rsub|h>|)>=<around|(|f<rsub|3>,v<rsub|h>|)>,
+  </equation*>
+
+  for all <math|v<rsub|h>\<in\>W<rsub|h,D>\<assign\><around|{|w<rsub|h>\<in\>C<around|(|<wide|\<omega\>|\<bar\>>|)>:w<rsub|h>\|T\<in\>P<rsub|3><rsup|red><around|(|T|)><text|
+  for all >T\<in\>\<cal-T\><rsub|h><text| with continuous gradients at all
+  nodes and >w<rsub|h\|D>=0|}>>, where the crux of the matter is the
+  <dfn|discrete gradient operator> <math|\<nabla\><rsub|h>:W<rsub|h>\<rightarrow\>\<Theta\><rsub|h>>,
+  with <math|\<Theta\><rsub|h>> which interpolates the gradient of
+  <math|v<rsub|h>> into a (two-dimensional) vector-valued <math|P<rsub|2>>
+  space. See Section <reference|sec:discrete-gradient-dkt> for more details.
+
+  \;
+
+  <todo|Finish description of model, add pictures, etc.>
+
+  <section|Implementation details of Hermite
+  elements><label|sec:implementation-details>
+
+  We collect here a few code snippets highlighting key aspects of the
+  development of Hermite elements in <name|Fenics>. However, the brunt of the
+  work is by far in the implementation of the Hermite transformation for
+  <name|FFC> (even if only for the quadrature representation of the forms),
+  which we cannot reproduce here because of space constraints. Nevertheless,
+  the whole process consisted roughly of:
+
+  <\enumerate>
+    <item>Implementing <name|FIAT> Hermite elements, see Section
+    <reference|sec:fiat-implementation>.
+
+    <item>Implementing in <name|FFC> the Hermite transformation described
+    above for the element basis functions which are associated to the
+    evaluation of partial derivatives at the nodes of the simplex. This meant
+    modifying:
+
+    <\itemize-dot>
+      <item><tt|ffc/representation.py>: for every dof
+      <math|<wide|l|^><rsub|i><rsup|\<alpha\>>> include the coefficients of
+      the other dofs <math|<wide|l|^><rsub|j><rsup|\<alpha\>>> for
+      <math|j\<neq\>i> in the <tt|dof_data> structure passed to the next
+      compiler stage.
+
+      <item><tt|ffc/evaluatebasis.py>: using the Jacobian of the geometric
+      transformation, compute the basis evaluations as per
+      <eqref|eq:hermite-first-derivatives>. The intermediate variable
+      <python|dof_data['hermite_node_offset']> is used in
+      <python|_compute_values()> to compute the right linear combination of
+      reference basis functions.
+    </itemize-dot>
+
+    <item>Implementing the same transformation for the quadratures. See
+    <python|create_argument()> and <python|create_function()> in
+    <tt|ffc/quadratures/quadraturetransformerbase.py>.
+
+    <item>Amending the assembled stiffness matrix to account for the presence
+    of Hermite dofs in boundary conditions. In particular undoing the changes
+    done by <cpp|DirichletBC.apply()> to the corresponding rows.
+
+    <item>Implementing the nodal interpolant. See Section
+    <reference|sec:ad-nodal-interpolation>.
+  </enumerate>
+
+  <subsection|<name|FIAT> implementation of Hermite
+  elements><label|sec:fiat-implementation>
+
+  <name|FIAT> is a general library for the generation of finite elements, as
+  formulated by Ciarlet. Objects implement the unisolvent set of linear forms
+  defining the shape functions, which are then automatically computed in an
+  optimised polynomial basis.
+
+  <\python-code>
+    class CubicHermiteDualSet(dual_set.DualSet):
+
+    \ \ \ \ def __init__(self, ref_el):
+
+    \ \ \ \ \ \ \ \ entity_ids = {}
+
+    \ \ \ \ \ \ \ \ nodes = []
+
+    \ \ \ \ \ \ \ \ cur = 0
+
+    \ \ \ \ \ \ \ \ top = ref_el.get_topology()
+
+    \ \ \ \ \ \ \ \ verts = ref_el.get_vertices()
+
+    \ \ \ \ \ \ \ \ sd = ref_el.get_spatial_dimension()
+
+    \ \ \ \ \ \ \ \ entity_ids[0] = {} #Vertex dofs: 1 point eval, sd derivs
+
+    \ \ \ \ \ \ \ \ for v in sorted(top[0]):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(functional.PointEvaluation(ref_el,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ verts[v]))
+
+    \ \ \ \ \ \ \ \ \ \ \ \ pd = functional.PointDerivative
+
+    \ \ \ \ \ \ \ \ \ \ \ \ for i in range(sd):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ alpha = [0] * sd
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ alpha[i] = 1
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(pd(ref_el, verts[v], alpha))
+
+    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[0][v] = list(range(cur, cur + 1 + sd))
+
+    \ \ \ \ \ \ \ \ \ \ \ \ cur += sd + 1
+
+    \ \ \ \ \ \ \ \ entity_ids[1] = {} # Edge dofs: none
+
+    \ \ \ \ \ \ \ \ for e in sorted(top[1]):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[1][e] = []
+
+    \ \ \ \ \ \ \ \ if sd \<gtr\>= 2: # Face dofs: point eval at barycenter
+
+    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[2] = {}
+
+    \ \ \ \ \ \ \ \ \ \ \ \ for f in sorted(top[2]):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ pt = ref_el.make_points(2, f, 3)[0]
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ n = functional.PointEvaluation(ref_el,
+    pt)
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(n)
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[2][f] = list(range(cur, cur +
+    1))
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cur += 1
+
+    \ \ \ \ \ \ \ \ \ \ \ \ for dim in range(3, sd + 1):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[dim] = {x: [] for x in
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sorted(top[dim])}
+
+    \ \ \ \ \ \ \ \ super(CubicHermiteDualSet, self).__init__(nodes,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ref_el,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entity_ids)
+  </python-code>
+
+  The finite element is then simply defined as the dual of the previous
+  object. <name|FIAT> provides an adequate orthonormal polynomial basis.
+
+  <\python-code>
+    class CubicHermite(finite_element.CiarletElement):
+
+    \ \ \ \ def __init__(self, ref_el, degree=3):
+
+    \ \ \ \ \ \ \ \ # Degree is fixed to 3 for cubic Hermite elements.
+
+    \ \ \ \ \ \ \ \ poly_set = polynomial_set.ONPolynomialSet(ref_el, 3)
+
+    \ \ \ \ \ \ \ \ dual = CubicHermiteDualSet(ref_el)
+
+    \ \ \ \ \ \ \ \ super(CubicHermite, self).__init__(poly_set, dual, 3)
+
+    \;
+
+    \ \ \ \ def mapping(self):
+
+    \ \ \ \ \ \ \ \ mappings = []
+
+    \ \ \ \ \ \ \ \ for f in self.dual_basis(): # This is a bit of a hack...
+
+    \ \ \ \ \ \ \ \ \ \ \ \ if isinstance(f, functional.PointEvaluation):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ mappings.append("affine")
+
+    \ \ \ \ \ \ \ \ \ \ \ \ elif isinstance(f, functional.PointDerivative):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ mappings.append("hermite")
+
+    \ \ \ \ \ \ \ \ return mappings
+  </python-code>
+
+  In order to test this implementation in a test suite, one can \Smanually\T
+  compute the shape functions. Let <math|<wide|K|^>> be the reference
+  triangle with vertices at <math|<around*|(|0,0|)>,<around*|(|1,0|)>> and
+  <math|<around*|(|0,1|)>>. We choose the monomial basis
+  <math|G=<around|{|1,x,y,x<rsup|2>,x*y,y<rsup|2>,x<rsup|3>,x<rsup|2>*y,x*y<rsup|2>,y<rsup|3>|}>>
+  to express the shape functions in. The 10 degrees of freedom
+  <math|L=<around|{|l<rsub|i>|}><rsub|i=0><rsup|9>\<subset\>P<rsub|3><around|(|<wide|K|^>|)><rprime|'>>
+  are point evaluation and partial differentiation at the vertices, plus
+  evaluation at the barycenter, as described above. We build the Vandermonde
+  matrix <math|V<rsub|i*j>=L<rsub|i><around|(|G<rsub|j>|)>> and invert it:
+  the columns of <math|V<rsup|-1>> are the coefficients of the shape
+  functions expressed in the basis <math|G>.
+
+  This computation can be easily done manually or using Automatic
+  Differentitation with <name|autograd> <cite|maclaurin_autograd_2017> and
+  the following bit of code:
+
+  <\python-code>
+    import autograd as ad, autograd.numpy as np
+
+    dx = lambda f: ad.grad(f, 0)
+
+    dy = lambda f: ad.grad(f, 1)
+
+    # Monomial basis for $P_3(R^2)$
+
+    G = [lambda x,y: 1, lambda x,y: x, lambda x,y: y,
+
+    \ \ \ \ \ lambda x,y: x**2,\ 
+
+    \ \ \ \ \ lambda x,y: x*y, lambda x,y: y**2, lambda x,y: x**3,
+
+    \ \ \ \ \ lambda x,y: x**2*y, lambda x,y: x*y**2, lambda x,y: y**3]
+
+    # Hermite dofs on the reference triangle [(0,0),(1,0),(0,1)]:
+
+    L = [lambda f: f(0., 0.), lambda f: dx(f)(0., 0.),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(0.,
+    0.),
+
+    \ \ \ \ \ lambda f: f(1., 0.), lambda f: dx(f)(1., 0.),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(1.,
+    0.),
+
+    \ \ \ \ \ lambda f: f(0., 1.), lambda f: dx(f)(0., 1.),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(0.,
+    1.),
+
+    \ \ \ \ \ lambda f: f(1./3., 1./3.)]
+
+    V = np.zeros((10,10)) \ # Vandermonde matrix
+
+    for i, j in np.ndindex(V.shape):
+
+    \ \ \ \ V[i,j] = L[i](G[j])
+
+    Vinv = np.linalg.inv(V)
+
+    # Now read linear combinations of the basis functions in G\ 
+
+    # from the columns of Vinv
+
+    ...
+  </python-code>
+
+  <subsection|Essential boundary conditions for Hermite
+  elements><label|sec:bcs-implementation>
+
+  Once one knows where to look, it is straightforward to write a simple
+  sequential implementation of Dirichlet BCs for Hermite elements (without
+  enforcing symmetry). The case of Neumann conditions is a bit more involved
+  because one needs to single out Hermite dofs at the boundary, but the idea
+  is similar.
+
+  <\python-code>
+    def apply_dirichlet_hermite(A:Matrix, b:Vector, bc:DirichletBC):
+
+    \ \ \ \ warning("This won't work in parallel!")
+
+    \ \ \ \ rows = list_hermite_boundary_dofs(bc) \ # helper, see repo.
+
+    \ \ \ \ cols = np.arange(A.size(1), dtype=np.intc)
+
+    \ \ \ \ saved_block = np.empty((rows.size, cols.size),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ dtype=np.float)
+
+    \ \ \ \ A.get(saved_block, rows, cols)
+
+    \ \ \ \ saved_vec = b[rows].copy() \ \ 
+
+    \ \ \ \ bc.apply(A, b)
+
+    \ \ \ \ b[rows] = saved_vec
+
+    \ \ \ \ M = as_backend_type(A)
+
+    \ \ \ \ if isinstance(M, dolfin.cpp.la.PETScMatrix):
+
+    \ \ \ \ \ \ \ \ M.mat().setOption(PETSc.MAT_NEW_NONZERO_ALLOCATION_ERR,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PETSc.PETSc_FALSE)
+
+    \ \ \ \ M.set(saved_block, rows, cols) \ # Slow!!!
+
+    \ \ \ \ M.apply('insert')
+  </python-code>
+
+  <subsection|Automatic differentiation for nodal
+  interpolation><label|sec:ad-nodal-interpolation>
+
+  In order to use nodeal interpolation on Hermite spaces, one needs to be
+  able to evaluate partial derivatives of expressions. For consistency with
+  the rest of <name|FEniCS> we extend the interface of
+  <python|dolfin.Expression> to take partial derivatives. Of course we can
+  only do this for expressions where we can actually compute these and this
+  is most easily done with <name|autograd> applied to a <python|Callable>:
+
+  <\python-code>
+    import autograd as ad
+
+    from typing import Callable
+
+    from FIAT import functional
+
+    from ffc import fiatinterface
+
+    ##### Docstrings, comments and checks omitted #####
+
+    \;
+
+    def make_derivatives(fun:Callable) -\<gtr\> Callable:
+
+    \ \ \ \ def diff_fun(x, derivatives=()):
+
+    \ \ \ \ \ \ \ \ ret = fun
+
+    \ \ \ \ \ \ \ \ for i, n in enumerate(derivatives):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ for j in range(n):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ret = ad.grad(ret, i)
+
+    \ \ \ \ \ \ \ \ return ret(*x)
+
+    \ \ \ \ # Some boilerplate omitted...
+
+    \ \ \ \ return diff_fun
+
+    \;
+
+    class ExpressionAD(Expression):
+
+    \ \ \ \ def __init__(self, **kwargs):
+
+    \ \ \ \ \ \ \ \ self.fun = make_derivatives(kwargs['fun'])
+
+    \ \ \ \ def eval(self, value, x):
+
+    \ \ \ \ \ \ \ \ value[0] = self.fun(x)
+
+    \ \ \ \ def partial(self, value, x, derivatives):
+
+    \ \ \ \ \ \ \ \ value[0] = self.fun(x, derivatives)
+
+    \ \ \ \ def __call__(self, x, derivatives=()):
+
+    \ \ \ \ \ \ \ \ return self.fun(x, derivatives)
+
+    \;
+
+    def interpolate_hermite(f:ExpressionAD, V:FunctionSpace)\ 
+
+    \ \ -\<gtr\> Function:
+
+    \ \ \ \ tdim = V.element().topological_dimension()
+
+    \ \ \ \ e = fiatinterface.create_element(V.ufl_element())
+
+    \ \ \ \ hmask = np.array(list(map(lambda f: isinstance(f,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ functional.PointDerivative),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.dual_basis())))
+
+    \ \ \ \ lmask = np.array(list(map(lambda f: isinstance(f,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ functional.PointEvaluation),
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.dual_basis())))
+
+    \ \ \ \ uv = np.zeros(V.dim())
+
+    \ \ \ \ dm = V.dofmap()
+
+    \ \ \ \ dof_coordinates = V.tabulate_dof_coordinates().reshape((-1,
+
+    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tdim))
+
+    \ \ \ \ derivatives = partial_derivatives(tdim)
+
+    \ \ \ \ for i in range(V.mesh().num_cells()):
+
+    \ \ \ \ \ \ \ \ dofs = dm.cell_dofs(i)
+
+    \ \ \ \ \ \ \ \ hermite_dofs = dofs[hmask]
+
+    \ \ \ \ \ \ \ \ lagrange_dofs = dofs[lmask]
+
+    \ \ \ \ \ \ \ \ for dd, hdof in zip(derivatives, hermite_dofs):
+
+    \ \ \ \ \ \ \ \ \ \ \ \ uv[hdof] = f(dof_coordinates[hdof],
+    derivatives=dd)
+
+    \ \ \ \ \ \ \ \ for ldof in lagrange_dofs:
+
+    \ \ \ \ \ \ \ \ \ \ \ \ uv[ldof] = f(dof_coordinates[ldof],
+    derivatives=())
+
+    \ \ \ \ u = Function(V)
+
+    \ \ \ \ u.vector().set_local(uv)
+
+    \ \ \ \ return u
+  </python-code>
+
+  Usage is simple and homogeneous with <name|dolfin>'s style:
+
+  <\python-code>
+    V = FunctionSpace(UnitSquareMesh(20, 20), 'Hermite', 3)
+
+    f = ExpressionAD(fun=lambda x,y: x*(y+2)+x**2, degree=3)
+
+    u = interpolate_hermite(f, V) \ # Nodal interpolation
+
+    v = project(f, V)
+
+    w = Function(V, u.vector() - v.vector()) \ # difference
+  </python-code>
+
+  <section|Implementation of DKTs in <name|FEniCS>>
+
+  DKTs are Hermite elements with the facet dof at the barycenter removed. The
+  implementation basically piggybacks on our implementation of Hermite
+  elements and for this reason need not be detailed here. As before, we
+  worked only with unoptimised quadrature representations of the forms,
+  leaving aside the more advanced tensor representation and recent
+  developments in <name|uflacs>. This resulted in working, albeit brittle and
+  non-distributable code, which we nevertheless make available at our code
+  repository.
+
+  The implementation of the discrete gradient operator of Section
+  <reference|sec:discrete-gradient-dkt> is perhaps more interesting. Because
+  it requires geometric information to compute the approximate gradient, it
+  seems at first glance that it could not be included as an additional
+  operator to <name|UFL>. It would be interesting to see if and how this
+  problem could be solved.
+
+  <subsection|Discrete gradient operators><label|sec:implementation-discrete-gradient-P1>
+
+  Here is a straightforward implementation of the procedure described in
+  Section <reference|sec:discrete-gradient-P1> using <name|AIJ> sparse
+  matrices in <name|PETSc>, with <python|V> the source <python|FunctionSpace>
+  of type CG1 and <python|Vp> the target (<python|vector>)<python|FunctionSpace>
+  of type DG0:<\footnote>
     As elsewhere, comments and safety checks have been removed for brevity.
     Refer to the <todo|code repositories> for details.
   </footnote>
@@ -7154,570 +7766,6 @@
 
     \ \ \ \ return up
   </python-code>
-
-  <subsection|Discrete gradient for DKT><label|sec:discrete-gradient-dkt>
-
-  <todo|In the case of Discrete Kirchhoff Triangles, it is possible to define
-  an operator from <math|W<rsub|\<varepsilon\>>\<assign\>\<ldots\>> to
-  <math|\<Theta\><rsub|\<varepsilon\>>\<assign\>\<ldots\>>>
-
-  The operator
-
-  <\equation*>
-    \<nabla\><rsub|h>:W<rsub|h>\<rightarrow\>\<Theta\><rsub|h>
-  </equation*>
-
-  is defined for functions over the whole space cell-wise by the matrix
-
-  <\equation>
-    M<rsub|T>=<around*|(|<tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|3|3|cell-halign|c>|<cwith|1|-1|4|4|cell-halign|c>|<cwith|1|-1|5|5|cell-halign|c>|<cwith|1|-1|6|6|cell-halign|c>|<cwith|1|-1|6|6|cell-rborder|0ln>|<table|<row|<cell|0>|<cell|I<rsub|2>>|<cell|0>|<cell|0>|<cell|0>|<cell|0>>|<row|<cell|0>|<cell|0>|<cell|0>|<cell|I<rsub|2>>|<cell|0>|<cell|0>>|<row|<cell|0>|<cell|0>|<cell|0>|<cell|0>|<cell|0>|<cell|I<rsub|2>>>|<row|<cell|0>|<cell|0>|<cell|<wide|t|~><rsub|S<rsub|1>>>|<cell|<wide|T|~><rsub|S<rsub|1>>>|<cell|-<wide|t|~><rsub|S<rsub|1>>>|<cell|<wide|T|~><rsub|S<rsub|1>>>>|<row|<cell|<wide|t|~><rsub|S<rsub|2>>>|<cell|<wide|T|~><rsub|S<rsub|2>>>|<cell|0>|<cell|0>|<cell|-<wide|t|~><rsub|S<rsub|2>>>|<cell|<wide|T|~><rsub|S<rsub|2>>>>|<row|<cell|<wide|t|~><rsub|S<rsub|3>>>|<cell|<wide|T|~><rsub|S<rsub|3>>>|<cell|-<wide|t|~><rsub|S<rsub|3>>>|<cell|<wide|T|~><rsub|S<rsub|3>>>|<cell|0>|<cell|0>>>>>|)>\<in\><with|math-font|Bbb|R><rsup|12\<times\>9>,
-  </equation>
-
-  with
-
-  <\equation*>
-    <wide|T|~><rsub|S<rsub|l>>=<tfrac|-3|4>t<rsub|S<rsub|l>>*t<rsub|S<rsub|l>><rsup|\<top\>>+<tfrac|1|2>I<rsub|2>,<space|1em><wide|t|~><rsub|S<rsub|l>>=<tfrac|-3|2<around|\||S<rsub|l>|\|>>t<rsub|S<rsub|l>>.
-  </equation*>
-
-  Since part of <math|M<rsub|T>> won't change, we compute it in two steps: an
-  initialization step, which sets the fixed entries and a per-cell step,
-  where we set the entries for each cell.
-
-  <\remark>
-    Because we are not using a hierarchical basis, the computations in
-    <cite-detail|bartels_numerical_2015|Chapter 8> don't apply verbatim and
-    our <math|<wide|T|~><rsub|S<rsub|l>>> differs by a constant
-    <math|+<tfrac|1|2>I<rsub|2>>.
-  </remark>
-
-  <todo|properties>
-
-  <subsection|Caveat>
-
-  Because this operator requires geometrical information to act on functions
-  it seems unlikely that in can be easily integrated into <name|ufl> for its
-  use in <name|FEniCS>. Therefore it is limited to manual assembly of the
-  system matrix. This is possible for simpler problems like the linear (and
-  nonlinear) Kirchhoff models, but can quickly become very cumbersome.
-
-  <section|The linear Kirchhoff model><label|sec:discrete-linear-kirchhoff>
-
-  <todo|intro stuff>, derivation, Classical Ansatz etc.?
-
-  <subsection|Energy minimisation>
-
-  As <todo|explained above> the problem can be recast as that of finding
-  minimal energy configurations of the vertical displacements <math|v> for
-  the energy
-
-  <\equation*>
-    \<cal-I\><rsub|Ki><around|(|v|)>=<frac|1|2>*<big|int><rsub|\<omega\>><around|\||D<rsup|2>*v|\|><rsup|2><math-up|d>x-<big|int><rsub|\<omega\>>f<rsub|3>*v<math-up|d>x
-  </equation*>
-
-  for some domain <math|\<omega\>\<subset\><with|math-font|Bbb|R><rsup|2>>
-  under homogeneous Dirichlet boundary conditions. This means finding
-  critical points by solving the weak Euler-Lagrange equations, i.e. the
-  linear problem
-
-  <\equation>
-    <label|eq:linear-kirchhoff-weak-el><around|(|D<rsup|2>*v,D<rsup|2>*w|)>=<around|(|f<rsub|3>,w|)>,
-  </equation>
-
-  for all <math|w\<in\>W>. Note that this is the weak form of the biharmonic
-  equation:
-
-  <\equation*>
-    \<nabla\><rsup|4>*v<around|(|x,y|)>=f<around|(|x,y|)>,
-  </equation*>
-
-  under Dirichlet boundary conditions. We already solved this with a penalty
-  method, but now we test instead the discrete gradient operator.
-
-  Following <cite-detail|bartels_numerical_2015|Chapter 8.2>, we implement a
-  non-conforming discretisation of equation
-  <eqref|eq:linear-kirchhoff-weak-el>
-
-  <\equation*>
-    <around|(|\<nabla\>*\<nabla\><rsub|h>*v<rsub|h>,\<nabla\>*\<nabla\><rsub|h>*v<rsub|h>|)>=<around|(|f<rsub|3>,v<rsub|h>|)>,
-  </equation*>
-
-  for all <math|v<rsub|h>\<in\>W<rsub|h,D>\<assign\><around|{|w<rsub|h>\<in\>C<around|(|<wide|\<omega\>|\<bar\>>|)>:w<rsub|h>\|T\<in\>P<rsub|3><rsup|red><around|(|T|)><text|
-  for all >T\<in\>\<cal-T\><rsub|h><text| with continuous gradients at all
-  nodes and >w<rsub|h\|D>=0|}>>, where the crux of the matter is the
-  <dfn|discrete gradient operator> <math|\<nabla\><rsub|h>:W<rsub|h>\<rightarrow\>\<Theta\><rsub|h>>,
-  with <math|\<Theta\><rsub|h>> which interpolates the gradient of
-  <math|v<rsub|h>> into a (two-dimensional) vector-valued <math|P<rsub|2>>
-  space. See Section <reference|sec:discrete-gradient-dkt> for more details.
-
-  \;
-
-  <todo|Finish description of model, add pictures, etc.>
-
-  <section|Implementation details><label|sec:implementation-details>
-
-  <subsection|<name|FIAT> implementation of Hermite
-  elements><label|sec:fiat-implementation>
-
-  <\python-code>
-    from FIAT import finite_element, polynomial_set, dual_set, functional,
-    reference_element
-
-    \;
-
-    class CubicHermiteDualSet(dual_set.DualSet):
-
-    \ \ \ \ def __init__(self, ref_el):
-
-    \ \ \ \ \ \ \ \ entity_ids = {}
-
-    \ \ \ \ \ \ \ \ nodes = []
-
-    \ \ \ \ \ \ \ \ cur = 0
-
-    \ \ \ \ \ \ \ \ top = ref_el.get_topology()
-
-    \ \ \ \ \ \ \ \ verts = ref_el.get_vertices()
-
-    \ \ \ \ \ \ \ \ sd = ref_el.get_spatial_dimension()
-
-    \ \ \ \ \ \ \ \ # Vertex dofs: one point evaluation
-
-    \ \ \ \ \ \ \ \ # and sd partial derivatives
-
-    \ \ \ \ \ \ \ \ entity_ids[0] = {}
-
-    \ \ \ \ \ \ \ \ for v in sorted(top[0]):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(functional.PointEvaluation(ref_el,
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ verts[v]))
-
-    \ \ \ \ \ \ \ \ \ \ \ \ pd = functional.PointDerivative
-
-    \ \ \ \ \ \ \ \ \ \ \ \ for i in range(sd):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ alpha = [0] * sd
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ alpha[i] = 1
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(pd(ref_el, verts[v], alpha))
-
-    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[0][v] = list(range(cur, cur + 1 + sd))
-
-    \ \ \ \ \ \ \ \ \ \ \ \ cur += sd + 1
-
-    \ \ \ \ \ \ \ \ entity_ids[1] = {} \ \ \ \ \ \ \ \ \ # no edge dofs
-
-    \ \ \ \ \ \ \ \ for e in sorted(top[1]):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[1][e] = []
-
-    \;
-
-    \ \ \ \ \ \ \ \ if sd \<gtr\>= 2: # face dof: point eval. at barycenter
-
-    \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[2] = {}
-
-    \ \ \ \ \ \ \ \ \ \ \ \ for f in sorted(top[2]):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ pt = ref_el.make_points(2, f, 3)[0]
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ n = functional.PointEvaluation(ref_el,
-    pt)
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ nodes.append(n)
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[2][f] = list(range(cur, cur +
-    1))
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cur += 1
-
-    \ \ \ \ \ \ \ \ \ \ \ \ for dim in range(3, sd + 1):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entity_ids[dim] = {x: [] for x in
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ sorted(top[dim])}
-
-    \ \ \ \ \ \ \ \ super(CubicHermiteDualSet, self).__init__(nodes,
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ref_el,
-    entity_ids)
-  </python-code>
-
-  The finite element is defined as:
-
-  <\python-code>
-    class CubicHermite(finite_element.CiarletElement):
-
-    \ \ \ \ def __init__(self, ref_el, degree=3):
-
-    \ \ \ \ \ \ \ \ # Degree is fixed to 3 for cubic Hermite elements.
-
-    \ \ \ \ \ \ \ \ poly_set = polynomial_set.ONPolynomialSet(ref_el, 3)
-
-    \ \ \ \ \ \ \ \ dual = CubicHermiteDualSet(ref_el)
-
-    \ \ \ \ \ \ \ \ super(CubicHermite, self).__init__(poly_set, dual, 3)
-
-    \;
-
-    \ \ \ \ def mapping(self):
-
-    \ \ \ \ \ \ \ \ # MBD FIXME: is this correct?
-
-    \ \ \ \ \ \ \ \ mappings = []
-
-    \ \ \ \ \ \ \ \ for f in self.dual_basis():
-
-    \ \ \ \ \ \ \ \ \ \ \ \ if isinstance(f, functional.PointEvaluation):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ mappings.append("affine")
-
-    \ \ \ \ \ \ \ \ \ \ \ \ elif isinstance(f, functional.PointDerivative):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ mappings.append("hermite")
-
-    \ \ \ \ \ \ \ \ return mappings
-  </python-code>
-
-  <subsection|Computing the Hermite shape
-  functions><label|sec:shape-implementation>
-
-  In order to test the <name|FIAT> implementation of Hermite elements we
-  would like to \Smanually\T compute the shape functions. Let
-  <math|<wide|K|^>> be the reference triangle with vertices at
-  <math|<around*|(|0,0|)>,<around*|(|1,0|)>> and <math|<around*|(|0,1|)>>. We
-  choose the monomial basis <math|G=<around|{|1,x,y,x<rsup|2>,x*y,y<rsup|2>,x<rsup|3>,x<rsup|2>*y,x*y<rsup|2>,y<rsup|3>|}>>
-  to express the shape functions in. The 10 degrees of freedom
-  <math|L=<around|{|l<rsub|i>|}><rsub|i=0><rsup|9>\<subset\>P<rsub|3><around|(|<wide|K|^>|)><rprime|'>>
-  are point evaluation and partial differentiation at the vertices, plus
-  evaluation at the barycenter, as described above. We build the Vandermonde
-  matrix <math|V<rsub|i*j>=L<rsub|i><around|(|G<rsub|j>|)>> and invert it:
-  the columns of <math|V<rsup|-1>> are the coefficients of the shape
-  functions expressed in the basis <math|G>.
-
-  This computation can be easily done manually or using Automatic
-  Differentitation with <name|autograd> and the following bit of code:
-
-  <\python-code>
-    import autograd as ad
-
-    import autograd.numpy as np
-
-    \;
-
-    # Partial derivatives
-
-    def dx(f):
-
-    \ \ \ \ return ad.grad(f, 0)
-
-    def dy(f):
-
-    \ \ \ \ return ad.grad(f, 1)
-
-    \;
-
-    # Monomial basis for $P_3(R^2)$
-
-    G = [lambda x,y: 1, lambda x,y: x, lambda x,y: y, lambda x,y: x**2,\ 
-
-    \ \ \ \ \ lambda x,y: x*y, lambda x,y: y**2, lambda x,y: x**3,
-
-    \ \ \ \ \ lambda x,y: x**2*y, lambda x,y: x*y**2, lambda x,y: y**3]
-
-    \;
-
-    # Hermite dofs on the reference triangle [(0,0),(1,0),(0,1)]:
-
-    # point evaluation and partial derivatives at each vertex,
-
-    # plus evaluation a the barycenter.
-
-    L = [lambda f: f(0., 0.), lambda f: dx(f)(0., 0.),
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(0.,
-    0.),
-
-    \ \ \ \ \ lambda f: f(1., 0.), lambda f: dx(f)(1., 0.),
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(1.,
-    0.),
-
-    \ \ \ \ \ lambda f: f(0., 1.), lambda f: dx(f)(0., 1.),
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lambda f: dy(f)(0.,
-    1.),
-
-    \ \ \ \ \ lambda f: f(1./3., 1./3.)]
-
-    \;
-
-    # Build Vandermonde matrix
-
-    V = np.zeros((10,10))
-
-    for i, j in np.ndindex(V.shape):
-
-    \ \ \ \ V[i,j] = L[i](G[j])
-
-    \;
-
-    # Invert and read linear combinations of basis functions from G from the
-    columns
-
-    Vinv = np.linalg.inv(V)
-
-    \;
-
-    # Write strings to be pasted into tests/unit/test_elements.py
-
-    S = ["1", "x[0]", "x[1]", "x[0]**2", "x[0]*x[1]", "x[1]**2",
-
-    \ \ \ \ \ "x[0]**3", "x[0]**2*x[1]", "x[0]*x[1]**2", "x[1]**3"]
-
-    s = "sh = [None] * 10\\n"
-
-    for j in range(10):
-
-    \ \ \ \ s += "sh[%d] = lambda x: " % j
-
-    \ \ \ \ l = []
-
-    \ \ \ \ for i in range(10):
-
-    \ \ \ \ \ \ \ \ coeff = Vinv[i,j]
-
-    \ \ \ \ \ \ \ \ # Try to simplify coefficients a bit
-
-    \ \ \ \ \ \ \ \ # We have alreay checked that they are integers
-
-    \ \ \ \ \ \ \ \ if not np.isclose(coeff, 0):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ sign = "+" if coeff \<gtr\> 0 else "-"
-
-    \ \ \ \ \ \ \ \ \ \ \ \ coeff = np.abs(coeff)
-
-    \ \ \ \ \ \ \ \ \ \ \ \ prefix = "%s %d *" % (sign, coeff) \\
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ if not np.isclose(coeff, 1) else
-    sign
-
-    \ \ \ \ \ \ \ \ \ \ \ \ l.append("%s %s" % (prefix, S[i]))
-
-    \ \ \ \ s += " ".join(l) + "\\n"
-
-    print(s)
-  </python-code>
-
-  <subsection|Essential boundary conditions for Hermite
-  elements><label|sec:bcs-implementation>
-
-  A simple implementation of Dirichlet BCs (without enforcing symmetry) is as
-  follows. The case of Neumann conditions is a bit more involved because we
-  need to single out Hermite dofs at the boundary, but the idea is similar.
-
-  <\python-code>
-    def apply_dirichlet_hermite(A:Matrix, b:Vector, bc:DirichletBC):
-
-    \ \ \ \ warning("This won't work in parallel!")
-
-    \ \ \ \ rows = list_hermite_boundary_dofs(bc)
-
-    \ \ \ \ cols = np.arange(A.size(1), dtype=np.intc)
-
-    \ \ \ \ saved_block = np.empty((rows.size, cols.size), dtype=np.float)
-
-    \ \ \ \ A.get(saved_block, rows, cols)
-
-    \ \ \ \ saved_vec = b[rows].copy() \ \ 
-
-    \ \ \ \ bc.apply(A, b)
-
-    \ \ \ \ b[rows] = saved_vec
-
-    \ \ \ \ M = as_backend_type(A)
-
-    \ \ \ \ if isinstance(M, dolfin.cpp.la.PETScMatrix):
-
-    \ \ \ \ \ \ \ \ M.mat().setOption(PETSc.MAT_NEW_NONZERO_ALLOCATION_ERR,
-    PETSc.PETSc_FALSE)
-
-    \ \ \ \ M.set(saved_block, rows, cols) \ # Slow!!!
-
-    \ \ \ \ M.apply('insert')
-  </python-code>
-
-  <subsection|Automatic differentiation for nodal
-  interpolation><label|sec:ad-nodal-interpolation>
-
-  For consistency with the rest of <name|FEniCS> we extend the interface of
-  <python|dolfin.Expression> to take partial derivatives. Of course we can
-  only do this for expressions where we can actually compute these and this
-  is most easily done with autograd applied to callables:
-
-  <\python-code>
-    import autograd as ad
-
-    from typing import Callable
-
-    from FIAT import functional
-
-    from ffc import fiatinterface
-
-    ##### Docstrings, comments and checks omitted #####
-
-    \;
-
-    def make_derivatives(fun:Callable) -\<gtr\> Callable:
-
-    \ \ \ \ def diff_fun(x, derivatives=()):
-
-    \ \ \ \ \ \ \ \ ret = fun
-
-    \ \ \ \ \ \ \ \ for i, n in enumerate(derivatives):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ for j in range(n):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ret = ad.grad(ret, i)
-
-    \ \ \ \ \ \ \ \ return ret(*x)
-
-    \ \ \ \ # Some boilerplate omitted...
-
-    \ \ \ \ return diff_fun
-
-    \;
-
-    class ExpressionAD(Expression):
-
-    \ \ \ \ def __init__(self, **kwargs):
-
-    \ \ \ \ \ \ \ \ self.fun = make_derivatives(kwargs['fun'])
-
-    \ \ \ \ def eval(self, value, x):
-
-    \ \ \ \ \ \ \ \ value[0] = self.fun(x)
-
-    \ \ \ \ def partial(self, value, x, derivatives):
-
-    \ \ \ \ \ \ \ \ value[0] = self.fun(x, derivatives)
-
-    \ \ \ \ def __call__(self, x, derivatives=()):
-
-    \ \ \ \ \ \ \ \ return self.fun(x, derivatives)
-
-    \;
-
-    def interpolate_hermite(f:ExpressionAD, V:FunctionSpace) -\<gtr\>
-    Function:
-
-    \ \ \ \ tdim = V.element().topological_dimension()
-
-    \ \ \ \ e = fiatinterface.create_element(V.ufl_element())
-
-    \ \ \ \ hmask = np.array(list(map(lambda f: isinstance(f,
-    functional.PointDerivative),
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.dual_basis())))
-
-    \ \ \ \ lmask = np.array(list(map(lambda f: isinstance(f,
-    functional.PointEvaluation),
-
-    \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.dual_basis())))
-
-    \ \ \ \ uv = np.zeros(V.dim())
-
-    \ \ \ \ dm = V.dofmap()
-
-    \ \ \ \ dof_coordinates = V.tabulate_dof_coordinates().reshape((-1,
-    tdim))
-
-    \ \ \ \ derivatives = partial_derivatives(tdim) # e.g.
-    [(1,0,0),(0,1,0),(0,0,1)]*4
-
-    \ \ \ \ for i in range(V.mesh().num_cells()):
-
-    \ \ \ \ \ \ \ \ dofs = dm.cell_dofs(i)
-
-    \ \ \ \ \ \ \ \ hermite_dofs = dofs[hmask]
-
-    \ \ \ \ \ \ \ \ lagrange_dofs = dofs[lmask]
-
-    \ \ \ \ \ \ \ \ for dd, hdof in zip(derivatives, hermite_dofs):
-
-    \ \ \ \ \ \ \ \ \ \ \ \ uv[hdof] = f(dof_coordinates[hdof],
-    derivatives=dd)
-
-    \ \ \ \ \ \ \ \ for ldof in lagrange_dofs:
-
-    \ \ \ \ \ \ \ \ \ \ \ \ uv[ldof] = f(dof_coordinates[ldof],
-    derivatives=())
-
-    \ \ \ \ u = Function(V)
-
-    \ \ \ \ u.vector().set_local(uv)
-
-    \ \ \ \ return u
-  </python-code>
-
-  Usage is simple and homogeneous with <name|dolfin>'s <python|project()>:
-
-  <\python-code>
-    V = FunctionSpace(UnitSquareMesh(20, 20), 'Hermite', 3)
-
-    f = ExpressionAD(fun=lambda x,y: x*(y+2)+x**2, degree=3)
-
-    u = interpolate_hermite(f, V) \ # Nodal interpolation
-
-    v = project(f, V)
-
-    w = Function(V, u.vector() - v.vector()) \ # difference
-  </python-code>
-
-  <subsection|Implementation of DKTs in <name|FEniCS>>
-
-  Here is an (incomplete) list of things that were required for the
-  implementation in <name|FEniCS> of Discrete Kirchhoff Triangles:
-
-  <\enumerate>
-    <item>Fixing the <name|FIAT> Hermite element definition to instantiate
-    the right dual basis and build the right <python|entity_ids>. See Section
-    <reference|sec:fiat-implementation> below.
-
-    <item>Implementing in <name|FFC> the Hermite transformation described
-    above for the element basis functions which are associated to the
-    evaluation of partial derivatives at the nodes of the simplex. This meant
-    modifying:
-
-    <\itemize-dot>
-      <item><tt|ffc/representation.py>: for every dof
-      <math|<wide|l|^><rsub|i><rsup|\<alpha\>>> include the coefficients of
-      the other dofs <math|<wide|l|^><rsub|j><rsup|\<alpha\>>> for
-      <math|j\<neq\>i> in the <tt|dof_data> structure passed to the next
-      compiler stage.
-
-      <item><tt|ffc/evaluatebasis.py>: using the Jacobian of the geometric
-      transformation, compute the basis evaluations as per
-      <eqref|eq:hermite-first-derivatives>. The intermediate variable
-      <python|dof_data['hermite_node_offset']> is used in
-      <python|_compute_values()> to compute the right linear combination of
-      reference basis functions.
-    </itemize-dot>
-
-    <item>Implementing the same transformation for the quadratures. See
-    <python|create_argument()> and <python|create_function()> in
-    <tt|ffc/quadratures/quadraturetransformerbase.py>.
-
-    <item>Amending the assembled stiffness matrix to account for the presence
-    of Hermite dofs in boundary conditions. In particular undoing the changes
-    done by <cpp|DirichletBC.apply()> to the corresponding rows.
-
-    <item>Implementing the nodal interpolant. See Section
-    <reference|sec:ad-nodal-interpolation> below.
-  </enumerate>
-
-  \;
 
   <appendix|Auxiliary results><label|app:auxiliary>
 
