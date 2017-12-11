@@ -2016,7 +2016,10 @@
       <math|L<rsup|2>> by <eqref|eq:Gh-bounded> so we may extract an
       <math|L<rsup|2>>-weakly convergent subsequence to some
       <math|G\<in\>L<rsup|2><around*|(|\<Omega\><rsub|1>|)>>, which we
-      consider from now on without relabelling. Furthermore the sequence
+      consider from now on without relabelling.<\footnote>
+        By Remark <reference|rem:subsequences-for-lower-bounds> this does not
+        affect the lower bound.
+      </footnote> Furthermore the sequence
       <math|<around*|(|<value|chi*><rsup|h>|)><rsub|h\<gtr\>0>> is
       essentially bounded and <math|<value|chi*><rsup|h>\<rightarrow\>1> in
       measure in <math|\<Omega\><rsub|1>> (we say that the
@@ -9116,13 +9119,14 @@
   </remark>
 
   <\remark>
-    Again for the computation of the lower bound, it is enough to show that
-    for every <math|P<rsup|h>>-convergent sequence, there exists a
-    subsequence converging to the same limit and such that the lower bound
-    holds. To see why, assume one has this but the lower bound does not hold
-    to arrive at a contradiction after extracting a minimising sequence. This
-    implies that it is not a problem to take subsequences as needed along the
-    way, as we do in all the proofs.
+    <label|rem:subsequences-for-lower-bounds>Again for the computation of the
+    lower bound, it is enough to show that for every
+    <math|P<rsup|h>>-convergent sequence, there exists a subsequence
+    converging to the same limit and such that the lower bound holds. To see
+    why, assume one has this but the lower bound does not hold to arrive at a
+    contradiction after extracting a minimising sequence. This implies that
+    it is not a problem to take subsequences as needed along the way, as we
+    do in all the proofs.
   </remark>
 
   The following statement turns out to be very useful for all upper bounds.
