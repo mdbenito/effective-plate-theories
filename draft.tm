@@ -54,6 +54,30 @@
     </macro>>
   </hide-preamble>
 
+  There can be no Ph.D. thesis without at least one pompous quote:
+
+  <\quotation>
+    \SAll models are wrong, but some are useful.\T
+
+    Box, G. E. P. (1979), \PRobustness in the strategy of scientific model
+    building\Q, in Launer, R. L.; Wilkinson, G. N., Robustness in Statistics,
+    Academic Press, pp. 201\U236.
+  </quotation>
+
+  Or maybe:
+
+  <\quotation>
+    \SSince all models are wrong the scientist cannot obtain a \Pcorrect\Q
+    one by excessive elaboration. On the contrary following William of Occam
+    he should seek an economical description of natural phenomena. Just as
+    the ability to devise simple but evocative models is the signature of the
+    great scientist so overelaboration and overparameterization is often the
+    mark of mediocrity.\T
+
+    Box, G. E. P. (1976), \PScience and Statistics\Q, Journal of the American
+    Statistical Association, 71: 791\U799.
+  </quotation>
+
   <\table-of-contents|toc>
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
