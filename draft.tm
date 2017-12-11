@@ -8839,54 +8839,71 @@
 
   <section|On geometric rigidity and Korn's inequality>
 
-  Arguably, Friesecke, James and Müller's nonlinear version of Korn's
-  inequality has been the cornerstone in the development of
-  <math|\<Gamma\>>-convergence methods for the derivation of lower
-  dimensional theories. Here we review it and its relation to Korn's
-  inequality.
+  In linear elasticity, the direct method of the calculus of variations is
+  typically applied to prove existence of minimisers. The proof uses Korn's
+  first inequalities to obtain bounds on infimizing sequences in order to
+  extract (weakly) convergent subsequences, then some property of the space
+  of admissible functions is invoked to show that the limit remains in it
+  (e.g. convexity).
+
+  In the non-linear case, in particular the derivation of lower dimensional
+  theories, a nonlinear version of Korn's inequality by Friesecke, James and
+  Müller <cite|friesecke_theorem_2002> has enabled the application of
+  <math|\<Gamma\>>-convergence methods relying on the very same principle. In
+  an analogous role to its linear counterpart, the so-called <em|geometric
+  rigidty estimate> implies the equicoerciveness of the scaled energies, i.e.
+  precompactness of sequences of bounded energy.<\footnote>
+    We say that a family of functionals <math|F<rsup|h>:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
+    is <strong|equicoercive> if for all <math|c\<in\>\<bbb-R\>> there exists
+    a compact set <math|K<rsub|c>\<subset\>X> such that
+    <math|<around*|{|F<rsup|h>\<leqslant\>c|}>\<subset\>K<rsub|c>>. Or,
+    equivalently (in 1st countable topologies), if every sequence
+    <math|<around*|(|x<rsup|h>|)>> with <math|F<rsup|h><around*|(|x<rsup|h>|)>\<leqslant\>c>
+    has a convergent subsequence.
+  </footnote> The result is as follows:
 
   <\theorem>
-    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2>. There exists a constant
+    <dueto|Geometric rigidity><cite-detail|friesecke_theorem_2002|Theorem
+    3.1> Let <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded
+    Lipschitz set, <math|n\<geqslant\>2>. There exists a constant
     <math|C<around*|(|\<Omega\>|)>> with the following property: for each
     <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
     is an associated rotation <math|R\<in\>SO<around*|(|n|)>> such that
 
     <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
-      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|2>.
+      <around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
+      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,2>.
     </equation*>
   </theorem>
 
-  The inequality holds also for <math|p\<in\><around*|(|1,\<infty\>|)>> (see
-  <cite-detail|conti_rigidity_2006|p.854>), but not for <math|p=1> (see
-  <cite|conti_new_2005>) We can therefore write:
+  The inequality holds also for <math|p\<in\><around*|(|1,\<infty\>|)>>
+  \ <cite-detail|conti_rigidity_2006|p.854>, but not for <math|p=1>
+  <cite|conti_new_2005>. We can therefore write:
 
   <\equation*>
-    <below|min|R\<in\>SO<around*|(|n|)>><around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
-    <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|p>.
+    <below|min|R\<in\>SO<around*|(|n|)>><around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
+    <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>.
   </equation*>
 
   The following corollary is proved in <cite-detail|jesenko_closure_2013|Theorem
   A.8>.
 
   <\corollary>
-    Let <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded
-    Lipschitz set, <math|n\<geqslant\>2> and let
+    <label|cor:geometric-rigidity-2>Let <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>>
+    be an open bounded Lipschitz set, <math|n\<geqslant\>2> and let
     <math|1\<less\>p\<less\>\<infty\>>. There exists a constant
     <math|C<around*|(|p,\<Omega\>|)>> such that for all
     <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
 
     <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
-      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|p>|)>.
+      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
+      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
     </equation*>
   </corollary>
 
-  The previous inequalities are non-linear versions of Korn's inequality, as
-  the following theorem points out. Recall first that the tangent space to
-  <math|SO<around*|(|n|)>> at the identity is the space
+  As mentioned, the previous inequalities are non-linear versions of Korn's
+  inequality, as the following theorem clearly points out. Recall first that
+  the tangent space to <math|SO<around*|(|n|)>> at the identity is the space
   <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>> of
   the skew symmetric matrices (see Section
   <reference|sec:tangent-space-so(n)>), so a way to linearise the distance to
@@ -8895,8 +8912,8 @@
   it is shown that:
 
   <\equation*>
-    <around*|\<\|\|\>|dist <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|p>=<around*|\<\|\|\>|<grs>
-    w|\<\|\|\>><rsub|p>,
+    <around*|\<\|\|\>|dist <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>=<around*|\<\|\|\>|<grs>
+    w|\<\|\|\>><rsub|0,p>,
   </equation*>
 
   Then:
@@ -8911,19 +8928,22 @@
     <math|A<around*|(|w|)>\<in\>so<around*|(|n|)>> such that
 
     <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w-A<around*|(|w|)>|\<\|\|\>><rsub|p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
-      w|\<\|\|\>><rsub|p>=C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
-      <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|p>.
+      <around*|\<\|\|\>|\<nabla\>w-A<around*|(|w|)>|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
+      w|\<\|\|\>><rsub|0,p>=C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
+      <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>.
     </equation*>
 
     Or alternatively:
 
     <\equation>
       <label|eq:korn2><below|min|A\<in\>so<around*|(|n|)>>
-      <around*|\<\|\|\>|\<nabla\>w-A|\<\|\|\>><rsub|p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
-      w|\<\|\|\>><rsub|p>.
+      <around*|\<\|\|\>|\<nabla\>w-A|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
+      w|\<\|\|\>><rsub|0,p>.
     </equation>
   </theorem>
+
+  The inequality most common in the context of linear elasticity is mimicked
+  by Corollary <reference|cor:geometric-rigidity-2> above:
 
   <\theorem>
     <dueto|Korn's first inequality><label|th:korn1>Let
@@ -8933,13 +8953,14 @@
     all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
 
     <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|(|<around*|\<\|\|\>|<grs>
-      w|\<\|\|\>><rsub|p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|p>|)>.
+      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|(|<around*|\<\|\|\>|<grs>
+      w|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
     </equation*>
   </theorem>
 
-  Finally, we note that Korn's inequality does not hold for <math|p=1>
-  (<cite|ornstein_noninequality_1962>).
+  Finally, we note that analogously to the geometric rigidity estimate,
+  Korn's inequality does not hold for <math|p=1>
+  <cite|ornstein_noninequality_1962>.\ 
 
   <section|Using Mackey convergence><label|sec:mackey>
 
@@ -8954,8 +8975,7 @@
     and <math|sup <around*|\<\|\|\>|f<rsub|n>|\<\|\|\>><rsub|\<infty\>>\<less\>\<infty\>>.
   </definition>
 
-  Here's an application (used e.g. in <cite-detail|friesecke_theorem_2002|Theorem
-  6.1, p. 1482>):
+  Here is the application which we require:
 
   <\lemma>
     <label|lem:using-mackey-convergence>Let
