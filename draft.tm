@@ -8595,10 +8595,10 @@
     <math|\<bbb-R\><rsup|3\<times\>3>> given by
     <math|<wide|G|^>\<assign\>G<rsub|\<alpha\>\<nocomma\>\<beta\>>*e<rsub|\<alpha\>>\<otimes\>e<rsub|\<beta\>>>
     for <math|\<alpha\>,\<beta\>\<in\><around*|{|1,2|}>> and
-    <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard basis
-    vectors. Then <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> is a positive
-    semidefinite quadratic form and there exists a linear map
-    <math|\<cal-L\>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
+    <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the first two
+    standard basis vectors. Then <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> is
+    a positive semidefinite quadratic form and there exist a linear map
+    <math|\<cal-L\><around*|(|t,\<cdot\>|)>:\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
     such that
 
     <\equation*>
@@ -8611,7 +8611,7 @@
   <\proof>
     We omit the parameter <math|t> for brevity, but all the statements below
     apply pointwise. By convexity any critical points of <math|Q<rsub|3>> are
-    minimizers and the same is true of the restrictions to the affine
+    minimisers and the same is true of the restrictions to the affine
     subspaces
 
     <\equation*>
@@ -8686,7 +8686,8 @@
   </proof>
 
   <\lemma>
-    <label|lem:Q3-Q2-psd-conv-anti>Let <math|Q<rsub|3><around*|(|t,F|)>\<assign\>D<rsup|2>
+    <label|lem:Q3-Q2-psd-conv-anti>Fix <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.
+    Let <math|Q<rsub|3><around*|(|t,F|)>\<assign\>D<rsup|2>
     W<rsub|0><around*|(|t,I|)><around*|[|F,F|]>> with <math|W<rsub|0>>
     fulfilling the Assumptions <reference|main-assumptions> and define the
     relaxation <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> as in Lemma
@@ -8716,11 +8717,12 @@
   <\proof>
     \;
 
-    <no-indent><em|1.> Positive semidefiniteness of <math|Q<rsub|2>> follows
-    directly from <math|Q<rsub|3>> having this property since
+    <no-indent><em|1.> Positive semidefiniteness of
+    <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> follows directly from
+    <math|Q<rsub|3><around*|(|t,\<cdot\>|)>> having this property since
     <math|Q<rsub|2><around*|(|t,G|)>=min Q<rsub|3><around*|(|t,\<ldots\>|)>\<geqslant\>0>.
-    To prove that <math|Q<rsub|3>> is positive semidefinite simply notice
-    that <math|Q<rsub|3><around*|(|t|)>=D<rsup|2>W<rsub|0><around*|(|t,I|)>>,
+    To prove that <math|Q<rsub|3><around*|(|t,\<cdot\>|)>> is positive
+    semidefinite simply notice that <math|Q<rsub|3><around*|(|t,\<cdot\>|)>=D<rsup|2>W<rsub|0><around*|(|t,I|)>>,
     a positive semidefinite matrix because all rotations are minimizers of
     <math|W<rsub|0>> by Assumption <reference|main-assumptions>.<reference|property:energy-well-growth-below>.
 
@@ -8746,9 +8748,9 @@
 
     Therefore:
 
-    <\equation*>
-      W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>=<wide*|W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0>+<wide*|D\<nospace\>W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0><around*|[|G|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,F|)><around*|[|G,G|]>+o<around*|(|<around*|\||G|\|><rsup|2>|)>=o<around*|(|\<varepsilon\><rsup|4>|)>.
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>>|<cell|=>|<cell|<wide*|W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0>+<wide*|D\<nospace\>W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0><around*|[|G|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,F|)><around*|[|G,G|]>+o<around*|(|<around*|\||G|\|><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|o<around*|(|\<varepsilon\><rsup|4>|)>.>>>>
+    </eqnarray*>
 
     But then, by the previous result and dividing by
     <math|\<varepsilon\><rsup|2>>:
@@ -8758,12 +8760,57 @@
     </equation*>
   </proof>
 
+  <\remark>
+    <label|rem:l-q3-bounded>As a consequence of Lemma
+    <reference|lem:Q3-Q2-psd-conv-anti> and property
+    <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>
+    we have that, over the set of symmetric matrices,
+    <math|Q<rsub|3><around*|(|t;A|)>\<geqslant\>C<around*|(|t|)>*<around*|\||A|\|><rsup|2>>
+    for some constant <math|C<around*|(|t|)>\<gtr\>0>. If the bound is
+    uniform <math|C<around*|(|t|)>\<equiv\>C>, then
+    <math|<around*|\||\<cal-L\><around*|(|t,A|)>|\|>\<leqslant\>C<around*|(|m|)>>
+    for all <math|A\<in\><around*|{|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:<around*|\||A|\|>\<leqslant\>m|}>,m\<gtr\>0>.
+    Indeed, if <math|<around*|\||G|\|>\<leqslant\>m>, then
+
+    <\equation*>
+      Q<rsub|3><around*|(|t;<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>\<gtrsim\><around*|\||<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|\|><rsup|2>\<gtrsim\><around*|\||<wide|G|^>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|\|><rsup|2>,
+    </equation*>
+
+    and the statement follows because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|9\<times\>9>|)>>.
+    It remains to show that indeed <math|C<around*|(|t|)>\<equiv\>C>. If one
+    stays close to <math|SO<around*|(|3|)>> in the sense of Assumption
+    <reference|main-assumptions>.<reference|assumption:W0-smooth> then it is
+    possible to perform a Taylor expansion:
+
+    <\equation*>
+      W<rsub|0><around*|(|t;I+F|)>=<tfrac|1|2>*Q<rsub|3><around*|(|t;F|)>+o<around*|(|<around*|\||F|\|><rsup|2>|)>.
+    </equation*>
+
+    But then, assuming that <math|F> is symmetric, Assumption
+    <reference|main-assumptions>.<reference|property:energy-well-growth-below>
+    provides:
+
+    <\equation*>
+      <below|ess inf|<frac*|-1|2>\<less\>t\<less\><frac*|1|2>>
+      Q<rsub|3><around*|(|t,F|)>\<gtrsim\>dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>-o<around*|(|<around*|\||F|\|><rsup|2>|)>\<simeq\><around*|\||F|\|><rsup|2>.
+    </equation*>
+
+    <todo|In order for this to work in the context that we require it
+    (Theorem <reference|thm:upper-bound-vk>), we need that for any
+    displacements <math|u,v> considered in the upper bound, both
+    <math|<value|grs>u+<frac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v> and
+    <math|\<nabla\><rsup|2>v> be pointwise close to <math|SO<around*|(|3|)>>.
+    But this cannot be!>
+  </remark>
+
   <\lemma>
-    <label|lem:q2-scalar-product>Let <math|Q<rsub|3><around*|(|F|)>\<assign\>D<rsup|2>
-    W<rsub|0><around*|(|I|)><around*|[|F,F|]>> with <math|W<rsub|0>>
-    fulfilling the Assumptions <reference|main-assumptions>. The relaxation
-    <math|Q<rsub|2>> from Lemma <reference|lem:relaxation-Q3> defines a
-    scalar product in <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>:
+    <label|lem:q2-scalar-product>Fix <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.
+    Let <math|Q<rsub|3>=Q<rsub|3><around*|(|t,\<cdot\>|)>\<assign\>D<rsup|2>
+    W<rsub|0><around*|(|I|)>> with <math|W<rsub|0>> fulfilling the
+    Assumptions <reference|main-assumptions>. The relaxation
+    <math|Q<rsub|2>=Q<rsub|2><around*|(|t,\<cdot\>|)>> from Lemma
+    <reference|lem:relaxation-Q3> defines a scalar product in
+    <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>:
 
     <\equation*>
       <around*|\<langle\>|A,B|\<rangle\>><rsub|Q<rsub|2>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,B|]>*\<mathd\>x.
