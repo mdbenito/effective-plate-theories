@@ -1115,11 +1115,18 @@
   proved by characterising a subset of deformations corresponding to
   crumpling in the kernel of the limit stored energy function.
 
-  <paragraph*|<math|\<beta\>\<in\><around*|(|0,1|)>>><todo|(constrained
-  membrane)>
+  <paragraph*|<math|\<beta\>\<in\><around*|(|0,1|]>>>This is the so-called
+  <dfn|constrained membrane> regime, analysed in detail in <todo|Conti2003
+  check this>
 
-  <paragraph*|<math|\<beta\>\<in\><around*|[|1,2|)>>><todo|hic sunt draconis,
-  crumpling, the magic number 5/3 or whatever...>
+  <paragraph*|<math|\<beta\>\<in\><around*|(|1,2|)>>>As of
+  <cite|friesecke_hierarchy_2006>, this regime was not very well explored,
+  except under ceratin kinds of boundary conditions. Following some
+  investigation in the physics literature of characteristic modes of
+  crumpling (confinement of elastic sheets to bounded domains),
+  <cite|conti_confining_2008> find the <math|\<Gamma\>>-limit for
+  <math|\<beta\>\<in\><around*|(|0,5/3|)>> for special classes of maps
+  <todo|finish>
 
   <paragraph*|<math|\<beta\>=2>><cite|friesecke_theorem_2002> prove a
   fundamental geometric rigidity estimate which carries Korn's inequality to
