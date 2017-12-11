@@ -2016,13 +2016,7 @@
       <math|L<rsup|2>> by <eqref|eq:Gh-bounded> so we may extract an
       <math|L<rsup|2>>-weakly convergent subsequence to some
       <math|G\<in\>L<rsup|2><around*|(|\<Omega\><rsub|1>|)>>, which we
-      consider from now on without relabelling.<\footnote>
-        \ Proving the result for this subsequence might seem at first glance
-        not enough, because <math|linf G<rsup|h<rsub|k>>\<geqslant\>linf
-        G<rsup|h>> for any <math|<around*|(|G<rsup|h<rsub|k>>|)>\<subseteq\><around*|(|G<rsup|h>|)>>,
-        so any lower bound on the first <math|linf> won't tell us anything
-        about the second. <todo|However...>
-      </footnote> Furthermore the sequence
+      consider from now on without relabelling. Furthermore the sequence
       <math|<around*|(|<value|chi*><rsup|h>|)><rsub|h\<gtr\>0>> is
       essentially bounded and <math|<value|chi*><rsup|h>\<rightarrow\>1> in
       measure in <math|\<Omega\><rsub|1>> (we say that the
@@ -9042,10 +9036,12 @@
   maps><label|sec:gamma-convergence-maps>
 
   To handle the difficulty of multiple domains of definition of the energies
-  we employ a simple technical device of defining infimizing and recovery
-  sequences for <math|\<Gamma\>>-convergence via special maps. Even though
-  this is not conceptually novel, it highlights and simultaneously gets rid
-  of the issue. We state the definition and essential properties next.
+  we employ a simple technical device of defining the relevant sequences for
+  <math|\<Gamma\>>-convergence via special maps. Even though this is not
+  conceptually novel and does add clutter to the notation, it both highlights
+  and gets rid of the issue. We state the definition and essential properties
+  next. For a quick introduction to <math|\<Gamma\>>-convergence one can
+  consult the notes <cite|braides_handbook_2006>.
 
   We say that a functional \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
   is <dfn|proper> if <math|F\<nequiv\>+\<infty\>> and
@@ -9064,8 +9060,9 @@
     <math|Q<rsup|h>:X\<rightarrow\>Y> (which may be discontinuous) such that
 
     <\enumerate-alpha>
-      <item>For every <math|w\<in\>X<rsub|0>> and every sequence
-      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> such that
+      <item><dfn|Lower bound:> For every <math|w\<in\>X<rsub|0>> and every
+      sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> such
+      that
 
       <\equation*>
         P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w<text| in >X<text| as
@@ -9081,7 +9078,7 @@
       We say that the sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>>
       <dfn|<math|P<rsup|h>>-converges> to <math|w>.
 
-      <item>For every <math|w\<in\>X<rsub|0>> it holds
+      <item><dfn|Upper bound:> For every <math|w\<in\>X<rsub|0>> it holds
 
       <\equation*>
         P<rsup|h> Q<rsup|h><around*|(|w|)>\<rightarrow\>w<text| in >X<text|
@@ -9098,14 +9095,6 @@
       is is called a <dfn|recovery sequence for <math|w>>.
     </enumerate-alpha>
   </definition>
-
-  <\lemma>
-    <label|lem:rec-seq-dense-set><todo|It is enough to define the recovery
-    maps <math|Q<rsup|h>> on a dense subset
-    <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>>.
-  </lemma>
-
-  <todo|Fundamental theorem about minimisers with this definition.>
 
   <\remark>
     <label|rem:assume-bounded-energy>For the computation of the lower bound,
@@ -9125,6 +9114,25 @@
     <math|C\<gtr\>F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>> or
     the estimate is trivial.
   </remark>
+
+  <\remark>
+    Again for the computation of the lower bound, it is enough to show that
+    for every <math|P<rsup|h>>-convergent sequence, there exists a
+    subsequence converging to the same limit and such that the lower bound
+    holds. To see why, assume one has this but the lower bound does not hold
+    to arrive at a contradiction after extracting a minimising sequence. This
+    implies that it is not a problem to take subsequences as needed along the
+    way, as we do in all the proofs.
+  </remark>
+
+  The following statement turns out to be very useful for all upper bounds.
+
+  <\lemma>
+    <label|lem:rec-seq-dense-set><todo|It is enough to define the recovery
+    maps <math|Q<rsup|h>> on a dense subset
+    <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>>.<cite-detail|braides_handbook_2006|Remark
+    2.8>
+  </lemma>
 
   <\notation*>
     In the remainder of this section we consider proper functionals
@@ -9150,12 +9158,8 @@
     F<rsup|h>|)>=0.
   </equation*>
 
-  The standard argument for convergence of the almost minimal energies now
-  goes as follows:<\footnote>
-    <todo|Lemmas <reference|lem:almost mimizers have finite energy> and
-    <reference|lem:convergence of energies> are taken verbatim from Bernd's
-    lecture notes.>
-  </footnote>
+  The standard argument, which can be found in any textbook, for convergence
+  of the almost minimal energies now goes as follows:
 
   <\enumerate>
     <item>Boundedness: almost minimising sequences have bounded energy (Lemma
@@ -9168,7 +9172,7 @@
     <item>Convergence: <math|P<rsup|h>>-convergent, almost minimising
     (sub)sequences have energies converging to the limit energy and their
     limit is a minimizer of the limit energy (Lemma
-    <reference|lem:convergence of energies>).
+    <reference|lem:fundamental-theorem-gamma>).
   </enumerate>
 
   <\lemma>
@@ -9201,11 +9205,10 @@
   </proof>
 
   <\lemma>
-    (Convergence) <label|lem:convergence of energies>Let
+    (Fundamental theorem) <label|lem:fundamental-theorem-gamma>Let
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> be a sequence of almost
-    minimizers such that <math|P<rsup|h><around*|(|<wide|y|~><rsup|h>|)>\<rightarrow\>w>
-    in <math|X> as <math|h\<rightarrow\>0>, where <math|<wide|y|~>> is
-    defined in <eqref|eq:corrected-deformations>. Then
+    minimizers such that <math|P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w>
+    in <math|X> as <math|h\<rightarrow\>0>. Then
 
     <\equation*>
       F<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>F<around*|(|w|)><text|
@@ -9214,23 +9217,32 @@
   </lemma>
 
   <\proof>
-    Notice first that by the invariance of the energy by rotations and
-    translations we have <math|F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>=F<rsup|h><around*|(|y<rsup|h>|)>>
-    for all <math|h>. Let <math|<wide|w|^>\<in\>X> be arbitrary. By
+    Let <math|<wide|w|^>\<in\>X> be arbitrary. By
     <math|\<Gamma\>>-convergence the maps <math|Q<rsup|h>:X\<rightarrow\>Y>
     provide a recovery sequence <math|<wide|y|^><rsup|h>=Q<rsup|h><around*|(|<wide|w|^>|)>>.
-    Then: <math|F<around*|(|<wide|w|^>|)>=<below|lim|h\<rightarrow\>0>
-    F<rsup|h><around*|(|<wide|y|^><rsup|h>|)>\<geqslant\><below|lsup|h\<rightarrow\>0>
-    <below|inf|X> F<rsup|h>=<below|lsup|h\<rightarrow\>0>
-    F<rsup|h><around*|(|y<rsup|h>|)>=<below|lsup|h\<rightarrow\>0>
-    F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>\<geqslant\><below|linf|h\<rightarrow\>0>
-    F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>\<geqslant\>F<around*|(|w|)>>.
-    Which means that <math|w> minimises <math|F>. Taking now
+    Then:
+
+    <\equation*>
+      F<around*|(|<wide|w|^>|)>=<below|lim|h\<rightarrow\>0>
+      F<rsup|h><around*|(|<wide|y|^><rsup|h>|)>\<geqslant\><below|lsup|h\<rightarrow\>0>
+      <below|inf|X> F<rsup|h>=<below|lsup|h\<rightarrow\>0>
+      F<rsup|h><around*|(|y<rsup|h>|)>\<geqslant\><below|linf|h\<rightarrow\>0>
+      F<rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>F<around*|(|w|)>,
+    </equation*>
+
+    which means that <math|w> minimises <math|F>. Taking now
     <math|<wide|w|^>=w> we see that we must have equality in the last two
     steps and consequently <math|<below|lim|h\<rightarrow\>0>
-    F<rsup|h><around*|(|y<rsup|h>|)>=<below|lim|h\<rightarrow\>0>
-    F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>=F<around*|(|w|)>>.
+    F<rsup|h><around*|(|y<rsup|h>|)>=F<around*|(|w|)>>.
   </proof>
+
+  Notice that we can apply the preceding Lemma in the situation of Chapter
+  <reference|chap:hierarchy> and in particular Theorem
+  <reference|thm:gamma-hierarchy>, where we use corrected deformations
+  <math|<wide|y|~><rsup|h>> from Lemma <reference|lem:approx-rotations>,
+  because by the invariance of the energy by rotations and translations we
+  have <math|F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>=F<rsup|h><around*|(|y<rsup|h>|)>>
+  for all <math|h>.\ 
 
   <section|Compactness and identification of limiting strain>
 
