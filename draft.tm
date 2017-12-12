@@ -1115,31 +1115,44 @@
   proved by characterising a subset of deformations corresponding to
   crumpling in the kernel of the limit stored energy function.
 
-  <paragraph*|<math|\<beta\>\<in\><around*|(|0,1|]>>>This is the so-called
-  <dfn|constrained membrane> regime, analysed in detail in <todo|Conti2003
-  check this>
+  <paragraph*|<math|\<beta\>\<in\><around*|(|0,1|)>>>This is the so-called
+  <dfn|constrained membrane> regime, reportedly analysed in detail in
+  <cite|conti_lowenergy_2004>.
 
-  <paragraph*|<math|\<beta\>\<in\><around*|(|1,2|)>>>As of
-  <cite|friesecke_hierarchy_2006>, this regime was not very well explored,
-  except under ceratin kinds of boundary conditions. Following some
+  <paragraph*|<math|\<beta\>\<in\><around*|[|1,2|)>>>To the best of our
+  knowledge, this regime remains not very well explored, except under certain
+  kinds of boundary conditions or assumed admissible deformations, exactly as
+  already stated in <cite|friesecke_hierarchy_2006> back in 2006. For
+  instance <math|\<beta\>=1> is the scaling for thin sheets under compressive
+  Dirichlet conditions <cite|belgacem_energy_2002>. Following some
   investigation in the physics literature of characteristic modes of
-  crumpling (confinement of elastic sheets to bounded domains),
+  <dfn|crumpling> (concentration of energy at singular regions due to the
+  confinement of elastic sheets to small domains),
   <cite|conti_confining_2008> find the <math|\<Gamma\>>-limit for
-  <math|\<beta\>\<in\><around*|(|0,5/3|)>> for special classes of maps
-  <todo|finish>
+  <math|\<beta\>\<in\><around*|(|0,5/3|)>> under confinement to be trivial
+  using approximations by piecewise affine, isometric maps (modeling folding,
+  hence \Porigami\Q). For the limiting case <math|\<beta\>=5/3> which is
+  conjectured to be the proper scaling for crumpling under confinement, they
+  prove an upper bound as well as a lower bound, albeit the latter for
+  specific maps.
 
-  <paragraph*|<math|\<beta\>=2>><cite|friesecke_theorem_2002> prove a
-  fundamental geometric rigidity estimate which carries Korn's inequality to
-  the nonlinear setting and utilize it to obtain the non-linear Kirchhoff
-  theory of pure bending under an isometry constraint. This estimate is at
-  the core of most of the later developments in this area.
+  <paragraph*|<math|\<beta\>=2>><cite|friesecke_theorem_2002> prove the
+  fundamental <strong|geometric rigidity> estimate which carries Korn's
+  inequality to the nonlinear setting and utilize it to obtain the non-linear
+  Kirchhoff theory of pure bending under an isometry constraint. See Appendix
+  <reference|sec:geometric-rigidity-korn> for the details. This estimate is
+  at the core of most of the later developments in this area.
 
   <paragraph*|<math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>>In their seminal
   paper <cite|friesecke_hierarchy_2006>, the authors exploit the quantitative
   geometric rigidity estimate of <cite|friesecke_theorem_2002> in a
   systematic investigation of limits for the whole range of scalings
-  <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>. They also provide a
-  thorough (albeit succint) overview of the state of the art around 2006.
+  <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>, deriving to the first
+  <strong|hierarchy> of limit models. They also provide a thorough (albeit
+  succint) overview of the state of the art around 2006. The lecture
+  <cite-detail|dacorogna_vectorvalued_2017|Chapter 2> by Müller, provides a
+  nice waltkthrough of this paper, as well as abundant references and open
+  problems, updated to 2017.
 
   <subsubsection|Prestrained models>
 
@@ -1151,7 +1164,7 @@
 
   <paragraph*|<math|\<beta\>=2>>The study of prestrained plates in this
   regime begins in <cite|schmidt_minimal_2007> using the techniques in
-  <cite|friesecke_hierarchy_2006|pakzad_sobolev_2004>. The essential ansätze
+  <cite|friesecke_hierarchy_2006|pakzad_sobolev_2004>. The essential Ansätze
   are that the stored energies are given either as
 
   <\equation*>
@@ -3681,8 +3694,15 @@
   Once one can work with smooth functions, the essential tool for the
   construction of the recovery sequences for
   <math|\<alpha\>\<in\><around*|(|2,3|)>> and <math|\<alpha\>\<gtr\>3> is the
-  following representation theorem and its corollary, both very closely
-  following <cite|schmidt_plate_2007>.
+  following representation theorem for maps with singular Hessian and its
+  corollary, both very closely following <cite|schmidt_plate_2007>. A crucial
+  component in the proof is the ability to approximate these maps with others
+  partitioning their domain in regions over some of which they are affine.
+  This is in close connection to the <em|rigidity property> for
+  <math|W<rsup|2,2>>-isometries proved in
+  <cite-detail|pakzad_sobolev_2004|Theorem II> : every point of their domain
+  lies either on an open set or on a segment connecting the boundaries where
+  the map is affine.
 
   <\theorem>
     <label|thm:representation-matrix>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
@@ -8893,9 +8913,10 @@
   </footnote> The result is as follows:
 
   <\theorem>
-    <dueto|Geometric rigidity><cite-detail|friesecke_theorem_2002|Theorem
-    3.1> Let <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded
-    Lipschitz set, <math|n\<geqslant\>2>. There exists a constant
+    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>, Geometric
+    rigidity><label|thm:geometric-rigidity>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2>. There exists a constant
     <math|C<around*|(|\<Omega\>|)>> with the following property: for each
     <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
     is an associated rotation <math|R\<in\>SO<around*|(|n|)>> such that
