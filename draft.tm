@@ -1177,12 +1177,13 @@
     W<around*|(|x<rsub|3>;F|)>=W<rsub|0><around*|(|<around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>/h|)>|)><rsup|-1>*F|)>
   </equation*>
 
-  with <math|\<alpha\>=1> (the full range <math|\<alpha\>\<gtr\>0> is
-  partially studied in <cite|vestner_effective_2012>), which can be thought
-  to model respectively thermal stress on a single material and stresses in
-  multilayered films due to mismatching energy wells <todo|really? make up
-  your mind>. Notice that the second energy is minimal whenever
-  <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
+  with <math|\<alpha\>=1> (the full range <math|\<alpha\>\<gtr\>0> with
+  adequate energy scalings is partially studied in
+  <cite|vestner_effective_2012>), which can be thought to model respectively
+  thermal stress on a single material and stresses in multilayered films due
+  to mismatching energy wells <todo|really? make up your mind, there's no
+  <math|x<rsub|3>> dependency in <math|W<rsub|0>>>. Notice that the second
+  energy is minimal whenever <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
   and <math|W<rsub|0>> does not depend on the out-of-plane coordinate so that
   the induced changes in the elastic constants are of \Ponly one kind\Q and
   of first order. This might be used to model thermal effects but not
@@ -2047,7 +2048,7 @@
 
       <\equation*>
         <label|eq:est-hA><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*A<rsup|h>|\|>=<value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>+h<rsup|\<alpha\>-1>*<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
-        y<rsup|h>*<wide|B|~><rsup|h>|\|>\<leqslant\><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>+C\<leqslant\>o<around*|(|h<rsup|<frac*|1|2>>|)>,
+        y<rsup|h>*<wide|B|~><rsup|h>|\|>\<leqslant\><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>+C=o<around*|(|h<rsup|<frac*|1|2>>|)>,
       </equation*>
 
       and then
@@ -2059,8 +2060,8 @@
       so in the good sets we may indeed expand around <math|I> for small
       values of <math|h>. Now, the sequence
       <math|<around*|(|G<rsup|h>|)><rsub|h\<gtr\>0>> is bounded in
-      <math|L<rsup|2>> by <eqref|eq:Gh-bounded> so we may extract an
-      <math|L<rsup|2>>-weakly convergent subsequence to some
+      <math|L<rsup|2>> by <eqref|eq:Gh-bounded> so we may extract a
+      subsequence converging weakly in <math|L<rsup|2>> to some
       <math|G\<in\>L<rsup|2><around*|(|\<Omega\><rsub|1>|)>>, which we
       consider from now on without relabelling.<\footnote>
         By Remark <reference|rem:subsequences-for-lower-bounds> this does not
@@ -3604,7 +3605,7 @@
   <section|Approximation and representation theorems>
 
   <todo|Maybe add appendix with elementary facts about (smooth) isometric
-  immersions and how FJM06 generalises them to <math|W<rsup|2,2>>?,>
+  immersions and how PAK04, FJM06 generalise them to <math|W<rsup|2,2>>?,>
 
   A key ingredient in the proofs of the upper bounds is the density of smooth
   functions in the space where the energy is minimized. In particular, for
@@ -3752,8 +3753,8 @@
     <math|\<nabla\>v> induces a partition of <math|\<omega\>> into bodies and
     arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> show that
     the set of maps <math|v> inducing finite partitions is
-    <math|W<rsup|2,2>>- dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so
-    we may w.l.o.g. assume that we have such a map. Furthermore, by the
+    <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so we
+    may w.l.o.g. assume that we have such a map. Furthermore, by the
     arguments in <cite-detail|schmidt_plate_2007|p. 111> <todo|we may assume>
     that <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>
     wherever <math|\<nabla\><rsup|2>v\<neq\>0>. We refer to Pakzad's paper
@@ -5935,7 +5936,7 @@
       weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>W<rsup|1,2>\\Z>.
       Then, <math|curl z\<neq\>0> on a set of positive measure
       <math|E\<subset\>\<omega\>> and <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
-      We need to show that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>
+      We need to show that the energy <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>
       diverges. Suppose that there exists a subsequence, not relabeled, such
       that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>C>
       but still <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> in
@@ -6300,11 +6301,11 @@
   <cite|babuska_plate_1990>, again a failure to converge as expected, which
   can happen in e.g. the Kirchhoff model when both vertical and tangential
   displacements are fixed at the boundaries of a polygonal domain: these
-  so-called \Phard\Q support constraints<\footnote>
-    Cf. Appendix <inactive|<reference|sec:>> for the analogous definition for
-    boundary conditions in beam models.
-  </footnote> are not enforced in the same manner as in the continuous model
-  because of the approximated domain.
+  so-called \Phard\Q support constraints are not enforced in the same manner
+  as in the continuous model because of the approximated domain.<\footnote>
+    Cf. Appendix <reference|sec:euler-bernoulli> for the analogous definition
+    for boundary conditions in beam models.
+  </footnote>
 
   <subsection|Consequences for our discretisation>
 
@@ -7300,8 +7301,7 @@
   method, but now we test instead the discrete gradient operator, for its
   later application to the non-linear Kirchhoff functional.<\footnote>
     Alas, lack of time meant that results were not available in time for this
-    thesis. The latest progress can be checked <todo|at our online
-    repository>.
+    thesis. The latest progress can be checked <todo|at our code repository>.
   </footnote>
 
   Following <cite-detail|bartels_numerical_2015|Chapter 8.2>, we implement a
@@ -8811,19 +8811,19 @@
   </proof>
 
   <\remark>
-    <label|rem:l-q3-bounded>As a consequence of Lemma
-    <reference|lem:Q3-Q2-psd-conv-anti> and property
-    <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>
+    <label|rem:l-q3-bounded>As a consequence of the previous lemma and
+    Property <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>
     we have that, over the set of symmetric matrices,
     <math|Q<rsub|3><around*|(|t;A|)>\<geqslant\>C<around*|(|t|)>*<around*|\||A|\|><rsup|2>>
     for some constant <math|C<around*|(|t|)>\<gtr\>0>. If the bound is
     uniform <math|C<around*|(|t|)>\<equiv\>C>, then
     <math|<around*|\||\<cal-L\><around*|(|t,A|)>|\|>\<leqslant\>C<around*|(|m|)>>
     for all <math|A\<in\><around*|{|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:<around*|\||A|\|>\<leqslant\>m|}>,m\<gtr\>0>.
-    Indeed, if <math|<around*|\||G|\|>\<leqslant\>m>, then
+    Indeed, if <math|<around*|\||A|\|>\<leqslant\>m>, then byt he uniform
+    bound:
 
     <\equation*>
-      Q<rsub|3><around*|(|t;<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>\<gtrsim\><around*|\||<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|\|><rsup|2>\<gtrsim\><around*|\||<wide|G|^>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|\|><rsup|2>,
+      Q<rsub|3><around*|(|t;<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|)>\<gtrsim\><around*|\||<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>\<gtrsim\><around*|\||<wide|A|^>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>,
     </equation*>
 
     and the statement follows because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|9\<times\>9>|)>>.
@@ -8887,7 +8887,8 @@
     for the second one write <math|<around*|\<langle\>|A,B|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|<around*|(|2*\<varepsilon\>|)><rsup|1/2>*A,<around*|(|2*\<varepsilon\>|)><rsup|-1/2>*B|\<rangle\>><rsub|Q<rsub|2>>\<leqslant\><frac|1|2>*<around*|(|2*\<varepsilon\>|)>*<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>+<frac|1|2>*<around*|(|2*\<varepsilon\>|)><rsup|-1>*<around*|\<langle\>|B,B|\<rangle\>><rsub|Q<rsub|2>>>.
   </proof>
 
-  <section|On geometric rigidity and Korn's inequality>
+  <section|On geometric rigidity and Korn's
+  inequality><label|sec:geometric-rigidity-korn>
 
   In linear elasticity, the direct method of the calculus of variations is
   typically applied to prove existence of minimisers. The proof uses Korn's
@@ -8936,15 +8937,17 @@
     <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>.
   </equation*>
 
-  The following corollary is proved in <cite-detail|jesenko_closure_2013|Theorem
-  A.8>.
+  We will see below how this is a nonlinear version of Korn's second
+  inequality, whereas the following corollary plays the same role wrt. Korn's
+  first inequality:
 
   <\corollary>
-    <label|cor:geometric-rigidity-2>Let <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>>
-    be an open bounded Lipschitz set, <math|n\<geqslant\>2> and let
-    <math|1\<less\>p\<less\>\<infty\>>. There exists a constant
-    <math|C<around*|(|p,\<Omega\>|)>> such that for all
-    <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
+    <dueto|<cite-detail|jesenko_closure_2013|Theorem
+    A.8>><label|cor:geometric-rigidity-2>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2> and let <math|1\<less\>p\<less\>\<infty\>>.
+    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> such that for
+    all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
 
     <\equation*>
       <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
@@ -8952,9 +8955,9 @@
     </equation*>
   </corollary>
 
-  As mentioned, the previous inequalities are non-linear versions of Korn's
-  inequality, as the following theorem clearly points out. Recall first that
-  the tangent space to <math|SO<around*|(|n|)>> at the identity is the space
+  As mentioned, the previous estimates are non-linear versions of Korn's
+  inequalities, as we now see. Recall first that the tangent space to
+  <math|SO<around*|(|n|)>> at the identity is the space
   <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>> of
   the skew symmetric matrices (see Section
   <reference|sec:tangent-space-so(n)>), so a way to linearise the distance to
@@ -8993,8 +8996,8 @@
     </equation>
   </theorem>
 
-  The inequality most common in the context of linear elasticity is mimicked
-  by Corollary <reference|cor:geometric-rigidity-2> above:
+  In the context of linear elasticity it is the next Theorem, mimicked by
+  Corollary <reference|cor:geometric-rigidity-2> above, which is more common:
 
   <\theorem>
     <dueto|Korn's first inequality><label|th:korn1>Let
@@ -9011,7 +9014,7 @@
 
   Finally, we note that analogously to the geometric rigidity estimate,
   Korn's inequality does not hold for <math|p=1>
-  <cite|ornstein_noninequality_1962>.\ 
+  <cite|ornstein_noninequality_1962>.
 
   <section|Using Mackey convergence><label|sec:mackey>
 
@@ -9867,10 +9870,10 @@
   <math|y:\<Omega\>\<subset\>\<bbb-R\><rsup|3>\<rightarrow\>\<bbb-R\><rsup|3>>
   a deformation.
 
-  <math|\<nabla\><rsup|2> v> denotes the Hessian matrix of
+  <math|\<nabla\><rsup|2> v>, the Hessian matrix of
   <math|v:\<bbb-R\><rsup|n>\<rightarrow\>\<bbb-R\>>.
 
-  <math|\<Delta\><rsup|2>> is the bilaplacian operator. In
+  <math|\<Delta\><rsup|2>>, the bilaplacian operator. In
   <math|\<bbb-R\><rsup|2>>: <math|\<Delta\><rsup|2>=\<partial\><rsub|1><rsup|4>+2*\<partial\><rsup|2><rsub|1>*\<partial\><rsub|2><rsup|2>+\<partial\><rsup|4><rsub|2>>.
 
   <math|<wide|G|^>\<assign\>G<rsub|\<alpha\>\<nocomma\>\<beta\>>*e<rsub|\<alpha\>>\<otimes\>e<rsub|\<beta\>>\<in\>\<bbb-R\><rsup|3\<times\>3>>,
@@ -9900,16 +9903,7 @@
   <math|\<mu\>,\<lambda\>> are the Lamé constants of an isotropic
   hyperelastic material.
 
-  <math|c<rsub|1>=2*\<mu\>>.
-
-  <math|c<rsub|2>=<frac|2*\<mu\>|2*\<mu\>+\<lambda\>>>
-
-  <math|<wide|c|~><rsub|1>=c<rsub|1>+c<rsub|2>>.
-
-  <math|<wide|c|~><rsub|2>=c<rsub|1>+2*c<rsub|2>>.
-
-  w.s.l.s.c. Weakly sequentially lower semicontinuous, see
-  <inactive|<reference|>>
+  w.s.l.s.c. Weakly sequentially lower semicontinuous.
 
   <\bibliography|bib|tm-alpha|thesis.bib>
     <\bib-list|57>
