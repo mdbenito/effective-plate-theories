@@ -2180,18 +2180,20 @@
       </eqnarray*>
 
       where the last estimate follows trivially from the definition of
-      <math|Q<rsub|2>>. By Lemma <reference|lem:identification-limiting-strain>
-      the limiting strain <math|<wide|G|\<check\>>> has the representation
+      <math|Q<rsub|2>>.
+
+      <no-indent><strong|If <math|\<alpha\>\<geqslant\>3>>, by Lemma
+      <reference|lem:identification-limiting-strain> the limiting strain
+      <math|<wide|G|\<check\>>> has the representation
 
       <\equation*>
         <wide|G|\<check\>><around*|(|x|)>=G<rsub|0><around*|(|x<rprime|'>|)>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)>,
       </equation*>
 
       with <math|G<rsub|1>> given by <eqref|def:G1> and <math|sym G<rsub|0>>
-      given by <eqref|def:G0> if <math|\<alpha\>\<geqslant\>3>. In this case,
-      we insert both into the last integral and use the fact that
-      <math|Q<rsub|2><around*|(|x<rsub|3>,\<cdot\>|)>> vanishes on
-      antisymmetric matrices to obtain
+      given by <eqref|def:G0>. We plug both into the last integral and use
+      the fact that <math|Q<rsub|2><around*|(|x<rsub|3>,\<cdot\>|)>> vanishes
+      on antisymmetric matrices to obtain
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<below|linf|h\<rightarrow\>0>
@@ -2200,16 +2202,19 @@
         G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>.>>>>
       </eqnarray*>
 
-      If <math|\<alpha\>\<in\><around*|(|2,3|)>>, then <math|sym G<rsub|0>>
-      is unknown, so we must relax further the integrand. With the definition
-      of <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> we see that the
-      final integral above is
+      <strong|If <math|\<alpha\>\<in\><around*|(|2,3|)>>>, then <math|sym
+      G<rsub|0>> is unknown, so we must further relax the integrand. With the
+      definition of <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> we
+      see that the final integral above is
 
       <\equation*>
         <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>x\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.
       </equation*>
     </step>
   </proof>
+
+  We proceed now with the computation of the recovery sequences for each of
+  the three regimes discussed.
 
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
@@ -2936,6 +2941,12 @@
     derivatives. Hence <math|<around*|\<\|\|\>|v<rsup|h>-v|\<\|\|\>><rsub|2,2>=o<around*|(|h<rsup|2>|)>>
     and the proof is finished.
   </proof>
+
+  Together with the compactness results of Appendix
+  <reference|sec:gamma-convergence-maps>, this completes the necessary
+  arguments showing convergence of the functionals, of their (almost)
+  minimisers and their minima. In the next section, we investigate the bridge
+  between <math|\<alpha\>\<less\>3> and <math|\<alpha\>\<gtr\>3>.
 
   <section|<math|\<Gamma\>>-convergence of the interpolating
   theory><label|sec:gamma-convergence-interpolation>
@@ -9307,10 +9318,13 @@
   have <math|F<rsup|h><around*|(|<wide|y|~><rsup|h>|)>=F<rsup|h><around*|(|y<rsup|h>|)>>
   for all <math|h>.\ 
 
-  <section|Compactness and identification of limiting strain>
+  <section|Compactness and identification of limiting
+  strain><label|sec:compactness-hierarchy>
 
-  For convenience, we reproduce some key results of
-  <cite|friesecke_hierarchy_2006>.
+  We collect here some known results proving compactness of sequences of
+  scaled energy and providing explicit representations for the limit strains,
+  as required for the proofs of <math|\<Gamma\>>-convergence in Chapter
+  <reference|chap:hierarchy>.
 
   <\lemma>
     <dueto|<cite-detail|friesecke_hierarchy_2006|Lemma
@@ -9355,7 +9369,7 @@
     scaled and averaged in-plane and out-of-plane displacements from
     <eqref|def:scaled-in-out-of-plane-displacements> there exist
     <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
-    such that
+    such that, if <math|\<alpha\>\<neq\>3>:
 
     <\equation*>
       u<rsub|\<alpha\>><rsup|h>\<rightharpoonup\>u<text| in
@@ -9363,9 +9377,8 @@
       in >W<rsup|2,2><around*|(|\<omega\>|)>,
     </equation*>
 
-    if <math|\<alpha\>\<neq\>3>. If <math|\<alpha\>=3> an analogous result
-    holds with <math|u<rsub|\<theta\>><rsup|h>> and
-    <math|v<rsub|\<theta\>><rsup|h>>.
+    If <math|\<alpha\>=3> an analogous result holds with
+    <math|u<rsub|\<theta\>><rsup|h>> and <math|v<rsub|\<theta\>><rsup|h>>.
   </lemma>
 
   <\proof>
