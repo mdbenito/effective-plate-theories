@@ -54,7 +54,9 @@
     </macro>>
   </hide-preamble>
 
-  There can be no Ph.D. thesis without at least one pompous quote:
+  <\quotation>
+    \SEvery Ph.D. thesis begins with at least one pompous quote.\T
+  </quotation>
 
   <\quotation>
     \SAll models are wrong, but some are useful.\T
