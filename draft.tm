@@ -3050,16 +3050,16 @@
 
     Also, by Proposition <reference|lem:Q3-Q2-psd-conv-anti> and Property
     <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>,
-    over symmetric matrices and any compact subinterval
-    <math|<around*|[|-\<delta\>,\<delta\>|]>\<subset\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
-    we have the uniform lower bound <math|c<rsub|\<delta\>>\<gtr\>0> with
+    over any compact subinterval <math|<around*|[|-\<delta\>,\<delta\>|]>\<subset\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
+    we have the uniform lower bound
 
     <\equation*>
       Q<rsub|2><around*|(|x<rsub|3>,F|)>\<geqslant\>c<rsub|\<delta\>>*<around*|\||F|\|><rsup|2><text|
       for all symmetric >F,
     </equation*>
 
-    so that <math|<big|int><rsub|-\<delta\>><rsup|\<delta\>>Q<rsub|2><around*|(|x<rsub|3>,F<rsub|t>|)>\<gtrsim\><big|int><rsub|-\<delta\>><rsup|\<delta\>><around*|\||F<rsub|t>|\|><rsup|2>>.
+    with <math|c<rsub|\<delta\>>\<gtr\>0>, so that
+    <math|<big|int><rsub|-\<delta\>><rsup|\<delta\>>Q<rsub|2><around*|(|t,F<rsub|t>|)>\<gtrsim\><big|int><rsub|-\<delta\>><rsup|\<delta\>><around*|\||F<rsub|t>|\|><rsup|2>>.
     Now restrict the inner integral above to
     <math|<around*|[|-\<delta\>,\<delta\>|]>> split it in half, and normalize
     to use Jensen's inequality. In the upper half:
@@ -3095,7 +3095,7 @@
 
     For the second statement we take <math|\<theta\>\<downarrow\>0>. It only
     remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
-    previous computaiot applies for all <math|\<theta\>>. Consider
+    previous computation applies for all <math|\<theta\>>. Consider
     <eqref|eq:thm:compactness-interpolating-1> and observe that with the
     Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
     we know that
@@ -3162,18 +3162,18 @@
     <no-indent><underline|Case 2>: <em|<math|v\<nin\>X<rsub|v><rsup|0>>,
     hence <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>=+\<infty\>>.>
 
-    We need to show that <math|I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
+    We need to show that <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
     diverges. To prove this by contradiction assume that
 
     <\equation*>
       <below|linf|\<theta\>\<nearrow\>\<infty\>>
-      I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>,
+      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>,
     </equation*>
 
     then there exists some subsequence (not relabelled) such that
 
     <\equation*>
-      sup<rsub|\<theta\>\<gtr\>0> I<rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
+      sup<rsub|\<theta\>\<gtr\>0> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
     </equation*>
 
     By Theorem <reference|thm:compactness-interpolating> this subsequence is
