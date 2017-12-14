@@ -3352,7 +3352,42 @@
   </lemma>
 
   <\proof>
-    <todo|CalcVar p.84?> <cite-detail|dacorogna_direct_2007|Thm. 8.20>
+    Let <math|g\<in\>C<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>,
+    then:
+
+    <\equation*>
+      det \<nabla\>g=g<rsub|1,1>*g<rsub|2,2>-g<rsub|1,2>*g<rsub|2,1>=<around*|(|g<rsub|1>*g<rsub|2,2>|)><rsub|,1>-<around*|(|g<rsub|1>*g<rsub|2,1>|)><rsub|,2>
+    </equation*>
+
+    and by approximation this holds for any
+    <math|g\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>. By
+    Hölder's inequality, <math|det \<nabla\>g\<in\>L<rsup|1>> and <math|det
+    \<nabla\>g\<in\>\<cal-D\><rprime|'><around*|(|\<omega\>|)>>. Now write
+    <math|g<rsup|n>\<assign\>\<nabla\>f<rsub|n>>. Then we have for all
+    <math|\<varphi\>\<in\>C<rsup|*\<infty\>><rsub|c><around*|(|\<omega\>|)>>,
+    after integrating by parts:
+
+    <\equation*>
+      <big|int><rsub|\<omega\>>det \<nabla\>g<rsup|n>\<cdot\>\<varphi\>=-<big|int><rsub|\<omega\>>g<rsup|n><rsub|1>*g<rsup|n><rsub|2,2>*\<varphi\><rsub|,1>-g<rsup|n><rsub|1>*g<rsup|n><rsub|2,1>*\<varphi\><rsub|,2>.
+    </equation*>
+
+    Recall that <math|g<rsup|n>\<rightharpoonup\>g> in
+    <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> implies
+    <math|g<rsup|n>\<rightarrow\>g> in <math|L<rsup|q><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    for all <math|1\<leqslant\>q\<less\>\<infty\>> so
+
+    <\equation*>
+      g<rsup|n><rsub|1>*g<rsup|n><rsub|2,2>\<rightharpoonup\>g<rsub|1>*g<rsub|2,2><text|
+      and >g<rsup|n><rsub|1>*g<rsup|n><rsub|2,1>\<rightharpoonup\>g<rsub|1>*g<rsub|2,1><text|
+      in >L<rsup|1><rsub|loc>
+    </equation*>
+
+    and consequently
+
+    <\equation*>
+      <big|int><rsub|\<omega\>>det \<nabla\>g<rsup|n>\<cdot\>\<varphi\>\<rightarrow\><big|int><rsub|\<omega\>>det
+      \<nabla\>g\<cdot\>\<varphi\>.
+    </equation*>
   </proof>
 
   <\lemma>
