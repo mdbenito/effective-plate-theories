@@ -3031,7 +3031,9 @@
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
       then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
       is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-      the weak limit is in <math|X<rsub|v>>.
+      the weak limit is in <math|X<rsub|v>>. Additionally
+      <math|u<rsub|\<theta\>>> is weakly precompact in
+      <math|W<rsup|1,2><around*|(|\<omega\>|)>>.
 
       <item>If <math|\<theta\>\<downarrow\>0> and
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
@@ -3090,14 +3092,9 @@
 
     Therefore a subsequence <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in
     <math|W<rsup|2,2><around*|(|\<omega\>|)>>. Since <math|X<rsub|v>> is
-    convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. This concludes
-    the proof of the first statement.
-
-    For the second statement we take <math|\<theta\>\<downarrow\>0>. It only
-    remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
-    previous computation applies for all <math|\<theta\>>. Consider
-    <eqref|eq:thm:compactness-interpolating-1> and observe that with the
-    Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
+    convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. Now consider
+    <eqref|eq:thm:compactness-interpolating-1> again and observe that with
+    the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
     we know that
 
     <\equation*>
@@ -3106,16 +3103,23 @@
 
     An application of the triangle inequality implies then
 
-    <\equation*>
-      <label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
-      u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C,
-    </equation*>
+    <equation-lab|<label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
+    u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C,|\<dagger\>>
 
-    By an application of Lemma <reference|lem:korn-poincaré>,
-    <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    is bounded in <math|W<rsup|1,2>>, hence contains a weakly convergent
+    hence, by Poincaré-Korn (Lemma <reference|lem:korn-poincaré>),
+    <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is bounded
+    in <math|W<rsup|1,2>>. This concludes the proof of the first statement.
+
+    For the second statement we take <math|\<theta\>\<downarrow\>0>. It only
+    remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
+    previous computation for <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    applies for all <math|\<theta\>>, but this follows directly from
+    <eqref|eq:thm:compactness-interpolating-2> above: again with Lemma
+    <reference|lem:korn-poincaré>, <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    is bounded in <math|W<rsup|1,2>>, so it contains a weakly convergent
     subsequence <math|\<theta\><rsup|1/2>*u<rsub|\<theta\>>\<rightharpoonup\>u>
-    and <math|u\<in\>X<rsub|u>> by the convexity of <math|X<rsub|u>>.
+    and the limit <math|u\<in\>X<rsub|u>> by the convexity of
+    <math|X<rsub|u>>.
   </proof>
 
   <\theorem>
@@ -3206,7 +3210,7 @@
 
     We know that <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C>
     uniformly because <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0>,
-    so again by the Sobolev embedding, <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,4>\<leqslant\>C>
+    so again by the Sobolev embeddings, <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,4>\<leqslant\>C>
     and consequently, by Hölder's inequality, the functions <math|det
     \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> are in <math|L<rsup|2>>:
     <math|<around*|\<\|\|\>|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11><wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<wide|v|~><rsup|2><rsub|\<theta\>,12>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>+<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,12>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>\<leqslant\>C>.
@@ -3218,7 +3222,7 @@
     <\equation*>
       <around*|(|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>,g|)><rsub|L<rsup|2>>\<rightarrow\>0<text|
       uniformly over all >g\<in\>H<rsup|2><rsub|0><text| with
-      ><around*|\<\|\|\>|g|\<\|\|\>><rsub|1,2>\<equallim\>1.
+      ><around*|\<\|\|\>|g|\<\|\|\>><rsub|2,2>\<equallim\>1.
     </equation*>
 
     Because <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> is
