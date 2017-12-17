@@ -829,15 +829,15 @@
   <section|Dimension reduction>
 
   Three-dimensional, non linearly elastic bodies under particular boundary
-  conditions can be governed by complicated, high order equations with no
-  analytic solutions. It is therefore fortunate that many physical
-  applications exhibit a particularly simple structure, where one or two of
-  the dimensions of the domain are relatively much larger than the other, or
-  where the internal characteristics of the bodies (isotropy, orthotropy,
-  ...) or the loads they are subjected to (planar, compressive, ...) are such
-  that kinematical and structural assumptions can be made which greatly
-  simplify the problem without sacrificing too much accuracy. This reduced
-  complexity can be translated to the equations, providing both ease of
+  conditions can be governed by complicated equations with no known analytic
+  solutions. It is therefore fortunate that many physical applications
+  exhibit a particularly simple structure, with one or two of the dimensions
+  of the domain being relatively much larger than the other, or where the
+  internal characteristics of the bodies (isotropy, orthotropy, ...) or the
+  loads they are subjected to (planar, compressive, ...) are such that
+  kinematical and structural assumptions can be made which greatly simplify
+  the problem without sacrificing too much accuracy. This reduced complexity
+  can be translated to the equations, providing both ease of
   <em|interpretation> and <em|computation>: often, applications require not
   exact models, but <em|effective> ones, in the sense that they allow
   predicting how materials and structures behave under load, within
@@ -1160,9 +1160,11 @@
 
   The focus in this thesis is on materials whose reference configuration is
   subjected to stresses (one speaks of <dfn|prestrained> or <dfn|prestressed>
-  bodies). Examples of this situations are heated materials, cristalisations
-  on top of a substrate or multilayered plates. Some of the previous work,
-  again sorted by scaling regime follows:
+  bodies) and whose energy density exhibits a dependence on the out-of-plane
+  direction (modeling <dfn|multilayered> plates). Examples of these
+  situations are heated materials, cristalisations on top of a substrate and
+  multilayered plates. Some of the previous work, again sorted by scaling
+  regime follows:
 
   <paragraph*|<math|\<beta\>=2>>The study of prestrained plates in this
   regime begins in <cite|schmidt_minimal_2007> using the techniques in
@@ -1183,33 +1185,33 @@
   adequate energy scalings is partially studied in
   <cite|vestner_effective_2012>), which can be thought to model respectively
   thermal stress on a single material and stresses in multilayered films due
-  to mismatching energy wells <todo|really? make up your mind, there's no
-  <math|x<rsub|3>> dependency in <math|W<rsub|0>>>. Notice that the second
-  energy is minimal whenever <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
+  to mismatching energy wells but homogeneously changing elastic constants:
+  notice that the second energy is minimal whenever
+  <math|F\<in\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>
   and <math|W<rsub|0>> does not depend on the out-of-plane coordinate so that
-  the induced changes in the elastic constants are of \Ponly one kind\Q and
-  of first order. This might be used to model thermal effects but not
-  different materials stacked on top of one another, since this requires
-  multiple energy wells <todo|But I just said we have mismatching energy
-  wells!, this text is old, maybe I'm wrong here>. This can be seen in the
+  the elastic constants only experience first order changes (the energy well
+  <math|SO<around*|(|3|)>> is shifted by vanishing perturbations of the
+  identity). Because of this, the model does not allow for different
+  materials stacked on top of one another, since that requires abrupt changes
+  to the energy wells. One can see how minimisers are modified in the
   <math|\<Gamma\>>-limit
 
   <\equation*>
     I<rsup|0><around*|(|y|)>\<equallim\><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>*<frac|1|24>*<big|int><rsub|S>Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>*\<mathd\>x,<space|1em><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>=<choice|<tformat|<table|<row|<cell|1,>|<cell|y\<in\>\<cal-A\>,>>|<row|<cell|\<infty\>,>|<cell|<text|else>,>>>>>
   </equation*>
 
-  with <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
-  explicitly given. This is a \Pspherical\Q or isotropic perturbation of the
-  shape tensor <math|II> (the second fundamental form of <math|y>) in the
-  bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>, which is caused
-  (determined) by the <math|x<rsub|3>> dependency in <math|W<rsub|0>>.
+  where <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
+  can be explicitly computed. This is a \Pspherical\Q or isotropic
+  perturbation of the shape tensor <math|II> (the second fundamental form of
+  <math|y>) in the bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>,
+  which is determined by the <math|x<rsub|3>> dependency in the argument of
+  <math|W<rsub|0>>.
 
-  For instance, this could model stationary heating from below with a
-  monotone <math|f>. The top layer would have a smaller factor inducing it to
-  contract (with a scaling of <math|h<rsup|\<alpha\>>>), while the lower
-  layer would tend to contract (again with a scaling of
-  <math|h<rsup|\<alpha\>>>). This would induce a curving of the material into
-  a slightly U-shaped figure.
+  One application is modeling stationary heating of a single material from
+  below using a monotone <math|f>. The top layer would have a smaller factor
+  inducing it to contract, while the lower layer would tend to expand (both
+  with a scaling of <math|h<rsup|\<alpha\>>>). This would induce a curving of
+  the material into a slightly U-shaped figure.
 
   <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00002cm|<tuple|53111tmpt|130624tmpt>>|gr-geometry|<tuple|geometry|0.540428par|0.390322par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-transformation|<tuple|<tuple|1.0|0.0|0.0|0.0>|<tuple|0.0|0.980066577841242|-0.198669330795061|0.0>|<tuple|0.0|0.198669330795061|0.980066577841242|0.0>|<tuple|0.0|0.0|0.0|1.0>>|gr-arrow-end|\<gtr\>|gr-line-width|0.5ln|<graphics||<with|arrow-end|\<gtr\>|<line|<point|4.7|0.6>|<point|4.0|0.6>>>|<with|arrow-end|\<gtr\>|<line|<point|0.3|0.6>|<point|1.0|0.6>>>|<with|arrow-end|\<gtr\>|<line|<point|1|-0.7>|<point|0.3|-0.7>>>|<with|arrow-end|\<gtr\>|<line|<point|4|-0.7>|<point|4.7|-0.7>>>|<line|<point|-0.1|0>|<point|0.1|0.0>>|<math-at|0|<point|-0.36273|-0.12161>>|<math-at|<frac*|-h|2>|<point|-0.7908353571842|-1.1187620127991>>|<math-at|<frac*|h|2>|<point|-0.558426986557584|0.88547784774618>>|<math-at|x<rsub|3>|<point|0.10562299907395|2.05530376372536>>|<cline|<point|0|1>|<point|0.0|-1.0>|<point|5.0|-1.0>|<point|5.0|1.0>>|<with|dash-style|10|<line|<point|0|-2>|<point|0.0|-1.0>>>|<with|arrow-end|\<gtr\>|dash-style|10|<line|<point|0|1>|<point|0.0|2.0>>>|<math-at|\<Omega\>|<point|2.45749|-0.150034>>|<math-at|\<sim\>h<rsup|\<alpha\>>|<point|4.45771711954095|1.70732687210821>>|<with|arrow-end|\<gtr\>|dash-style|10|line-width|0.5ln|<spline|<point|4.32965|1.57927>|<point|4.23547698973095|1.26282803895954>|<point|4.27874268924024|0.6>>>|<with|arrow-end|\<gtr\>|dash-style|10|line-width|0.5ln|<spline|<point|4.32965|1.57927>|<point|3.71160683280142|0.135713458899013>|<point|4.29529302443778|-0.7>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|1|-2>|<point|0.9|-1.8>|<point|1.1|-1.4>|<point|1.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|2.0|-2.0>|<point|1.9|-1.8>|<point|2.1|-1.4>|<point|2.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|3.0|-2.0>|<point|2.9|-1.8>|<point|3.1|-1.4>|<point|3.0|-1.1>>>|<with|arrow-end|\<gtr\>|line-width|0.5ln|<spline|<point|4.0|-2.0>|<point|3.9|-1.8>|<point|4.1|-1.4>|<point|4.0|-1.1>>>>>|<label|fig:thermal-stress>Thermal
   stresses (decreasing <math|f<around*|(|x<rsub|3>|)>>) induce displacements
@@ -1221,12 +1223,12 @@
   Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>\<neq\>0>. In other words
   <math|F=Id\<nin\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>.
 
-  As a natural continuation of this work, <cite|schmidt_plate_2007> extends
-  it with stored energy densities depending on the out-of-plane coordinate
+  <cite|schmidt_plate_2007> is a natural continuation of this work, with
+  stored energy densities depending on the out-of-plane coordinate
   <math|W<around*|(|x<rsub|3>,F|)>=W<around*|(|x<rsub|3>,F*<around*|(|I+h*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>>,
-  thus enabling models of true multilayered materials <todo|what about above,
-  do we have this or not by shifting the argument by
-  <math|<around*|(|1+h<rsup|\<alpha\>>f|)>?>>.
+  thus enabling models of heterogeneous multilayered materials. This is the
+  approach we follow in Chapter <reference|chap:hierarchy>, although we later
+  leave the heterogeneous setting.
 
   <paragraph*|<math|\<beta\>=4>>Very closely related to our work in an
   interpolating theory (see Chapter <reference|chap:hierarchy>),
@@ -1846,9 +1848,9 @@
   <\eqnarray*>
     <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<alpha\><rsub|j>*Q<rsub|2><rsup|j><around*|(|\<nabla\><rsup|2>
-    v-I|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|<sqrt|\<theta\>>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\><rsup|2>
-    v-I|)>|]>*\<mathd\>t*\<mathd\>x<rprime|'>,>>>>
+    v-I|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<frac|<sqrt|\<theta\>>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
+    v-I|]>*\<mathd\>t*\<mathd\>x<rprime|'>,>>>>
   </eqnarray*>
 
   where <math|\<alpha\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t<rsup|2>*\<mathd\>t>
@@ -3734,11 +3736,11 @@
       <around*|\<\|\|\>|v-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>.
     </equation*>
 
-    It remains to show that the approximating smooth functions have singular
-    Hessian, but this follows from the fact that for any smooth isometric
-    immersion <math|y>, the second fundamental form <math|\<Iota\>\<Iota\>>
-    is singular and the identity <math|\<nabla\><rsup|2>y<rsub|k>=\<Iota\>\<Iota\>*n<rsub|k>>
-    holds for all <math|k>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
+    Finally, the approximating smooth functions have singular Hessian because
+    the second fundamental form <math|\<Iota\>\<Iota\>> of any smooth
+    isometric immersion <math|y> is singular and the identity
+    <math|\<nabla\><rsup|2>y<rsub|k>=\<Iota\>\<Iota\>*n<rsub|k>> holds for
+    all <math|k>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
       See <cite-detail|friesecke_hierarchy_2006|Proposition 6> for a proof
       for <math|W<rsup|2,2>> maps.
     </footnote>
@@ -3803,14 +3805,14 @@
 
     <cite-detail|pakzad_sobolev_2004|Proposition 1.1> proves that
     <math|\<nabla\>v> induces a partition of <math|\<omega\>> into bodies and
-    arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> show that
-    the set of maps <math|v> inducing finite partitions is
+    arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> and the
+    arguments leading to <cite-detail|schmidt_plate_2007|Proposition 2.3>
+    show that the set of maps <math|v> inducing finite partitions is
     <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so we
-    may w.l.o.g. assume that we have such a map. Furthermore, by the
-    arguments in <cite-detail|schmidt_plate_2007|p. 111> <todo|we may assume>
-    that <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>
-    wherever <math|\<nabla\><rsup|2>v\<neq\>0>. We refer to Pakzad's paper
-    for further details.
+    may w.l.o.g. assume that we have such a map. Furthermore, we may assume
+    that at any point <math|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>\<in\>\<omega\><around*|(|\<gamma\>|)>>
+    with <math|\<nabla\><rsup|2>v\<neq\>0> we have
+    <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>.
 
     <big-figure|<with|gr-mode|<tuple|edit|line>|gr-frame|<tuple|scale|1cm|<tuple|0.676685gw|0.539995gh>>|gr-geometry|<tuple|geometry|0.633684par|0.479822par|center>|gr-line-width|0.5ln|<graphics||<with|fill-color|pastel
     yellow|<line|<point|-2.87554570710412|-2.3675089297526>|<point|0.0818162689288608|-2.75808775220069>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
@@ -3854,8 +3856,9 @@
         H<around*|(|t,s|)>=\<lambda\><around*|(|t,s|)>*<matrix|<tformat|<table|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|1><rprime|'>>|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>>|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>|<cell|\<gamma\><rsub|2><rprime|'>*\<gamma\><rsub|2><rprime|'>>>>>><rsub|\|t>=\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>,
       </equation*>
 
-      for some function <math|\<lambda\><around*|(|t,s|)>>. On the other
-      hand, the derivative
+      for some function <math|\<lambda\><around*|(|t,s|)>>, which is
+      continuous because <math|v\<in\>C<rsup|2>>. On the other hand, the
+      derivative
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|\<Gamma\><rprime|'><around*|(|t|)>>|<cell|=>|<cell|\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*<around*|(|\<gamma\><rprime|'><around*|(|t|)>+s*n<rprime|'><around*|(|t|)>|)>>>|<row|<cell|>|<cell|=>|<cell|H<around*|(|t,s|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>|<row|<cell|>|<cell|=>|<cell|\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>>>
@@ -3960,11 +3963,11 @@
         <tformat|<table|<row|<cell|-<sqrt|2>*F<rsub|2>:A>|<cell|=>|<cell|<frac|n<around*|(|t|)>*\<partial\><rsub|t>g<around*|(|t,s|)>|1-s*\<kappa\><around*|(|t|)>>+\<gamma\><rprime|'><around*|(|t|)>\<cdot\>\<partial\><rsub|s>g<around*|(|t,s|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|u<rsub|2,t>|1-s*\<kappa\>>+<frac|\<kappa\>*u<rsub|1>|1-s*\<kappa\>>+u<rsub|1,s>,>>>>
       </eqnarray*>
 
-      where again the sign of <math|\<lambda\>> went into <math|A>. <todo|The
-      solution is>
+      where again the sign of <math|\<lambda\>> went into <math|A>. The
+      solution is
 
       <\equation*>
-        u<rsub|1><around*|(|t,s|)>=<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*<big|int><rsub|0><rsup|s><around*|(|<frac|-<big|int><rsub|0><rsup|r>\<partial\><rsub|t><around*|(|F<rsub|1>:A|)><around*|(|t,q|)>*\<mathd\>q|<around*|(|1-r*\<kappa\><around*|(|t|)>|)><rsup|2>>-<frac|<sqrt|2>*<around*|(|F<rsub|2>:A|)><around*|(|t,r|)>|1-r*\<kappa\><around*|(|t|)>>|)>*\<mathd\>r.
+        u<rsub|1><around*|(|t,s|)>=<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*<big|int><rsub|0><rsup|s><frac|-<big|int><rsub|0><rsup|r>\<partial\><rsub|t><around*|(|F<rsub|1>:A|)><around*|(|t,q|)>*\<mathd\>q|<around*|(|1-r*\<kappa\><around*|(|t|)>|)><rsup|2>>-<frac|<sqrt|2>*<around*|(|F<rsub|2>:A|)><around*|(|t,r|)>|1-r*\<kappa\><around*|(|t|)>>*\<mathd\>r.
       </equation*>
 
       Finally, solving for <math|\<alpha\>> in the third equation yields
@@ -4455,10 +4458,12 @@
 
   The second main contribution of this chapter is a first study of the
   properties of minimisers in the interpolating regime, \Pclose\Q to the
-  linearised von Kármán model. Natural subsequent steps along this line of
-  work, which we do not take here, are considering the regime
-  <math|\<theta\>\<rightarrow\>\<infty\>> and investigating the existence of
-  the conjectured critical value <math|\<theta\><rsub|c>>.
+  linearised von Kármán model, in the <strong|homogeneous setting> with
+  <math|Q<rsub|2>> independent of <math|x<rsub|3>>. Natural subsequent steps
+  along this line of work, which we do not take here, are considering the
+  regime <math|\<theta\>\<rightarrow\>\<infty\>> and investigating the
+  existence of the conjectured critical value <math|\<theta\><rsub|c>>, as
+  well as studying the heterogeneous form of the functional.
 
   The first goal is showing existence and uniqueness for
   <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
