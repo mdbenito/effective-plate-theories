@@ -3328,7 +3328,7 @@
       <above|\<longrightarrow\>|L<rsup|2>> 0,
     </equation*>
 
-    Taking two derivatives yields:
+    Taking two distributional derivatives
 
     <\equation*>
       u<rsub|\<theta\>1,122>+<tfrac|1|2>*<around*|(|v<rsup|2><rsub|\<theta\>,1>|)><rsub|,22>
@@ -9958,6 +9958,12 @@
   hyperelastic material.
 
   w.s.l.s.c. Weakly sequentially lower semicontinuous.
+
+  (\<dagger\>),(\<ddagger\>),(\<star\>) Are references to equations valid
+  only in the local scope (the innermost environment, section, etc. in which
+  they appear).
+
+  \;
 
   <\bibliography|bib|tm-alpha|thesis.bib>
     <\bib-list|57>
