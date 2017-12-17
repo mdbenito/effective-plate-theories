@@ -2816,11 +2816,12 @@
     <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kármán
     regime>Let <math|\<alpha\>\<gtr\>3>, displacements
     <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>
-    and <math|P<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=v<rsup|h>>
-    with <math|v<rsup|h>> as in <eqref|def:scaled-in-out-of-plane-displacements>.
-    There exists a sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
-    which <math|P<rsup|h><rsub|\<alpha\>>>-converges to
-    <math|<around*|(|u,v|)>> such that
+    and <math|P<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=<around*|(|u<rsup|h>,v<rsup|h>|)>>
+    with <math|u<rsup|h>,v<rsup|h>> as in
+    <eqref|def:scaled-in-out-of-plane-displacements>. There exists a sequence
+    <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> which
+    <math|P<rsup|h><rsub|\<alpha\>>>-converges to <math|<around*|(|u,v|)>>
+    such that
 
     <\equation*>
       <below|lim|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)><rsup|>,
@@ -2922,8 +2923,8 @@
     </eqnarray*>
 
     It remains to prove that indeed <math|P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X<rsub|\<alpha\>>>. To see this, recall that
-    <math|P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)><around*|(|x<rprime|'>|)>=v<rsup|h><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>>,
+    in <math|X<rsub|\<alpha\>>>. We begin with the out-of-plane
+    displacements: recall that <math|v<rsup|h><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>>,
     so we need to bound
 
     <\equation*>
@@ -2932,16 +2933,25 @@
     </equation*>
 
     in <math|W<rsup|2,2>>. As in Theorem <reference|thm:upper-bound-vk>, we
-    use the fact that <math|\<cal-L\><around*|(|t,\<cdot\>|)>>is uniformly
-    bounded in <math|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>> over symmetric,
+    use the fact that <math|\<cal-L\><around*|(|t,\<cdot\>|)>> is uniformly
+    bounded in <math|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>> for symmetric,
     bounded matrices (Remark <reference|rem:l-q3-bounded> <todo|BUT: the
     bound on <math|\<cal-L\>> depends on its argument being close to
     <math|SO<around*|(|3|)>> and here we have arbitrary <math|u,v>>). Because
     <math|u<rsub|i>,v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     and <math|B<rsup|h>> is uniformly bounded, the integrand is uniformly
     bounded over <math|\<omega\>>, as well as its first and second
-    derivatives. Hence <math|<around*|\<\|\|\>|v<rsup|h>-v|\<\|\|\>><rsub|2,2>=o<around*|(|h<rsup|2>|)>>
-    and the proof is finished.
+    derivatives. Hence <math|<around*|\<\|\|\>|v<rsup|h>-v|\<\|\|\>><rsub|2,2>=o<around*|(|h<rsup|2>|)>>.
+    Finally, <math|u<rsup|h><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-1>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>
+    and
+
+    <\equation*>
+      u<rsup|h>-u=h*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><big|int><rsub|0><rsup|x<rsub|3>>\<cal-L\><around*|(|t,<grs>
+      u-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><rsup|h><rsub|s><around*|(|t|)>|)>*\<mathd\>t.
+    </equation*>
+
+    Argumenting as before we conclude <math|<around*|\<\|\|\>|u<rsup|h>-u|\<\|\|\>><rsub|1,2>=o<around*|(|h<rsup|1>|)>>
+    and the proof is complete.
   </proof>
 
   Together with the compactness results of Appendix
