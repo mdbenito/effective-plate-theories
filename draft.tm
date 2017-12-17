@@ -1731,9 +1731,9 @@
   models a <dfn|linearised von Kármán> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
   hierarchy in <cite|friesecke_hierarchy_2006>, since it again features an
-  interplay between in-plane and out-of-plane components. However, if we pick
-  <math|Q<rsub|2>> independent of <math|t> and <math|B=0>, we recover their
-  functional.
+  interplay between in-plane and out-of-plane components.<todo| However, if
+  we pick <math|Q<rsub|2>> independent of <math|t> and <math|B=0>, we recover
+  their functional.>
 
   Our second goal is to show that the limiting energy
   <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> interpolates between
@@ -1773,11 +1773,12 @@
     or <math|\<theta\>\<downarrow\>0>.
   </theorem>
 
-  <subsection|The limit of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
-  for linear internal mismatch><label|sec:linear-misfit-interpolating>
+  <subsection|The limit energies for a linear internal
+  mismatch><label|sec:linear-misfit-interpolating>
 
-  To give some concrete examples of how <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>
-  looks like, we choose now a linear internal misfit
+  To fix some concrete examples of how the functionals in Theorem
+  <reference|thm:gamma-hierarchy> look like, we choose now a linear internal
+  misfit
 
   <\equation>
     <label|eq:linear-internal-stresses>B<around*|(|t|)>\<assign\>t*I<rsub|3>\<in\>\<bbb-R\><rsup|3\<times\>3>,
@@ -1798,7 +1799,7 @@
   And the limit energy is then
 
   <\equation*>
-    \<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around|(|<value|grs>
+    \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u,v|)>=<frac|C<rsub|1>*\<theta\>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|C<rsub|2>|2>*<big|int><rsub|\<omega\>><wide|Q|~><rsub|2><around*|(|\<nabla\><rsup|2>
     v-I|)>.
   </equation*>
@@ -1808,17 +1809,25 @@
   and <math|f\<equiv\>1>. Then
 
   <\equation>
-    <label|eq:energy-btI>\<cal-I\><rsub|vK><rsup|\<theta\>><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
+    <label|eq:energy-btI>\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>
-    v-I|)>
+    v-I|)>.
   </equation>
 
-  This functional, where the elastic coefficients do not depend on the
-  out-of-plane component, can model for instance a monolayer material under
-  thermal stress, see Figure <reference|fig:thermal-stress> and the
-  discussion leading to it. We will be mostly studying this energy (as a
-  function of <math|\<theta\>>) in the sequel, in particular in Chapters
-  <reference|chap:minimisers> and <reference|chap:numerics> when we
+  Analogously, in this setting:
+
+  <\equation*>
+    \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<frac|1|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
+    u|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>
+    v-I|)>.
+  </equation*>
+
+  These functionals, where the elastic coefficients do not depend on the
+  out-of-plane component, can model for instance a single-layer material
+  under thermal stress, see Figure <reference|fig:thermal-stress> and the
+  discussion leading to it. We will be mostly studying the energy
+  <eqref|eq:energy-btI> as a function of <math|\<theta\>>, in particular in
+  Chapters <reference|chap:minimisers> and <reference|chap:numerics> when we
   investigate minimal configurations analytically and numerically. <todo|But
   then the \Pmultilayered\Q in the title seems quite the misnomer!>
 
@@ -1830,35 +1839,47 @@
     <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t,F+<sqrt|\<theta\>>*I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*Q<rsub|2><around*|[|t,E,F+<sqrt|\<theta\>>*I|]>*\<mathd\>t.>>>>
   </eqnarray*>
 
-  So that the limit energy is
+  So that the limit energy for <math|\<alpha\>=3> is
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around|(|x<rsub|3>,<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>x<rsub|3><rsup|2>*Q<rsub|2><around*|(|x<rsub|3>,\<nabla\><rsup|2>
-    v-I|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>x<rsub|3>*Q<rsub|2><around*|[|x<rsub|3>,<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around|(|x<rsub|3>,<value|grs>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3><rsup|2>*Q<rsub|2><around*|(|x<rsub|3>,\<nabla\><rsup|2>
+    v-I|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3>*Q<rsub|2><around*|[|x<rsub|3>,<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
-    v-I|]>.>>>>
+    v-I|]>*\<mathd\>x.>>>>
+  </eqnarray*>
+
+  And if <math|\<alpha\>\<gtr\>3>:
+
+  <\eqnarray*>
+    <tformat|<table|<row|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around|(|x<rsub|3>,<value|grs>
+    u|)>*\<mathd\>x+<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3><rsup|2>*Q<rsub|2><around*|(|x<rsub|3>,\<nabla\><rsup|2>
+    v-I|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3>*Q<rsub|2><around*|[|x<rsub|3>,<value|grs>
+    u,\<nabla\><rsup|2> v-I|]>*\<mathd\>x.>>>>
   </eqnarray*>
 
   A particular case of this situation is a bundle of plates modelled by a
   piecewise constant (wrt. <math|t>) form
   <math|Q<rsub|2><around*|(|t,A|)>=<big|sum><rsub|j=1><rsup|m><value|chi*><rsub|<around*|[|a<rsub|j-1>,a<rsub|j>|)>><around*|(|t|)>*Q<rsub|2><rsup|j><around*|(|A|)>>.
-  By the previous computation the limit energy will be
+  By the previous computation the limit energy for <math|\<alpha\>=3> will be
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>Q<rsup|j><rsub|2><around|(|<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<alpha\><rsub|j>*Q<rsub|2><rsup|j><around*|(|\<nabla\><rsup|2>
-    v-I|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<frac|<sqrt|\<theta\>>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
+    <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>><around*|(|a<rsub|j>-a<rsub|j-1>|)>*Q<rsup|j><rsub|2><around|(|<value|grs>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<alpha\><rsub|j>*Q<rsub|2><rsup|j><around*|(|\<nabla\><rsup|2>
+    v-I|)>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|sum><rsub|j=1><rsup|m><big|int><rsub|\<omega\>>\<beta\><rsub|j>*Q<rsub|2><rsup|j><around*|[|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
-    v-I|]>*\<mathd\>t*\<mathd\>x<rprime|'>,>>>>
+    v-I|]>*\<mathd\>x<rprime|'>,>>>>
   </eqnarray*>
 
   where <math|\<alpha\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t<rsup|2>*\<mathd\>t>
   and <math|\<beta\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t*\<mathd\>t>.
-  Notice however the third, mixed term. Its presence makes establishing lower
-  bounds difficult without additional assumptions, thus precluding us from
-  showing e.g. uniqueness of minimisers in any range of <math|\<theta\>> (cf.
-  Chapter <reference|chap:minimisers>).
+  For <math|\<alpha\>\<gtr\>3> we obtain an analogous functional with the
+  membrane strain lacking the nonlinearity
+  <math|<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v>. Notice however the third
+  sum of mixed terms. Their presence makes establishing lower bounds
+  difficult without additional assumptions, thus precluding us from showing
+  e.g. uniqueness of minimisers in any range of <math|\<theta\>> (cf. Chapter
+  <reference|chap:minimisers>).
 
   <section|<math|\<Gamma\>>-convergence of the
   hierarchy><label|sec:gamma-convergence-hierarchy>
@@ -2954,8 +2975,20 @@
     and the proof is complete.
   </proof>
 
-  Together with the compactness results of Appendix
-  <reference|sec:gamma-convergence-maps>, this completes the necessary
+  <todo|WAIT, what? How is this different from
+  <cite|friesecke_hierarchy_2006> besides the twist with <math|x<rsub|3>>? If
+  <math|Q<rsub|2><around*|(|t,A|)>\<equiv\>Q<rsub|2><around*|(|A|)>>, and
+  <math|B\<equiv\>0> then we should recover the same functional, without the
+  membrane term. However, <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>
+  u,-\<nabla\><rsup|2>v|)>=<frac|1|2>*<around*|\<langle\>|<value|grs>u|\<rangle\>><rsub|Q<rsub|2>>+<frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v|\<rangle\>><rsub|Q<rsub|2>>>,
+  <strong|with> the membrane term... (!?). They just drop the first term in
+  the lower bound and build the recovery sequence with no <math|u> term in
+  <math|h<rsup|\<alpha\>-1>>, but it would seem that one can just as well
+  leave the <math|<around*|\<langle\>|<value|grs>u|\<rangle\>><rsub|Q<rsub|2>>>
+  there and add <math|h<rsup|\<alpha\>-1>*u> to the recovery sequence. How is
+  this not a contradiction to the uniqueness of the <math|\<Gamma\>>-limit?
+  Argh!>Together with the compactness results of Appendix
+  <reference|sec:compactness-hierarchy>, this completes the necessary
   arguments showing convergence of the functionals, of their (almost)
   minimisers and their minima. In the next section, we investigate the bridge
   between <math|\<alpha\>\<less\>3> and <math|\<alpha\>\<gtr\>3>.
