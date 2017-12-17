@@ -1592,7 +1592,7 @@
   <math|\<alpha\>\<neq\>3> we set
 
   <\equation>
-    <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
+    <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
   </equation>
 
   for every <math|x<rprime|'>\<in\>\<omega\>>, where
@@ -2865,7 +2865,7 @@
     </eqnarray*>
 
     Define now <math|M<rsup|h>\<assign\>\<nabla\><rsub|h>
-    y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>>, then a few
+    y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>>. A few
     computations lead to
 
     <\equation*>
@@ -2917,7 +2917,7 @@
     <\eqnarray*>
       <tformat|<table|<row|<cell|<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>
       y<rsup|h>|)>>|<cell|<below|\<longrightarrow\>|h\<downarrow\>0>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
-      u-x<rsub|3>*\<nabla\><rsup|2>v+<wide|B|\<check\>><rsup|h><rsub|s><around*|(|x<rsub|3>|)>|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|=<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
+      u-x<rsub|3>*\<nabla\><rsup|2>v+<wide|B|\<check\>><rsup|h><rsub|s><around*|(|x<rsub|3>|)>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
       u,-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.>>>>
     </eqnarray*>
 
@@ -4011,11 +4011,7 @@
     set <math|<around*|{|\<nabla\><rsup|2>v=0|}>> we trivially have
     <math|A<rsub|min>\<equiv\>A<rsub|0>> a constant matrix. Now let
     <math|A<rsub|k>\<in\>C<rsup|2><rsub|0><around*|(|<around*|{|\<nabla\><rsup|2>
-    v\<neq\>0|}>,\<bbb-R\><rsup|2\<times\>2>|)>> such that<\footnote>
-      <todo|Does it matter whether the sets
-      <math|<around*|{|\<nabla\><rsup|2> v=0|}>> and their complement are
-      smooth in any sense? Are they?>\ 
-    </footnote>
+    v\<neq\>0|}>,\<bbb-R\><rsup|2\<times\>2>|)>> such that
 
     <\equation*>
       <around*|\<\|\|\>|A<rsub|k>-<around*|(|A<rsub|min>-A<rsub|0>|)>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>,\<bbb-R\><rsup|2\<times\>2>|)>>\<less\><tfrac|1|k>
@@ -4044,19 +4040,20 @@
   <chapter|Properties and characterisation of
   minimisers><label|chap:minimisers>
 
-  In this third Chapter we pursue two goals: First we develop a
+  In this third chapter we pursue two goals: First we develop a
   characterisation of minimisers for the lower and upper range of scalings
   <math|\<alpha\>\<in\><around*|(|2,4|)>> and <math|\<alpha\>\<gtr\>4> in
   Theorems <reference|thm:lki-minimizers> and <reference|thm:lvk-minimisers>.
   The results indicate that the characteristic shapes are roughly cylinders
   and paraboloids respectively. Together with the interpolating property of
-  the regime <math|\<alpha\>=4> (Section <reference|sec:gamma-convergence-interpolation>)
-  this leads us to conjecture that minimisers in this regime will experience
-  a stark qualitatively change for a critical value
-  <math|\<theta\><rsub|c>\<gtr\>0> of the parameter. As first investigations
-  in this direction, Section <reference|sec:structure-minimisers-interpolating>
-  includes uniqueness and global minimisation proofs for certain ranges of
-  <math|\<theta\>>.\ 
+  the regime <math|\<alpha\>=4> from Section
+  <reference|sec:gamma-convergence-interpolation> this leads us to conjecture
+  that minimisers in this regime will experience a stark qualitative change
+  for a critical value <math|\<theta\><rsub|c>\<gtr\>0> of the parameter. As
+  a first investigation in this direction, Section
+  <reference|sec:structure-minimisers-interpolating> includes proofs of
+  existence, uniqueness and global minimisation for small values of
+  <math|\<theta\>>.
 
   <section|Optimal configurations in the linearised regimes>
 
@@ -4137,6 +4134,8 @@
       >v\<in\>W<rsup|2,2><rsub|s\<nospace\>h>,>>|<row|<cell|+\<infty\>>|<cell|<text|otherwise>.>>>>>
     </equation*>
   </corollary>
+
+  Additionally, in this regime,\ 
 
   For the proof of Proposition <reference|pro:effective-q2bar> we require the
   following:
