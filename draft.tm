@@ -1355,9 +1355,11 @@
   <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
   bending energy and Kirchhoff's isometry constraint, whereas in the limit
   <math|\<theta\>\<rightarrow\>0> the limit is an unconstrained, linear
-  version of von Kármán theory <todo|note that in the numerics we call this
-  linear Kirchhoff, even though we used that name for the theory with
-  linearised isometry constraint, fix that>.
+  version of von Kármán theory.<\footnote>
+    In the numerical analysis literature, this pure bending regime is
+    sometimes called <em|linear Kirchhoff>, even though usually that name is
+    used for the bending theory with a linearised isometry constraint.
+  </footnote>
 
   <section|The setting>
 
@@ -7364,7 +7366,7 @@
   very cumbersome. One also needs to pay attention to parallelization issues
   if integration into <name|FEniCS> is ever to be expected.
 
-  <section|The linear Kirchhoff model><label|sec:discrete-linear-kirchhoff>
+  <section|Pure bending of a linear plate><label|sec:discrete-linear-kirchhoff>
 
   <todo|FIXME: this is called linearised von Kármán in the text! Probably
   because no nonlinearity is present>
