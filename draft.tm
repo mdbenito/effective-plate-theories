@@ -1,4 +1,4 @@
-<TeXmacs|1.99.5>
+<TeXmacs|1.99.6>
 
 <style|<tuple|svmono|extra-math|claims>>
 
@@ -53,6 +53,8 @@
       </small>
     </macro>>
   </hide-preamble>
+
+  Pick one:
 
   <\quotation>
     \SEvery Ph.D. thesis begins with at least one pompous quote.\T
@@ -2892,9 +2894,10 @@
 
     Then
 
-    <\equation*>
-      \<nabla\><rsub|h> y<rsup|h>=I+h<rsup|\<alpha\>-2>*<wide*|<around*|(|e<rsub|3>\<otimes\><wide|\<nabla\>|^>v-<wide|\<nabla\>|^>v\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=:E>+h<rsup|\<alpha\>-1>*<wide*|<around*|(|<wide|\<nabla\>|^>u-x<rsub|3>*<wide|\<nabla\>|^><rsup|2>v+\<partial\><rsub|3>*d\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=:F>+\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>,
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<nabla\><rsub|h>
+      y<rsup|h>>|<cell|=>|<cell|I+h<rsup|\<alpha\>-2>*<wide*|<around*|(|e<rsub|3>\<otimes\><wide|\<nabla\>|^>v-<wide|\<nabla\>|^>v\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=:E>+h<rsup|\<alpha\>-1>*<wide*|<around*|(|<wide|\<nabla\>|^>u-x<rsub|3>*<wide|\<nabla\>|^><rsup|2>v+\<partial\><rsub|3>*d\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=:F>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<cal-O\><around*|(|h<rsup|\<alpha\>>|)>,>>>>
+    </eqnarray*>
 
     and, using that <math|E<rsub|s>=0>:
 
@@ -3023,15 +3026,20 @@
   von Kármán model.
 
   For this section we must restrict ourselves to spaces where Korn-Poincaré
-  type inequalities hold:<\footnote>
+  type inequalities hold.<\footnote>
     Regarding the pointwise condition on <math|\<nabla\>v> for
     <math|v\<in\>X<rsub|v>>: In order to have Poincaré's inequality for
-    <math|v\<in\>X<rsub|v>> we would need either zero mean or zero boundary
-    values, but the function <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>,
+    <math|\<nabla\>v\<in\>W<rsup|1,2>> we would need either zero mean or zero
+    boundary values, but the function <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>,
     which plays an important role later because it is a minimiser for
     <math|\<theta\>=0> would not be in <math|X<rsub|v>>, so we consider
-    instead the quotient over <math|\<bbb-R\>>.
-  </footnote> <todo|why doesn't this affect the energies.?>
+    instead the quotient over <math|\<bbb-R\>>, or rather the isomorphic
+    space defined with the pointwise condition that constant functions must
+    be zero.
+  </footnote> Note that this does not affect the energies because we can
+  always add a rigid motion to <math|u> and and any affine function to
+  <math|v> without changing <math|<value|grs>u> or <math|\<nabla\><rsup|2>v>.
+  <todo|<math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change however!>
 
   <\definition>
     <label|def:xu-xv-spaces>Let
@@ -3539,10 +3547,8 @@
   <\proof>
     <todo|wait! I have density with singular Hessian, not with the extra
     conditions for Poincaré of <math|X<rsub|v>>>By Theorem
-    <reference|thm:density-singular-hessian> the set
-    <math|X<rsub|v><rsup|0>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
-    is <math|W<rsup|2,2>>-dense in <math|X<rsub|v><rsup|0>> so it is enough
-    to consider smooth functions <math|v> with singular Hessian. By
+    <reference|thm:density-singular-hessian> it is enough to consider smooth
+    functions <math|v> with singular Hessian. By
     <cite-detail|friesecke_hierarchy_2006|Proposition 9> there exists a
     displacement <math|u:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>> in
     <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such that
@@ -3651,8 +3657,9 @@
       u<text|<space|1em>in >L<rsup|2><text| as >\<theta\>\<downarrow\>0.
     </equation*>
 
-    Since <todo|the functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
-    is w.s.l.s.c.> this implies:
+    Since the functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
+    is w.s.l.s.c. <todo|we have l.s.c. because it's a <math|\<Gamma\>>-limit,
+    but why wrt. weak convergence?> this implies:
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
