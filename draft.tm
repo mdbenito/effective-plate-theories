@@ -2788,10 +2788,8 @@
       <math|\<alpha\>\<in\><around*|{|1,2|}>>, by the linearity of
       <math|\<cal-L\><around*|(|t,\<cdot\>|)>> and the fact that it is
       uniformly bounded in <math|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>> over
-      symmetric, bounded matrices (Remark <reference|rem:l-q3-bounded>
-      <todo|BUT: the bound on <math|\<cal-L\>> depends on its argument being
-      close to <math|SO<around*|(|3|)>> and here we have arbitrary
-      <math|u,v>>), we have the bound:
+      symmetric, bounded matrices (Lemma <reference|lem:l-q3-bounded>), we
+      have the bound:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|\||d<rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>|\|><rsup|2>>|<cell|\<lesssim\>>|<cell|<frac|1|\<theta\>>*<big|int><rsub|0><rsup|<frac*|1|2>><around*|\||\<cal-L\><around*|(|t,G<rsub|0>|)>|\|><rsup|2>+<around*|\||t*\<cal-L\><around*|(|t,G<rsub|1>|)>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,<sqrt|\<theta\>>*B<rsub|s><rsup|h><around*|(|t|)>|)>|\|><rsup|2>*\<mathd\>t>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|1+<around*|\||G<rsub|0><around*|(|x<rprime|'>|)>|\|><rsup|2>+<around*|\||G<rsub|1><around*|(|x<rprime|'>|)>|\|><rsup|2>+<around*|\<\|\|\>|B|\<\|\|\>><rsup|2><rsub|\<infty\>>.>>>>
@@ -2973,9 +2971,7 @@
     in <math|W<rsup|2,2>>. As in Theorem <reference|thm:upper-bound-vk>, we
     use the fact that <math|\<cal-L\><around*|(|t,\<cdot\>|)>> is uniformly
     bounded in <math|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>> for symmetric,
-    bounded matrices (Remark <reference|rem:l-q3-bounded> <todo|BUT: the
-    bound on <math|\<cal-L\>> depends on its argument being close to
-    <math|SO<around*|(|3|)>> and here we have arbitrary <math|u,v>>). Because
+    bounded matrices (Lemma <reference|lem:l-q3-bounded>). Because
     <math|u<rsub|i>,v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     and <math|B<rsup|h>> is uniformly bounded, the integrand is uniformly
     bounded over <math|\<omega\>>, as well as its first and second
@@ -8914,33 +8910,42 @@
     </equation*>
   </proof>
 
-  <\remark>
-    <label|rem:l-q3-bounded>As a consequence of the previous lemma and
+  <\lemma>
+    <label|lem:l-q3-bounded>Let <math|m\<gtr\>0> and
+    <math|B<around*|(|m|)>\<assign\><around*|{|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:<around*|\||A|\|>\<leqslant\>m|}>>.
+    Then
+
+    <\equation*>
+      <around*|\||\<cal-L\><around*|(|t,A|)>|\|>\<leqslant\>C<around*|(|m|)><text|
+      for all >A\<in\>B<around*|(|m|)><text| uniformly in
+      >t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>.
+    </equation*>
+  </lemma>
+
+  <\proof>
+    As a consequence of Lemma <reference|lem:Q3-Q2-psd-conv-anti> and
     Property <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>
     we have that, over the set of symmetric matrices,
     <math|Q<rsub|3><around*|(|t,A|)>\<geqslant\>C<around*|(|t|)>*<around*|\||A|\|><rsup|2>>
     for some constant <math|C<around*|(|t|)>\<gtr\>0>. If the bound is
-    uniform <math|C<around*|(|t|)>\<equiv\>C>, then
-    <math|<around*|\||\<cal-L\><around*|(|t,A|)>|\|>\<leqslant\>C<around*|(|m|)>>
-    for all <math|A\<in\><around*|{|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:<around*|\||A|\|>\<leqslant\>m|}>,m\<gtr\>0>.
-    Indeed, if <math|<around*|\||A|\|>\<leqslant\>m>, then byt he uniform
-    bound:
+    uniform, <math|C<around*|(|t|)>\<equiv\>C>, then for all
+    <math|<around*|\||A|\|>\<leqslant\>m>:
 
     <\equation*>
       Q<rsub|3><around*|(|t,<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|)>\<gtrsim\><around*|\||<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>\<gtrsim\><around*|\||<wide|A|^>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>,
     </equation*>
 
     and the statement follows because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|9\<times\>9>|)>>.
-    It remains to show that indeed <math|C<around*|(|t|)>\<equiv\>C>. If one
+    We need only show that indeed <math|C<around*|(|t|)>\<equiv\>C>. If one
     stays close to <math|SO<around*|(|3|)>> in the sense of Assumption
     <reference|main-assumptions>.<reference|assumption:W0-smooth> then it is
-    possible to perform a Taylor expansion:
+    possible to perform a Taylor expansion of the energy:
 
     <\equation*>
-      W<rsub|0><around*|(|t,I+F|)>=<tfrac|1|2>*Q<rsub|3><around*|(|t,F|)>+o<around*|(|<around*|\||F|\|><rsup|2>|)>.
+      W<rsub|0><around*|(|t,I+F|)>=<tfrac|1|2>*Q<rsub|3><around*|(|t,F|)>+o<around*|(|<around*|\||F|\|><rsup|2>|)>,
     </equation*>
 
-    But then, assuming that <math|F> is symmetric, Assumption
+    and, assuming that <math|F> is symmetric, Assumption
     <reference|main-assumptions>.<reference|property:energy-well-growth-below>
     provides:
 
@@ -8948,14 +8953,7 @@
       <below|ess inf|<frac*|-1|2>\<less\>t\<less\><frac*|1|2>>
       Q<rsub|3><around*|(|t,F|)>\<gtrsim\>dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>-o<around*|(|<around*|\||F|\|><rsup|2>|)>\<simeq\><around*|\||F|\|><rsup|2>.
     </equation*>
-
-    <todo|In order for this to work in the context that we require it
-    (Theorem <reference|thm:upper-bound-vk>), we need that for any
-    displacements <math|u,v> considered in the upper bound, both
-    <math|<value|grs>u+<frac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v> and
-    <math|\<nabla\><rsup|2>v> be pointwise close to <math|SO<around*|(|3|)>>.
-    But this cannot be!>
-  </remark>
+  </proof>
 
   <\lemma>
     <label|lem:q2-scalar-product>Fix <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.
