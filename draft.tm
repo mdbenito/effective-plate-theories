@@ -1537,26 +1537,26 @@
     Q<rsub|2><around*|(|t,G|)>=Q<rsub|3><around*|(|t,<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>.
   </equation*>
 
-  For regimes other than <math|\<alpha\>=3>, we define the effective form
+  For the regimes <math|\<alpha\>\<gtr\>3>, we define the effective form
 
   <\equation>
     <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
   </equation>
 
-  with <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>>, and its relaxation
+  with <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>>, and for
+  <math|\<alpha\>\<in\><around*|(|2,3|)>> its relaxation
 
   <\equation>
     <label|eq:q2bar><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
     <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
 
-  For the case <math|\<alpha\>=3>, we have the following:
+  For the case <math|\<alpha\>=3>, we include an additional scaling
+  parametrised by <math|\<theta\>\<gtr\>0>:
 
   <\equation>
-    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
+    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
-
-  parametrised by <math|\<theta\>\<gtr\>0>.
 
   <\remark>
     <label|rem:integrability-effective-forms><math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
@@ -1731,9 +1731,13 @@
   models a <dfn|linearised von Kármán> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
   hierarchy in <cite|friesecke_hierarchy_2006>, since it again features an
-  interplay between in-plane and out-of-plane components.<todo| However, if
-  we pick <math|Q<rsub|2>> independent of <math|t> and <math|B=0>, we recover
-  their functional.>
+  interplay between in-plane and out-of-plane components.<\footnote>
+    Because we consider the <math|\<Gamma\>>-limit for both in- and
+    out-of-plane displacements, even if we pick <math|Q<rsub|2>> independent
+    of <math|t> and <math|B=0>, we do not recover their functional, which
+    they compute disregarding (i.e. minimising away) the in-plane
+    displacements.
+  </footnote>
 
   Our second goal is to show that the limiting energy
   <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> interpolates between
@@ -1828,8 +1832,7 @@
   discussion leading to it. We will be mostly studying the energy
   <eqref|eq:energy-btI> as a function of <math|\<theta\>>, in particular in
   Chapters <reference|chap:minimisers> and <reference|chap:numerics> when we
-  investigate minimal configurations analytically and numerically. <todo|But
-  then the \Pmultilayered\Q in the title seems quite the misnomer!>
+  investigate minimal configurations analytically and numerically.
 
   <paragraph*|General <math|Q<rsub|2><around*|(|t,\<cdot\>|)>>>If we do not
   assume anything about the dependency of <math|Q<rsub|2>> on <math|t>, all
@@ -2833,6 +2836,20 @@
     </step>
   </proof>
 
+  In the next result, there is a departure from the analogous functional in
+  <cite|friesecke_hierarchy_2006> beyond the dependence on the out-of-plane
+  component <math|x<rsub|3>>. In the preceding cases, if one sets
+  <math|Q<rsub|2><around*|(|t,A|)>\<equiv\>Q<rsub|2><around*|(|A|)>>, and
+  <math|B\<equiv\>0> then the same functionals are obtained. In the regime
+  <math|\<alpha\>\<gtr\>3> however, their limit has no membrane term, but we
+  have <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>
+  u,-\<nabla\><rsup|2>v|)>=<frac|1|2>*<big|int>Q<rsub|2><around*|(|<value|grs>u|)>+<frac|1|24>*<big|int>Q<rsub|2><around*|(|\<nabla\><rsup|2>v|)>>,
+  <em|with> the membrane term. The reason is that
+  <cite|friesecke_hierarchy_2006> discard the in-plane displacements by
+  minimising they away. In their proofs, they drop the first term in the
+  lower bound and build the recovery sequence with no <math|u> term in
+  <math|h<rsup|\<alpha\>-1>>.
+
   <\theorem>
     <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kármán
     regime>Let <math|\<alpha\>\<gtr\>3>, displacements
@@ -2971,23 +2988,11 @@
       u-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><rsup|h><rsub|s><around*|(|t|)>|)>*\<mathd\>t.
     </equation*>
 
-    Argumenting as before we conclude <math|<around*|\<\|\|\>|u<rsup|h>-u|\<\|\|\>><rsub|1,2>=o<around*|(|h<rsup|1>|)>>
+    Arguing as before we conclude <math|<around*|\<\|\|\>|u<rsup|h>-u|\<\|\|\>><rsub|1,2>=o<around*|(|h<rsup|1>|)>>
     and the proof is complete.
   </proof>
 
-  <todo|WAIT, what? How is this different from
-  <cite|friesecke_hierarchy_2006> besides the twist with <math|x<rsub|3>>? If
-  <math|Q<rsub|2><around*|(|t,A|)>\<equiv\>Q<rsub|2><around*|(|A|)>>, and
-  <math|B\<equiv\>0> then we should recover the same functional, without the
-  membrane term. However, <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>
-  u,-\<nabla\><rsup|2>v|)>=<frac|1|2>*<around*|\<langle\>|<value|grs>u|\<rangle\>><rsub|Q<rsub|2>>+<frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v|\<rangle\>><rsub|Q<rsub|2>>>,
-  <strong|with> the membrane term... (!?). They just drop the first term in
-  the lower bound and build the recovery sequence with no <math|u> term in
-  <math|h<rsup|\<alpha\>-1>>, but it would seem that one can just as well
-  leave the <math|<around*|\<langle\>|<value|grs>u|\<rangle\>><rsub|Q<rsub|2>>>
-  there and add <math|h<rsup|\<alpha\>-1>*u> to the recovery sequence. How is
-  this not a contradiction to the uniqueness of the <math|\<Gamma\>>-limit?
-  Argh!>Together with the compactness results of Appendix
+  Together with the compactness results of Appendix
   <reference|sec:compactness-hierarchy>, this completes the necessary
   arguments showing convergence of the functionals, of their (almost)
   minimisers and their minima. In the next section, we investigate the bridge
