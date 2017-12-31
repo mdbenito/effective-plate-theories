@@ -634,7 +634,7 @@
   literature using <math|\<Gamma\>>-convergence for this purpose, to conclude
   with an outline of the present work and some aknowledgements.
 
-  <section|Elasticity, in a rush>
+  <section|Elasticity, in a rush><label|sec:elasticity>
 
   The object of study is a three dimensional <dfn|body> identified with an
   open, bounded and Lipschitz set <math|\<Omega\>\<subset\>\<bbb-R\><rsup|3>>
@@ -1360,12 +1360,12 @@
   models with a <em|prestrained> ground state and inhomogeneous energy
   density, for scalings ranging from the non-linear Kirchhoff regime to
   linearised von Kármán. As mentioned in the introduction, with some
-  simplifications the interesting limit functional is of von Kármán type:
+  simplifications the prototypical limit functional is of von Kármán type:
 
   <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.|<math|\<star\>>>
 
-  After obtaining this and related functionals in Section
+  After obtaining this particular one and more general functionals in Section
   <reference|sec:gamma-convergence-hierarchy>, we show in Section
   <reference|sec:gamma-convergence-interpolation> that in the limit
   <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
@@ -1385,12 +1385,22 @@
 
   As described in Section <reference|sec:previous-work>, we consider a
   sequence of increasingly thin domains <math|\<Omega\><rsub|h>\<assign\>\<omega\>\<times\><around*|(|-h/2,h/2|)>\<in\>\<bbb-R\><rsup|3>>
-  and rescale them to <math|\<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|-1/2,1/2|)>\<in\>\<bbb-R\><rsup|3>>
+  and rescale them to
+
+  <\equation*>
+    \<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|-1/2,1/2|)>\<subset\>\<bbb-R\><rsup|3>
+  </equation*>
+
   with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, Lipschitz
   domain. Consequently, instead of deformations
   <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, we consider the
-  <dfn|rescaled> ones <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>>,
-  living in
+  <dfn|rescaled> ones
+
+  <\equation*>
+    y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,x\<mapsto\>y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>,
+  </equation*>
+
+  belonging to the space
 
   <\equation*>
     Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>.
@@ -1425,18 +1435,19 @@
 
   where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>
   is the gradient operator resulting after the change of coordinates
-  described in Section <reference|sec:previous-work>. For the sake of
-  conciseness, we will present most results below summarized via a
-  dependendance on the scaling parameter. The energy density is given by
+  described in Section <reference|sec:previous-work>. The energy density is
+  given by
 
   <\equation*>
     W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
   </equation*>
 
-  Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
+  For the sake of conciseness, we will present most results below for all
+  scalings simultaneously, adding the parameter <math|\<alpha\>> to much of
+  the notation. Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
   describes the <dfn|internal misfit> and <math|W<rsub|0>> the stored energy
-  density of the reference configuration. Our assumptions for these are those
-  of <cite-detail|schmidt_plate_2007|Assumption 1.1>:
+  density of the reference configuration. Our assumptions for these two are
+  those of <cite-detail|schmidt_plate_2007|Assumption 1.1>:
 
   <\assumptions>
     <label|main-assumptions>
@@ -1497,7 +1508,7 @@
 
   We note in passing that these conditions imply that the energy
   <math|W<rsub|0>> grows at most quadratically in a neighbourhood of
-  <math|SO<around*|(|3|)>>, i.e. for <math|<around*|\||F|\|>\<ll\>1> it holds
+  <math|SO<around*|(|3|)>>, i.e. for small <math|<around*|\||F|\|>> it holds
   that:<\footnote>
     Indeed, by definition <math|dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>\<geqslant\><around*|\||I+F-I|\|><rsup|2>=<around*|\||F|\|><rsup|2>>
     and by Assumption <reference|assumption:W0-smooth> for <math|F>
@@ -1531,8 +1542,9 @@
   for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,F\<in\>\<bbb-R\><rsup|3\<times\>3>>
   is the quadratic form of linear elasticity theory, which results after a
   linearisation of <math|W<rsub|0>> around the identity.<\footnote>
-    In linear elasticity, its argument <math|F> would be the linear strain
-    tensor <math|e<around*|(|w|)>\<assign\><value|grs> w>.
+    As explained in Section <reference|sec:elasticity>, for geometrically
+    linear materials, its argument <math|F> would be the linear strain tensor
+    <math|e<around*|(|w|)>\<assign\><value|grs> w>.
   </footnote> Define <math|Q<rsub|2>> to be the quadratic form on
   <math|\<bbb-R\><rsup|2\<times\>2>> obtained by relaxation of
   <math|Q<rsub|3>> among stretches in the <math|x<rsub|3>> direction:
@@ -1602,12 +1614,12 @@
   </remark>
 
   An essential ingredient in arguments with <math|\<Gamma\>>-convergence is
-  the choice of sequential convergence to obtain (pre-)compactness. In
-  Definition <reference|def:gamma-convergence-via-maps> and the theorems
-  below, we choose to encode it in maps <math|P<rsup|h><rsub|\<alpha\>>>
-  which will basically be variations of the following <dfn|scaled and
-  averaged in-plane> and <dfn|out-of-plane displacements>: For
-  <math|\<alpha\>\<neq\>3> we set
+  the choice of sequential convergence to obtain (pre-)compactness. In the
+  theorems below we choose to encode it in maps
+  <math|P<rsup|h><rsub|\<alpha\>>> (Definition
+  <reference|def:gamma-convergence-via-maps>), which will basically be
+  variations of the following <dfn|scaled and averaged in-plane> and
+  <dfn|out-of-plane displacements>: for <math|\<alpha\>\<neq\>3> we set
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
@@ -6128,10 +6140,10 @@
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\>C.
     </equation*>
 
-    Now, all terms being non-negative, by the properties of <math|Q<rsub|2>>
-    (Lemma <reference|lem:q2-scalar-product>) we have
-    <math|<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>>\<leqslant\>C>,
-    and consequently, by Poincaré's inequality
+    Now, by the properties of <math|Q<rsub|2>> in Lemma
+    <reference|lem:q2-scalar-product> and all terms being non-negative, we
+    have <math|<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>>\<leqslant\>C>.
+    Consequently, by Poincaré's inequality
 
     <\equation*>
       <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<leqslant\>C.
