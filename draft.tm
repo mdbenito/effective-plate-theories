@@ -1369,7 +1369,7 @@
   track, no matter what.
 
   And special thanks to the nice folks at the <name|DFG>, who paid my bills
-  for two years. <todo|OK, maybe I should remove this>
+  for two years. <todo|Maybe this should be more formal...>
 
   Last but not least: this document was entirely prepared using the
   friction-free, high quality scientific editor for the 21st century,
@@ -1960,7 +1960,7 @@
     \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<leqslant\>C.
   </equation>
 
-  This defintion will be central for many of the arguments below: If one
+  This definition will be central for many of the arguments below: If one
   shows (pre)compactness of such sequences, one is essentially proving that
   the family <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> is equicoercive, the
   essential condition for the fundamental theorem of
@@ -2502,7 +2502,7 @@
         we must have that the leading term <math|\<nabla\><rsub|h>D<rsup|h>>
         be of order <math|h>. But then <math|\<nabla\><rsub|h>D<rsup|h>=<around*|(|\<nabla\><rprime|'>D<rsup|h>,<frac|1|h>*D<rsub|,3><rsup|h>|)>>
         requires that <math|D<rsup|h>> scale at least as
-        <math|h<rsup|2>\<ll\>\<varepsilon\>*h\<ll\>1> so we \Ploose\Q the
+        <math|h<rsup|2>\<ll\>\<varepsilon\>*h\<ll\>1> so we \Plose\Q the
         first two columns of <math|\<nabla\><rsub|h>D<rsup|h>>.
       </footnote> If we set <math|D<rsup|h>\<assign\>h<rsup|2>*D> for some
       smooth <math|D>, we have
@@ -2895,13 +2895,13 @@
   <cite|friesecke_hierarchy_2006> beyond the dependence on the out-of-plane
   component <math|x<rsub|3>>. In the preceding cases, if one sets
   <math|Q<rsub|2><around*|(|t,A|)>\<equiv\>Q<rsub|2><around*|(|A|)>>, and
-  <math|B\<equiv\>0> then the same functionals are obtained. In the regime
-  <math|\<alpha\>\<gtr\>3> however, their limit has no membrane term, but we
-  have <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>
+  <math|B\<equiv\>0> then the same functionals are obtained as in that paper.
+  However, in the regime <math|\<alpha\>\<gtr\>3> their limit has no membrane
+  term, but we have <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>
   u,-\<nabla\><rsup|2>v|)>=<frac|1|2>*<big|int>Q<rsub|2><around*|(|<value|grs>u|)>+<frac|1|24>*<big|int>Q<rsub|2><around*|(|\<nabla\><rsup|2>v|)>>,
   <em|with> the membrane term. The reason is that
   <cite|friesecke_hierarchy_2006> discard the in-plane displacements by
-  minimising they away. In their proofs, they drop the first term in the
+  minimising them away. In their proofs, they drop the first term in the
   lower bound and build the recovery sequence with no <math|u> term in
   <math|h<rsup|\<alpha\>-1>>.
 
@@ -3063,9 +3063,9 @@
     <math|\<theta\>\<gtr\>0>.
   </notation*>
 
-  We now set to prove Theorem <reference|thm:gamma-interpolating>, i.e. that
-  the functional of generalised von Kármán type which we found in the
-  preceding section:
+  We now set to prove Theorem <reference|thm:gamma-interpolating>, which
+  states that the functional of generalised von Kármán type that we found in
+  the preceding section,
 
   <\equation*>
     \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>
