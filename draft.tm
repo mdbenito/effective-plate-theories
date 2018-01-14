@@ -3605,10 +3605,9 @@
   </theorem>
 
   <\proof>
-    <todo|wait! I have density with singular Hessian, not with the extra
-    conditions for Poincaré of <math|X<rsub|v>>>By Theorem
-    <reference|thm:density-singular-hessian> it is enough to consider smooth
-    functions <math|v> with singular Hessian. By
+    By Theorem <reference|thm:density-singular-hessian> it is enough to
+    consider smooth functions <math|v> with singular Hessian, since they are
+    also dense in the restriction to <math|X<rsub|\<nu\>>>. By
     <cite-detail|friesecke_hierarchy_2006|Proposition 9> there exists a
     displacement <math|u:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>> in
     <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such that
