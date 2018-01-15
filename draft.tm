@@ -4195,19 +4195,19 @@
   <chapter|Properties and characterisation of
   minimisers><label|chap:minimisers>
 
-  In this third chapter we pursue two goals: First we develop a
-  characterisation of minimisers for the lower and upper range of scalings
-  <math|\<alpha\>\<in\><around*|(|2,4|)>> and <math|\<alpha\>\<gtr\>4> in
-  Theorems <reference|thm:lki-minimizers> and <reference|thm:lvk-minimisers>.
-  The results indicate that the characteristic shapes are roughly cylinders
-  and paraboloids respectively. Together with the interpolating property of
-  the regime <math|\<alpha\>=4> from Section
-  <reference|sec:gamma-convergence-interpolation> this leads us to conjecture
-  that minimisers in this regime will experience a stark qualitative change
-  for a critical value <math|\<theta\><rsub|c>\<gtr\>0> of the parameter.
-  Second, we make some first steps investigating in this direction with
-  proofs of existence, uniqueness and global minimisation for small values of
-  <math|\<theta\>> in Section <reference|sec:structure-minimisers-interpolating>.
+  In this chapter we pursue two goals: First we develop a characterisation of
+  minimisers for the lower range <math|\<alpha\>\<in\><around*|(|2,4|)>> of
+  scalings in Theorem <reference|thm:lki-minimizers> and for the upper range
+  <math|\<alpha\>\<gtr\>4> in Theorem <reference|thm:lvk-minimisers>. The
+  results indicate that the characteristic shapes are roughly cylinders and
+  paraboloids respectively. Together with the interpolating property of the
+  regime <math|\<alpha\>=4> from Section <reference|sec:gamma-convergence-interpolation>
+  this leads us to conjecture that minimisers in this regime will experience
+  a stark qualitative change for some critical value
+  <math|\<theta\><rsub|c>\<gtr\>0> of the parameter. Second, we take some
+  first steps investigating in this direction with proofs of existence,
+  uniqueness and global minimisation for small values of <math|\<theta\>> in
+  Section <reference|sec:structure-minimisers-interpolating>.
 
   <section|Optimal configurations in the linearised regimes>
 
@@ -4260,11 +4260,12 @@
 
     There exist a strictly convex quadratic form
     <math|Q<rsub|2><rsup|\<ast\>>> over <math|\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-    and constants <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>
-    such that:
+    and constants <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>,
+    all explicitly computable in terms of the constants of <math|Q<rsub|2>>
+    and <math|B>, such that:
 
     <\equation*>
-      <wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>=Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>+a<rsub|0><text|,
+      <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>+a<rsub|0><text|,
       for all >F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>.
     </equation*>
   </proposition>
@@ -4278,10 +4279,9 @@
     and <math|B<around*|(|t|)>=t*I> then one has
 
     <\equation*>
-      <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=<frac|1|12>*Q<rsub|2><around*|(|F-I|)>+a<rsub|0>,
+      <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=<frac|1|12>*Q<rsub|2><around*|(|F-I|)>.
     </equation*>
 
-    and <math|a<rsub|0>=<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t*I|)>-<frac|1|12>*Q<rsub|2><around*|(|I|)>=0>.
     Therefore:
 
     <\equation*>
@@ -4295,7 +4295,7 @@
 
   <\lemma>
     <label|lem:momenta-of-M>Let <math|M<around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
-    be positive definite for all <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
+    be positive definite for each <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
     and define its moments
 
     <\equation*>
@@ -4308,7 +4308,7 @@
   </lemma>
 
   <\proof>
-    Define first <math|\<delta\><around*|(|t|)>\<assign\>inf
+    Define first <math|\<delta\><around*|(|t|)>\<assign\><below|inf|x>
     <frac|x<rsup|\<top\>>*M<around*|(|t|)>*x|<around*|\||x|\|><rsup|2>>>, a
     measurable function with <math|\<delta\><around*|(|t|)>\<gtr\>0> for
     every \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>. Then
@@ -4328,14 +4328,14 @@
     prove that <math|M<rsup|\<ast\>>> is positive definite, one can assume
     that <math|M<rsub|0>=I>. Indeed, suppose we have proved that for a map
     <math|t\<mapsto\><wide|M|~><around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
-    with <math|<wide|M|~><rsub|0>=I> and <math|<wide|M|~><around*|(|t|)>\<geqslant\><wide|\<delta\>|~>*I>\<gtr\>0
+    with <math|<wide|M|~><rsub|0>=I> and <math|<wide|M|~><around*|(|t|)>\<geqslant\><wide|\<delta\>|~><around*|(|t|)>*I>\<gtr\>0
     for every <math|t>, one has
 
     <equation-lab|<label|eq:lem:momenta:assume><wide|M|~><rsub|2>-<wide|M|~><rsub|1>*<wide|M|~><rsub|1>\<geqslant\>0.|\<dagger\>>
 
-    Now let <math|M<around*|(|t|)>\<geqslant\>\<delta\>*I\<gtr\>0> be any
-    positive definite matrix function: by the preceding argument its first
-    moment <math|M<rsub|0>> is positive definite, so it has an inverse
+    Now let <math|M<around*|(|t|)>\<geqslant\>\<delta\><around*|(|t|)>*I\<gtr\>0>
+    be any positive definite matrix function: by the preceding argument its
+    first moment <math|M<rsub|0>> is positive definite, so it has an inverse
     <math|M<rsub|0><rsup|-1>> which has a \ positive definite square root
     <math|M<rsub|0><rsup|-<frac*|1|2>>> (Proposition
     <reference|pro:properties-positive-matrices>). Because matrix order is
@@ -4353,28 +4353,27 @@
     Assume therefore that we have some <math|M<around*|(|t|)>> such that
     <math|M<rsub|0>=I>. Motivated by a standard proof of the Cauchy-Schwarz
     inequality,<\footnote>
-      Namely: consider <math|0\<leqslant\><around*|\<\|\|\>|x-\<lambda\>*y|\<\|\|\>><rsup|2>=<around*|\<\|\|\>|x|\<\|\|\>><rsup|2>-2*\<lambda\>*<around*|(|x,y|)>+\<lambda\><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>
+      Namely: in order to prove <math|<around*|(|x,y|)><rsup|2>\<leqslant\><around*|\<\|\|\>|x|\<\|\|\>><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>,
+      consider for <math|\<lambda\>\<in\>\<bbb-R\>> the quantity
+      <math|0\<leqslant\><around*|\<\|\|\>|x-\<lambda\>*y|\<\|\|\>><rsup|2>=<around*|\<\|\|\>|x|\<\|\|\>><rsup|2>-2*\<lambda\>*<around*|(|x,y|)>+\<lambda\><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>
       and minimise in <math|\<lambda\>> to find
       <math|\<lambda\><rsup|\<star\>>=<around*|(|x,y|)>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>.
-      Substitute then this particular value in the inequality to obtain:
+      Substitute then this particular value to obtain:
       <math|0\<leqslant\><around*|\<\|\|\>|x|\<\|\|\>><rsup|2>-2*<around*|(|x,y|)><rsup|2>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>+<around*|(|x,y|)><rsup|2>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>
-      and, rearranging, <math|<around*|(|x,y|)><rsup|2>\<leqslant\><around*|\<\|\|\>|x|\<\|\|\>><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>.
-    </footnote> we consider the quantity
+      and, rearranging, the claim.
+    </footnote> we fix some <math|0\<leqslant\>\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    and consider the quantity
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\><rsup|\<top\>>|)>*M<around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|M<rsub|2>-M<rsub|1>*\<Lambda\>-\<Lambda\><rsup|\<top\>>*M<rsub|1>+\<Lambda\><rsup|\<top\>>*M<rsub|0>*\<Lambda\>.>>>>
+      <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\>|)>*M<around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|M<rsub|2>-M<rsub|1>*\<Lambda\>-\<Lambda\>*M<rsub|1>+\<Lambda\>*M<rsub|0>*\<Lambda\>.>>>>
     </eqnarray*>
 
     Choosing <math|\<Lambda\>=M<rsub|1>> and using <math|M<rsub|0>=I> we
-    obtain <eqref|eq:lem:momenta:assume>.<\footnote>
-      Here is an alternative proof (Bernd's): Let
-      <math|x\<in\>\<bbb-R\><rsup|n>> <math|x<rsup|\<top\>>*M<rsub|2>*x-x<rsup|\<top\>>*M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>*x=\<ldots\>>
-      <todo|(cf. papel [29.4.2016-2])>.
-    </footnote>
+    obtain <eqref|eq:lem:momenta:assume>.
   </proof>
 
   <\render-proof|Proof of Proposition <reference|pro:effective-q2bar>>
-    Recall definition <eqref|eq:q2bar>:
+    Recall again definition <eqref|eq:q2bar>:
 
     <\equation*>
       <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsup|2\<times\>2>>
@@ -4391,10 +4390,11 @@
       <label|eq:identification-matrix-vector>E\<mapsto\>e\<assign\><around*|(|E<rsub|11>,E<rsub|22>,E<rsub|12>|)>,
     </equation>
 
-    and analogously <math|F\<mapsto\>f>, <math|<wide|B|\<check\>>\<mapsto\>b>.
-    Then, for each <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>> there
-    exists some symmetric, positive definite matrix <math|M<around*|(|t|)>>
-    such that for all <math|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>:
+    and analogously <math|F\<mapsto\>f>, <math|<wide|B|\<check\>>\<mapsto\>b>,
+    <math|A\<mapsto\>a>. Then, for each <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
+    there exists some symmetric, positive definite matrix
+    <math|M<around*|(|t|)>> such that for all
+    <math|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>:
 
     <\equation*>
       Q<rsub|2><around*|(|t,A|)>=a<rsup|\<top\>>*M<around*|(|t|)>*a.
@@ -4464,7 +4464,7 @@
     we obtain:
 
     <\equation*>
-      <wide|Q|\<wide-bar\>><rsub|2><around*|(|F|)>=<around*|(|f-f<rsub|0>|)><rsup|\<top\>>*M<rsup|\<ast\>>*<around*|(|f-f<rsub|0>|)>+a<rsub|0>.
+      <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=<around*|(|f-f<rsub|0>|)><rsup|\<top\>>*M<rsup|\<ast\>>*<around*|(|f-f<rsub|0>|)>+a<rsub|0>.
     </equation*>
 
     The result now follows if we let <math|Q<rsub|2><rsup|\<ast\>>> stand for
@@ -4475,6 +4475,21 @@
       for all >F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>.
     </equation>
   </render-proof>
+
+  <\proof-of>
+    Corollary <reference|cor:lki-homogeneous>
+  </proof-of|With the notation of the proof of Proposition
+  <reference|pro:effective-q2bar>, we have
+  <math|M<rsub|0>=M,M<rsub|1>=M*<big|int>t=0> and
+  <math|M<rsub|2>=M*<big|int>t<rsup|2>=<frac|1|12>*M>, so
+  <math|M<rsup|\<ast\>>=<frac|1|12>*M>. Furthermore, letting
+  <math|i=<matrix|<tformat|<table|<row|<cell|1>|<cell|1>|<cell|0>>>>><rsup|\<top\>>>,
+  we obtain <math|b<rsub|2>=<frac|1|12>*M*i> and
+  <math|\<beta\><rsub|0>=<frac|1|12>*i<rsup|\<top\>>*M*i>, so
+  <math|f<rsub|0>=12*M<rsup|-1>*b<rsub|2>=i> and
+  <math|a<rsub|0>=-f<rsub|0><rsup|\<top\>>*M<rsup|\<ast\>>*f<rsub|0>+\<beta\><rsub|0>=0>.
+  Substituting into <eqref|eq:def-lki-q2star>, and because
+  <math|F<rsub|0>=I>, the statement follows.>
 
   To recapitulate, according to Theorem <reference|thm:gamma-hierarchy> and
   Proposition <reference|pro:effective-q2bar> the limit functional for
@@ -4488,27 +4503,30 @@
 
   where <math|Q<rsub|2><rsup|\<ast\>>> is a strictly convex quadratic form
   and <math|F<rsub|0>,a<rsub|0>> are constant functions of the moments of
-  <math|Q<rsub|2>> and <math|B>. We can now proceed with the proof of the
-  first main theorem. The main difficulty lies in excluding the possibility
-  of constructing a minimiser by piecing together functions whose Hessian
-  belongs to the set <math|\<cal-N\>>, all with minimal energy but
+  <math|Q<rsub|2>> and <math|B>.
+
+  We can now proceed with the proof of the first main result, Theorem
+  <reference|thm:lki-minimizers>. The difficulty lies in excluding the
+  possibility of constructing a minimiser by piecing together functions whose
+  Hessian belongs to the set <math|\<cal-N\>>, all with minimal energy but
   consequently lacking a nice global structure. A careful analysis using the
   representation of the Hessian <eqref|eq:thm:repr-matrix:hessian> from
   Theorem <reference|thm:representation-matrix> shows that it must be
   constant over <math|\<omega\>>, so that minimisers are (up to an affine
-  transformation) cylindrical.
+  transformation) indeed cylindrical. The proof follows closely that of
+  <cite-detail|schmidt_plate_2007|Proposition 4.2>.
 
   <\render-proof|Proof of Theorem <reference|thm:lki-minimizers>>
-    <dueto|<cite-detail|schmidt_plate_2007|Proposition 4.2>>We observe first
-    that the set <math|\<cal-N\>=argmin <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
+    We observe first that the set <math|\<cal-N\>=argmin
+    <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
     F=0|}>> is not empty because <math|F\<mapsto\>Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>>
     is non-negative and strictly convex, but it also need not consist of just
     one point because of the constraint. Note next that <math|v> is a
     minimiser of <eqref|eq:lki-effective-functional> iff
-    <math|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>\<in\>\<cal-N\>> for all
-    <math|x<rprime|'>\<in\>\<omega\>>: On the one hand, every minimiser has
-    finite energy and thus <math|\<nabla\><rsup|2>v> must be pointwise a.e.
-    in the set <math|<around*|{|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:det
+    <math|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>\<in\>\<cal-N\>> for
+    almost every <math|x<rprime|'>\<in\>\<omega\>>: On the one hand, every
+    minimiser has finite energy and thus <math|\<nabla\><rsup|2>v> must be
+    pointwise a.e. in the set <math|<around*|{|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:det
     F=0|}>>. On the other, any function <math|F:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
     with <math|F<around*|(|x<rprime|'>|)>\<in\>\<cal-N\>> a.e. minimizes the
     integrand in <eqref|eq:lki-effective-functional> pointwise and thus the
@@ -4530,12 +4548,12 @@
     <math|Q<rsub|2><rsup|\<ast\>>> attains a lower value here we must have
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<neq\>0>.
     But then it cannot be that <math|G=\<rho\>*F> for any scalar
-    <math|\<rho\>\<neq\>0> or else it would hold that
+    <math|\<rho\>\<in\>\<bbb-R\>> or else it would hold that
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>=det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*\<rho\>*F|)>=C*det
-    F=0>, a contradiction.
+    F=0>, a contradiction. Consequently, we have in particular
+    <math|0\<nin\>\<cal-N\>>.
 
-    Consequently, we have in particular <math|0\<nin\>\<cal-N\>>. Let now
-    <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
+    Let now <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
     <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and recall the
     definition of a <em|body> and how <math|\<nabla\>v> <em|partitions>
     <math|\<omega\>> in the proof of Theorem
@@ -4589,13 +4607,13 @@
       <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
     </equation*>
 
-    These are two constant matrices with which we define
+    With these (constant) matrices, define the two functions
 
     <\equation*>
       u<around*|(|x<rprime|'>|)>\<assign\>E<rsup|\<star\>>*x<rprime|'>+e<text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>\<assign\><frac|1|2>*x<rprime|'><rsup|\<top\>>F<rsup|\<star\>>*x<rprime|'>+f\<cdot\>x<rprime|'>+c,
     </equation*>
 
-    two functions which by construction attain the minimal energy
+    which by construction attain the minimal energy
 
     <\equation*>
       \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<frac|<around*|\||\<omega\>|\|>|2>*q.
@@ -4612,10 +4630,10 @@
   properties of minimisers in the interpolating regime, \Pclose\Q to the
   linearised von Kármán model, in the <strong|homogeneous setting> with
   <math|Q<rsub|2>> independent of <math|x<rsub|3>>. Natural subsequent steps
-  along this line of work, which we do not take here, are considering the
-  regime <math|\<theta\>\<rightarrow\>\<infty\>> and investigating the
+  along this line of work, which we do not take here, are to consider the
+  regime <math|\<theta\>\<rightarrow\>\<infty\>> and to investigate the
   existence of the conjectured critical value <math|\<theta\><rsub|c>>, as
-  well as studying the heterogeneous form of the functional.
+  well as to study the heterogeneous form of the functional.
 
   The first goal is showing existence and uniqueness for
   <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
@@ -4624,12 +4642,13 @@
   <\equation>
     <label|eq:structure-minimisers:line-at-v0><around*|(|u,v<rsub|0>|)>\<in\>argmin
     \<cal-I\><rsup|0><rsub|v\<nospace\>K><text|, for >u<text| arbitrary and
-    >v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>,
+    >v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>+a\<cdot\>x+b,
   </equation>
 
-  as can be readily checked by substituting. The second goal is proving that
-  in fact these minimisers are global by an application of a Taylor expansion
-  for a judiciously perturbed functional.
+  for any <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>>, as can be readily
+  checked by substituting. The second goal is proving that in fact these
+  minimisers are global by an application of a Taylor expansion for a
+  judiciously perturbed functional.
 
   As before in Section <reference|sec:gamma-convergence-interpolation>, we
   must restrict the functions <math|w> to lie in the Banach space
@@ -4647,11 +4666,22 @@
 
   <subsection|Existence and uniqueness for <math|\<theta\>\<ll\>1>>
 
+  <\notation*>
+    In this section, the parameter <math|\<theta\>> will be explicitly
+    included in the arguments of the functional and differentiation is
+    understood to be wrt. the variables <math|w=<around*|(|u,v|)>>, unless
+    otherwise stated, i.e.
+
+    <\equation*>
+      D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=D<rsub|u,v>\<space\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>.
+    </equation*>
+  </notation*>
+
   We are interested in the existence and uniqueness of solutions
   <math|w=<around*|(|u,v|)>> to the equation
 
   <\equation*>
-    D<rsub|w>\<space\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0
+    D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0
   </equation*>
 
   as a function of <math|\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>> with
@@ -4670,14 +4700,19 @@
   <eqref|eq:first-directional-derivative> we know to be
 
   <\equation*>
-    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;0|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>|]>=<frac|-1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>,
+    D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;0|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>|]>=<frac|-1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>,
   </equation*>
 
-  and this vanishes at every <math|u\<in\>X<rsub|u>,v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>.
+  and this vanishes at every
+
+  <\equation*>
+    u\<in\>X<rsub|u>,<application-space|1em>v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>\<in\>X<rsub|v>.
+  </equation*>
+
   Because of this the equation
 
   <\equation*>
-    D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
+    D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
     in >\<cal-L\><around*|(|X,\<bbb-R\>|)>
   </equation*>
 
@@ -4685,24 +4720,23 @@
   function of <math|\<theta\>>, even locally. Nevertheless, after some
   computations one can see that the problem in
   <eqref|eq:first-directional-derivative> is the presence of a leading factor
-  <math|\<theta\>> which we could dispense with, because we may apply the
+  <math|\<theta\>> which we can dispense with, because we may apply the
   implicit function theorem to the set of equivalent equations
 
   <equation-lab|<label|eq:unique-minimisers-intro-equivalent-eqs><around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0,<space|1em>\<partial\><rsub|v>
   \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0.|\<diamond\>>
 
-  These equations are equivalent to <math|D<rsub|w>
-  \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v,\<theta\>|)>=0>
+  These equations are equivalent to <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
   for any <math|\<theta\>\<gtr\>0> and by an application of the implicit
   function theorem around a specific point
   <math|<around*|(|u<rsub|0>,v<rsub|0>,0|)>> we determine the existence of a
   solution function <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
   <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>,U\<times\>V\<subset\>X>
   open, <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> and
-  <math|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>,\<partial\><rsub|v>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>.
-  Then we have <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0>
+  <math|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>,\<partial\><rsub|v>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0>.
+  Then we have <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0>
   for <math|\<theta\>\<gtr\>0> because of the equivalence mentioned and
-  <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|0|)>,0|)>=0>
+  <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|0|)>,0|)>=0>
   by the choice of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>.
 
   We can now comment on the additional assumptions on <math|X>: without them,
@@ -4806,7 +4840,8 @@
   concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
   straightforward to dispense with it. Furthermore, condition
   <eqref|eq:domain-condition-injectivity> as it stands will only be used
-  later: for the next theorem the precise factor is irrelevant.
+  later: for the next theorem the precise factor is irrelevant. Nevertheless,
+  it encodes the requirement that stresses do not vary greatly per unit area.
 
   The symmetry condition provides two things that we will be using below:
   first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
@@ -4818,12 +4853,13 @@
     <label|th:implicit-function>Assume the domain <math|\<omega\>> fulfills
     Assumptions <reference|assumption:domain-S>. There exists a uniquely
     determined map <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
-    <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>\<subset\>\<bbb-R\>,U\<times\>V\<subset\>X<rsub|u>\<times\>X<rsub|v>>
-    open sets, <math|\<varepsilon\>\<gtr\>0> and
+    <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>\<subset\>\<bbb-R\>>,
+    \ <math|\<varepsilon\>\<gtr\>0>, open sets
+    <math|U\<times\>V\<subset\>X<rsub|u>\<times\>X<rsub|v>> and
     <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
 
     <\equation*>
-      D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
+      D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
       for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>.
     </equation*>
   </theorem>
@@ -4834,13 +4870,15 @@
     the implicit function theorem. For brevity we write
 
     <\equation*>
-      <around*|\<langle\>|F,G|\<rangle\>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|F,G|]>,
+      <around*|\<langle\>|F,G|\<rangle\>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|F,G|]><text|
+      and ><around*|\<langle\>|F|\<rangle\>>\<assign\><around*|\<langle\>|F,F|\<rangle\>>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|F|)>.
     </equation*>
 
-    and <math|<around*|\<langle\>|F|\<rangle\>>\<assign\>Q<rsub|2><around*|(|F|)>>.
     These define a scalar product and a norm in
     <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-    by Lemma <reference|lem:q2-scalar-product>.
+    by Lemma <reference|lem:q2-scalar-product>. Even though <math|Q<rsub|2>>
+    vanishes on antisymmetric matrices, during the proof we keep track of
+    symmetrised arguments to these functions for the sake of clarity.
 
     <\step|Equivalent equations>
       From the computations leading to <eqref|eq:first-directional-derivative>
@@ -4895,7 +4933,7 @@
 
       Finally, solving <math|f<around*|(|u,v;\<theta\>|)>=0> for
       <math|\<theta\>\<gtr\>0> is equivalent to solving the original problem
-      <math|D<rsub|w> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
+      <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
       as we desired.
     </step>
 
@@ -4939,7 +4977,7 @@
       to have the derivative of <math|f>:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|F<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)><around*|[|\<varphi\><rsub|2>,\<psi\><rsub|2>|]>>|<cell|\<assign\>>|<cell|D<rsub|w>
+        <tformat|<table|<row|<cell|F<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)><around*|[|\<varphi\><rsub|2>,\<psi\><rsub|2>|]>>|<cell|\<assign\>>|<cell|D<rsub|u,v>
         f<around*|(|u<rsub|0>,v<rsub|0>;0|)><around*|[|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>,<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>|]>>>|<row|<cell|>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
         \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>|\<rangle\>>+<around*|\<langle\>|<value|grs>
         \<varphi\><rsub|1>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>.>>>>
@@ -4963,6 +5001,8 @@
         \<varphi\><rsub|1>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|<grs>
         \<varphi\><rsub|2>|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|\<varphi\><rsub|1>|\<\|\|\>><rsub|1,2>,
       </equation*>
+
+      and
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|\<langle\>|<value|grs>
@@ -5054,7 +5094,7 @@
       <math|d<rsup|4>\<leqslant\><frac|m|M>> or, even more,
       <math|d<rsup|4>\<leqslant\><frac|4|5>*<frac|m|M>> as stated in
       <eqref|eq:domain-condition-injectivity>.<\footnote>
-        The factor <math|4/5> will be needed later on.
+        The (somewhat arbitrary) factor <math|4/5> will be used later on.
       </footnote> With these choices we obtain that\ 
 
       <\equation*>
@@ -5104,8 +5144,8 @@
     </step>
   </proof>
 
-  Of the two pieces left in the proof above, the first was constructing the
-  orthogonal projection onto the space of symmetric gradients:
+  Of the two pieces missing in the proof above, the first was constructing
+  the orthogonal projection onto the space of symmetric gradients:
 
   <\lemma>
     <label|lem:proj-q2-symgrad>Let <math|\<pi\>:L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
@@ -5138,7 +5178,7 @@
   </lemma>
 
   <\proof>
-    As above, we write <math|<around*|\<langle\>|A|\<rangle\>>=<around*|\<langle\>|A|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>>.
+    As above, we write <math|<around*|\<langle\>|A|\<rangle\>>=<around*|\<langle\>|A|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,A|]>>.
 
     <no-indent><em|1.> The linear map <math|<value|grs>:X<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     is bounded below by Lemma <reference|lem:korn-poincaré>. Therefore it has
@@ -5154,36 +5194,36 @@
     <math|<value|grs><rsup|-1>>, hence <math|v=<value|grs>
     u\<in\>SG<rsub|u>>.
 
-    <no-indent><em|2.> \ By the positivity of
-    <math|<around*|\<langle\>|\<cdot\>|\<rangle\>>> we immediately have
+    <no-indent><em|2.> Clearly <math|\<pi\><around*|(|B|)>\<in\>SG<rsub|u>>
+    for all <math|B\<in\>L<rsup|2>> and <math|\<pi\><around*|(|A|)>=A> for
+    all <math|A\<in\>SG<rsub|u>>, by the positivity of
+    <math|<around*|\<langle\>|\<cdot\>|\<rangle\>>>, so its range
+    <math|R<around*|(|\<pi\>|)>=SG<rsub|u>>. Then we immediately have
 
     <\equation*>
       \<pi\><rsup|2><around*|(|B|)>=<below|argmin|A\<in\>SG<rsub|u>>
       <around*|\<langle\>|\<pi\><around*|(|B|)>-A|\<rangle\>>=\<pi\><around*|(|B|)>.
     </equation*>
 
-    Clearly <math|\<pi\><around*|(|B|)>\<in\>SG<rsub|u>> for all
-    <math|B\<in\>L<rsup|2>> and <math|\<pi\><around*|(|A|)>=A> for all
-    <math|A\<in\>SG<rsub|u>>, so its range
-    <math|R<around*|(|\<pi\>|)>=SG<rsub|u>>. Furthermore
+    Furthermore
 
     <\equation*>
       ker<around*|(|\<pi\>|)>\<perp\>R<around*|(|\<pi\>|)>.
     </equation*>
 
-    To see this recall first that for any projection,
+    To see this recall first that for any projection <math|\<pi\>>, the range
     <math|R<around*|(|I-\<pi\>|)>=ker<around*|(|\<pi\>|)>>. Now let
     <math|B\<in\>L<rsup|2>> and <math|A\<in\>SG<rsub|u>> be arbitrary and let
     <math|E=B-\<pi\><around*|(|B|)>\<in\>R<around*|(|I-\<pi\>|)>>. Then
 
     <\equation*>
-      <around|\<langle\>|B-<wide*|\<pi\><around*|(|B|)>-<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|\<wide-squnderbrace\>><rsub|=:
-      D>|\<rangle\>>=<around|\<langle\>|E-<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|\<rangle\>>=<around*|\<langle\>|E|\<rangle\>>-<frac|<around*|\<langle\>|E,A|\<rangle\>><rsup|2>|<around*|\<langle\>|A|\<rangle\>>>\<leqslant\><around*|\<langle\>|E|\<rangle\>>
+      <around|\<langle\>|B-<wide*|<around*|(|\<pi\><around*|(|B|)>+<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|)>|\<wide-squnderbrace\>><rsub|=:
+      D>|\<rangle\>>=<around|\<langle\>|E-<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|\<rangle\>>=<around*|\<langle\>|E|\<rangle\>>-<frac|<around*|\<langle\>|E,A|\<rangle\>><rsup|2>|<around*|\<langle\>|A|\<rangle\>>>\<leqslant\><around*|\<langle\>|E|\<rangle\>>,
     </equation*>
 
     with equality only if <math|<around*|\<langle\>|E,A|\<rangle\>>=0>. But
     <math|D\<in\>SG<rsub|u>> and <math|\<pi\><around*|(|B|)>> is the
-    minimizer of <math|<around*|\<langle\>|B-A|\<rangle\>>> over
+    minimiser of <math|<around*|\<langle\>|B-A|\<rangle\>>> over
     <math|SG<rsub|u>>, meaning that we must indeed have
 
     <equation-lab|<label|eq:lem:proj-q2-symgrad-1><around*|\<langle\>|E,A|\<rangle\>>=<around*|\<langle\>|B-\<pi\><around*|(|B|)>,A|\<rangle\>>=0<text|
@@ -5242,7 +5282,7 @@
   Korn-Poincaré inequality:
 
   <\lemma>
-    <label|lem:korn-poincaré>There exists a constant
+    <label|lem:korn-poincaré>There is a constant
     <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
 
     <\equation*>
@@ -5250,7 +5290,7 @@
       u|\<\|\|\>><rsub|0,2><text| for all >u\<in\>X<rsub|u>.
     </equation*>
 
-    Consequently, there exists another constant
+    Consequently, there is another constant
     <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
 
     <\equation*>
@@ -5342,16 +5382,16 @@
   </equation*>
 
   and then <math|<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-  is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  is a minimiser of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
   if and only if <math|<around|(|u<rsub|0>+<wide|u|~><rsub|\<theta\>>/\<theta\>,<wide|v|~><rsub|\<theta\>>|)>>
-  is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>. In
+  is a minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>. In
   other words, if <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>> is
-  a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, then
+  a minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, then
   <math|<wide|u|~><rsub|\<theta\>>=\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>>
   and <math|<wide|v|~><rsub|\<theta\>>=v<rsub|\<theta\>>> minimize
   <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>. For the
   specific case of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the new
-  minimizer for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  minimiser for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
 
   <\equation>
     <label|eq:minimizer-rescaled-shifted-I><wide|w|~><rsub|0>\<assign\><around*|(|<wide|u|~><rsub|0>,<wide|v|~><rsub|0>|)>=<around*|(|0,v<rsub|0>|)>.
@@ -5360,22 +5400,22 @@
   <\theorem>
     <label|thm:loc-min-are-glob>There exists <math|\<theta\><rsub|c>\<gtr\>0>
     such that for every <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>,
-    every minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
+    every minimiser of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
     and consequently of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>,
-    is a global minimizer.
+    is a global minimiser.
   </theorem>
 
   <\proof>
-    We proceed in three steps. First we prove that there exists some
+    We proceed in three steps. First we prove that there is some
     <math|\<theta\><rsub|c>\<gtr\>0> such that
     <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>,
     with <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>> as defined in
     <eqref|eq:minimizer-rescaled-shifted-I> is positive definite for all
     <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> and we use this
     to determine a neighbourhood of <math|<wide|w|~><rsub|0>> where (local)
-    minimizers of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+    minimisers of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
     will be global. Then we consider the case of points close to one such
-    minimizer and finally that of those far away. We will need the first two
+    minimiser and finally that of those far away. We will need the first two
     derivatives of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
     (see Appendix <reference|sec:derivatives-galore> for detailed, analogous
     computations):
@@ -5532,7 +5572,7 @@
 
       for all <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>. From
       now on, we let <math|<wide|w|~><rsub|\<theta\>>=<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-      be a local minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      be a local minimiser of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
       with
 
       <\equation-lab|<label|eq:thm:loc-min-are-glob:1><around*|\<\|\|\>|<wide|w|~><rsub|\<theta\>>-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<leqslant\>\<eta\>/3>
@@ -5584,12 +5624,12 @@
       </equation*>
 
       where we know that <math|w<rsub|\<theta\>>=<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<assign\><around*|(|u<rsub|0>+<tfrac|<wide|u|~><rsub|\<theta\>>|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
-      is a minimizer of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      is a minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
       because <math|<wide|w|~><rsub|\<theta\>>=<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>=<around*|(|\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>,v<rsub|0>|)>>
-      is a minimizer of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>.
+      is a minimiser of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>.
       Recalling that <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>>, we
       can rewrite condition <eqref|eq:thm:loc-min-are-glob:1> for the
-      minimizer in terms of <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
+      minimiser in terms of <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
       as
 
       <\equation*>
@@ -6151,8 +6191,8 @@
 
     <\step|Lower bound, infinite case>
       Let <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u,z<rsub|\<varepsilon\>>\<rightharpoonup\>z>
-      weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>W<rsup|1,2>\\Z>.
-      Then, <math|curl z\<neq\>0> on a set of positive measure
+      weakly in <math|W<rsup|1,2>> to <math|u\<in\>U,z\<in\>W<rsup|1,2> \\
+      Z>. Then, <math|curl z\<neq\>0> on a set of positive measure
       <math|E\<subset\>\<omega\>> and <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
       We need to show that the energy <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>
       diverges. Suppose that there exists a subsequence, not relabeled, such
@@ -8990,7 +9030,7 @@
     <math|Q<rsub|2><around*|(|t,G|)>=min Q<rsub|3><around*|(|t,\<ldots\>|)>\<geqslant\>0>.
     To prove that <math|Q<rsub|3><around*|(|t,\<cdot\>|)>> is positive
     semidefinite simply notice that <math|Q<rsub|3><around*|(|t,\<cdot\>|)>=D<rsup|2>W<rsub|0><around*|(|t,I|)>>,
-    a positive semidefinite matrix because all rotations are minimizers of
+    a positive semidefinite matrix because all rotations are minimisers of
     <math|W<rsub|0>> by Assumption <reference|main-assumptions>.<reference|property:energy-well-growth-below>.
 
     <no-indent><em|2.> Let <math|A=-A<rsup|\<top\>>\<in\>\<bbb-R\><rsup|n\<times\>n>,t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
@@ -9429,8 +9469,8 @@
   </notation*>
 
   Recall that the three dimensional problems in <math|\<Omega\><rsub|h>> may
-  have non-unique minimizers or none at all. Therefore we must consider
-  sequences of <dfn|almost minimizers>, i.e. sequences
+  have non-unique minimisers or none at all. Therefore we must consider
+  sequences of <dfn|almost minimisers>, i.e. sequences
   <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> such that:
 
   <\equation*>
@@ -9451,18 +9491,18 @@
 
     <item>Convergence: <math|P<rsup|h>>-convergent, almost minimising
     (sub)sequences have energies converging to the limit energy and their
-    limit is a minimizer of the limit energy (Lemma
+    limit is a minimiser of the limit energy (Lemma
     <reference|lem:fundamental-theorem-gamma>).
   </enumerate>
 
   <\lemma>
     (Boundedness) <label|lem:almost mimizers have finite energy>Any sequence
-    of almost minimizers of <math|F<rsup|h>> has bounded energy.
+    of almost minimisers of <math|F<rsup|h>> has bounded energy.
   </lemma>
 
   <\proof>
     Let <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> be a sequence of
-    almost minimizers:
+    almost minimisers:
 
     <\equation*>
       <below|lsup|h\<rightarrow\>0> <around*|(|F<rsup|h><around*|(|y<rsup|h>|)>-inf<rsub|X>
@@ -9487,7 +9527,7 @@
   <\lemma>
     (Fundamental theorem) <label|lem:fundamental-theorem-gamma>Let
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> be a sequence of almost
-    minimizers such that <math|P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w>
+    minimisers such that <math|P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w>
     in <math|X> as <math|h\<rightarrow\>0>. Then
 
     <\equation*>
@@ -10043,7 +10083,7 @@
   </equation*>
 
   And in the same manner as above we conclude that this expression yields the
-  derivative <math|\<partial\><rsub|v>I<around*|(|u,v,\<theta\>|)>>.
+  derivative <math|\<partial\><rsub|v>I<around*|(|u,v;\<theta\>|)>>.
 
   <appendix|Notation><label|app:notation>
 
