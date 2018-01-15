@@ -3759,8 +3759,9 @@
     </equation*>
 
     Since the functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
-    is w.s.l.s.c. <todo|we have l.s.c. because it's a <math|\<Gamma\>>-limit,
-    but why wrt. weak convergence?> this implies:
+    is w.s.l.s.c. <todo|we have l.s.c. wrt. the convergence considered
+    because it's a <math|\<Gamma\>>-limit, but (how) does this work when
+    taking weak convergence on bounded sets?> this implies:
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
