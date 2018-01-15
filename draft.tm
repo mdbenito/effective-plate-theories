@@ -3730,9 +3730,9 @@
       u<text|<space|1em>in >L<rsup|2><text| as >\<theta\>\<downarrow\>0.
     </equation*>
 
-    The functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>> is a
-    <math|\<Gamma\>>-limit under weak convergence, so it is w.s.l.s.c. and
-    <todo|check>:
+    <todo|check>The functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
+    is a <math|\<Gamma\>>-limit under weak convergence, so it is w.s.l.s.c.
+    and:
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
