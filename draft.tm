@@ -16,6 +16,10 @@
       </surround>
     </macro>>
 
+    <assign|proof-of|<\macro|what|body>
+      <render-proof|<localize|Proof of ><arg|what>|<arg|body>>
+    </macro>>
+
     <assign|dfn|<macro|body|<strong|<arg|body>>>>
 
     <assign|label-equation|<macro|lab|<with|mode|text|font-shape|right|<set-binding|<arg|lab>>(<arg|lab>)>>>
