@@ -3137,7 +3137,7 @@
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|\<nabla\><around*|(|v+g|)>\<otimes\>\<nabla\><around*|(|v+g|)>>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+a\<otimes\>a+a\<otimes\>\<nabla\>v+\<nabla\>v\<otimes\>a>>|<row|<cell|>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+<value|grs>
-    z<eq-lab|\<star\>>>>>>
+    z<eq-number><label|eq:shifted-v-nonlinear-term>>>>>
   </eqnarray*>
 
   where we set <math|z<around*|(|x|)>\<assign\><around*|(|2*v<around*|(|x|)>+a\<cdot\>x|)>*a\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
@@ -3158,7 +3158,7 @@
   <math|<value|grs> r=0>):
 
   <\equation*>
-    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<around*|(|\<star\>|)>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>.
+    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<text|<eqref|eq:shifted-v-nonlinear-term>>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>.
   </equation*>
 
   The next theorem identifies the types of convergence required in order to
@@ -5592,15 +5592,15 @@
       With a Taylor expansion we see:
 
       <\equation*>
-        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>=<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<wide*|D\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>
-        <around*|[|w-<wide|w|~><rsub|\<theta\>>|]>|\<wide-squnderbrace\>><rsub|=\<space\>0>+<frac|1|2>*D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<space\><around*|[|w-<wide|w|~><rsub|\<theta\>>,w-<wide|w|~><rsub|\<theta\>>|]>,
+        <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>=<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|\<theta\>>|)>+<wide*|D<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|vK><around*|(|<wide|w|~><rsub|\<theta\>>|)>
+        <around*|[|w-<wide|w|~><rsub|\<theta\>>|]>|\<wide-squnderbrace\>><rsub|=\<space\>0>+<frac|1|2>*D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<space\><around*|[|w-<wide|w|~><rsub|\<theta\>>,w-<wide|w|~><rsub|\<theta\>>|]>,
       </equation*>
 
       where <math|z\<in\><around*|{|\<alpha\>*w+<around*|(|1-\<alpha\>|)>*<wide|w|~><rsub|\<theta\>>:\<alpha\>\<in\><around*|[|0,1|]>|}>>.
       Notice that this segment is in the <math|\<eta\>>-ball around
       <math|<wide|w|~><rsub|\<theta\>>> since
       <math|<around*|\<\|\|\>|z-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>\<leqslant\><around*|\<\|\|\>|z-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>+<around*|\<\|\|\>|<wide|w|~><rsub|\<theta\>>-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<leqslant\><around*|\<\|\|\>|w-<wide|w|~><rsub|\<theta\>>|\<\|\|\>><rsub|X>+\<eta\>/3\<leqslant\>\<eta\>>,
-      and consequently <math|D<rsup|2>\<space\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<geqslant\>c<rsub|0>/2>.
+      and consequently <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|z|)>\<geqslant\>c<rsub|0>/2>.
 
       <big-figure|<with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.460002gw|0.669985gh>>|gr-geometry|<tuple|geometry|0.632605par|0.441778par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
       yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>|Minimizers
