@@ -3084,20 +3084,17 @@
     Regarding the pointwise condition on <math|\<nabla\>v> for
     <math|v\<in\>X<rsub|v>>: In order to have Poincaré's inequality for
     <math|\<nabla\>v\<in\>W<rsup|1,2>> we would need either zero mean or zero
-    boundary values, but the function <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>,
-    which plays an important role later because it is a minimiser for
-    <math|\<theta\>=0> would not be in <math|X<rsub|v>>, so we consider
-    instead the quotient over <math|\<bbb-R\>>, or rather the isomorphic
-    space defined with the pointwise condition that constant functions must
-    be zero.
-  </footnote> Note that this does not affect the energies because we can
-  always add a rigid motion to <math|u> and and any affine function to
-  <math|v> without changing <math|<value|grs>u> or <math|\<nabla\><rsup|2>v>.
-  <todo|<math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change however!>
-  <todo|Also: It might be nicer to use the quotient spaces instead...>
+    boundary values for <math|\<nabla\>v>, but the function
+    <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>, which plays an
+    important role later because it is a minimiser for <math|\<theta\>=0>
+    would not be in <math|X<rsub|v>>, so we consider instead the quotient
+    over <math|\<bbb-R\>>, or rather the isomorphic space defined with the
+    pointwise condition that constant functions must be zero.
+  </footnote>
 
   <\definition>
-    <label|def:xu-xv-spaces>Let
+    <label|def:xu-xv-spaces>Let <todo|It would be nicer to use the quotient
+    spaces instead of those ugly conditions, in particular the pointwise one>
 
     <\equation*>
       X<rsub|u>\<assign\><around*|{|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
@@ -3122,6 +3119,42 @@
     We set <math|Y\<assign\>X<rsub|u>\<times\>X<rsub|v>> with the weak
     topologies.
   </definition>
+
+  Note that working in these spaces does not affect the energies. First we
+  can always add a rigid motion to <math|u> and and any affine function to
+  <math|v> without changing <math|<value|grs>u> or <math|\<nabla\><rsup|2>v>.
+  Second, although the nonlinear term <math|\<nabla\>v\<otimes\>\<nabla\>v>
+  <em|does> change after adding an affine function, the extra terms appearing
+  happen to be a symmetric gradient which can be absorbed into
+  <math|<value|grs> u> with a little help: For any
+  <math|g<around*|(|x|)>=a\<cdot\>x+b> for <math|a,b\<in\>\<bbb-R\><rsup|2>>,
+  we have
+
+  <\eqnarray*>
+    <tformat|<table|<row|<cell|\<nabla\><around*|(|v+g|)>\<otimes\>\<nabla\><around*|(|v+g|)>>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+a\<otimes\>a+a\<otimes\>\<nabla\>v+\<nabla\>v\<otimes\>a>>|<row|<cell|>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+<value|grs>
+    z<eq-lab|\<star\>>>>>>
+  </eqnarray*>
+
+  where we set <math|z<around*|(|x|)>\<assign\><around*|(|2*v<around*|(|x|)>+a\<cdot\>x|)>*a\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+  Therefore, if we fix <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>,v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>
+  and choose <math|g<around*|(|x|)>=-<around*|[|<around*|(|\<nabla\>v|)><rsub|\<omega\>>\<cdot\>x+<around*|(|v|)><rsub|\<omega\>>|]>>
+  and define
+
+  <\equation*>
+    <wide|u|~>=u+z+r,<application-space|1em><wide|v|~>=v+g,
+  </equation*>
+
+  with <math|r<around*|(|x|)>=R*x+c>, for constants
+  <math|R\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>\<nabla\><rsub|a>
+  u+\<nabla\><rsub|a> z*\<mathd\>x\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|ant>>
+  and <math|c\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>u<around*|(|x|)>+z<around*|(|x|)>+R*x*\<mathd\>x>,
+  then we have: on the one hand <math|<big|int><wide|u|~>=0,<big|int>\<nabla\><rsub|a>
+  <wide|u|~>=0> and <math|<big|int><wide|v|~>=0> and on the other (note that
+  <math|<value|grs> r=0>):
+
+  <\equation*>
+    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<around*|(|\<star\>|)>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>.
+  </equation*>
 
   The next theorem identifies the types of convergence required in order to
   obtain precompactness of sequences of bounded energy.
@@ -4593,15 +4626,18 @@
   in fact these minimisers are global by an application of a Taylor expansion
   for a judiciously perturbed functional.
 
-  For technical reasons that will be aparent later (namely the application of
-  Poincaré's and Korn's inequalities) we must restrict the functions <math|w>
-  to lie in the Banach space
+  As before in Section <reference|sec:gamma-convergence-interpolation>, we
+  must restrict the functions <math|w> to lie in the Banach space
 
   <\equation*>
     X\<assign\>X<rsub|u>\<times\>X<rsub|v>,
   </equation*>
 
   with <math|X<rsub|u>,X<rsub|v>> as in Definition
+  <reference|def:xu-xv-spaces>, in order to apply Korn and Poincaré's
+  inequalities. We give below a more natural interpretation of this
+  requirements. The fact that this does not alter the properties of existence
+  and uniqueness is a consequence of the arguments after Definition
   <reference|def:xu-xv-spaces>.\ 
 
   <subsection|Existence and uniqueness for <math|\<theta\>\<ll\>1>>
@@ -4666,34 +4702,35 @@
 
   We can now comment on the additional assumptions on <math|X>: without them,
   the derivatives in <eqref|eq:unique-minimisers-intro-equivalent-eqs> would
-  not define an isomorphism. Given any displacement
-  <math|w:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>> with <math|<grs> w=0>, we
-  can shift <math|u> and without changing the strain: <math|<grs> u=<grs>
-  <around*|(|u+w|)>>, so one must exclude (at least) this kind of in-plane
-  displacements from the admissible set <math|X<rsub|u>> in order to even
-  expect injectivity. Recalling that we can always decompose the displacement
-  gradient in <em|strain tensor> and <em|rotation tensor>,
-  <math|\<nabla\>u=<grs> u+<gra> u>, we see that we want to exclude those
-  <math|u> with vanishing strain tensor and non zero rotation tensor. Such
-  <math|u> are called <em|infinitesimal rigid displacements> and they would
-  be automatically excluded by imposing Dirichlet boundary conditions on a
-  subset of <math|\<partial\>\<omega\>> with positive measure. However,
-  imposing a pointwise constraint introduces serious complications for the
-  identification of the minimisers, as we saw in the proof of Theorem
-  <reference|thm:lki-minimizers>, because in a sense it means imposing
-  \Pinfinitely many\Q constraints, thus making the function space much harder
-  to work with. A weaker, scalar, condition is sufficient for our purposes:
+  not define an isomorphism. The fact that we need to discard constant
+  displacements is clear, since otherwise the plate could shift away withouth
+  incurring an energy cost. An integral condition ensures that the only
+  allowed constant is <math|u\<equiv\>0>:
 
   <\equation*>
-    <big|int><gra> u=0<text| for all >u\<in\>X<rsub|u>.
+    <big|int><rsub|\<omega\>>u=0<text| for all >u\<in\>X<rsub|u>.
   </equation*>
 
-  Additionally we need to discard constant displacements, or otherwise the
-  plate could shift away withouth incurring an energy cost, again with a weak
-  integral condition:
+  Given any displacement <math|w:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>>
+  with <math|<grs> w=0>, we can shift <math|u> without changing the strain:
+  <math|<grs>u=<grs><around*|(|u+w|)>>, so one must exclude (at least) this
+  kind of in-plane displacements from the admissible set <math|X<rsub|u>> in
+  order to even expect injectivity. Recalling that we can always decompose
+  the displacement gradient in <em|strain tensor> and <em|rotation tensor>,
+  <math|\<nabla\>u=<grs> u+<gra> u>, we see that we want to exclude those
+  <math|u> which are either constant (above) or have a vanishing strain
+  tensor and non zero rotation tensor. Such <math|u> are called
+  <em|infinitesimal rigid displacements>. They would be automatically
+  excluded by imposing Dirichlet boundary conditions on a subset of
+  <math|\<partial\>\<omega\>> with positive measure, but imposing a pointwise
+  constraint introduces serious complications for the identification of the
+  minimisers, as we saw in the proof of Theorem
+  <reference|thm:lki-minimizers>. Intuitively, the reason is that it means
+  imposing \Pinfinitely many\Q constraints, thus making the function space
+  much harder to work with. A weaker, scalar, condition is sufficient:
 
   <\equation*>
-    <big|int>u=0<text| for all >u\<in\>X<rsub|u>.
+    <big|int><rsub|\<omega\>><gra> u=0<text| for all >u\<in\>X<rsub|u>.
   </equation*>
 
   Analogously, due to the bending energy term that will reappear in the
@@ -4711,14 +4748,17 @@
   They are however not ideal since then the function
   <math|v<rsub|0><around*|(|x|)>=<frac|1|2>*<around*|\||x|\|><rsup|2>\<nin\>X<rsub|v>>
   and we have seen in <eqref|eq:structure-minimisers:line-at-v0> that it
-  plays a special role. We must then change the first one: in order to apply
-  Poincaré it is enough to shift functions by their average, or consider the
-  quotient of the space over <math|\<bbb-R\>>. Alternatively we exclude
-  non-null constant functions requiring instead of a vanishing average that
+  plays a special role. Of course we could just add an affine shift
+  <math|a\<cdot\>x+b> with suitable constants, but in order to simplify the
+  choice we can change the first condition to exclude non-null constant
+  functions requiring instead of a vanishing average that
 
   <\equation*>
     \<nabla\>v=0 <text|a.e.>\<Rightarrow\>v=0 <text|a.e.>
   </equation*>
+
+  <todo|But I just stated that pointwise conditions are worse. Maybe just use
+  the quotient...>
 
   Finally, we will use the following additional conditions:
 
