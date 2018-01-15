@@ -4801,9 +4801,9 @@
     </enumerate-alpha>
   </assumptions>
 
-  The reason for requiring convexity is that we want to use the optimal
-  Poincaré constant for the domain <cite-detail|payne_optimal_1960|eq.
-  (1.9)>:
+  The first two conditions are inessential: First, the reason for requiring
+  convexity is that we want to use the optimal Poincaré constant for the
+  domain <cite-detail|payne_optimal_1960|eq. (1.9)>:
 
   <\equation>
     <label|eq:Poincaré-convex><around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\><frac|d|\<mathpi\>>*<around*|\<\|\|\>|\<nabla\>u|\<\|\|\>><rsub|0,2><text|
@@ -4813,16 +4813,21 @@
 
   Convexity helps obtaining more precise estimates and in particular the
   concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
-  straightforward to dispense with it. Furthermore, condition
-  <eqref|eq:domain-condition-injectivity> as it stands will only be used
-  later: for the next theorem the precise factor is irrelevant. Nevertheless,
-  it encodes the requirement that stresses do not vary greatly per unit area.
+  straightforward to dispense with it.
 
-  The symmetry condition provides two things that we will be using below:
-  first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
+  Second, the symmetry condition provides two things that we will be using
+  below: first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
   and second, it ensures that <math|<big|int><rsub|\<omega\>>\<nabla\>v<rsub|0>=<big|int><rsub|\<omega\>>x=0>,
-  hence the displacement <math|v<rsub|0><around*|(|x<rprime|'>|)>=<frac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>>
+  hence the displacement <math|v<rsub|0><around*|(|x<rprime|'>|)>=<frac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>+c<rsub|0>>
   is in <math|X<rsub|v>>.
+
+  Finally, condition <eqref|eq:domain-condition-injectivity> as it stands
+  will only be used later as for the next theorem the precise factor is
+  irrelevant. Nevertheless, it encodes the requirement that stresses do not
+  vary greatly per unit area and it is likely that it is necessary in some
+  form or another.
+
+  \;
 
   <\theorem>
     <label|th:implicit-function>Assume the domain <math|\<omega\>> fulfills
