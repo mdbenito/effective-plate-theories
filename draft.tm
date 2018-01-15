@@ -4719,14 +4719,14 @@
   These equations are equivalent to <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
   for any <math|\<theta\>\<gtr\>0> and by an application of the implicit
   function theorem around a specific point
-  <math|<around*|(|u<rsub|0>,v<rsub|0>,0|)>> we determine the existence of a
+  <math|<around*|(|u<rsub|0>,v<rsub|0>;0|)>> we determine the existence of a
   solution function <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
-  <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>,U\<times\>V\<subset\>X>
+  <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>,\<varepsilon\>\<gtr\>0,U\<times\>V\<subset\>X>
   open, <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> and
   <math|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>,\<partial\><rsub|v>|)>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0>.
   Then we have <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0>
   for <math|\<theta\>\<gtr\>0> because of the equivalence mentioned and
-  <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|0|)>,0|)>=0>
+  <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|0|)>;0|)>=0>
   by the choice of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>.
 
   We can now comment on the additional assumptions on <math|X>: without them,
