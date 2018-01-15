@@ -1357,11 +1357,12 @@
   being so smooth. Only with its constant patience (equal to 1) and
   increasing focus has it been possible to flatten the wrinkles in this work.
 
-  Then of course, I owe my advisor: for his unrelenting confidence since he
-  welcomed me in his department, for proposing such an interesting problem,
-  for his unassuming guidance and the many hours he has spent holding my
-  mathematical hand through this tortuous path, thank you. This is a debt
-  that I will never be able to repay. So I won't try, ha!
+  Then of course, I owe my advisor a great debt of gratitude: for his
+  unrelenting confidence since he welcomed me in his department, for
+  proposing such an interesting problem, for his unassuming guidance and the
+  many hours he has spent holding my mathematical hand through this tortuous
+  path, thank you. This is a debt that I will never be able to repay. So I
+  won't try, ha!
 
   Many of the hard moments and feelings of despondency have also dissipated
   thanks to the cheerfulness and healthy outlook on life of my colleagues, to
