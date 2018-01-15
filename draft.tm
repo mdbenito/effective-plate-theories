@@ -3085,21 +3085,10 @@
   von Kármán model.
 
   For this section we must restrict ourselves to spaces where Korn-Poincaré
-  type inequalities hold.<\footnote>
-    Regarding the pointwise condition on <math|\<nabla\>v> for
-    <math|v\<in\>X<rsub|v>>: In order to have Poincaré's inequality for
-    <math|\<nabla\>v\<in\>W<rsup|1,2>> we would need either zero mean or zero
-    boundary values for <math|\<nabla\>v>, but the function
-    <math|v<rsub|0>=<frac*|1|2>*<around*|\||x|\|><rsup|2>>, which plays an
-    important role later because it is a minimiser for <math|\<theta\>=0>
-    would not be in <math|X<rsub|v>>, so we consider instead the quotient
-    over <math|\<bbb-R\>>, or rather the isomorphic space defined with the
-    pointwise condition that constant functions must be zero.
-  </footnote>
+  type inequalities hold.
 
   <\definition>
-    <label|def:xu-xv-spaces>Let <todo|It would be nicer to use the quotient
-    spaces instead of those ugly conditions, in particular the pointwise one>
+    <label|def:xu-xv-spaces>Let
 
     <\equation*>
       X<rsub|u>\<assign\><around*|{|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
@@ -3110,8 +3099,7 @@
 
     <\equation*>
       X<rsub|v>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>:<big|int><rsub|\<omega\>>\<nabla\>
-      v=0<text| and >\<nabla\>v=0<text| a.e.> \<Rightarrow\>v=0
-      <text|a.e.>|}>.
+      v=0<text| and ><big|int><rsub|\<omega\>>v=0|}>.
     </equation*>
 
     The product <math|X<rsub|u>\<times\>X<rsub|v>> is a Banach space when
@@ -4660,7 +4648,7 @@
 
   with <math|X<rsub|u>,X<rsub|v>> as in Definition
   <reference|def:xu-xv-spaces>, in order to apply Korn and Poincaré's
-  inequalities. We give below a more natural interpretation of this
+  inequalities. We give below a more natural interpretation of these
   requirements. The fact that this does not alter the properties of existence
   and uniqueness is a consequence of the arguments after Definition
   <reference|def:xu-xv-spaces>.\ 
@@ -4707,10 +4695,11 @@
   and this vanishes at every
 
   <\equation*>
-    u\<in\>X<rsub|u>,<application-space|1em>v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>\<in\>X<rsub|v>.
+    u\<in\>X<rsub|u>,<application-space|1em>v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>,
   </equation*>
 
-  Because of this the equation
+  with <math|c<rsub|0>=-<around*|(|x|)><rsub|\<omega\>>> so
+  <math|v<rsub|0>\<in\>X<rsub|v>>. Because of this the equation
 
   <\equation*>
     D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
@@ -4776,29 +4765,14 @@
   Analogously, due to the bending energy term that will reappear in the
   derivative we need to exclude functions
   <math|v:\<omega\>\<rightarrow\>\<bbb-R\>> such that <math|\<nabla\><rsup|2>
-  v=0>, i.e. any affine transformation <math|v<around*|(|x|)>=a*x+b>. This is
-  what is required to apply Poincaré's inequality in <math|W<rsup|2,2>>. The
-  weaker conditions would be:
+  v=0>, i.e. any affine transformation <math|v<around*|(|x|)>=a*x+b>. The
+  proper scalar conditions, which are those required to apply Poincaré's
+  inequality in <math|W<rsup|2,2>> are:
 
   <\equation*>
     <big|int><rsub|\<omega\>>v=0<text| and
     ><big|int><rsub|\<omega\>>\<nabla\>v=0<text| for all >v\<in\>X<rsub|v>.
   </equation*>
-
-  They are however not ideal since then the function
-  <math|v<rsub|0><around*|(|x|)>=<frac|1|2>*<around*|\||x|\|><rsup|2>\<nin\>X<rsub|v>>
-  and we have seen in <eqref|eq:structure-minimisers:line-at-v0> that it
-  plays a special role. Of course we could just add an affine shift
-  <math|a\<cdot\>x+b> with suitable constants, but in order to simplify the
-  choice we can change the first condition to exclude non-null constant
-  functions requiring instead of a vanishing average that
-
-  <\equation*>
-    \<nabla\>v=0 <text|a.e.>\<Rightarrow\>v=0 <text|a.e.>
-  </equation*>
-
-  <todo|But I just stated that pointwise conditions are worse. Maybe just use
-  the quotient...>
 
   Finally, we will use the following additional conditions:
 
@@ -4952,14 +4926,14 @@
       first considering the last term, which vanishes for
 
       <\equation*>
-        v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>,
+        v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>,
       </equation*>
 
-      which is in <math|X<rsub|v>> by the symmetry condition on
-      <math|\<omega\>>. We next observe that the first term encodes the
-      orthogonality of <math|<value|grs> u+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>>
-      to the space of symmetric gradients
-      <math|SG<rsub|u>\<assign\><around*|{|<grs>
+      which is in <math|X<rsub|v>> with <math|c<rsub|0>=-<around*|(|x|)><rsub|\<omega\>>>
+      and by the symmetry condition on <math|\<omega\>>. We next observe that
+      the first term encodes the orthogonality of <math|<value|grs>
+      u+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>> to the
+      space of symmetric gradients <math|SG<rsub|u>\<assign\><around*|{|<grs>
       \<varphi\>:\<varphi\>\<in\>X<rsub|u>|}>> wrt. the scalar product
       induced by <math|Q<rsub|2>>. The <math|u\<in\>X<rsub|u>> realizing this
       is attained by projecting onto <math|SG<rsub|u>>, i.e.
@@ -5669,9 +5643,9 @@
       <no-indent><with|font-shape|italic|Case 1:
       <math|<around*|\<\|\|\>|v-v<rsub|0>|\<\|\|\>><rsub|2>\<geqslant\>\<eta\>/3>:>
       We discard the first term in the energy, recall that
-      <math|v<rsub|0>=<frac|1|2>*<around*|\||x|\|><rsup|2>> and use the lower
-      bound for <math|Q<rsub|2>> in <eqref|eq:bounds-Q2> and Poincaré's
-      inequality <eqref|eq:Poincaré-convex>:
+      <math|v<rsub|0><around*|(|x|)>=<frac|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>>
+      and use the lower bound for <math|Q<rsub|2>> in <eqref|eq:bounds-Q2>
+      and Poincaré's inequality <eqref|eq:Poincaré-convex>:
 
       <\equation*>
         <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\><frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v-I|\<rangle\>>\<geqslant\><frac|m|24>*<around*|\<\|\|\>|\<nabla\><rsup|2><around*|(|v-v<rsub|0>|)>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\>C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>.
