@@ -628,7 +628,7 @@
     <cite|ciarlet_mathematical_1988>, a gentle one from the perspective of
     differential geometry by <cite|ciarlet_introduction_2005> and a deeper
     one by <cite|marsden_mathematical_1994>. For a very good exposition of
-    continuum mechanics, with elasticity as an application see
+    continuum mechanics with elasticity as an application see
     <cite|temam_mathematical_2005>.
   </footnote> We then discuss dimension reduction in elasticity and its
   mathematical justification. We continue with a brief review of the
@@ -861,9 +861,9 @@
   depends on the third spatial component. This places us in the non-convex
   setting, but with the potential to model physically relevant constraints
   like e.g. non-intepenetration.<\footnote>
-    <todo|Are our plate models small slope + large global deformations?
-    Otherwise non-interpenetration might be irrelevant. Also: what does it
-    mean for a minimiser to be a cylinder if we have small deformations?>.
+    <todo|Can our plates model small slope + large global deformations?
+    Otherwise non-interpenetration might be irrelevant. Also: what would it
+    mean for a minimiser to be a cylinder if we had small deformations?>.
   </footnote>
 
   <section|Dimension reduction>
@@ -1401,11 +1401,7 @@
   <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
   bending energy and Kirchhoff's isometry constraint, whereas in the limit
   <math|\<theta\>\<rightarrow\>0> the limit is an unconstrained, linear
-  version of von Kármán theory.<\footnote>
-    In the numerical analysis literature, this pure bending regime is
-    sometimes called <em|linear Kirchhoff>, even though usually that name is
-    used for the bending theory with a linearised isometry constraint.
-  </footnote>
+  version of von Kármán theory.
 
   <section|The setting>
 
@@ -1665,7 +1661,7 @@
   <math|\<theta\>\<gtr\>0> and define
 
   <\equation>
-    <label|def:scaled-in-out-of-plane-displacements-theta><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>.>>>>>|\<nobracket\>>
+    <label|def:scaled-in-out-of-plane-displacements-theta><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|[|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|]>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>.>>>>>|\<nobracket\>>
   </equation>
 
   Finally, we identify what the space of <dfn|admissible displacements> for
@@ -1690,8 +1686,7 @@
     <math|\<Gamma\>>-convergence one argues that one may consider bounded
     sets, where it is metrisable. E.g. for the lower bound one must consider
     arbitrary sequences but it is easy to show that in fact one may consider
-    finite energy sequences.<todo|Do this and change the definitions
-    accordingly>
+    finite energy sequences.<todo|Make this more precise / explicit?>
   </footnote>
 
   <section|Main results>
@@ -1720,7 +1715,7 @@
     <eqref|eq:q2bar>.
 
     If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
-    <math|\<cal-I\><rsub|\<theta\>,\<alpha\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>><rsup|h>>
+    <math|\<cal-I\><rsub|\<theta\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>=3><rsup|h>>
     <math|\<Gamma\>>-converge via suitable maps
     <math|P<rsub|\<theta\>><rsup|h>,Q<rsub|\<theta\>><rsup|h>> to the
     <dfn|von Kármán type energy>
@@ -1737,7 +1732,11 @@
     Finally, if <math|\<alpha\>\<gtr\>3> then the energies
     <eqref|eq:scaled-elastic-energy> <math|\<Gamma\>>-converge via suitable
     maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> to the
-    <dfn|linearised von Kármán energy>
+    <dfn|linearised von Kármán energy><\footnote>
+      In the numerical analysis literature, this pure bending regime is
+      sometimes called <em|linear Kirchhoff> even though usually that name is
+      used for the bending theory with a linearised isometry constraint.
+    </footnote>
 
     <\equation*>
       <label|eq:energy-lvk>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
@@ -1745,37 +1744,7 @@
     </equation*>
 
     where <math|<wide|Q|\<wide-bar\>><rsub|2>> is defined in
-    <eqref|def:Q-bar>.<\footnote>
-      Note how this functional depends both on <math|u> and <math|v> in
-      contrast to the one given in e.g. <cite|friesecke_hierarchy_2006>. In
-      our setting with the additional dependence on the <math|x<rsub|3>>
-      coordinate, it is not possible to simply drop terms while bounding
-      below the energy in the proof of the lim inf estimate as is done in
-      <cite-detail|friesecke_hierarchy_2006|p. 211>. Instead, for
-      <math|\<alpha\>\<in\><around*|(|2,3|)>> we introduced the relaxation
-      <math|<below|min|A\<in\>\<bbb-R\><rsup|2\<times\>2>>
-      <big|int>Q<rsub|2><around*|(|t,A+\<ldots\>|)>>, but when
-      <math|\<alpha\>\<gtr\>3> we lack the condition on the internal stresses
-      <math|<grs> u+<frac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v=0\<Leftrightarrow\>det
-      \<nabla\><rsup|2>v=0> which leads to the representation Theorem
-      <reference|thm:representation-matrix>. This means that it is not
-      possible anymore to construct the recovery sequence by approximating
-      <math|A<rsub|min>>. Recall that in general <math|A<rsub|min>> will fail
-      to be a symmetric gradient or close to one (the condition for a
-      <math|2\<times\>2> matrix <math|<around*|(|e<rsub|i\<nocomma\>j>|)>> to
-      be a symmetric gradient being <math|e<rsub|11,2>-e<rsub|12,1>=0> and
-      <math|e<rsub|21,2>-e<rsub|22,1>=0>, one just substitutes the minimiser
-      computed as <math|M<rsub|0><rsup|-1>*<around*|(|M<rsub|1>*f+b<rsub|1>|)>>
-      in Proposition <reference|pro:effective-q2bar>), thus making it very
-      difficult or perhaps impossible to construct a proper recovery sequence
-      without one such representation theorem.
-
-      Finally, one could think that minimising globally, <math|inf<rsub|<grs>
-      u><big|int><rsub|\<omega\>><big|int><rsub|I>Q<rsub|2><around*|(|t,<grs>
-      u+\<ldots\>|)>>, might be a solution, but this yields a functional
-      which is not local and therefore lacks an integral representation (see
-      e.g. <cite-detail|braides_homogenization_1998|Chapter 9>).
-    </footnote>
+    <eqref|def:Q-bar>.
   </theorem>
 
   The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is said to
@@ -1792,11 +1761,25 @@
   equivalent, but it is of a different kind than the one expected from the
   hierarchy in <cite|friesecke_hierarchy_2006>, since it again features an
   interplay between in-plane and out-of-plane components.<\footnote>
-    Because we consider the <math|\<Gamma\>>-limit for both in- and
-    out-of-plane displacements, even if we pick <math|Q<rsub|2>> independent
-    of <math|t> and <math|B=0>, we do not recover their functional, which
-    they compute disregarding (i.e. minimising away) the in-plane
-    displacements.
+    This is in contrast to <cite|friesecke_hierarchy_2006>. In our setting
+    with the additional dependence on the <math|x<rsub|3>> coordinate, it is
+    not possible to simply drop terms while bounding below the energy in the
+    proof of the lower bound as is done in
+    <cite-detail|friesecke_hierarchy_2006|p. 211> because of the difficulty
+    in building recovery sequences later. For
+    <math|\<alpha\>\<in\><around*|(|2,3|)>> we introduce an additional
+    relaxation and make use of representation Theorem
+    <reference|thm:representation-matrix> to construct them, but for
+    <math|\<alpha\>\<gtr\>3>, no such result is available. One could think
+    that minimising globally, <math|inf<rsub|<grs>
+    u><big|int>Q<rsub|2><around*|(|t,<grs> u+\<ldots\>|)>>, might be a way of
+    discarding in-plane displacements to recover the standard theory, but
+    this yields a functional which is not local and therefore lacks an
+    integral representation (see e.g. <cite-detail|braides_homogenization_1998|Chapter
+    9>). Note that even if we pick <math|Q<rsub|2>> independent of <math|t>
+    and <math|B=0>, we do not recover the functional of
+    <cite|friesecke_hierarchy_2006> because ours keeps track of both in-plane
+    and out-of-plane displacements.
   </footnote>
 
   Our second goal is to show that the limiting energy
@@ -3747,10 +3730,9 @@
       u<text|<space|1em>in >L<rsup|2><text| as >\<theta\>\<downarrow\>0.
     </equation*>
 
-    Since the functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
-    is w.s.l.s.c. <todo|we have l.s.c. wrt. the convergence considered
-    because it's a <math|\<Gamma\>>-limit, but (how) does this work when
-    taking weak convergence on bounded sets?> this implies:
+    The functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>> is a
+    <math|\<Gamma\>>-limit under weak convergence, so it is w.s.l.s.c. and
+    <todo|check>:
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
@@ -3834,7 +3816,8 @@
       <around*|(|\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>\<gtr\>0,
     </equation*>
 
-    but one can easily compute <math|det <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>>
+    then one can easily compute <math|det
+    <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>>
     and the conclusion follows.<\footnote>
       One way to see this intuitively is that it shouldn't be possible to
       construct isometries from vertical displacement fields <math|v> with
@@ -3896,8 +3879,8 @@
   following representation theorem for maps with singular Hessian and its
   corollary, both following <cite|schmidt_plate_2007> very closely. A crucial
   component in the proof is the ability to approximate these maps with others
-  partitioning their domain in regions over some of which they are affine.
-  This is in close connection to the <em|rigidity property> for
+  partitioning their domain in regions over which they are affine. This is in
+  close connection to the <em|rigidity property> for
   <math|W<rsup|2,2>>-isometries proved in
   <cite-detail|pakzad_sobolev_2004|Theorem II> : every point of their domain
   lies either on an open set or on a segment connecting the boundaries where
