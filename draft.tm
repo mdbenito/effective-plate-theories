@@ -6221,13 +6221,18 @@
   <math|\<Gamma\>>-convergence Appendix <reference|sec:gamma-convergence-maps>
   then shows convergence of global minimisers. In order for this to work, we
   need to assume conditions in the space which provide Korn and Poincaré
-  inequalities. We can do this using functions with zero mean, etc. as we do
-  in Chapter <reference|chap:minimisers>, but including these conditions in
-  the discrete spaces is not entirely evident. <todo|FIXME: change spaces
-  above too? change the implementation? Lagrange multipliers? Quotient space
-  over <math|\<bbb-R\>>?> One way is by using Lagrange multipliers,but
-  <todo|I'm not sure about the theory because the problem is not convex, so
-  standard saddle-point theory won't apply. Or will it?>
+  inequalities. We can do this using functions with zero mean, zero mean of
+  the gradient or zero mean of the antisymmetric gradient, as we do in
+  Section <reference|sec:gamma-convergence-interpolation> and Chapter
+  <reference|chap:minimisers>, but how to include these conditions in the
+  discrete spaces is not evident. One way is by using Lagrange
+  multipliers,but <todo|I'm not sure about the theory because the problem is
+  not convex, so standard saddle-point theory won't apply. Or will it?>.
+  Another possibility is to impose pointwise conditions using the stiffness
+  matrix, but this is difficult for the gradients if not using a mixed
+  formulation or DKT elements and it might have consequences for the
+  convergence of the method. <todo|FIXME: change spaces above? change the
+  implementation? Lagrange multipliers? Nothing?>
 
   <\theorem>
     <dueto|Compactness><label|thm:discrete-vk-compactness>Let
