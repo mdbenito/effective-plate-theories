@@ -5782,9 +5782,10 @@
   <math|C<rsup|0>> quadratic Lagrange elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
     into the <name|FEniCS> framework (cf. Section <reference|sec:dkts> and
-    our code repositories <inactive|<cite|>>), we were not able to implement
-    in time a functioning version of the decoupled gradient flow in
-    <cite|bartels_numerical_2016> for <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
+    our code repositories <todo|<inactive|<cite|>>>), we were not able to
+    implement in time a functioning version of the decoupled gradient flow in
+    <cite|bartels_numerical_2016> adapted to
+    <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into a constrained
   minimisation one:
 
@@ -5808,7 +5809,7 @@
 
   We can now use <math|H<rsup|1>>-conforming elements but, for simplicity of
   implementation, instead of adding the constraint into the discrete spaces
-  thus obtaining a truly conforming discretisation, we add a penalty term
+  to obtain a truly conforming discretisation, we add a penalty term
   <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
   z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2>> to ensure that the solutions
   <math|z<rsub|\<varepsilon\>>> are close to gradients.
@@ -6361,33 +6362,35 @@
   <section|Experimental results>
 
   For the implementation of the discretisation discussed, we employ a vanilla
-  <name|FEniCS> installation without our extensions described in the
+  <name|FEniCS> installation <em|without> our extensions described in the
   appendices, since we do not require special finite elements.
 
-  We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a polygonal
-  approximation of the unit ball with <todo|number of nodes> and try several
-  initial conditions. We apply no body forces but fix one cell to interior
-  cell <todo|to force the value of the free constants>. The space
-  <math|V<rsub|\<varepsilon\>>> has <todo|number of dofs>. For this domain we
-  use as a simple measure of symmetry the quotient of the lengths of the
-  principal axes. We implement a general <math|Q<rsub|2>> for isotropic
-  homogeneous material with the two <todo|(scaled)> Lam� constants set to
-  those of steel at standard conditions. We compute minimisers for increasing
-  values of <math|\<theta\>> and examine the symmetry of the final solution
-  as well as its energy <todo|but since <math|\<theta\>> increases linearly,
-  it is expected that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also
-  does, could I factor this out?>
+  We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a (coarse)
+  polygonal approximation of the unit disc with around 2000 nodes and test
+  several initial conditions. We apply no body forces but fix one interior
+  cell to fix the value of the free constants. The space
+  <math|V<rsub|\<varepsilon\>>> has ~7000 dofs. For this domain we use as a
+  simple measure of symmetry the quotient of the lengths of the principal
+  axes. We implement a general <math|Q<rsub|2>> for isotropic homogeneous
+  material with the two <todo|(scaled)> Lam� constants set to those of steel
+  at standard conditions. We compute minimisers for increasing values of
+  <math|\<theta\>> and <todo|<math|\<mu\>=\<theta\>/10>> and examine the
+  symmetry of the final solution as well as its energy <todo|but since
+  <math|\<theta\>> increases linearly, it is expected that
+  <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also does, could I factor
+  this out?>
 
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
-  <big-figure|<inactive|<image|img/|1par|||>>|Initialising with zero
-  deformation.>
+  <big-figure|<inactive|<image|img/|1par|||>>|Final state starting with zero
+  deformation, <math|\<theta\>=1> and <math|\<mu\>=0.1>.>
 
   The second initial condition tested is an orthotropically skewed
-  paraboloid.
+  paraboloid. Basically, a spherical cap is pressed from the sides to obtain
+  a pringle:
 
   <big-figure|<inactive|<image|img/|1par|||>>|A pringle.>
 
@@ -6398,26 +6401,34 @@
   <big-figure|<inactive|<image|img/|1par|||>>|Not your average household
   curtain.>
 
-  <subsection|The critical value of <math|\<theta\>>>
+  <subsection|An exploration of symmetry as a function of <math|\<theta\>>>
 
-  To explore this, we select the second initial condition and measure
-  symmetry as described. The evolution as <math|\<theta\>> grows is depicted
-  in Figure <inactive|<reference|>>.
+  In order to investigate the behaviour of <math|\<theta\>> we select the
+  second initial condition (the \Ppringle\Q) and measure symmetry as the
+  quotient of its two principal axes. The evolution as <math|\<theta\>> grows
+  is depicted in Figure <reference|fig:thetas-symmetry>.
 
-  <big-figure|<inactive|<image|img/|1par|||>>|Symmetry of the minimiser as a
-  function of <math|\<theta\>>. <math|\<mu\>> is set to
-  <math|\<theta\>/100>.>
+  <big-figure|<image|img/theta-symmetry.eps|1par|||>|<label|fig:thetas-symmetry>Symmetry
+  of the minimiser as a function of <math|\<theta\>>. <math|\<mu\>> is set to
+  <math|\<theta\>/10>.>
 
-  <big-figure|<inactive|<image|img/|1par|||>>|Deviation from the constraint
-  as a function of <math|\<theta\>>.>
+  An interesting magnitude to keep track of is the penalty
+  <math|<around*|\||curl z|\|>>. Large values should indicate solutions of
+  limited reliability, but the method failed to converge after 30000+
+  iterations to better ones.\ 
+
+  <big-figure|<image|img/theta-curl.eps|1par|||>|Deviation from the
+  constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
+  <math|\<theta\>/10>.>
 
   <section|Common issues with finite element methods for
   plates><label|sec:fem-common-issues>
 
   Discretizations for lower dimensional theories can face complications due
   to the infamous <em|locking phenomena>. In a nutshell, these mean that as
-  some parameter goes to zero, discrete solutions \Plock\Q to stiff states of
-  lower, or even vanishing, bending or shearing than the analytic ones.
+  some parameter goes to zero or infinity, discrete solutions \Plock\Q to
+  stiff states of lower, or even vanishing, bending or shearing than the
+  analytic ones.
 
   A first rigorous definition of locking was proposed by
   <cite|babuska_locking_1992>, which can be (a bit sloppily) rephrased as
@@ -6461,9 +6472,7 @@
     motivates us to work in <math|\<cal-S\><rsup|2>>, although it is known
     that this does not always solve the problem for plates
     <cite|prathap_finite_2001>.
-  </footnote> In what follows, we follow the exposition of
-  <cite|prathap_finite_2001>. Let us study the energy for a <dfn|Timoshenko
-  beam>:
+  </footnote> Let us study the energy for a <dfn|Timoshenko beam>:
 
   <\equation>
     <label|eq:timoshenko-beam>\<Pi\>=<big|int><rsub|0><rsup|L><around*|[|<tfrac|1|2>*b*\<theta\><rsub|,x><rsup|2>+<tfrac|1|2>*\<alpha\>*<around*|(|\<theta\>-w<rsub|,x>|)><rsup|2>-q*w|]>*\<mathd\>x,
