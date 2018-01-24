@@ -8885,8 +8885,9 @@
   </lemma>
 
   <\proof>
-    We omit the parameter <math|t> for brevity, but all the statements below
-    apply pointwise. By convexity any critical points of <math|Q<rsub|3>> are
+    Fix some matrix <math|G\<in\>\<bbb-R\><rsup|2\<times\>2>.> We omit the
+    parameter <math|t> for brevity, but all the statements below apply
+    pointwise. By convexity any critical points of <math|Q<rsub|3>> are
     minimisers and the same is true of the restrictions to the affine
     subspaces
 
@@ -8947,10 +8948,11 @@
     </equation*>
 
     Let now <math|G<rsub|1>,\<ldots\>,G<rsub|4>\<in\>\<bbb-R\><rsup|2\<times\>2>>
-    be a basis. <todo|To each one of the <math|G<rsub|i>> corresponds a
-    <math|c<rprime|\<star\>><rsub|i>>> and for any linear combination
-    <math|G=\<Sigma\><rsub|i> \<alpha\><rsub|i>*G<rsub|i>> we obtain from the
-    previous equation for every <math|h\<in\>\<bbb-R\><rsup|3>>:
+    be a basis. To each one of the <math|G<rsub|i>> corresponds a
+    <todo|unique, why?> <math|c<rprime|\<star\>><rsub|i>> and for any linear
+    combination <math|G=\<Sigma\><rsub|i> \<alpha\><rsub|i>*G<rsub|i>> we
+    obtain from the previous equation for every
+    <math|h\<in\>\<bbb-R\><rsup|3>>:
 
     <\equation*>
       0=Q<rsub|3><around*|[|\<Sigma\><rsub|i>
@@ -9414,13 +9416,12 @@
     do in all the proofs.
   </remark>
 
-  The following statement turns out to be very useful for all upper bounds.
+  The following statement turns out to be very useful for all upper bounds
+  <cite-detail|braides_handbook_2006|Remark 2.8>.
 
   <\lemma>
-    <label|lem:rec-seq-dense-set><todo|It is enough to define the recovery
-    maps <math|Q<rsup|h>> on a dense subset
-    <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>>.<cite-detail|braides_handbook_2006|Remark
-    2.8>
+    <label|lem:rec-seq-dense-set>It is enough to define the recovery maps
+    <math|Q<rsup|h>> on a dense subset <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>.
   </lemma>
 
   <\notation*>
@@ -9737,9 +9738,9 @@
 
   <\lemma>
     <label|lem:g�teaux-fr�chet>Let <math|F:X\<rightarrow\>Y> be continuously
-    G�teaux differentiable in <math|U\<subset\>X> open. Then <math|F> is
-    Fr�chet differentiable and its Fr�chet differential at any
-    <math|w\<in\>U> is <math|D\<space\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
+    G�teaux differentiable in an open set <math|U\<subset\>X>. Then <math|F>
+    is Fr�chet differentiable and its Fr�chet differential at any
+    <math|w\<in\>U> is <math|D\<nospace\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
   </lemma>
 
   <\proof>
@@ -9781,35 +9782,23 @@
     <label|lem:g�teaux-fr�chet-second>Let <math|F:X\<rightarrow\>Y> be
     continuously G�teaux differentiable in <math|U\<subset\>X> open and
     assume that for each <math|w\<in\>U>, the map
-    <math|d<rsup|2>\<space\>F<around*|(|w|)>> is a continuous bilinear form.
-    If in addition the map <math|w\<mapsto\>d<rsup|2>\<space\>F<around*|(|w|)>>
+    <math|d<rsup|2>\<nospace\>F<around*|(|w|)>> is a continuous bilinear
+    form. If in addition the map <math|w\<mapsto\>d<rsup|2>\<nospace\>F<around*|(|w|)>>
     is continuous from <math|U> to <math|\<cal-L\><around*|(|X\<times\>X,Y|)>>,
     then <math|F> is twice Fr�chet differentiable and its second Fr�chet
     differential at any <math|w\<in\>U> is
-    <math|D<rsup|2>\<space\>F<around*|(|w|)>=d<rsup|2>\<space\>F<around*|(|w|)>>.
+    <math|D<rsup|2>\<nospace\>F<around*|(|w|)>=d<rsup|2>\<nospace\>F<around*|(|w|)>>.
   </lemma>
 
   <\proof>
     <todo|do this>.
   </proof>
 
-  <\lemma>
-    If the conditions for the previous proposition are met, then the
-    following polarisation identity holds:
-
-    <\equation*>
-      d<rsup|2>\<space\>F<around*|(|w|)><around*|[|\<eta\><rsub|1>,\<eta\><rsub|2>|]>=<frac|1|2>*\<delta\><rsup|2>\<space\>F<around*|(|w;\<eta\><rsub|1>+\<eta\><rsub|2>|)>-\<delta\><rsup|2>\<space\>F<around*|(|w;\<eta\><rsub|1>|)>-\<delta\><rsup|2>\<space\>F<around*|(|w;\<eta\><rsub|2>|)>.
-    </equation*>
-  </lemma>
-
-  <\proof>
-    <todo|Do I need this?>.
-  </proof>
-
   <subsection|A few computations>
 
-  In this section we compute the first and second variation and Fr�chet
-  derivatives of the limit functional
+  Without much attention to technicalities (e.g. differentiation under the
+  integral sign), in this section we compute the first and second variation
+  and Fr�chet derivatives of the limit functional
 
   <\equation*>
     I<around*|(|w|)>\<assign\><frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<wide*|<value|grs>
@@ -9878,10 +9867,8 @@
     Q<rsub|2><around|(|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|)>>|<cell|=>|<cell|2*Q<rsub|2><around*|[|2*C,A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|]><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>+2*Q<rsub|2><around*|(|B+2*\<varepsilon\>*C|)><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|=>|<cell|4*Q<rsub|2><around*|[|A,C|]>+2*Q<rsub|2><around*|(|B|)>.>>>>
   </eqnarray*>
 
-  <with-toc|hide-from-toc|<paragraph*|First variation>Without much attention
-  to technicalities (e.g. differentiation under the integral sign), we
-  compute the first variation of <math|I> along
-  <math|\<eta\>=<rigid|<around*|(|\<varphi\>,\<psi\>|)>>\<in\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>\<times\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\>|)>>>:><\footnote>
+  <with-toc|hide-from-toc|<paragraph*|First variation>we begin with the first
+  variation of <math|I> along <math|\<eta\>=<rigid|<around*|(|\<varphi\>,\<psi\>|)>>\<in\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>\<times\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\>|)>>>:><\footnote>
     Notice that because <math|Q<rsub|2>> vanishes on antisymmetric matrices,
     we could drop the symmetrisations but we leave them because they remind
     of the fact that the bilinear form is not elliptic on the whole space.
@@ -9929,8 +9916,8 @@
   <eqref|eq:first-directional-derivative> is linear in
   <math|<around*|(|\<varphi\>,\<psi\>|)>\<in\>X> and bounded, so <math|I> is
   G�teaux differentiable with differential given by the previous equation.
-  <todo|It is also continuous on <math|<around*|(|u,v|)>>>. Hence <math|I> is
-  Fr�chet differentiable in <math|X> and by Lemma
+  <todo|It is also continuous on <math|w=<around*|(|u,v|)>>>. Hence <math|I>
+  is Fr�chet differentiable in <math|X> and by Lemma
   <reference|lem:g�teaux-fr�chet> its differential <math|D<rsub|w>
   I<around*|(|w|)>> is given by the integral in
   <eqref|eq:first-directional-derivative>.>
@@ -10015,11 +10002,13 @@
   inequality <eqref|eq:Poincar�-convex> and Lemma
   <reference|lem:korn-poincar�>.
 
-  <with-toc|hide-from-toc|<todo|This is becoming repetitious>For its use in
-  Theorem <reference|th:implicit-function> we compute explicitly the partial
-  derivatives of <math|I>. The first variation of <math|I> along
-  <math|<rigid|\<varphi\>>\<in\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>>
-  is>
+  <\with-toc|hide-from-toc>
+    <paragraph*|Partial derivatives>Finally, at the risk of being a bit
+    repetitious, we compute explicitly the partial derivatives of <math|I>,
+    for their use in Theorem <reference|th:implicit-function>. The first
+    variation of <math|I> along <math|<rigid|\<varphi\>>\<in\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>>
+    is
+  </with-toc>
 
   <\equation*>
     <tabular|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|-1|1|1|cell-halign|r>|<cwith|2|2|1|1|cell-width|>|<cwith|2|2|1|1|cell-hmode|auto>|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
@@ -10027,7 +10016,7 @@
     <around|\<langle\>|<value|grs> u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v+\<varepsilon\>*<grs>
     \<varphi\>|\<rangle\>>+<frac|1|24>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     <around*|\<langle\>|\<nabla\><rsup|2>
-    v-I|\<rangle\>>>>|<row|<cell|=>|<cell|\<theta\>*<around*|\<langle\>|<value|grs>
+    v-I|\<rangle\>>>>|<row|<cell|=>|<cell|\<theta\>*<around|\<langle\>|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<grs>
     \<varphi\>|\<rangle\>>.>>>>>
   </equation*>
@@ -10046,7 +10035,7 @@
     <around*|\<langle\>|\<nabla\><rsup|2>
     v-I+\<varepsilon\>*\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>|<row|<cell|=>|<cell|<frac|\<theta\>|2>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     <around|\<langle\>|<value|grs> u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v+\<varepsilon\>*<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>+<dfrac|\<varepsilon\><rsup|2>|2>*\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>>>|<row|<cell|>|<cell|<space|2em>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
-    v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>|<row|<cell|=>|<cell|\<theta\>*<around*|\<langle\>|<value|grs>
+    v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>|<row|<cell|=>|<cell|\<theta\>*<around|\<langle\>|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|<space|2em>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
     v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.>>>>>
   </equation*>
