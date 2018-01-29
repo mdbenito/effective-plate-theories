@@ -6569,14 +6569,14 @@
   <appendix|Coda: Discretization of classical beam and plate
   models><label|app:classical-models>
 
-  After very briefly reviewing the setting and notation for finite element
+  After a very brief overview of the setting and notation for finite element
   approximations using cubic Hermite elements and the coordinate
   transformation they require, we detail some aspects of our implementation
-  for the <name|FEniCS> library <cite|alnaes_fenics_2015|logg_automated_2012>
-  and finish with their application to Euler-Bernoulli beams and linear
-  Kirchhoff plates.<\footnote>
-    We employ version <tt|2017.2.0.dev>.
-  </footnote>
+  for the <name|FEniCS> library<\footnote>
+    We work with version <tt|2017.2.0.dev> and our custom extensions to the
+    modules <name|FFC> and <name|FIAT>.
+  </footnote> <cite|alnaes_fenics_2015|logg_automated_2012> and finish with
+  their application to Euler-Bernoulli beams and linear Kirchhoff plates.
 
   <section|Setting>
 
@@ -6599,16 +6599,16 @@
 
     <item>A reference simplex <math|<wide|K|^>\<subset\>\<bbb-R\><rsup|d>>
     with an associated set <math|<wide|\<cal-L\>|^>> of linear forms
-    (<em|degrees of freedom> or <dfn|dofs>) over
-    <math|P<rsub|p><around*|(|<wide|K|^>|)>>, the space of polynomials of
-    degree up to <math|p> over <math|<wide|K|^>>, defining a (dual) local
+    (<em|degrees of freedom> or <em|dofs>) over
+    <math|P<rsub|p><around*|(|<wide|K|^>|)>>, the space of <em|polynomials of
+    degree up to <math|p>> over <math|<wide|K|^>>, defining a (dual) local
     polynomial basis <math|<wide|\<cal-V\>|^>> of
     <math|P<rsub|p><around*|(|<wide|K|^>|)>> (<em|shape
     functions>).<\footnote>
       The polynomials of <math|<wide|\<cal-V\>|^>> are themselves expressed
       in a fixed polynomial basis with good numerical properties, in
-      particular better condition numbers for the stiffness matrices than
-      e.g. the basis of monomials <cite-detail|logg_automated_2012|ï¿½4.3.2>.
+      particular better condition numbers for the stiffness matrices than the
+      standard basis of monomials <cite-detail|logg_automated_2012|Ÿ4.3.2>.
     </footnote>
 
     <item>A set of invertible affine maps
@@ -6629,7 +6629,8 @@
 
   <\enumerate>
     <item>Interpolate functions <math|g\<in\>V> into
-    <math|V<rsub|\<varepsilon\>>>, e.g. <math|H<rsup|1>>-projection.
+    <math|V<rsub|\<varepsilon\>>>, e.g. <math|H<rsup|1>>-projection or
+    quasi-interpolants.
 
     <item>Compute integrals of linear forms defined over
     <math|V<rsub|\<varepsilon\>>>.
@@ -6682,11 +6683,11 @@
   reference triangle and the mapping <math|\<b-x\>>>
 
   Let <math|P<rsub|3>=P<rsub|3><around*|(|<wide|K|^>|)>> be the space of
-  polynomials of order up to 3 defined over <math|<wide|K|^>>. We define 10
-  linear forms (the <dfn|degrees of freedom> or <dfn|dofs>) in the dual
-  <math|P<rsub|3><around*|(|<wide|K|^>|)><rprime|'>> as follows: for each
-  vertex <math|<wide|v|^><rsup|\<alpha\>>> in <math|<wide|K|^>> add one point
-  evaluation
+  <dfn|polynomials of order up to >3 defined over <math|<wide|K|^>>. We
+  define 10 linear forms (the <dfn|degrees of freedom> or <dfn|dofs>) in the
+  dual <math|P<rsub|3><around*|(|<wide|K|^>|)><rprime|'>> as follows: for
+  each vertex <math|<wide|v|^><rsup|\<alpha\>>> in <math|<wide|K|^>> add one
+  point evaluation
 
   <\equation*>
     l<rsup|\<alpha\>><rsub|1><around*|(|f|)>\<assign\>f<around*|(|<wide|v|^><rsup|\<alpha\>>|)>,
@@ -6736,9 +6737,9 @@
 
     <image|img/hermite2d-w-6.eps|0.32par|||><image|img/hermite2d-w-7.eps|0.32par|||><image|img/hermite2d-w-8.eps|0.32par|||>
 
-    <htab|48mm><image|img/hermite2d-w-9.eps|0.32par|||>
+    <htab|38mm><image|img/hermite2d-w-9.eps|0.32par|||><htab|5mm>
   </big-figure|The ten Hermite shape functions over the reference triangle.
-  Here <math|<wide|\<varphi\>|^><rsub|0>> is depicted last.>
+  <math|<wide|\<varphi\>|^><rsub|0>> is depicted last.>
 
   <subsection|The local basis over a physical element>
 
@@ -6747,8 +6748,8 @@
   <math|\<cal-L\>=<around*|{|l<rsub|i>:P<rsub|3><around*|(|K|)>\<rightarrow\>\<bbb-R\>|}>>
   of <math|P<rsub|3><around*|(|K|)><rprime|'>> by simple identification of
   the vertices: <math|l<rsup|\<alpha\>><rsub|1><around*|(|f|)>\<assign\>f<around*|(|v<rsup|\<alpha\>>|)>,l<rsup|\<alpha\>><rsub|2><around*|(|f|)>\<assign\>\<partial\><rsub|1>f<around*|(|v<rsup|\<alpha\>>|)>,l<rsup|\<alpha\>><rsub|3><around*|(|f|)>\<assign\>\<partial\><rsub|2>f<around*|(|v<rsup|\<alpha\>>|)>>,
-  whereas the reference shape functions are mapped onto a <dfn|local basis of
-  shape functions> over <math|K> by means of a mapping
+  whereas the reference shape functions are mapped onto <dfn|local basis
+  functions> over <math|K> by means of a mapping
 
   <\equation*>
     <wide|\<varphi\>|^>\<mapsto\>\<varphi\>\<assign\>\<cal-F\><rsub|K><around*|(|<wide|\<varphi\>|^>|)>.
@@ -6960,17 +6961,48 @@
     the interface of <cpp|ufc::function> to include differentiation? A simple
     first solution is to only allow interpolation of expressions whose
     derivative can be evaluated, e.g. via automatic differentiation. In
-    <name|Python>, using <name|autograd> it is straightforward to implemement
-    a decorator extending any <python|Callable> for the evaluation of partial
-    derivatives and this is the path we first take.
+    <name|Python>, using <name|autograd> <cite|maclaurin_autograd_2017> it is
+    straightforward to implemement a decorator extending any
+    <python|Callable> for the evaluation of partial derivatives and this is
+    the path we first take.
   </footnote> The <dfn|global interpolant> is defined analogously, over all
-  triangles. In Lemma <reference|lem:interpolation-estimate> we see that,
-  assuming <math|g\<in\>W<rsup|3,2><around*|(|\<omega\>|)>>, this interpolant
-  enjoys a global approximation property:
+  triangles. In Lemma <reference|lem:interpolation-estimate> below we see
+  that, assuming <math|g\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>, this
+  interpolant enjoys a global approximation property:
 
   <\equation*>
     \<varepsilon\><rsup|-1>*<around*|\<\|\|\>|I<around*|(|g|)>-g|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|D<around*|(|I<around*|(|g|)>-g|)>|\<\|\|\>><rsub|0,2>\<lesssim\>\<varepsilon\>*<around*|\<\|\|\>|D<rsup|2>g|\<\|\|\>><rsub|0,2>.
   </equation*>
+
+  <\lemma>
+    <dueto|Nodal interpolation estimate><label|lem:interpolation-estimate>Let
+    <math|v\<in\>W<rsup|m,p><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,1\<leqslant\>p\<leqslant\>\<infty\>,m*p\<gtr\>2>
+    and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
+    triangulation of the polygonal domain
+    <math|<wide|\<omega\>|\<wide-bar\>>>. Let
+    <math|<wide|I|^><rsub|\<varepsilon\>>> be the
+    <with|font-series|bold|nodal> interpolation operator onto
+    <math|P<rsub|m-1>>. Then there exists some <math|C\<gtr\>0> independent
+    of <math|\<varepsilon\>> such that for every
+    <math|0\<leqslant\>r\<leqslant\>m>:
+
+    <\equation*>
+      <around*|\||<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\|><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|m-r>*<around*|\<\|\|\>|D<rsup|m>v|\<\|\|\>><rsub|0,p>,
+    </equation*>
+
+    where <math|<around*|\||\<cdot\>|\|>> denotes the standard seminorm.
+  </lemma>
+
+  <\proof>
+    This follows from a standard application of the Bramble - Hilbert lemma
+    <cite-detail|grossmann_numerical_2007|Lemma 4.25> to each cell
+    <math|K\<in\>\<cal-T\><rsub|\<varepsilon\>>> after an affine
+    transformation to the reference cell <math|<wide|K|^>>. Thanks to the
+    assumption that <math|\<cal-T\><rsub|\<varepsilon\>>> is shape-regular,
+    all geometric quantities are uniformly bounded and summation over the
+    whole triangulation yields the desired estimate. Note that there are
+    counterexamples if the condition <math|m*p\<gtr\>2> is violated.
+  </proof>
 
   <subsection|Imposing boundary conditions>
 
@@ -7020,7 +7052,7 @@
     <math|V<rsub|\<varepsilon\>>> might present discontinuities across
     boundaries, so we must modify <math|a<rsup|K>> to enforce some sort of
     weak continuity (see below).
-  </footnote> In order to actually compute the integrals, we develop an exact
+  </footnote> In order to actually compute the integrals, we develop a
   quadrature representation of the bilinear form as described in
   <cite|olgaard_optimizations_2010> as opposed to a <em|tensor
   representation>, cf. <cite-detail|logg_automated_2012|Chapter 8>.
@@ -7145,11 +7177,11 @@
 
   A simple application of Hölder and Poincaré is required to check the
   conditions for existence in Lax-Milgram's Lemma. For ellipticity, assume
-  that <math|b> is a.e. positive and bounded away from zero.
+  that <math|b> is bounded away from zero.
 
   Cubic Hermite elements, which are <math|C<rsup|1>> in <math|\<bbb-R\>>,
-  provide a conforming discretisation for this problem (see
-  <cite-detail|solin_partial_2006|p. 218>). The specification of the linear
+  provide a conforming discretisation for this problem
+  <cite-detail|solin_partial_2006|p. 218>. The specification of the linear
   form and the assembly of the stiffness matrix are done using <name|dolfin>
   compiled to use the extensions to <name|FIAT> and <name|FFC> which we
   detail below. Boundary conditions need special handling because derivatives
@@ -7235,8 +7267,7 @@
   For the discretisation we use an interior penalty method which imposes weak
   continuity of the normal derivatives across facets and enables the use of
   non-conforming spaces (see e.g. <cite|brenner_interior_2005> for a rigorous
-  analysis of interior penalty methods). <todo|Why does this make any sense
-  at all for Hermite elements?> This results in the following weak
+  analysis of interior penalty methods). This results in the following weak
   formulation:
 
   <\problem>
@@ -7261,12 +7292,11 @@
     measure of the size of <math|K>.
   </problem>
 
-  The implementation in <name|FEniCS> is straightforward and follows closely
-  the standard demo in the package, so that we can safely omit it here.
-  Suffice to note that, as before, the only delicate point is the enforcement
-  of the essential (Dirichlet) boundary conditions, where one must only fix
-  degrees of freedom related to Lagrange evaluations and not the Hermite
-  ones. This is done as detailed in Appendix
+  The implementation is straightforward and follows closely the standard demo
+  in the package, so that we can safely omit it here. Suffice to note that,
+  as before, the enforcement of the essential (Dirichlet) boundary conditions
+  is delicate, since one must only fix degrees of freedom related to Lagrange
+  evaluations and not the Hermite ones. This is done as detailed in Appendix
   <reference|sec:bcs-implementation>, but see the comments in Figure
   <reference|fig:cost-naive-dirichlet-hermite> regarding the efficiency of
   the process.
