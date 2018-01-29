@@ -56,6 +56,20 @@
         </pseudo-code>
       </small>
     </macro>>
+
+    <assign|bib-list|<\macro|largest|body>
+      <\with|bibitem-width|<box-info|<transform-bibitem|<arg|largest>>|w.>|render-list|<value|render-bib-list>|par-par-sep|0.5fn|bibitem-nr|0>
+        <\description>
+          <arg|body>
+        </description>
+      </with>
+    </macro>>
+
+    <assign|bibitem*|<macro|text|<render-bibitem|<transform-bibitem|<strong|<arg|text>>>><set-binding|<arg|text>>>>
+
+    <assign|problem|<\macro|body>
+      <surround|<compound|next-problem>||<compound|render-exercise|<compound|problem-numbered|<compound|problem-text>|<compound|the-problem>>|<em|<arg|body>>>>
+    </macro>>
   </hide-preamble>
 
   <set-this-page-header|>
