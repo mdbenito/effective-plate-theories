@@ -10183,50 +10183,48 @@
   only in the local scope (the innermost environment, section, etc. in which
   they appear).
 
-  \;
-
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|65>
-      <bibitem*|ABH+15><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
+    <\bib-list|66>
+      <bibitem*|ABH+1><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
       Jan Blechta, Johan Hake, August Johansson, Benjamin Kehlet, Anders
       Logg, Chris Richardson, Johannes Ring,
       Marie<nbsp>E.<nbsp>Rognes<localize|, and >Garth<nbsp>N.<nbsp>Wells.
-      <newblock>The FEniCS Project Version 1.5.
+      <newblock>The <name|FEniCS> Project Version 1.5.
       <newblock><with|font-shape|italic|Archive of Numerical Software>,
-      3(100), 2015.<newblock>
+      3(100), 2015.
 
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>E.<nbsp>Acerbi,
       G.<nbsp>Buttazzo<localize|, and >D.<nbsp>Percivale. <newblock>Thin
       inclusions in linear elasticity: a variational approach.
-      <newblock><with|font-shape|italic|Journal fï¿½r die reine und angewandte
+      <newblock><with|font-shape|italic|Journal für die reine und angewandte
       Mathematik>, 386:99\U115, 1988.<newblock>
 
       <bibitem*|ABP91><label|bib-acerbi_variational_1991>Emilio Acerbi,
       Giuseppe Buttazzo<localize|, and >Danilo Percivale. <newblock>A
       variational definition of the strain energy for an elastic string.
       <newblock><with|font-shape|italic|Journal of Elasticity>,
-      25(2):137\U148, mar 1991.<newblock>
+      25(2):137\U148, mar 1991.
 
       <bibitem*|ABP94><label|bib-anzellotti_dimension_1994>G.<nbsp>Anzellotti,
       S.<nbsp>Baldo<localize|, and >D.<nbsp>Percivale. <newblock>Dimension
       reduction in variational problems, asymptotic development in
       <math|\<Gamma\>>-Convergence and thin structures in elasticity.
       <newblock><with|font-shape|italic|Asymptotic Analysis>, 9(1):61\U100,
-      jan 1994.<newblock>
+      jan 1994.
 
       <bibitem*|ADD12><label|bib-agostiniani_linear_2012>Virginia
       Agostiniani, Gianni Dal Maso<localize|, and >Antonio Desimone.
       <newblock>Linear elasticity obtained from finite elasticity by
       <math|\<Gamma\>>-Convergence under weak coerciveness conditions.
-      <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincarï¿½.
-      Analyse non linï¿½aire>, 29:715\U735, 2012.<newblock>
+      <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincaré.
+      Analyse non linéaire>, 29:715\U735, 2012.<newblock>
 
       <bibitem*|AF03><label|bib-adams_sobolev_2003>Robert<nbsp>A.<nbsp>Adams<localize|
       and >John<nbsp>J.<nbsp>F.<nbsp>Fournier.
       <newblock><with|font-shape|italic|Sobolev Spaces>.
       <newblock><localize|Number> 140<localize| in >Pure and applied
       mathematics. Academic Press, Department of Mathematics, The University
-      of British Columbia Vancouver, Canada, 2nd<localize| edition>,
+      of British Columbia Vancouver, Canada, 2<rsup|nd><localize| edition>,
       2003.<newblock>
 
       <bibitem*|AMZ02><label|bib-arnold_range_2002>Douglas<nbsp>N.<nbsp>Arnold,
@@ -10234,25 +10232,25 @@
       <newblock>On the range of applicability of the Reissner-Mindlin and
       Kirchhoff-Love plate bending models.
       <newblock><with|font-shape|italic|Journal of elasticity and the
-      physical science of solids>, 67(3):171\U185, jun 2002.<newblock>
+      physical science of solids>, 67(3):171\U185, jun 2002.
 
       <bibitem*|Bar13><label|bib-bartels_approximation_2013>S.<nbsp>Bartels.
       <newblock>Approximation of Large Bending Isometries with Discrete
       Kirchhoff Triangles. <newblock><with|font-shape|italic|SIAM Journal on
       Numerical Analysis>, 51(1):516\U525, jan 2013.<newblock>
 
-      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sï¿½ren Bartels.
+      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören Bartels.
       <newblock><with|font-shape|italic|Numerical Methods for Nonlinear
       Partial Differential Equations>, <localize|volume><nbsp>47<localize| of
       ><with|font-shape|italic|Springer Series in Computational Mathematics>.
       <newblock>Springer International Publishing, Cham, 2015.<newblock>
 
-      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sï¿½ren Bartels.
+      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören Bartels.
       <newblock>Numerical solution of a Foppl-von Karman model.
       <newblock>2016.<newblock>
 
       <bibitem*|BCDM02><label|bib-belgacem_energy_2002>Hafedh<nbsp>Ben
-      Belgacem, Sergio Conti, Antonio DeSimone<localize|, and >Stefan Mï¿½ller.
+      Belgacem, Sergio Conti, Antonio DeSimone<localize|, and >Stefan Müller.
       <newblock>Energy scaling of compressed elastic films -
       three-dimensional elasticity and reduced theories.
       <newblock><with|font-shape|italic|Archive for Rational Mechanics and
@@ -10265,12 +10263,12 @@
 
       <bibitem*|BNRS17><label|bib-brenner_interior_2017>Susanne<nbsp>C.<nbsp>Brenner,
       Michael Neilan, Armin Reiser<localize|, and >Li-Yeng Sung. <newblock>A
-      <math|C<rsup|0>> interior penalty method for a von Kï¿½rmï¿½n plate.
+      <math|C<rsup|0>> interior penalty method for a von Kármán plate.
       <newblock><with|font-shape|italic|Numerische Mathematik>,
       135(3):803\U832, mar 2017.
 
-      <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babuï¿½ka<localize|
-      and >J.<nbsp>Pitkï¿½ranta. <newblock>The plate paradox for hard and soft
+      <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babu²ka<localize|
+      and >J.<nbsp>Pitkäranta. <newblock>The plate paradox for hard and soft
       simple support. <newblock><with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
@@ -10283,7 +10281,7 @@
       of differential equations>, <localize|pages >101\U213. Elsevier,
       2006.<newblock>
 
-      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babuï¿½ka<localize|
+      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babu²ka<localize|
       and >Manil Suri. <newblock>On Locking and Robustness in the Finite
       Element Method. <newblock><with|font-shape|italic|SIAM Journal on
       Numerical Analysis>, 29(5):1261\U1293, 1992.
@@ -10298,8 +10296,8 @@
       and >L.<nbsp>Ridgway Scott. <newblock><with|font-shape|italic|The
       Mathematical Theory of Finite Element Methods>.
       <newblock><localize|Number><nbsp>15<localize| in >Texts in Applied
-      Mathematics. Springer New York, New York, NY, 3<localize| edition>,
-      2008.<newblock>
+      Mathematics. Springer New York, New York, NY, 3<rsup|rd><localize|
+      edition>, 2008.<newblock>
 
       <bibitem*|CFM05><label|bib-conti_new_2005>Sergio Conti, Daniel
       Faraco<localize|, and >Francesco Maggi. <newblock>A new approach to
@@ -10329,7 +10327,7 @@
       and >Jacques<nbsp>Louis Lions. <newblock><with|font-shape|italic|Finite
       Element Methods (Part 1)>, <localize|volume><nbsp>2<localize| of
       ><with|font-shape|italic|Handbook of numerical analysis>.
-      <newblock>Elsevier Science, 1st<localize| edition>, feb 1990.<newblock>
+      <newblock>Elsevier Science, 1<rsup|st><localize| edition>, feb 1990.
 
       <bibitem*|CM08><label|bib-conti_confining_2008>Sergio Conti<localize|
       and >Francesco Maggi. <newblock>Confining thin elastic sheets and
@@ -10340,17 +10338,16 @@
       <newblock><with|font-shape|italic|Low-Energy Deformations of Thin
       Elastic Plates: Isometric Embeddings and Branching Patterns>.
       <newblock>Habilitationsschreiben, Leipzig University, 2004.
-      <newblock>Citecount: 00014.<newblock>
 
       <bibitem*|CR72><label|bib-ciarlet_general_1972>Philippe<nbsp>G
       Ciarlet<localize| and >P.<nbsp>A.<nbsp>Raviart. <newblock>General
       lagrange and hermite interpolation in <math|\<bbb-R\><rsup|n>> with
       applications to finite element methods.
       <newblock><with|font-shape|italic|Archive for Rational Mechanics and
-      Analysis>, 46:177\U199, jan 1972.<newblock>
+      Analysis>, 46:177\U199, jan 1972.
 
       <bibitem*|CS06><label|bib-conti_rigidity_2006>Sergio Conti<localize|
-      and >Ben Schweizer. <newblock>Rigidity and <math|\<Gamma\>>-convergence
+      and >Ben Schweizer. <newblock>Rigidity and <math|\<Gamma\>>-Convergence
       for solid-solid phase transitions with SO(2) invariance.
       <newblock><with|font-shape|italic|Communications on Pure and Applied
       Mathematics>, 59(6):830\U868, jun 2006.<newblock>
@@ -10358,10 +10355,10 @@
       <bibitem*|Dac07><label|bib-dacorogna_direct_2007>Bernard Dacorogna.
       <newblock><with|font-shape|italic|Direct Methods in the Calculus of
       Variations>. <newblock><localize|Number><nbsp>78<localize| in >Applied
-      Mathematical Sciences. Springer, 2<localize| edition>, jan
+      Mathematical Sciences. Springer, 2<rsup|nd><localize| edition>, jan
       2007.<newblock>
 
-      <bibitem*|DD12><label|bib-demengel_functional_2012>Franï¿½oise
+      <bibitem*|DD12><label|bib-demengel_functional_2012>Françoise
       Demengel<localize| and >Gilbert Demengel.
       <newblock><with|font-shape|italic|Functional Spaces for the Theory of
       Elliptic Partial Differential Equations>,
@@ -10369,9 +10366,9 @@
       ><with|font-shape|italic|Universitext>. <newblock>Springer,
       2012.<newblock>
 
-      <bibitem*|DFMï¿½17><label|bib-dacorogna_vectorvalued_2017>Bernard
-      Dacorogna, Nicola Fusco, Stefan Mï¿½ller<localize|, and
-      >Vladim<math|<wide|<text|\Y>|\<acute\>>>r ï¿½verï¿½k.
+      <bibitem*|DFM’17><label|bib-dacorogna_vectorvalued_2017>Bernard
+      Dacorogna, Nicola Fusco, Stefan Müller<localize|, and
+      >Vladim<math|<wide|<text|\Y>|\<acute\>>>r ’verák.
       <newblock><with|font-shape|italic|Vector-Valued Partial Differential
       Equations and Applications>. <newblock><localize|Number> 2179<localize|
       in >Lecture Notes in Mathematics. Springer, Cetraro, Italy 2013, 2017.
@@ -10383,24 +10380,24 @@
       10(2-3):165\U183, 2002.<newblock>
 
       <bibitem*|FJM02><label|bib-friesecke_theorem_2002>Gero Friesecke,
-      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Mï¿½ller. <newblock>A
+      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Müller. <newblock>A
       theorem on geometric rigidity and the derivation of nonlinear plate
       theory from three-dimensional elasticity.
       <newblock><with|font-shape|italic|Communications on Pure and Applied
       Mathematics>, 55(11):1461\U1506, 2002.<newblock>
 
       <bibitem*|FJM06><label|bib-friesecke_hierarchy_2006>Gero Friesecke,
-      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Mï¿½ller. <newblock>A
+      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Müller. <newblock>A
       hierarchy of plate models derived from nonlinear elasticity by
-      <math|\<Gamma\>>-convergence. <newblock><with|font-shape|italic|Archive
+      <math|\<Gamma\>>-Convergence. <newblock><with|font-shape|italic|Archive
       for Rational Mechanics and Analysis>, 180(2):183\U236, may
       2006.<newblock>
 
       <bibitem*|FL07><label|bib-fonseca_modern_2007>Irene Fonseca<localize|
-      and >Giovanni Leoni. <newblock><with|font-shape|italic|Modern methods
-      in the Calculus of Variations: <math|L<rsup|p>> spaces>.
-      <newblock>Springer Monographs in Mathematics. Springer, 2007.
-      <newblock>DOI 10.1007/978-0-387-69006-3.<newblock>
+      and >Giovanni Leoni. <newblock><with|font-shape|italic|Modern Methods
+      in the Calculus of Variations: Lp Spaces>. <newblock>Springer
+      Monographs in Mathematics. Springer, 2007. <newblock>DOI
+      10.1007/978-0-387-69006-3.<newblock>
 
       <bibitem*|FPP15><label|bib-falach_justification_2015>Lior Falach,
       Roberto Paroni<localize|, and >Paolo Podio-Guidugli. <newblock>A
@@ -10409,12 +10406,12 @@
       and Applications>, 15(02):261\U277, aug 2015.<newblock>
 
       <bibitem*|Geo08><label|bib-georgoulis_inversetype_2008>Emmanuil
-      Georgoulis. <newblock>Inverse-type estimates on <math|p>-finite element
-      spaces and applications. <newblock><with|font-shape|italic|Mathematics
-      of Computation>, 77(261):201\U219, 2008.<newblock>
+      Georgoulis. <newblock>Inverse-type estimates on <math|h p>-finite
+      element spaces and applications. <newblock><with|font-shape|italic|Mathematics
+      of Computation>, 77(261):201\U219, 2008.
 
       <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
-      Grossmann, Hans-Gï¿½rg Roos<localize|, and >Martin Stynes.
+      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.
       <newblock><with|font-shape|italic|Numerical Treatment of Partial
       Differential Equations>. <newblock>Universitext. Springer Berlin
       Heidelberg, Berlin, Heidelberg, 2007.<newblock>
@@ -10439,7 +10436,7 @@
 
       <bibitem*|LMP11><label|bib-lewicka_fopplvon_2011>Marta Lewicka,
       L.<nbsp>Mahadevan<localize|, and >Mohammad<nbsp>Reza Pakzad.
-      <newblock>The Fï¿½ppl-von Kï¿½rmï¿½n equations for plates with incompatible
+      <newblock>The Föppl-von Kármán equations for plates with incompatible
       strains. <newblock><with|font-shape|italic|Proceedings of the Royal
       Society of London. Series A. Mathematical, Physical and Engineering
       Sciences>, 467(2126):402\U426, 2011.<newblock>
@@ -10464,22 +10461,24 @@
       <newblock><with|font-shape|italic|ArXiv:0907.1585 [math]>, jul
       2009.<newblock>
 
-      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervï¿½ Le Dret<localize|
+      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervé Le Dret<localize|
       and >Annie Raoult. <newblock>The nonlinear membrane model as
       variational limit of nonlinear three-dimensional elasticity.
-      <newblock><with|font-shape|italic|Journal de mathï¿½matiques pures et
-      appliquï¿½es>, 74(6):549\U578, 1995.<newblock>
+      <newblock><with|font-shape|italic|Journal de mathématiques pures et
+      appliquées>, 74(6):549\U578, 1995.
 
       <bibitem*|MDJ17><label|bib-maclaurin_autograd_2017>Douglas Maclaurin,
-      David Duvenaud<localize|, and >Matt Johnson. <newblock>Autograd:
-      Efficiently computes derivatives of numpy code. <newblock>dec 2017.
+      David Duvenaud<localize|, and >Matt Johnson. <newblock><name|Autograd>:
+      Efficient computation of derivatives of numpy code.
+      <value|newblock><newblock><hlink|https://github.com/HIPS/autograd|https://github.com/HIPS/autograd>
+      (last accessed dec 2017).
 
       <bibitem*|MH94><label|bib-marsden_mathematical_1994>Jerrold<nbsp>E.<nbsp>Marsden<localize|
       and >Thomas<nbsp>J.<nbsp>R.<nbsp>Hughes.
       <newblock><with|font-shape|italic|Mathematical Foundations of
       Elasticity>. <newblock>Dover civil and mechanical engineering,
-      California Institute of Technology, Pasadena, Reprint of the 1983
-      edition<localize| edition>, 1994.<newblock>
+      California Institute of Technology, Pasadena, Reprint of the
+      1983<localize| edition>, 1994.<newblock>
 
       <bibitem*|MN16a><label|bib-mallik_nonconforming_2016>Gouranga
       Mallik<localize| and >Neela Nataraj. <newblock>A Nonconforming Finite
@@ -10489,16 +10488,22 @@
 
       <bibitem*|MN16b><label|bib-mallik_conforming_2016>Gouranga
       Mallik<localize| and >Neela Nataraj. <newblock>Conforming finite
-      element methods for the von Kï¿½rmï¿½n equations.
+      element methods for the von Kármán equations.
       <newblock><with|font-shape|italic|Advances in Computational
-      Mathematics>, 42(5):1031\U1054, oct 2016. <newblock>
+      Mathematics>, 42(5):1031\U1054, oct 2016.
 
       <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald Ornstein.
       <newblock>A non-inequality for differential operators in the
       <math|L<rsup|1>> norm. <newblock><with|font-shape|italic|Archive for
       Rational Mechanics and Analysis>, 11(1):40\U49, jan 1962.<newblock>
 
-      <bibitem*|ï¿½W10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>ï¿½lgaard<localize|
+      <bibitem*|Ort04><label|bib-ortner_gamma_2004>Christoph Ortner.
+      <newblock><math|\<Gamma\>>-Limits of Galerkin Discretizations with
+      Quadrature. <newblock><localize|Technical Report> 04/26, Oxford
+      University Computing Laboratory, Numerical Analysis Group, dec
+      2004.<newblock>
+
+      <bibitem*|ØW10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>Ølgaard<localize|
       and >Garth<nbsp>N.<nbsp>Wells. <newblock>Optimizations for Quadrature
       Representations of Finite Element Tensors Through Automated Code
       Generation. <newblock><with|font-shape|italic|ACM Trans. Math. Softw.>,
@@ -10513,25 +10518,24 @@
       Paroni<localize| and >Paolo Podio-Guidugli. <newblock>On variational
       dimension reduction in structure mechanics.
       <newblock><with|font-shape|italic|Journal of Elasticity>, 118(1):1\U13,
-      jan 2015.<newblock>
+      jan 2015.
 
       <bibitem*|PPT07><label|bib-paroni_justification_2007>Roberto Paroni,
       Paolo Podio-Guidugli<localize|, and >Giuseppe Tomassetti. <newblock>A
       justification of the Reissner-Mindlin plate theory through variational
       convergence. <newblock><with|font-shape|italic|Analysis and
-      Applications>, 05(02):165\U182, apr 2007.<newblock>
+      Applications>, 05(02):165\U182, apr 2007.
 
       <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan Prathap.
-      <newblock>Finite element analysis as computation.
-      <newblock>2001.<newblock>
+      <newblock>Finite element analysis as computation. 2001.
 
       <bibitem*|PT17><label|bib-paroni_linear_2017>Roberto Paroni<localize|
       and >Giuseppe Tomassetti. <newblock>Linear models for thin plates of
       polymer gels. <newblock><with|font-shape|italic|Mathematics and
-      Mechanics of Solids>, <localize|page >-1563840332, mar 2017.<newblock>
+      Mechanics of Solids>, <localize|page >-1563840332, mar 2017.
 
       <bibitem*|PW60><label|bib-payne_optimal_1960>L.<nbsp>E.<nbsp>Payne<localize|
-      and >H.<nbsp>F.<nbsp>Weinberger. <newblock>An optimal Poincarï¿½
+      and >H.<nbsp>F.<nbsp>Weinberger. <newblock>An optimal Poincaré
       inequality for convex domains. <newblock><with|font-shape|italic|Archive
       for Rational Mechanics and Analysis>, 5(1):286\U292, jan
       1960.<newblock>
@@ -10539,13 +10543,13 @@
       <bibitem*|Qua09><label|bib-quarteroni_numerical_2009>Alfio Quarteroni.
       <newblock><with|font-shape|italic|Numerical Models for Differential
       Problems>. <newblock><localize|Number><nbsp>8<localize| in >Modeling,
-      Simulation and Applications. Springer, 1<localize| edition>,
+      Simulation and Applications. Springer, 1<rsup|st><localize| edition>,
       2009.<newblock>
 
       <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio Quaglino.
       <newblock><with|font-shape|italic|Membrane Locking in Discrete Shell
-      Theories>. <newblock>Doctoral dissertation, Georg-August-Universitï¿½t
-      Gï¿½ttingen, Gï¿½ttingen, may 2012.<newblock>
+      Theories>. <newblock>Doctoral dissertation, Georg-August-Universität
+      Göttingen, Göttingen, may 2012.<newblock>
 
       <bibitem*|Sch07a><label|bib-schmidt_minimal_2007>Bernd Schmidt.
       <newblock>Minimal energy configurations of strained multi-layers.
@@ -10555,7 +10559,7 @@
       <bibitem*|Sch07b><label|bib-schmidt_plate_2007>Bernd Schmidt.
       <newblock>Plate theory for stressed heterogeneous multilayers of finite
       bending energy. <newblock><with|font-shape|italic|Journal de
-      Mathï¿½matiques Pures et Appliquï¿½es>, 88(1):107\U122, jul 2007.<newblock>
+      Mathématiques Pures et Appliquées>, 88(1):107\U122, jul 2007.<newblock>
 
       <bibitem*|Sch09><label|bib-schmidt_derivation_2009>Bernd Schmidt.
       <newblock>On the derivation of linear elasticity from atomistic models.
@@ -10570,13 +10574,13 @@
       <bibitem*|TM05><label|bib-temam_mathematical_2005>Roger Temam<localize|
       and >Alain Miranville. <newblock><with|font-shape|italic|Mathematical
       Modeling in Continuum Mechanics>. <newblock>Cambridge University Press,
-      2<localize| edition>, 2005.<newblock>
+      2<rsup|nd><localize| edition>, 2005.<newblock>
 
       <bibitem*|Ves12><label|bib-vestner_effective_2012>Matthias Vestner.
       <newblock><with|font-shape|italic|Effective Theories for Internally
       Stressed Bodies Derived from Nonlinear Elasticity by
-      <math|\<Gamma\>>-convergence>. <newblock>Diplomarbeit, Technische
-      Universitï¿½t Mï¿½nchen, Munich, dec 2012.<newblock>
+      <math|\<Gamma\>>-Convergence>. <newblock>Diplomarbeit, Technische
+      Universität München, Munich, dec 2012.<newblock>
     </bib-list>
   </bibliography>
 </body>
