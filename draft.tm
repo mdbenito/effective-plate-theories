@@ -9151,7 +9151,7 @@
     </equation*>
 
     Therefore for any <math|A,B\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-    the following Cauchy inequalities hold:
+    and <math|\<varepsilon\>\<gtr\>0> the following Cauchy inequalities hold:
 
     <\equation>
       <label|eq:cauchy-q2><around*|\<langle\>|A,B|\<rangle\>><rsub|Q<rsub|2>>\<leqslant\><frac|1|2>*<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>+<frac|1|2>*<around*|\<langle\>|B,B|\<rangle\>><rsub|Q<rsub|2>>.
