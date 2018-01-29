@@ -5802,18 +5802,18 @@
   where <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
   and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant. We
   implement gradient descent in a non-conforming method using
-  <math|C<rsup|0>> quadratic Lagrange elements.<\footnote>
+  <math|C<rsup|0>> linear Lagrange elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
     into the <name|FEniCS> framework (cf. Section <reference|sec:dkts> and
     our code repositories <todo|<inactive|<cite|>>>), we were not able to
     implement in time a functioning version of the decoupled gradient flow in
     <cite|bartels_numerical_2016> adapted to
     <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
-  </footnote> The first step is to transform the problem into a constrained
-  minimisation one:
+  </footnote> The first step is to transform the problem into one of
+  constrained minimisation:
 
   <\problem>
-    Find minimisers of
+    <label|prob:cont-constrained-vk>Find minimisers of
 
     <\equation>
       <label|eq:vk-curl-energy>J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
@@ -5838,20 +5838,20 @@
   <math|z<rsub|\<varepsilon\>>> are close to gradients.
 
   Assume from now on that <math|\<omega\>> is a polygonal domain. For fixed
-  <math|\<varepsilon\>\<gtr\>0>, introduce a <dfn|shape-regular>
+  <math|\<varepsilon\>\<gtr\>0>, introduce a <dfn|quasi-uniform>
   triangulation <math|\<cal-T\><rsub|\<varepsilon\>>> of <math|\<omega\>>
   with triangles <math|T> of uniformly bounded diameter
-  <math|\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>. We assume
-  additionally that the mesh <math|\<cal-T\><rsub|\<varepsilon\>>> is
-  <dfn|quasi-uniform>: there exists <math|c\<gtr\>0> such that
-  <math|c<rsup|-1>*\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>
-  for all <math|\<varepsilon\>\<gtr\>0> and all
+  \ <math|c<rsup|-1>*\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|T>\<leqslant\>c*\<varepsilon\>>
+  for some <math|c\<gtr\>0> and all <math|\<varepsilon\>\<gtr\>0> and
   <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>.<\footnote>
     \ Note that this does not allow for arbitrary local refinements or
-    grading (a different scaling of simplices along different directions as
-    <math|\<varepsilon\>\<rightarrow\>0>), but the fact that this is not
-    optimal is not of concern here.
-  </footnote> The goal is to solve
+    <dfn|grading> (a different scaling of simplices along different
+    directions as <math|\<varepsilon\>\<rightarrow\>0>), but the fact that
+    this is not optimal is not of concern here.
+  </footnote> Such a mesh is in particular said to be, in virtue of the
+  uniform upper bound, <dfn|shape-regular>. We denote by
+  <math|\<cal-N\><rsub|\<varepsilon\>>> the set of all nodes of the
+  triangulation. The goal is to solve:
 
   <\problem>
     <label|prob:discrete-vk>Compute minimisers for the discrete energy
@@ -5861,138 +5861,115 @@
       z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
     </eqnarray*>
 
-    with <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
-    and
+    defined for <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
+    with
 
     <\equation*>
-      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|2><around*|(|T|)><rsup|2><text|
+      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
       for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
     </equation*>
   </problem>
 
-  Notice that <math|V<rsub|\<varepsilon\>>> is the standard Lagrange
-  <math|P<rsub|2>> finite element space <math|\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>.
-  Quadrature rules will be chosen to be exact for this polynomial degree.
-  Because functions in this space are Lipschitz over each compact triangle,
-  they are globally Lipschitz and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
-  However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> since we do not impose
-  any constraints, so the method is not conforming. Notice also the presence
-  of the <dfn|interpolated quadratic forms>
+  <math|V<rsub|\<varepsilon\>>> is the standard continuous Lagrange
+  <math|P<rsub|1>> finite element space <math|\<cal-S\><rsup|1><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
+  in two dimensions.<\footnote>
+    Because functions in this space are Lipschitz over each compact triangle,
+    they are globally Lipschitz and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+    However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> of Problem
+    <reference|prob:cont-constrained-vk> since we do not impose any
+    constraints, so the method will not be conforming.
+  </footnote> Quadrature rules will be chosen to be exact for this polynomial
+  degree and the integrands interpolated for this to apply by means of the
+  <dfn|interpolated quadratic form>
 
   <\equation*>
     Q<rsup|\<varepsilon\>><rsub|2><around*|(|F|)>=<wide|I|^><rsub|\<varepsilon\>><around*|(|Q<rsub|2><around*|(|F|)>|)>,
   </equation*>
 
-  where <math|<wide|I|^><rsub|\<varepsilon\>>:C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>
-  is the <dfn|nodal interpolant>
+  defined (with a slight abuse of notation) component-wise using the
+  <dfn|Clément interpolant> <math|<wide|I|^><rsub|\<varepsilon\>>:L<rsup|1><around*|(|\<omega\>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>:
+  For each vertex <math|z\<in\>\<cal-N\><rsub|\<varepsilon\>>> define
+  <math|\<omega\><rsub|z>> to be the union of all cells having <math|z> as a
+  vertex and <math|\<pi\><rsub|z>> the local <math|L<rsup|2>> projection
+  operator <math|L<rsup|1><around*|(|\<omega\><rsub|z>|)>\<rightarrow\>P<rsub|1><around*|(|\<omega\><rsub|z>|)>>,
+  i.e. for <math|v\<in\>L<rsup|1><around*|(|\<omega\><rsub|z>|)>> it computes
+  the the solution of <math|<around*|(|\<pi\><rsub|z><around*|(|v|)>-v,q|)><rsub|0,2>=0>
+  for every <math|q\<in\>P<rsub|1><around*|(|\<omega\><rsub|z>|)>>. Define
+  then
 
   <\equation>
-    <label|eq:nodal-interpolant><wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|q\<in\>\<cal-N\><rsub|\<varepsilon\>>>v<around*|(|q|)>*\<varphi\><rsub|q>.
+    <label|eq:nodal-interpolant><wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|z\<in\>\<cal-N\><rsub|\<varepsilon\>>>\<pi\><rsub|z><around*|(|v|)><around*|(|z|)>*\<varphi\><rsub|z>,
   </equation>
 
-  This interpolation is required for the numerical integration of
-  <math|Q<rsub|2><around*|(|F|)>> when <math|F> is not a linear function: in
-  that case <math|Q<rsub|2><around*|(|F|)>> is no longer a quadratic
-  polynomial and the quadrature rules used in our implementation are no
-  longer exact. In order to control the error incurred, one uses the
+  where <math|\<varphi\><rsub|z>> is the nodal basis function at node
+  <math|z\<in\>\<cal-N\><rsub|\<varepsilon\>>>.<\footnote>
+    Note that we cannot simply use the standard nodal interpolant because the
+    integrands are not necessarily continuous after taking gradients. An
+    alternative would be to replace <math|V<rsub|\<varepsilon\>>> by a
+    discontinuous <math|P<rsub|1>> space where nodal interpolation is
+    possible, but we still would not be able to apply a standard
+    interpolation estimate which requires higher regularity.
+  </footnote>
+
+  In order to control the error incurred by the interpolation, one uses the
   following standard estimates:
 
   <\lemma>
-    <dueto|Interpolation estimate><label|lem:interpolation-estimate>Let
-    <math|v\<in\>W<rsup|k,p><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>,1\<leqslant\>p\<leqslant\>\<infty\>>
-    and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
-    triangulation of the polygonal domain
-    <math|<wide|\<omega\>|\<wide-bar\>>>. Let
-    <math|<wide|I|^><rsub|\<varepsilon\>>> be the nodal interpolation
-    operator onto <math|P<rsub|k-1>>. Then there exists some <math|C\<gtr\>0>
-    independent of <math|\<varepsilon\>> such that for every
-    <math|0\<leqslant\>r\<leqslant\>k>:
+    <dueto|Clémént interpolation>Assume the mesh
+    <math|\<cal-T\><rsub|\<varepsilon\>>> is quasi-uniform and let
+    <math|<wide|I|^><rsub|\<varepsilon\>>> be the Clémént interpolant
+    <eqref|eq:nodal-interpolant>. For any
+    <math|v\<in\>W<rsup|k,p><around*|(|\<omega\>|)>>,
+    <math|1\<leqslant\>p\<leqslant\>\<infty\>> and
+    <math|0\<leqslant\>l\<leqslant\>k\<leqslant\>2> one has
 
     <\equation*>
-      <around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\<\|\|\>><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|k-r>*<around*|\<\|\|\>|D<rsup|k>v|\<\|\|\>><rsub|r,p>.
+      <around|\<\|\|\>|D<rsup|l>*<around|(|v-<wide|I|^><rsub|\<varepsilon\>><around|(|v|)>|)>|\<\|\|\>><rsub|0,p>\<leqslant\>C*\<varepsilon\><rsup|k-l>*<around|\<\|\|\>|D<rsup|k>*v|\<\|\|\>><rsub|0,p>.
     </equation*>
   </lemma>
 
   <\proof>
-    This follows from a standard application of the Bramble - Hilbert lemma
-    <cite-detail|grossmann_numerical_2007|Lemma 4.25> to each triangle
-    <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> after an affine
-    transformation to the reference triangle <math|<wide|T|^>>. Thanks to the
-    assumption that <math|\<cal-T\><rsub|\<varepsilon\>>> is shape-regular,
-    all geometric quantities are uniformly bounded and summation over the
-    whole triangulation yields the desired estimate.
+    <inactive|<cite|>>
   </proof>
 
-  The following fact is also classical. For a proof see e.g.
-  <cite|ciarlet_finite_1990> in a more general setting and
-  <cite|bartels_numerical_2015> for the case <math|m=1>.<\footnote>
-    For even more general results, allowing for highly anisotropic, power- or
-    geometrically graded meshes see <cite|georgoulis_inversetype_2008>. This
-    can be of interest in full 3D models of thin bodies, in order to account
-    for the different scalings of in-plane and out-of-plane deformations.
-  </footnote>
-
-  <\lemma>
-    <label|lem:inverse-estimates><dueto|Inverse estimates>Let
-    <math|v<rsub|\<varepsilon\>>\<in\>\<cal-S\><rsup|m><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
-    with <math|\<cal-T\><rsub|\<varepsilon\>>> quasi-uniform and
-    <math|1\<leqslant\>r,p\<leqslant\>\<infty\>>. Then <todo|fix this: result
-    for general <math|m,p> unclear, find reference>
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<nabla\>v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>>|<cell|\<lesssim\>>|<cell|h<rsup|-1>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>,>>|<row|<cell|<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,p,\<omega\>>>|<cell|\<lesssim\>>|<cell|h<rsup|min<around*|{|0,2*<around*|(|r-p|)>/<around*|(|p*r|)>|}>>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,r,\<omega\>>,>>|<row|<cell|<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|\<infty\>,\<omega\>>>|<cell|\<lesssim\>>|<cell|log
-      h<rsup|-1>*<around*|\<\|\|\>|v<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2,\<omega\>>.>>>>
-    </eqnarray*>
-  </lemma>
-
   <\remark>
-    <dueto|Scaling of the penalty>The penalty
+    <dueto|Scaling of the constants>The penalty
     <math|\<mu\><rsub|\<varepsilon\>>=\<mu\><around*|(|\<varepsilon\>|)>>
     needs to explode as <math|\<varepsilon\>\<rightarrow\>0> in order for the
     functionals to <math|\<Gamma\>>-converge (Theorem
     <reference|thm:discrete-vk-gamma-convergence>). However, large penalties
-    often affect negatively the condition number of the system, so that an
-    adequate choice for <math|\<mu\><rsub|\<varepsilon\>>> dependent on the
-    mesh size <math|\<varepsilon\>> is required
-    <cite-detail|grossmann_numerical_2007|p.416>. We have not explictly
-    investigated how this requirement interacts with the
-    <math|\<Gamma\>>-convergence of the functionals, but in our proof we
+    negatively affect the condition number of the system, so that an adequate
+    choice for <math|\<mu\><rsub|\<varepsilon\>>>, dependent on the mesh size
+    <math|\<varepsilon\>>, is required <cite-detail|grossmann_numerical_2007|p.416>.
+    We have not explictly investigated how this requirement interacts with
+    the <math|\<Gamma\>>-convergence of the functionals, but in our proof we
     require only that <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>
     not faster than <math|\<varepsilon\><rsup|-2>>.<\footnote>
-      Additionally, it is known that the condition number of elliptic
-      problems grows as <math|\<varepsilon\><rsup|-2>>. <todo|how is this
-      relevant?>
+      <todo|Additionally, it is known that the condition number of elliptic
+      problems grows as <math|\<varepsilon\><rsup|-2>>. Our problem is 4th
+      order, then conjuecture: <math|\<varepsilon\><rsup|-2>> scaling won't
+      kill the condition number.>
     </footnote>
+
+    Analogously, large values of the Lamé constants have a similar effect and
+    therefore hinder convergence, so one needs to scale them to the order of
+    the problem. Finally, the method is sensitive to the magnitude of the
+    parameter <math|\<theta\>>, which one needs to keep in a range in
+    accordance with the rest of the constants. It is also not clear what
+    represents a \Plarge\Q value of <math|\<theta\>> for the purposes of the
+    investigation. <todo|However, a heuristic analysis of the order of
+    magnitude of the energy can provide some insight>
   </remark>
 
   <\remark>
-    <dueto|Scaling of <math|\<theta\>>>We have seen in the experiments that
-    large values of <math|\<theta\>> have a detrimental effect on
-    convergence. This can be an instance of lack of <em|robustness> of the
-    method, as defined below in Section <reference|sec:fem-common-issues>,
-    expressed as a worse condition number of the system.
-
-    It is also not clear what represents a \Plarge\Q value of
-    <math|\<theta\>> for the purposes of the investigation. <todo|However, a
-    heuristic analysis of the order of magnitude of the energy can provide
-    some insight>:
-  </remark>
-
-  <\remark>
-    <dueto|Scaling of the Lamï¿½ constants>In order to avoid additionally
-    deteriorating the conditioning of the system, one has to correctly scale
-    the elastic constants. <todo|In particular, ...>
-  </remark>
-
-  <\remark>
-    Experiments seemed to indicate that under some circumstances, in
-    particular not too unfavourable initialisations, one can set
-    <math|\<mu\>=0> and still obtain minimisers with vanishing <math|curl>.
-    However, when <math|\<theta\>> is increased and approaches the
-    (conjectured) critical value, long energy plateaus are traversed after
-    which large, markedly non physical deformations take place. Because the
-    constraint is part of the discretisation, we did not further investigate
-    this phenomenon.
+    <dueto|Automatic fulfilment of the constraint>Experiments seemed to
+    indicate that under some circumstances, in particular not too
+    unfavourable initialisations, one can set <math|\<mu\>=0> and still
+    obtain minimisers with vanishing <math|curl>. However, when
+    <math|\<theta\>> is increased and approaches the (conjectured) critical
+    value, long energy plateaus are traversed after which large, markedly non
+    physical deformations take place. Because the constraint is part of the
+    discretisation, we did not further investigate this phenomenon.
   </remark>
 
   <section|<math|\<Gamma\>>-convergence of the discrete energies>
@@ -6005,30 +5982,42 @@
 
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let
-    <math|A<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>
-    be a bounded sequence and let <math|Q<rsub|2><rsup|\<varepsilon\>>,Q<rsub|2>>
+    <math|<around*|(|z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    be a bounded sequence and let <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>><around*|(|Q<rsub|2>|)>>
     as above. Then:
 
     <\equation*>
-      <around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,\<omega\>>=o<around*|(|\<varepsilon\>|)>.
+      <around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>=o<around*|(|\<varepsilon\>|)>.
     </equation*>
   </lemma>
 
   <\proof>
-    This follows from the interpolation estimate in Lemma
-    <reference|lem:interpolation-estimate>, Cauchy's inequality for
-    <math|Q<rsub|2>> in Lemma <reference|lem:q2-scalar-product> and the
-    inverse estimate in Lemma <reference|lem:inverse-estimates>:
+    Observe first that <math|Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>>
+    is bounded in <math|W<rsup|1,1>> since
+
+    <\equation*>
+      <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>\<leqslant\>C*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<leqslant\>C
+    </equation*>
+
+    and, by Cauchy's inequality for <math|Q<rsub|2>> in Lemma
+    <reference|lem:q2-scalar-product>:
+
+    <\equation*>
+      <around*|\<\|\|\>|D\<nospace\>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>\<simeq\><around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D\<nospace\>A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>.
+    </equation*>
+
+    The result then follows from the interpolation estimate in Lemma
+    <reference|lem:interpolation-estimate> and the same computation as
+    before:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|D
-      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|2>*<around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D
-      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|3>*<around*|\<\|\|\>|D
-      A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|(|\<varepsilon\>/4|)>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>>>>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|D
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D
+      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+\<varepsilon\>*<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>>>>
     </eqnarray*>
 
-    Because <math|A<rsub|\<varepsilon\>>> is bounded in <math|W<rsup|1,2>>,
-    the proof is complete.
+    Because <around*|(|<math|A<rsub|\<varepsilon\>>>|)> is bounded in
+    <math|W<rsup|1,2>>, the proof is complete.
   </proof>
 
   The second step is, as usual, to ensure that we can focus on smooth
@@ -6036,15 +6025,16 @@
 
   <\lemma>
     <label|lem:curl-free-smooth-functions-dense>The set
-    <math|C<rsup|\<infty\>><around*|(|\<omega\>|)>\<cap\>Z> is
-    <math|W<rsup|1,2>>-dense in <math|Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+    <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>\<cap\>Z>
+    is <math|W<rsup|1,2>>-dense in <math|Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
     \<zeta\>=0|}>>.
   </lemma>
 
   <\proof>
-    The standard proof with mollifiers <math|\<rho\><rsub|\<varepsilon\>>>
-    (see e.g. <cite-detail|demengel_functional_2012|Proposition 2.12>)
-    carries over due to the linearity of the constraint: for any
+    The standard proof using mollifiers <math|\<rho\><rsub|\<varepsilon\>>>
+    <cite-detail|demengel_functional_2012|Proposition 2.12> after extending
+    to <math|\<bbb-R\><rsup|2>> <cite-detail|demengel_functional_2012|Proposition
+    2.70> carries over due to the linearity of the constraint: for any
     <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<ast\>z|)>=\<rho\><rsub|\<varepsilon\>>\<ast\>
     curl z>.
   </proof>
@@ -6081,15 +6071,15 @@
       J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>J<rsup|\<theta\>><around*|(|u,z|)>>.
     </footnote>>
       Let <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be
-      <math|C<rsup|\<infty\>>> and define
+      <math|C<rsup|\<infty\>>> up to the boundary and define
       <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
-      where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
+      where <math|<wide|I|^><rsub|\<varepsilon\>>> is the Clémént interpolant
       defined in <eqref|eq:nodal-interpolant>. The interpolation estimate in
-      Lemma <reference|lem:interpolation-estimate> shows the strong
-      convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
-      and <math|z> and by Lemma <reference|lem:nonlinear-membrane-strain-convergence>
-      with <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z>, we know that
-      <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
+      Lemma <reference|lem:interpolation-estimate> with <math|k=2> shows
+      strong convergence in <math|W<rsup|1,2>> of these sequences towards
+      <math|u> and <math|z> and by Lemma <reference|lem:nonlinear-membrane-strain-convergence>
+      with <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z<rsub|\<varepsilon\>>>,
+      we know that <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
       in <math|L<rsup|2>>, so we have that
       <math|A<rsub|\<varepsilon\>>\<rightarrow\>A> in <math|L<rsup|2>> and by
       Cauchy's inequality for <math|Q<rsub|2>>, Lemma
@@ -6364,19 +6354,22 @@
     prove that our method actually approximates the true global minimisers of
     <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>, even if it were known that a
     global optimum existed (which we only know for <math|\<theta\>\<ll\>1>,
-    cf. Theorem <reference|thm:loc-min-are-glob>).
-
-    One workaround would be to test whether given some sequence of local
-    minimisers <math|w<rsup|\<star\>><rsub|\<varepsilon\>>>, there exists
-    some fixed radius <math|\<eta\>\<gtr\>0>, independent of
-    <math|\<varepsilon\>>, such that each
-    <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> is a global minimiser of
-    <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> over the ball
-    <math|B<rsub|\<eta\>><around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>>
-    <todo|wait, what? the center moves?> (setting the functional to
-    <math|+\<infty\>> outside it). Being bounded, a subsequence would
-    converge weakly to some <math|w<rsub|0><rsup|\<star\>>>, local minimiser
-    of <math|J<rsup|\<theta\>>> <todo|huh?>.
+    cf. Theorem <reference|thm:loc-min-are-glob>).<\footnote>
+      One possibility to test the convergence of a sequence
+      <math|<around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>> of
+      <em|local> minimisers to a <em|local> minimiser of
+      <math|J<rsup|\<theta\>>>, \ would be to test whether there exists some
+      fixed radius <math|\<eta\>\<gtr\>0>, independent of
+      <math|\<varepsilon\>>, such that each
+      <math|w<rsup|\<star\>><rsub|\<varepsilon\>>> is a minimiser of
+      <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> over the ball
+      <math|B<rsub|\<eta\>><around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>>
+      (setting the functional to <math|+\<infty\>> outside it).
+      <math|<around*|\<\|\|\>|w<rsub|\<varepsilon\>><rsup|\<star\>>|\<\|\|\>>>
+      being uniformly bounded, a subsequence would converge weakly to some
+      <math|w<rsub|0><rsup|\<star\>>> which would minimis
+      <math|J<rsup|\<theta\>>> locally.
+    </footnote>
   </remark>
 
   <section|Experimental results>
@@ -6392,13 +6385,10 @@
   <math|V<rsub|\<varepsilon\>>> has ~7000 dofs. For this domain we use as a
   simple measure of symmetry the quotient of the lengths of the principal
   axes. We implement a general <math|Q<rsub|2>> for isotropic homogeneous
-  material with the two <todo|(scaled)> Lamï¿½ constants set to those of steel
-  at standard conditions. We compute minimisers for increasing values of
-  <math|\<theta\>> and <todo|<math|\<mu\>=\<theta\>/10>> and examine the
-  symmetry of the final solution as well as its energy <todo|but since
-  <math|\<theta\>> increases linearly, it is expected that
-  <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> also does, could I factor
-  this out?>
+  material with the two (scaled) Lamé constants set to those of steel at
+  standard conditions. We compute minimisers for increasing values of
+  <math|\<theta\>> and <math|\<mu\>=\<theta\>/10> and examine the symmetry of
+  the final solution as well as the value of the penalty term.
 
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
@@ -6439,7 +6429,9 @@
 
   <big-figure|<image|img/theta-curl.eps|1par|||>|Deviation from the
   constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
-  <math|\<theta\>/10>.>
+  <math|\<theta\>/10>. Note the abrupt change close to <math|\<theta\>=80>
+  which is actually a flip in the sign of <math|curl z>. This coincides with
+  the change in symmetry in Figure <reference|fig:thetas-symmetry>.>
 
   <section|Common issues with finite element methods for
   plates><label|sec:fem-common-issues>
@@ -6564,16 +6556,15 @@
     for boundary conditions in beam models.
   </footnote>
 
-  <subsection|Consequences for our discretisation>
-
-  <todo|Doubtful: Our particular discretisation is safe because we don't
-  solve for displacements and their derivatives simultaneously>. We try to
-  alleviate any possible locking by using quadratic elements <todo|does this
-  even make any sense?>. <todo|What about Lagrange multiplier stuff, see the
-  fenics shells project>.
-
-  Note however that our simulations cannot suffer from Babuï¿½ka's paradox
-  since we do not prescribe boundary conditions.
+  <\with-toc|hide-from-toc>
+    <paragraph*|Consequences for our discretisation>We have not conducted any
+    analysis of locking in our setting. However, we did not observe issues
+    and conjecture that it does not clearly manifest itself partly because we
+    do not solve for displacements and their derivatives simultaneously.
+    Moreover our simulations will not suffer from Babu²ka's paradox because
+    we do not prescribe boundary conditions. <todo|see the fenics shells
+    project>
+  </with-toc>
 
   <appendix|Coda: Discretization of classical beam and plate
   models><label|app:classical-models>
