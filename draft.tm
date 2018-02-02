@@ -1425,8 +1425,8 @@
     \<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|-1/2,1/2|)>\<subset\>\<bbb-R\><rsup|3>
   </equation*>
 
-  with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, Lipschitz
-  domain. Consequently, instead of deformations
+  with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, simply
+  connected, Lipschitz domain. Consequently, instead of deformations
   <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, we consider the
   <dfn|rescaled> ones
 
@@ -1458,7 +1458,7 @@
     <math|x<rsub|3>=z<rsub|3>/h> in the integral:
 
     <\equation*>
-      \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>>>*E<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>.
+      \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*E<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>.
     </equation*>
   </footnote>:
 
@@ -1472,16 +1472,23 @@
   described in Section <reference|sec:previous-work>. The energy density is
   given by
 
-  <\equation*>
-    W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
-  </equation*>
+  <\equation>
+    <label|eq:stored-energy-density>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
+  </equation>
 
   For the sake of conciseness, we will present most results below for all
   scalings simultaneously, adding the parameter <math|\<alpha\>> to much of
   the notation. Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
   describes the <dfn|internal misfit> and <math|W<rsub|0>> the stored energy
-  density of the reference configuration. Our assumptions for these two are
-  those of <cite-detail|schmidt_plate_2007|Assumption 1.1>:
+  density of the reference configuration. Note that for the choice
+  <math|h<rsup|\<alpha\>-1>> for the scaling of the misfit, the fact that in
+  the end it will be scaled quadratically forces the choice of a scaling of
+  <math|h<rsup|-2*<around*|(|\<alpha\>-1|)>>> for the energy, since otherwise
+  one would compute trivial (vanishing or infinite) energies in the limits.
+  This will become apparent in the computation of the lower bounds in Theorem
+  <reference|thm:lower-bound>. Our assumptions for <math|B<rsup|h>> and
+  <math|W<rsub|0>> are those of <cite-detail|schmidt_plate_2007|Assumption
+  1.1>
 
   <\assumptions>
     <label|main-assumptions>
@@ -1544,19 +1551,7 @@
   <math|W<rsub|0>> grows at most quadratically in a neighbourhood of
   <math|SO<around*|(|3|)>>, i.e. for small <math|<around*|\||F|\|>> it holds
   that:<\footnote>
-    Indeed, by definition <math|dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>\<geqslant\><around*|\||I+F-I|\|><rsup|2>=<around*|\||F|\|><rsup|2>>
-    and by Assumption <reference|assumption:W0-smooth> for <math|F>
-    sufficiently close to <math|SO<around*|(|3|)>> we can do a Taylor
-    expansion
-
-    <\equation*>
-      W<rsub|0><around*|(|t,I+F|)>=<frac|1|2>*Q<rsub|3><around*|(|t,F|)>+\<cal-O\><around*|(|<around*|\||F<rsup|2>|\|>|)>\<leqslant\><frac|1|2>*<around*|\<\|\|\>|M|\<\|\|\>><rsub|\<infty\>>*<around*|\||F|\|><rsup|2>+C*dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>,
-    </equation*>
-
-    where the map <math|t\<mapsto\>M<around*|(|t|)>\<assign\>Q<rsub|3><around*|(|t,\<cdot\>|)>>
-    is in \ <math|L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|9\<times\>9>|)>>
-    by Assumption <reference|assumption:Q3-ess-bounded> above and the claim
-    follows.
+    <todo|Indeed...>
   </footnote>
 
   <\equation>
@@ -1574,8 +1569,8 @@
   </equation*>
 
   for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,F\<in\>\<bbb-R\><rsup|3\<times\>3>>
-  is the quadratic form of linear elasticity theory, which results after a
-  linearisation of <math|W<rsub|0>> around the identity.<\footnote>
+  is twice the quadratic form of linear elasticity theory, which results
+  after a linearisation of <math|W<rsub|0>> around the identity.<\footnote>
     As explained in Section <reference|sec:elasticity>, for geometrically
     linear materials, its argument <math|F> would be the linear strain tensor
     <math|e<around*|(|w|)>\<assign\><value|grs> w>.
@@ -1593,9 +1588,10 @@
   basis vectors. This process effectively minimises away the effect of
   transversal strain. The maps <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> are
   positive semidefinite, convex and vanish on antisymmetric matrices (Lemma
-  <reference|lem:Q3-Q2-psd-conv-anti>) and there exists a continuous map
-  <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>
-  attaining the minimum (Lemma <reference|lem:relaxation-Q3>):
+  <reference|lem:Q3-Q2-psd-conv-anti>) and there exists a map
+  <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>,
+  linear in its second argument, which attains the minimum (Lemma
+  <reference|lem:relaxation-Q3>):
 
   <\equation*>
     Q<rsub|2><around*|(|t,G|)>=Q<rsub|3><around*|(|t,<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>.
@@ -1607,7 +1603,7 @@
     <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
   </equation>
 
-  with <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>>, and for
+  with <math|E,F\<in\>\<bbb-R\><rsup|2\<times\>2>> and for
   <math|\<alpha\>\<in\><around*|(|2,3|)>> its relaxation
 
   <\equation>
@@ -1619,32 +1615,20 @@
   parametrised by <math|\<theta\>\<gtr\>0>:
 
   <\equation>
-    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
+    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t
   </equation>
 
-  <\remark>
-    <label|rem:integrability-effective-forms><math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
-    is Borel measurable and bounded below by <math|0> and therefore
-    <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>\<in\>L<rsup|1><around*|(|\<omega\>|)>>
-    for all <math|F\<in\>L<rsup|p><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>,p\<geqslant\>1>
-    <cite-detail|fonseca_modern_2007|Remark 5.3 p.329>. It is furthermore
-    convex.<\footnote>
-      To see this, let <math|f<around*|(|F,A|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t>
-      so that <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|F|)>=min<rsub|A>
-      f<around*|(|F,A|)>> and let <math|F<rsub|1>,F<rsub|2>> and
-      <math|A<rsub|1>,A<rsub|2>> be arbitrary and
-      <math|\<lambda\>\<in\><around*|(|0,1|)>>. Then minimise the following
-      expression over <math|A<rsub|1>> and over <math|A<rsub|2>> to obtain
-      the result:
+  and sometimes write <math|<wide|B|~>=<sqrt|\<theta\>>*B>. <todo|rationale
+  behind this scaling parameter>
 
-      <\eqnarray*>
-        <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>|)>>|<cell|=>|<cell|<below|min|A>
-        f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,A|)>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|f<around*|(|\<lambda\>*F<rsub|1>+<around*|(|1-\<lambda\>|)>*F<rsub|2>,\<lambda\>*A<rsub|1>+<around*|(|1-\<lambda\>|)>*A<rsub|2>|)>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<lambda\>*f<around*|(|F<rsub|1>,A<rsub|1>|)>+<around*|(|1-\<lambda\>|)>*f<around*|(|F<rsub|2>,A<rsub|2>|)>.>>>>
-      </eqnarray*>
-    </footnote> Both <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> and
-    <math|<wide|Q|\<wide-bar\>><rsub|2>> are clearly also Borel measurable,
-    bounded below by 0 and therefore integrable for all
-    <math|E,F\<in\>L<rsup|p><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>.
+  <\remark>
+    <label|rem:integrability-effective-forms>Note that
+    <math|<wide|Q|\<wide-bar\>><rsub|2>,<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
+    and <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> are convex
+    polynomials of degree 2 and <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>,<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>,<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>
+    in <math|L<rsup|1><around*|(|\<omega\>|)>> for all
+    <math|E,F\<in\>L<rsup|p><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>,
+    <math|p\<geqslant\>2>.<nocite|fonseca_modern_2007>
   </remark>
 
   An essential ingredient in arguments with <math|\<Gamma\>>-convergence is
@@ -1676,7 +1660,7 @@
   the limit theories will be:
 
   <\equation*>
-    X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
+    X<rsup|0><rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3,>>>>>
   </equation*>
 
   where the space of out-of-plane displacements with singular Hessian
@@ -1686,15 +1670,18 @@
     \<nabla\><rsup|2>v=0<text| a.e.>|}>,
   </equation*>
 
-  will be central in the linearised Kirchhoff theory. We will always assume
-  the weak topologies for <math|\<Gamma\>>-convergence by restricting
-  ourselves to bounded sets, where the weak topology is
-  metrisable.<\footnote>
-    Because the weak topology is not 1st countable, for
+  will be central in the linearised Kirchhoff theory. We will take as
+  <dfn|target ambient spaces> <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
+  and <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
+  respectively extending the functionals to <math|+\<infty\>> for
+  inadmissible displacements <todo|fix this> For <math|\<Gamma\>>-convergence
+  we always assume the weak topology by restricting ourselves to bounded
+  sets, where it is metrisable.<\footnote>
+    Because the weak topology is not 1<rsup|st> countable, for
     <math|\<Gamma\>>-convergence one argues that one may consider bounded
-    sets, where it is metrisable. E.g. for the lower bound one must consider
-    arbitrary sequences but it is easy to show that in fact one may consider
-    finite energy sequences.<todo|Make this more precise / explicit?>
+    sets, where it is metrisable. E.g. for the lower bound one must
+    <todo|consider arbitrary sequences NO!> but it is easy to show that in
+    fact one may consider finite energy sequences.
   </footnote>
 
   <section|Main results>
@@ -1703,15 +1690,16 @@
   one has a hierarchy of plate models <em|à la>
   <cite|friesecke_hierarchy_2006>. The proof is split into several theorems
   in Section <reference|sec:gamma-convergence-hierarchy>. For notation and
-  details on <math|\<Gamma\>>-convergence via maps, see Appendix
+  details on <em|<math|\<Gamma\>>-convergence via maps>, see Appendix
   <reference|sec:gamma-convergence-maps>.
 
   <\theorem>
     <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>
     the elastic energies <eqref|eq:scaled-elastic-energy>
-    <math|\<Gamma\>>-converge via suitable maps
-    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> to the
-    limiting <dfn|linearised Kirchhoff> energy
+    <math|\<Gamma\>>-converge via the maps
+    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>, defined in
+    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-lki>
+    to the limiting <dfn|linearised Kirchhoff> energy
 
     <\equation*>
       <label|eq:energy-lki>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
@@ -1724,9 +1712,10 @@
 
     If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
     <math|\<cal-I\><rsub|\<theta\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>=3><rsup|h>>
-    <math|\<Gamma\>>-converge via suitable maps
-    <math|P<rsub|\<theta\>><rsup|h>,Q<rsub|\<theta\>><rsup|h>> to the
-    <dfn|von Kármán type energy>
+    <math|\<Gamma\>>-converge via the maps
+    <math|P<rsub|\<theta\>><rsup|h>,Q<rsub|\<theta\>><rsup|h>> defined in
+    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-vk>
+    to the <dfn|von Kármán type energy>
 
     <\equation*>
       <label|eq:energy-vk>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2*\<theta\>>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>><around*|(|\<theta\>*<around*|(|<grs>
@@ -1738,9 +1727,10 @@
     <eqref|def:Q-bar-theta>.\ 
 
     Finally, if <math|\<alpha\>\<gtr\>3> then the energies
-    <eqref|eq:scaled-elastic-energy> <math|\<Gamma\>>-converge via suitable
-    maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> to the
-    <dfn|linearised von Kármán energy><\footnote>
+    <eqref|eq:scaled-elastic-energy> <math|\<Gamma\>>-converge via the maps
+    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> defined in
+    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-lvk>
+    to the <dfn|linearised von Kármán energy><\footnote>
       In the numerical analysis literature, this pure bending regime is
       sometimes called <em|linear Kirchhoff> even though usually that name is
       used for the bending theory with a linearised isometry constraint.
@@ -1850,7 +1840,7 @@
   <eqref|def:Q-bar-theta> we can compute
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>*<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>+<smash|<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>>**<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
   </eqnarray*>
 
   And the limit energy is then
@@ -1927,9 +1917,9 @@
     v-I|]>*\<mathd\>x<rprime|'>,>>>>
   </eqnarray*>
 
-  where <math|\<alpha\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t<rsup|2>*\<mathd\>t>
-  and <math|\<beta\><rsub|j>=<big|int><rsub|a<rsub|j-1>><rsup|a<rsub|j>>t*\<mathd\>t>.
-  For <math|\<alpha\>\<gtr\>3> we obtain an analogous functional with the
+  where <math|\<alpha\><rsub|j>=<around*|(|a<rsup|3><rsub|j>-a<rsub|j-1><rsup|3>|)>/3>
+  and <math|\<beta\><rsub|j>=a<rsub|j>-a<rsub|j-1>>. For
+  <math|\<alpha\>\<gtr\>3> we obtain an analogous functional with the
   membrane strain lacking the nonlinearity
   <math|<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v>. Notice however the third
   sum of mixed terms. Their presence makes establishing lower bounds
@@ -2035,8 +2025,9 @@
   </theorem>
 
   <\proof>
-    If <math|\<alpha\>=3> define <math|<wide|B|~><rsup|h>\<assign\><sqrt|\<theta\>>*B<rsup|h>>
-    and <math|<wide|B|~>=<sqrt|\<theta\>>*B>, otherwise
+    As in <eqref|eq:def-curly-B> we define
+    <math|<wide|B|~><rsup|h>\<assign\><sqrt|\<theta\>>*B<rsup|h>> and
+    <math|<wide|B|~>=<sqrt|\<theta\>>*B>, otherwise
     <math|<wide|B|~>\<assign\>B> and <math|<wide|B|~><rsup|h>\<assign\>B<rsup|h>>.
     Following closely the techniques in <cite|friesecke_theorem_2002|friesecke_hierarchy_2006|schmidt_minimal_2007|schmidt_plate_2007>
     we use a Taylor expansion of the energy around the identity (which allows
@@ -2061,9 +2052,9 @@
       Notice that the energy is not affected by this change. We will not
       relabel the sequence, but use again <math|y<rsup|h>> for these new
       functions. Then, there exist rotations
-      <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>> (extended as
-      0 to <math|\<Omega\><rsub|1>> outside
-      <math|<around*|{|0|}>\<times\>\<omega\>>) which approximate
+      <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>> (extended
+      constantly along <math|x<rsub|3>> to all of <math|\<Omega\><rsub|1>>
+      outside <math|<around*|{|0|}>\<times\>\<omega\>>) which approximate
       <math|\<nabla\><rsub|h> y<rsup|h>> in
       <math|L<rsup|2><around*|(|\<Omega\><rsub|1>|)>> and are close to the
       identity, as required for the identification of the limiting strain in
@@ -2093,7 +2084,7 @@
         <tformat|<table|<row|<cell|W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
         y<rsup|h>|)>>|<cell|=>|<cell|W<rsup|h><around*|(|x<rsub|3>,<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
         y<rsup|h>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
-        y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*<wide|B|~><rsup|h><around*|(|x<rsub|3>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*A<rsup|h>|)>,>>>>
+        y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*<wide|B|~><rsup|h><around*|(|x<rsub|3>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*A<rsup|h>|)>,<eq-number><label|eq:Ah-introduced>>>>>
       </eqnarray*>
 
       where we have set
@@ -2113,11 +2104,11 @@
       <around*|(|I+h<rsup|\<alpha\>-1>*A<rsup|h>,SO<around*|(|3|)>|)>>. We
       achieve this by multiplying with a cutoff function
       <math|<value|chi*><rsup|h>>, defined as the characteristic function of
-      the \Pgood sets\Q <math|<around*|{|x\<in\>\<Omega\><rsub|1>:<around*|\||G<rsup|h>|\|>\<leqslant\>h<rsup|<frac*|-1|2>>|}>>.
+      the \Pgood set\Q <math|<around*|{|x\<in\>\<Omega\><rsub|1>:<around*|\||G<rsup|h>|\|>\<leqslant\>h<rsup|<frac*|-1|2>>|}>>.
       Here we have:
 
       <\equation*>
-        h<rsup|<frac*|1|2>>\<gtr\>h<rsup|\<alpha\>-<frac*|3|2>>\<geqslant\><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>=<value|chi*><rsup|h>*<around*|\||<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
+        h<rsup|<frac*|1|2>>\<gg\>h<rsup|\<alpha\>-<frac*|3|2>>\<geqslant\><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>=<value|chi*><rsup|h>*<around*|\||<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
         y<rsup|h>-I|\|>=<value|chi*><rsup|h>*<around*|\||\<nabla\><rsub|h>
         y<rsup|h>-R<rsup|h>|\|>,
       </equation*>
@@ -2127,10 +2118,10 @@
       y<rsup|h>|\|>\<leqslant\>C.> Consequently, since the
       <math|<wide|B|~><rsup|h>> are uniformly bounded as well:
 
-      <\equation*>
-        <label|eq:est-hA><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*A<rsup|h>|\|>=<value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>+h<rsup|\<alpha\>-1>*<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
-        y<rsup|h>*<wide|B|~><rsup|h>|\|>\<leqslant\><value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>+C=o<around*|(|h<rsup|<frac*|1|2>>|)>,
-      </equation*>
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*A<rsup|h>|\|>>|<cell|=>|<cell|<value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>+h<rsup|\<alpha\>-1>*<around*|(|R<rsup|h>|)><rsup|\<top\>>*\<nabla\><rsub|h>
+        y<rsup|h>*<wide|B|~><rsup|h>|\|>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<value|chi*><rsup|h>*<around*|\||h<rsup|\<alpha\>-1>*G<rsup|h>|\|>+\<cal-O\><around*|(|h<rsup|\<alpha\>-1>|)>>>|<row|<cell|>|<cell|=>|<cell|o<around*|(|h<rsup|<frac*|1|2>>|)>,<eq-number><label|eq:est-hA>>>>>
+      </eqnarray*>
 
       and then
 
@@ -2153,7 +2144,7 @@
       measure in <math|\<Omega\><rsub|1>> (we say that the
       <math|<value|chi*><rsup|h>> <em|converge in the Mackey topology> to 1,
       see Appendix <reference|sec:mackey>. Indeed
-      <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-\<varepsilon\>>|}>|\|>\<rightarrow\>0<text|
+      <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-1/2>|}>|\|>\<rightarrow\>0<text|
       as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C>
       uniformly. Consequently (Lemma <reference|lem:using-mackey-convergence>)
       we have
@@ -2201,7 +2192,7 @@
         W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>=<frac|1|2>*Q<rsub|3><around*|(|x<rsub|3>,h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>+\<eta\><rsup|h><around*|(|x<rsub|3>,h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>A<rsup|h>|)>,
       </equation*>
 
-      where <math|\<eta\><rsup|h><around*|(|x<rsub|3>,h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>\<in\>o<around*|(|h<rsup|2*\<alpha\>-2><around*|\||<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>|)>>
+      where <math|\<eta\><rsup|h><around*|(|x<rsub|3>,h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>=o<around*|(|h<rsup|2*\<alpha\>-2><around*|\||<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>|)>>
       represents the higher order terms. Defining the uniform bound
 
       <\equation*>
@@ -2217,9 +2208,8 @@
       obtain the estimate:
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<space|5em><frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,<value|chi*><rsup|h>*\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>><frac|h<rsup|\<beta\>>|2>*Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>-\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>-<frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x.<eq-number><label|eq:first-est>>>>>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<space|1.5em><frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|<application-space|1em>>|<cell|<above|\<geqslant\>|<eqref|eq:Ah-introduced>>>|<cell|<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,I+<value|chi*><rsup|h>*h<rsup|\<alpha\>-1>*A<rsup|h>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>><frac|h<rsup|2*\<alpha\>-2>|2>*Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>-\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>-<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x.<eq-number><label|eq:first-est>>>>>
       </eqnarray*>
     </step>
 
@@ -2233,7 +2223,7 @@
       to obtain the bound (uniform over <math|\<Omega\><rsub|1>>):
 
       <\equation*>
-        <frac|\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>>\<leqslant\><below|sup|<around*|\||s|\|>\<leqslant\>h<rsup|<frac*|1|2>>>
+        <frac|\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>>\<leqslant\><below|sup|<around*|\||s|\|>\<leqslant\>h<rsup|1/2>>
         <frac|\<omega\><around*|(|s|)>|s<rsup|2>>\<longrightarrow\>0<text| as
         >h\<rightarrow\>0.
       </equation*>
@@ -2242,13 +2232,14 @@
       <math|L<rsup|2>>, we have <math|<around*|\<\|\|\>|<value|chi*><rsup|h>*A<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>><rsup|2>\<leqslant\>C>
       and
 
-      <\equation*>
-        <frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x=<big|int><rsub|\<Omega\><rsub|1>><frac|\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>>*<wide*|<frac|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>|h<rsup|2*\<alpha\>-2>>|\<wide-squnderbrace\>><rsub|<text|unif.
-        bded.>>*\<mathd\>x <below|\<longrightarrow\>|h\<rightarrow\>0> 0.
-      </equation*>
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>*\<mathd\>x>|<cell|=>|<cell|<big|int><rsub|\<Omega\><rsub|1>><frac|\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|>|)>|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>>*<frac|<around*|\||h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>|h<rsup|2*\<alpha\>-2>>*\<mathd\>x>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<below|sup|<around*|\||s|\|>\<leqslant\>h<rsup|1/2>>
+        <frac|\<omega\><around*|(|s|)>|s<rsup|2>><wide*|<big|int><rsub|\<Omega\><rsub|1>><around*|\||<value|chi*><rsup|h>*A<rsup|h>|\|><rsup|2>*\<mathd\>x|\<wide-squnderbrace\>><rsub|<text|uniformly
+        bded.>>\<longrightarrow\>0>>>>
+      </eqnarray*>
 
-      Taking the <math|lim inf> at both sides of <eqref|eq:first-est> we
-      have:
+      <text| as ><math|h\<rightarrow\>0>. Taking the <math|lim inf> at both
+      sides of <eqref|eq:first-est> we have:
 
       <\eqnarray*>
         <tformat|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<space|5em><below|linf|h\<rightarrow\>0>
@@ -2277,9 +2268,14 @@
       <\eqnarray*>
         <tformat|<table|<row|<cell|<below|linf|h\<rightarrow\>0>
         <frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)>+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
-        G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>.>>>>
+        y<rsup|h>|)>*\<mathd\>x>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|3em><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2><around*|(|sym
+        G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>,>>>>
       </eqnarray*>
+
+      where <math|<wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2>>
+      is <math|<wide|Q|\<wide-bar\>><rsub|2>> for <math|\<alpha\>\<gtr\>3>
+      and <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> if
+      <math|\<alpha\>=3>.
 
       <strong|If <math|\<alpha\>\<in\><around*|(|2,3|)>>>, then <math|sym
       G<rsub|0>> is unknown, so we must further relax the integrand. With the
@@ -2344,9 +2340,10 @@
       v+<wide|B|\<check\>><rsub|s>|)>\<leqslant\><big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,x<rsub|3>*\<nabla\><rsup|2>
       v|)>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
       v|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
-      v|\<\|\|\>><rsub|2,2,\<omega\>>>, where we extended <math|v> by zero
-      outside <math|\<omega\>> and used the assumption that <math|Q<rsub|3>>
-      is bounded uniformly in <math|x<rsub|3>> together with Proposition
+      v|\<\|\|\>><rsub|2,2,\<omega\>>>, where we extended <math|v>
+      <todo|<strike-through|by zero>> outside <math|\<omega\>> and used the
+      assumption that <math|Q<rsub|3>> is bounded uniformly in
+      <math|x<rsub|3>> together with Proposition
       <reference|pro:elementary-quadratic-forms>.
 
       By Theorem <reference|thm:density-singular-hessian> the set
@@ -3738,9 +3735,8 @@
       u<text|<space|1em>in >L<rsup|2><text| as >\<theta\>\<downarrow\>0.
     </equation*>
 
-    <todo|check>The functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
-    is a <math|\<Gamma\>>-limit under weak convergence, so it is w.s.l.s.c.
-    and:
+    The functional <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>> is a
+    <math|\<Gamma\>>-limit under weak convergence, so it is w.s.l.s.c. and:
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
@@ -4179,29 +4175,31 @@
   minimisers for the lower range <math|\<alpha\>\<in\><around*|(|2,4|)>> of
   scalings in Theorem <reference|thm:lki-minimizers> and for the upper range
   <math|\<alpha\>\<gtr\>4> in Theorem <reference|thm:lvk-minimisers>. The
-  results indicate that the characteristic shapes are roughly cylinders and
-  paraboloids respectively. Together with the interpolating property of the
-  regime <math|\<alpha\>=4> from Section <reference|sec:gamma-convergence-interpolation>
-  this leads us to conjecture that minimisers in this regime will experience
-  a stark qualitative change for some critical value
-  <math|\<theta\><rsub|c>\<gtr\>0> of the parameter. Second, we take some
-  first steps investigating in this direction with proofs of existence,
-  uniqueness and global minimisation for small values of <math|\<theta\>> in
-  Section <reference|sec:structure-minimisers-interpolating>.
+  results indicate that the characteristic shapes are roughly (infinitesimal)
+  cylinders and paraboloids respectively. Together with the interpolating
+  property of the regime <math|\<alpha\>=4> from Section
+  <reference|sec:gamma-convergence-interpolation> this leads us to conjecture
+  that minimisers in this regime will experience a stark qualitative change
+  for some critical (order of) magnitude <math|\<theta\><rsub|c>\<gtr\>0> of
+  the parameter. Second, we take some first steps investigating in this
+  direction with proofs of existence, uniqueness and global minimisation for
+  small values of <math|\<theta\>> in Section
+  <reference|sec:structure-minimisers-interpolating>.
 
   <section|Optimal configurations in the linearised regimes>
 
   This first section contains the proofs of the following two theorems.
 
   <\theorem>
-    <label|thm:lki-minimizers>The minimisers of
-    <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> are of the form
+    <label|thm:lki-minimizers>Up to the addition of an affine transformation,
+    the minimisers of <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> are of
+    the form
 
     <\equation*>
-      v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*F*x+g\<cdot\>x+c,
+      v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*F*x,
     </equation*>
 
-    where <math|g\<in\>\<bbb-R\><rsup|2>,c\<in\>\<bbb-R\>> are arbitrary,
+    where
 
     <\equation*>
       F\<in\>\<cal-N\>\<assign\>argmin <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
@@ -4217,11 +4215,14 @@
     <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>> are of the form
 
     <\equation*>
-      u<around*|(|x<rprime|'>|)>=F*x+b<text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*G*x+g\<cdot\>x+c,
+      u<around*|(|x<rprime|'>|)>=F<rsub|0>*x<text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*G<rsub|0>*x,
     </equation*>
 
-    where <math|F,G\<in\>\<bbb-R\><rsup|2\<times\>2>,g\<in\>\<bbb-R\><rsup|2>,c\<in\>\<bbb-R\><rsup|2>>
-    are arbitrary.
+    where <math|F<rsub|0>,G<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>> are
+    constants depending on <math|Q<rsub|2>> and <math|B> explicitly computed
+    in Proposition <reference|pro:representation-q2bar>.The in-plane
+    displacements are only determined up to the addition of an infinitesimal
+    rotation and the out-of-plane up to an affine transformation.
   </theorem>
 
   We start with <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and,
@@ -4567,40 +4568,129 @@
     <math|\<omega\>>.
   </render-proof>
 
-  Jumping now to the regime <math|\<alpha\>\<gtr\>3>, we have a much more
-  straighforward proof because we do not have the dificulties in the
-  characterisation of the set <math|\<cal-N\>> that we have above:
+  Jumping now to the regime <math|\<alpha\>\<gtr\>3>, we proceed first to
+  compute a simpler representation of the effective quadratic form where the
+  misfit is absorbed into a constant.
 
-  <\render-proof|Proof of Theorem <reference|thm:lvk-minimisers>>
-    Note that we always have:
+  <\proposition>
+    <label|pro:representation-q2bar>Let <math|\<alpha\>\<gtr\>3> and
+    <math|<wide|Q|\<wide-bar\>><rsub|2>> be given as in <eqref|def:Q-bar>:
+
+    <\equation*>
+      <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
+    </equation*>
+
+    There are explicitly computable constants
+    <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> and
+    <math|c<rsub|0>\<in\>\<bbb-R\>> depending on <math|B> and
+    <math|Q<rsub|2>>, such that
+
+    <\equation*>
+      <wide|Q|\<wide-bar\>><rsub|2><around*|(|E-E<rsub|0>,F-F<rsub|0>|)>=<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F|)>+c<rsub|0>.
+    </equation*>
+  </proposition>
+
+  <\proof>
+    Suppose first that one can compute <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsup|2,2><rsub|sym>>
+    such that the following orthogonality conditions hold
+
+    <\equation>
+      <label|eq:orth-qbar2-x><choice|<tformat|<table|<row|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|[|t;<wide|B|\<check\>><around*|(|t|)>-E<rsub|0>-t*F<rsub|0>,X|]>*\<mathd\>t=0,>>|<row|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|[|t;<wide|B|\<check\>><around*|(|t|)>-E<rsub|0>-t*F<rsub|0>,t*X|]>*\<mathd\>t=0,>>>>><text|for
+      all >X\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>.
+    </equation>
+
+    If this is the case, then we can expand the products and after some
+    computations arrive at the conclusion:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
-      u-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><below|min|E,F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,E-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|<around*|\||\<omega\>|\|>|2>*q,>>>>
+      <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E-E<rsub|0>,F-F<rsub|0>|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E-E<rsub|0>+t*<around*|(|F-F<rsub|0>|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|<above|=|<eqref|eq:orth-qbar2-x>>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F|)>*\<mathd\>t+c<rsub|0>,>>>>
     </eqnarray*>
 
-    for some real number <math|q\<geqslant\>0>. Write
+    with <math|c<rsub|0>=><math|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>><math|Q<rsub|2><around*|(|t,<wide|B|\<check\>><around*|(|t|)>-E<rsub|0>-t*F<rsub|0>|)>*\<mathd\>t>.
+
+    It remains to prove the conditions <eqref|eq:orth-qbar2-x>. In order to
+    do this we use the moments of <math|M> as in Lemma
+    <reference|lem:momenta-of-M>, as well as the vectors
+    <math|b<rsub|0>,b<rsub|1>>, the scalar <math|\<beta\>> and the
+    identifications <eqref|eq:identification-matrix-vector> in the proof of
+    Proposition <reference|pro:effective-q2bar>. With these we can write e.g.
+    <math|Q<rsub|2><around*|[|t;X,Y|]>=x<rsup|\<top\>>*M<around*|(|t|)>*y>.
+    The equations <eqref|eq:orth-qbar2-x> then read
 
     <\equation*>
-      <around*|(|E<rsup|\<star\>>,F<rsup|\<star\>>|)>\<assign\><below|argmin|E,F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-      <big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E-t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
+      <choice|<tformat|<table|<row|<cell|x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*<around*|(|b<around*|(|t|)>-e<rsub|0>-t*f<rsub|0>|)>*\<mathd\>t=0,>>|<row|<cell|x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*<around*|(|b<around*|(|t|)>-e<rsub|0>-t*f<rsub|0>|)>*\<mathd\>t=0,>>>>><text|for
+      all >x\<in\>\<bbb-R\><rsup|3>,
     </equation*>
 
-    With these (constant) matrices, define the two functions
+    which is to say that the integrals themselves vanish. Distributing the
+    product and rearranging, this means for the first equation
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|0>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*e<rsub|0>-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*\<mathd\>t*f<rsub|0>>>|<row|<cell|>|<cell|=>|<cell|b<rsub|1>-M<rsub|0>*e<rsub|0>-M<rsub|1>*f<rsub|0>>>>>
+    </eqnarray*>
+
+    or (with Lemma <reference|lem:momenta-of-M>)
 
     <\equation*>
-      u<around*|(|x<rprime|'>|)>\<assign\>E<rsup|\<star\>>*x<rprime|'>+e<text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>\<assign\><frac|1|2>*x<rprime|'><rsup|\<top\>>F<rsup|\<star\>>*x<rprime|'>+f\<cdot\>x<rprime|'>+c,
+      e<rsub|0>=M<rsub|0><rsup|-1>*b<rsub|1>-M<rsub|0><rsup|-1>*M<rsub|1>*f<rsub|0>.
     </equation*>
 
-    which by construction attain the minimal energy
+    For the second equation we have
 
     <\equation*>
-      \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<frac|<around*|\||\<omega\>|\|>|2>*q.
+      0=b<rsub|2>-M<rsub|1>*e<rsub|0>-M<rsub|2>*f<rsub|0>
     </equation*>
 
-    Because we have minimised pointwise, any other minimiser must agree with
-    <math|u,v> a.e. and the proof is complete.
+    and plugging in the value of <math|e<rsub|0>> and
+    <math|M<rsup|\<ast\>>=M<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>>:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|0>|<cell|=>|<cell|b<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>*b<rsub|1>+M<rsub|1>*M<rsub|0><rsup|-1>*M<rsub|1>*f<rsub|0>-M<rsub|2>*f<rsub|0>>>|<row|<cell|>|<cell|=>|<cell|b<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>*b<rsub|1>-M<rsup|\<ast\>>*f<rsub|0>.>>>>
+    </eqnarray*>
+
+    Again with Lemma <reference|lem:momenta-of-M> we can solve for
+    <math|f<rsub|0>>:
+
+    <\equation*>
+      f<rsub|0>=<around*|(|M<rsup|\<ast\>>|)><rsup|-1>*<around*|(|b<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>*b<rsub|1>|)>
+    </equation*>
+
+    and consequently for <math|e<rsub|0>>, concluding the proof.
+  </proof>
+
+  Theorem <reference|thm:lvk-minimisers> is now an inmediate consequence of
+  the previous proposition:
+
+  <\render-proof|Proof of Theorem <reference|thm:lvk-minimisers>>
+    Let <math|u,u<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    and <math|v,v<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>|)>> choosing
+    <math|u<rsub|0>,v<rsub|0>> such that <math|<value|grs>u<rsub|0>=-E<rsub|0>>
+    and <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>> for the matrices
+    <math|E<rsub|0>> and <math|F<rsub|0>> of Proposition
+    <reference|pro:representation-q2bar>. Then
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u+u<rsub|0>,v+v<rsub|0>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
+      u-E<rsub|0>,-\<nabla\><rsup|2>v-F<rsub|0>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
+      u-E<rsub|0>,-\<nabla\><rsup|2>v-F<rsub|0>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F|)>*\<mathd\>t*\<mathd\>x<rprime|'>+<wide|c|~><rsub|0>,>>|<row|<cell|>|<cell|=>|<cell|\<cal-I\><rsup|B\<equiv\>0><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>+<wide|c|~><rsub|0>,>>>>
+    </eqnarray*>
+
+    where <math|\<cal-I\><rsup|B\<equiv\>0><rsub|l\<nospace\>v\<nospace\>K>>
+    denotes <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>> with constant
+    zero internal misfit <math|B\<equiv\>0>.
+
+    We can drop the constant <math|<wide|c|~><rsub|0>> for minimisation and
+    rewrite the previous computation as
+
+    <\equation*>
+      0\<leqslant\>inf \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=inf
+      \<cal-I\><rsup|B\<equiv\>0><rsub|l\<nospace\>v\<nospace\>K><around*|(|u-u<rsub|0>,v-v<rsub|0>|)>,
+    </equation*>
+
+    and this quantity is zero exactly when <math|<grs>u=<grs>u<rsub|0>> (i.e
+    <math|u=u<rsub|0>> modulo infinitesimal rotations) and
+    <math|\<nabla\><rsup|2>v=\<nabla\><rsup|2>v<rsub|0>> (i.e.
+    <math|v=v<rsub|0>> modulo affine transformations).
   </render-proof>
 
   <section|The structure of minimisers for
@@ -5941,7 +6031,7 @@
     not faster than <math|\<varepsilon\><rsup|-2>>.<\footnote>
       <todo|Additionally, it is known that the condition number of elliptic
       problems grows as <math|\<varepsilon\><rsup|-2>>. Our problem is 4th
-      order, then conjuecture: <math|\<varepsilon\><rsup|-2>> scaling won't
+      order, then conjecture: <math|\<varepsilon\><rsup|-2>> scaling won't
       kill the condition number.>
     </footnote>
 
@@ -9605,9 +9695,9 @@
     </equation>
 
     there exist rotations <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
-    (extended as 0 to <math|\<Omega\><rsub|1>> outside
-    <math|<around*|{|0|}>\<times\>\<omega\>>) approximating
-    <math|\<nabla\><rsub|h> <wide|y|~><rsup|h>> in
+    (extended constantly along <math|x<rsub|3>> to all of
+    <math|\<Omega\><rsub|1>> outside <math|<around*|{|0|}>\<times\>\<omega\>>)
+    approximating <math|\<nabla\><rsub|h> <wide|y|~><rsup|h>> in
     <math|L<rsup|2><around*|(|\<Omega\><rsub|1>|)>>. Quantitatively:
 
     <\equation*>
@@ -9664,9 +9754,9 @@
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> be a sequence in <math|Y>
     which <math|P<rsup|h>>-converges to <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>>
     in the sense of Theorem <reference|thm:gamma-hierarchy> and
-    <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>> (extended as 0
-    to <math|\<Omega\><rsub|1>> outside <math|<around*|{|0|}>\<times\>\<omega\>>)
-    such that
+    <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>> (extended
+    constantly along <math|x<rsub|3>> to all of <math|\<Omega\><rsub|1>>
+    outside <math|<around*|{|0|}>\<times\>\<omega\>>) such that
 
     <equation-lab|<label|eq:ident-strain-cond-Rh><around*|\<\|\|\>|\<nabla\><rsub|h>
     y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C*h<rsup|\<alpha\>-1>|<math|\<star\>>>
