@@ -628,7 +628,7 @@
     </cell>|<cell|<pageref|auto-93>>>>>>
   </table-of-contents>
 
-  <chapter|Lower dimensional models in elasticity>
+  <chapter|Lower dimensional models in elasticity><label|chap:lower>
 
   With the purpose of fixing notation and nomenclature, we begin by quickly
   reviewing some fundamental notions in elasticity.<\footnote>
@@ -1440,10 +1440,13 @@
     Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>.
   </equation*>
 
-  For each <dfn|scaling>
+  For each <dfn|scaling><\footnote>
+    In the notation of Chapter <reference|chap:lower> we have
+    <math|\<beta\>=2*\<alpha\>-2> .
+  </footnote>
 
   <\equation*>
-    \<alpha\>\<in\><around*|(|2,\<infty\>|)>,<text|<space|1em>>\<beta\>=2*\<alpha\>-2,
+    \<alpha\>\<in\><around*|(|2,\<infty\>|)>,
   </equation*>
 
   and for all deformations <math|y\<in\>Y>, define the <dfn|scaled elastic
@@ -1467,28 +1470,36 @@
     y<around*|(|x|)>|)>*\<mathd\>x,
   </equation>
 
-  where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>
+  where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)><rsup|\<top\>>>
   is the gradient operator resulting after the change of coordinates
-  described in Section <reference|sec:previous-work>. The energy density is
-  given by
+  described in Section <reference|sec:previous-work>. For the sake of
+  conciseness, we will present most results below for all scalings
+  simultaneously, adding the parameter <math|\<alpha\>> to much of the
+  notation. The energy density is given by
 
   <\equation>
     <label|eq:stored-energy-density>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
   </equation>
 
-  For the sake of conciseness, we will present most results below for all
-  scalings simultaneously, adding the parameter <math|\<alpha\>> to much of
-  the notation. Here <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
+  where <math|B<rsup|h>:<around*|(|<frac*|-1|2>,<frac*|1|2>|)>\<rightarrow\>\<bbb-R\><rsup|3\<times\>3>>
   describes the <dfn|internal misfit> and <math|W<rsub|0>> the stored energy
-  density of the reference configuration. Note that for the choice
-  <math|h<rsup|\<alpha\>-1>> for the scaling of the misfit, the fact that in
-  the end it will be scaled quadratically forces the choice of a scaling of
-  <math|h<rsup|-2*<around*|(|\<alpha\>-1|)>>> for the energy, since otherwise
-  one would compute trivial (vanishing or infinite) energies in the limits.
-  This will become apparent in the computation of the lower bounds in Theorem
-  <reference|thm:lower-bound>. Our assumptions for <math|B<rsup|h>> and
-  <math|W<rsub|0>> are those of <cite-detail|schmidt_plate_2007|Assumption
-  1.1>
+  density of the reference configuration. In the regime <math|\<alpha\>=3> we
+  will include an additional parameter <math|\<theta\>\<gtr\>0> controlling
+  further the amount of misfit in the model:
+
+  <\equation*>
+    W<rsub|\<alpha\>=3><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|2>*<sqrt|\<theta\>>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>
+  </equation*>
+
+  and write <math|<wide|B|~><rsup|h>=<sqrt|\<theta\>>*B<rsup|h>>. Note that
+  for the choice <math|h<rsup|\<alpha\>-1>> for the scaling of the misfit,
+  the fact that in the limit it will be again scaled quadratically forces the
+  choice of a scaling of <math|h<rsup|-2*<around*|(|\<alpha\>-1|)>>> for the
+  energy, since otherwise one would compute trivial (vanishing or infinite)
+  energies in the limits. This will become apparent in the computation of the
+  lower bounds in Theorem <reference|thm:lower-bound>. Our assumptions for
+  <math|B<rsup|h>> and <math|W<rsub|0>> are those of
+  <cite-detail|schmidt_plate_2007|Assumption 1.1>
 
   <\assumptions>
     <label|main-assumptions>
@@ -1611,15 +1622,14 @@
     <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
 
-  For the case <math|\<alpha\>=3>, we include an additional scaling
-  parametrised by <math|\<theta\>\<gtr\>0>:
+  For the case <math|\<alpha\>=3>, we include as announced an additional
+  parameter <math|\<theta\>\<gtr\>0>:
 
   <\equation>
     <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t
   </equation>
 
-  and sometimes write <math|<wide|B|~>=<sqrt|\<theta\>>*B>. <todo|rationale
-  behind this scaling parameter>
+  and later write <math|<wide|B|~>=<sqrt|\<theta\>>*B>.
 
   <\remark>
     <label|rem:integrability-effective-forms>Note that
@@ -2025,9 +2035,8 @@
   </theorem>
 
   <\proof>
-    As in <eqref|eq:def-curly-B> we define
-    <math|<wide|B|~><rsup|h>\<assign\><sqrt|\<theta\>>*B<rsup|h>> and
-    <math|<wide|B|~>=<sqrt|\<theta\>>*B>, otherwise
+    If <math|\<alpha\>=3>, we define <math|<wide|B|~><rsup|h>\<assign\><sqrt|\<theta\>>*B<rsup|h>>
+    and <math|<wide|B|~>=<sqrt|\<theta\>>*B>, otherwise
     <math|<wide|B|~>\<assign\>B> and <math|<wide|B|~><rsup|h>\<assign\>B<rsup|h>>.
     Following closely the techniques in <cite|friesecke_theorem_2002|friesecke_hierarchy_2006|schmidt_minimal_2007|schmidt_plate_2007>
     we use a Taylor expansion of the energy around the identity (which allows
@@ -2242,11 +2251,11 @@
       sides of <eqref|eq:first-est> we have:
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<space|5em><below|linf|h\<rightarrow\>0>
-        <frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+        <tformat|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<application-space|5em><below|linf|h\<rightarrow\>0>
+        <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
         y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<below|linf
-        |h\<rightarrow\>0> <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>*\<mathd\>x-<below|lim|h\<rightarrow\>0>
-        <frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*A<rsup|h>|\|>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,G+<wide|B|~>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|)>*\<mathd\>x,>>>>
+        |h\<rightarrow\>0> <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<value|chi*><rsup|h>*A<rsup|h>|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>-<below|lim|h\<rightarrow\>0>
+        <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>\<omega\><around*|(|<around*|\||h<rsup|\<alpha\>-1>*A<rsup|h>|\|>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,G+<wide|B|~>|)>*\<mathd\>x>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|)>*\<mathd\>x,>>>>
       </eqnarray*>
 
       where the last estimate follows trivially from the definition of
@@ -2266,9 +2275,9 @@
       on antisymmetric matrices to obtain
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<below|linf|h\<rightarrow\>0>
-        <frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|3em><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2><around*|(|sym
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|5em><below|linf|h\<rightarrow\>0>
+        <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<application-space|1em>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2><around*|(|sym
         G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>,>>>>
       </eqnarray*>
 
@@ -10211,8 +10220,12 @@
   <math|so<around*|(|n|)>> The set of real <math|n\<times\>n> antisymmetric
   matrices.
 
+  <math|\<nabla\>f=<around*|(|\<partial\><rsub|1>f,\<partial\><rsub|2>f,\<partial\><rsub|3>f|)><rsup|\<top\>>>,
+  a column vector, for <math|f:\<bbb-R\><rsup|3>\<rightarrow\>\<bbb-R\>>.\ 
+
   <math|<around*|(|\<nabla\>y|)><rsub|i\<nocomma\>j>=y<rsub|i,j>=\<partial\><rsub|j>
-  y<rsub|i>,i,j\<in\><around*|{|1,2,3|}>> for any
+  y<rsub|i>,i,j\<in\><around*|{|1,2,3|}>>, each row
+  <math|\<nabla\><rsup|\<top\>>y<rsub|i>>, if
   <math|y:\<bbb-R\><rsup|3>\<rightarrow\>\<bbb-R\><rsup|3>>.
 
   <math|<around*|(|\<nabla\><rprime|'>y|)><rsub|\<rho\>\<nocomma\>\<tau\>>=y<rsub|\<rho\>,\<tau\>>,\<rho\>,\<tau\>\<in\><around*|{|1,2|}>>
@@ -10245,7 +10258,7 @@
   the standard basis vectors.
 
   <math|<wide|\<nabla\>|^>v\<assign\><around*|(|\<partial\><rsub|1>
-  v,\<partial\><rsub|2> v,0|)>\<in\>\<bbb-R\><rsup|3>> for
+  v,\<partial\><rsub|2> v,0|)><rsup|\<top\>>\<in\>\<bbb-R\><rsup|3>> for
   <math|v:\<omega\>\<subset\>\<bbb-R\><rsup|2>\<rightarrow\>\<bbb-R\>>.
 
   <math|<wide|B|\<check\>>\<in\>\<bbb-R\><rsup|2\<times\>2>> is the matrix
