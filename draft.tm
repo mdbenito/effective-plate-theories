@@ -2151,7 +2151,7 @@
       <math|<around*|(|<value|chi*><rsup|h>|)><rsub|h\<gtr\>0>> is
       essentially bounded and <math|<value|chi*><rsup|h>\<rightarrow\>1> in
       measure in <math|\<Omega\><rsub|1>> (we say that the
-      <math|<value|chi*><rsup|h>> <em|converge in the Mackey topology> to 1,
+      <math|<value|chi*><rsup|h>> <em|converge boundedly in measure> to 1,
       see Appendix <reference|sec:mackey>. Indeed
       <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-1/2>|}>|\|>\<rightarrow\>0<text|
       as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C>
@@ -2303,7 +2303,7 @@
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
     regime>Let <math|\<alpha\>\<in\><around*|(|2,3|)>>,
-    <math|v\<in\>X<rsub|\<alpha\>>\<assign\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    <math|v\<in\>X<rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>|)>>
     and
 
     <\equation*>
@@ -2315,7 +2315,7 @@
     <math|P<rsup|h><rsub|\<alpha\>>>-converges to <math|v> such that
 
     <\equation*>
-      <below|lim|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)><rsup|>,
+      <below|lsup|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<leqslant\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)><rsup|>,
     </equation*>
 
     with <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> defined as in
@@ -2341,20 +2341,8 @@
 
     <\step|Setup and recovery sequence>
       The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is
-      continuous on <math|W<rsup|2,2><around*|(|\<omega\>|)>> and in
-      particular on <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>.
-      To see this we may take <math|<wide|B|\<check\>><rsub|s>> as one of the
-      functions over which <math|Q<rsub|2>> is minimised to have
-      <math|<around*|\||\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>|\|>\<leqslant\><big|int><rsub|\<omega\>><big|int><rsub|I>Q<rsub|2><around*|(|x<rsub|3>,-<wide|B|\<check\>><rsub|s>-x<rsub|3>*\<nabla\><rsup|2>
-      v+<wide|B|\<check\>><rsub|s>|)>\<leqslant\><big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,x<rsub|3>*\<nabla\><rsup|2>
-      v|)>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
-      v|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>M*<around*|\<\|\|\>|\<nabla\><rsup|2>
-      v|\<\|\|\>><rsub|2,2,\<omega\>>>, where we extended <math|v>
-      <todo|<strike-through|by zero>> outside <math|\<omega\>> and used the
-      assumption that <math|Q<rsub|3>> is bounded uniformly in
-      <math|x<rsub|3>> together with Proposition
-      <reference|pro:elementary-quadratic-forms>.
-
+      continuous on <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>
+      by the continuity of <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>>.
       By Theorem <reference|thm:density-singular-hessian> the set
       <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
       is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h>>.
@@ -2362,16 +2350,12 @@
       is enough to construct the recovery maps <math|Q<rsup|h>> on this set.
       Take then a smooth function <math|v> with singular Hessian. Because
       <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>C>,
-      setting <math|v<rsub|\<varepsilon\>>\<assign\>\<varepsilon\>*v>, for
-      <math|\<varepsilon\>> small enough, there exist by
+      for <math|\<varepsilon\>> small enough there exist by
       <cite-detail|friesecke_hierarchy_2006|Theorem 7> displacements
       <math|u<rsub|\<varepsilon\>>:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>>
-      in <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such
-      that the deformations<\footnote>
-        Actually, <math|det \<nabla\>u<rsub|\<varepsilon\>>=0>, so for
-        Lipschitz domains <math|u<rsub|\<varepsilon\>>\<in\>C<rsup|1><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>>,
-        cf. <cite-detail|friesecke_hierarchy_2006|Ÿ8>.
-      </footnote>
+      in <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> with
+      <math|<around*|\<\|\|\>|u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C*\<varepsilon\><rsup|2>>
+      such that the deformations
 
       <\equation*>
         <wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>\<assign\><matrix|<tformat|<table|<row|<cell|x<rprime|'>+\<varepsilon\><rsup|2>*u<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>>>|<row|<cell|\<varepsilon\>*v<around*|(|x<rprime|'>|)>>>>>>
@@ -2381,36 +2365,43 @@
       where
 
       <\equation*>
-        \<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>=<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<table|<row|<cell|I<rsub|2>>|<cell|>>|<row|<cell|0>|<cell|0>>>>>+\<varepsilon\>*<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|2|1|1|cell-row-span|1>|<cwith|2|2|1|1|cell-col-span|2>|<table|<row|<cell|O<rsub|2>>|<cell|>>|<row|<cell|\<nabla\><rsup|\<top\>>v>|<cell|>>>>>+\<varepsilon\><rsup|2>*<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<table|<row|<cell|\<nabla\>u<rsub|\<varepsilon\>>>|<cell|>>|<row|<cell|0>|<cell|0>>>>>\<in\>\<bbb-R\><rsup|3\<times\>2>,
+        \<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>=<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<table|<row|<cell|I<rsub|2>>|<cell|>>|<row|<cell|0>|<cell|0>>>>>+\<varepsilon\>*<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|2|1|1|cell-row-span|1>|<cwith|2|2|1|1|cell-col-span|2>|<table|<row|<cell|0<rsub|2>>|<cell|>>|<row|<cell|\<nabla\><rsup|\<top\>>v>|<cell|>>>>>+\<varepsilon\><rsup|2>*<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<table|<row|<cell|\<nabla\>u<rsub|\<varepsilon\>>>|<cell|>>|<row|<cell|0>|<cell|0>>>>>\<in\>\<bbb-R\><rsup|3\<times\>2>.
       </equation*>
 
-      and the normals
+      Additionally the following normal vectors are unitary in
+      <math|\<bbb-R\><rsup|3>>:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>,1><around*|(|x<rprime|'>|)>\<wedge\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>,2><around*|(|x<rprime|'>|)>>>|<row|<cell|>|<cell|=>|<cell|-\<varepsilon\>*<matrix|<tformat|<table|<row|<cell|\<nabla\>v>>|<row|<cell|0>>>>>+<matrix|<tformat|<table|<row|<cell|\<varepsilon\><rsup|3>*\<nabla\>u<rsub|\<varepsilon\>\<nocomma\>2>\<cdot\><around*|(|v<rsub|,2>,-v<rsub|,1>|)>>>|<row|<cell|\<varepsilon\><rsup|3>*\<nabla\>u<rsub|\<varepsilon\>\<nocomma\>1>\<cdot\><around*|(|v<rsub|,1>,-v<rsub|,2>|)>>>|<row|<cell|1+\<varepsilon\><rsup|2>*tr
         \<nabla\>u<rsub|\<varepsilon\>>+\<varepsilon\><rsup|4>*det
-        \<nabla\>u<rsub|\<varepsilon\>>>>>>>>>|<row|<cell|>|<cell|=>|<cell|e<rsub|3>-\<varepsilon\>*<wide|\<nabla\>|^>v+\<cal-O\><around*|(|\<varepsilon\><rsup|2>|)>>>>>
+        \<nabla\>u<rsub|\<varepsilon\>>>>>>>>>|<row|<cell|>|<cell|=>|<cell|e<rsub|3>-\<varepsilon\>*<wide|\<nabla\>|^>v<around*|(|x<rprime|'>|)>+r<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>,>>>>
       </eqnarray*>
 
-      are unitary vectors in <math|\<bbb-R\><rsup|3>>. Consequently the
-      matrices
+      with <math|<around*|\<\|\|\>|r<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>=\<cal-O\><around*|(|\<varepsilon\><rsup|4>|)>>
+      because <math|<around*|\<\|\|\>|r<rsub|\<varepsilon\>\<nospace\>i>|\<\|\|\>><rsub|1,2>\<leqslant\>\<varepsilon\><rsup|3>*<around*|\<\|\|\>|\<nabla\>u<rsub|\<varepsilon\>\<nocomma\>j>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|0,\<infty\>>=\<cal-O\><around*|(|\<varepsilon\><rsup|6>|)>>,
+      for <math|i=1,j=2> and <math|i=2,j=1> and
+      <math|<around*|\<\|\|\>|r<rsub|\<varepsilon\>\<nospace\>3>|\<\|\|\>><rsub|1,2>\<lesssim\>\<varepsilon\><rsup|2>*<around*|\<\|\|\>|\<nabla\>u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>=\<cal-O\><around*|(|\<varepsilon\><rsup|4>|)>>.
+      Consequently the matrices
 
       <\equation*>
-        R<rsub|\<varepsilon\>>\<assign\><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>,b<rsub|\<varepsilon\>>|)>=I+\<varepsilon\>*<matrix|<tformat|<cwith|1|-1|1|-1|cell-tborder|0ln>|<cwith|1|-1|1|-1|cell-bborder|0ln>|<cwith|1|-1|1|-1|cell-lborder|0ln>|<cwith|1|-1|1|-1|cell-rborder|0ln>|<cwith|1|1|1|1|cell-tborder|0ln>|<cwith|1|1|1|1|cell-bborder|1ln>|<cwith|2|2|1|1|cell-tborder|1ln>|<cwith|1|1|1|1|cell-lborder|0ln>|<cwith|1|1|1|1|cell-rborder|1ln>|<cwith|1|1|2|2|cell-lborder|1ln>|<cwith|2|2|2|2|cell-tborder|1ln>|<cwith|1|1|2|2|cell-bborder|1ln>|<cwith|2|2|2|2|cell-bborder|0ln>|<cwith|2|2|2|2|cell-lborder|1ln>|<cwith|2|2|1|1|cell-rborder|1ln>|<cwith|2|2|2|2|cell-rborder|0ln>|<table|<row|<cell|0>|<cell|-\<nabla\>v>>|<row|<cell|\<nabla\><rsup|\<top\>>v>|<cell|0>>>>>+\<cal-O\><around*|(|\<varepsilon\><rsup|2>|)>
+        R<rsub|\<varepsilon\>>\<assign\><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>,b<rsub|\<varepsilon\>>|)>=I+\<varepsilon\>*<matrix|<tformat|<cwith|1|-1|1|-1|cell-tborder|0ln>|<cwith|1|-1|1|-1|cell-bborder|0ln>|<cwith|1|-1|1|-1|cell-lborder|0ln>|<cwith|1|-1|1|-1|cell-rborder|0ln>|<cwith|1|1|1|1|cell-tborder|0ln>|<cwith|1|1|1|1|cell-bborder|1ln>|<cwith|2|2|1|1|cell-tborder|1ln>|<cwith|1|1|1|1|cell-lborder|0ln>|<cwith|1|1|1|1|cell-rborder|1ln>|<cwith|1|1|2|2|cell-lborder|1ln>|<cwith|2|2|2|2|cell-tborder|1ln>|<cwith|1|1|2|2|cell-bborder|1ln>|<cwith|2|2|2|2|cell-bborder|0ln>|<cwith|2|2|2|2|cell-lborder|1ln>|<cwith|2|2|1|1|cell-rborder|1ln>|<cwith|2|2|2|2|cell-rborder|0ln>|<table|<row|<cell|0>|<cell|-\<nabla\>v>>|<row|<cell|\<nabla\><rsup|\<top\>>v>|<cell|0>>>>>+<wide*|r<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>+\<varepsilon\><rsup|2>*<wide|\<nabla\>|^>u<rsub|\<varepsilon\>>|\<wide-squnderbrace\>><rsub|\<backassign\><wide|r|~><rsub|\<varepsilon\>>>
       </equation*>
 
       are in <math|SO<around*|(|3|)>> for every
-      <math|x<rprime|'>\<in\>\<omega\>>. Now, for some functions
-      <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>,\<bbb-R\>|)>>,
+      <math|x<rprime|'>\<in\>\<omega\>>, with the rest matrix
+      <math|<wide|r|~><rsub|\<varepsilon\>>> fulfilling
+      <math|<around*|\<\|\|\>|<wide|r|~><rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>=\<cal-O\><around*|(|\<varepsilon\><rsup|4>|)>>
+      by the same arguments as before. Now, for some functions
+      <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>,\<bbb-R\>|)>>,
       <math|g\<assign\><around*|(|g<rsub|1>,g<rsub|2>|)>> and
-      <math|d\<in\>C<around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>,D<rsup|h>\<in\>C<rsup|\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
+      <math|d\<in\>C<around*|(|<wide|\<Omega\>|\<wide-bar\>><rsub|1>,\<bbb-R\><rsup|3>|)>,D<rsup|h>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<Omega\>|\<wide-bar\>><rsub|1>,\<bbb-R\><rsup|3>|)>>
       to be determined later, set
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-\<alpha\><around*|(|x<rprime|'>|)>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+\<varepsilon\>*h*\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>*g<around*|(|x<rprime|'>|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<varepsilon\>*h<rsup|2>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>>d<around*|(|x<rprime|'>,\<xi\>|)>*\<mathd\>\<xi\>+D<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)><eq-number><label|eq:thm:lki:recovery>>>>>
+        <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-\<alpha\><around*|(|x<rprime|'>|)>|)>*<around*|(|b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>-r<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>|)>+\<varepsilon\>*h*g<around*|(|x<rprime|'>|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<varepsilon\>*h<rsup|2>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>>d<around*|(|x<rprime|'>,\<xi\>|)>*\<mathd\>\<xi\>+D<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>.<eq-number><label|eq:thm:lki:recovery>>>>>
       </eqnarray*>
 
-      This defines the recovery maps <math|Q<rsub|\<alpha\>><rsup|h>:W<rsup|2,2><rsub|s\<space\>h>\<cap\>C<rsup|\<infty\>>\<rightarrow\>W<rsup|2,2>,v\<mapsto\>y<rsup|h>>.
+      This defines the recovery maps <math|Q<rsub|\<alpha\>><rsup|h>:W<rsup|2,2><rsub|s\<space\>h>\<cap\>C<rsup|\<infty\>>\<rightarrow\>W<rsup|1,2>,v\<mapsto\>y<rsup|h>>.
       We will prove
 
       <\equation*>
@@ -2420,7 +2411,7 @@
       </equation*>
 
       as well as <math|P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)>\<rightarrow\>v>
-      in <math|W<rsup|2,2>>.
+      in <math|W<rsup|1,2>>.
     </step>
 
     <\step|Preliminary computations>
@@ -2429,7 +2420,7 @@
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|\<nabla\><rsub|h>y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|=>|<cell|<around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>,0|)>+h*\<nabla\><rsub|h>
-        <around*|[|<around*|(|x<rsub|3>-\<alpha\><around*|(|x<rprime|'>|)>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<varepsilon\>*h*<around*|[|<around*|(|\<nabla\><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>*g<around*|(|x<rprime|'>|)>|)>,0|)>+d<around*|(|x<rprime|'>,x<rsub|3>|)>\<otimes\>e<rsub|3>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<nabla\><rsub|h>
+        <around*|[|<around*|(|x<rsub|3>-\<alpha\><around*|(|x<rprime|'>|)>|)>*<around*|(|b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>-\<varepsilon\>*r<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>|)>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<varepsilon\>*h*<around*|[|<around*|(|\<nabla\>g<around*|(|x<rprime|'>|)>,0|)>+d<around*|(|x<rprime|'>,x<rsub|3>|)>\<otimes\>e<rsub|3>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<nabla\><rsub|h>
         D<rsup|h>+o<around*|(|\<varepsilon\>*h|)>.>>>>
       </eqnarray*>
 
@@ -2444,38 +2435,52 @@
       so that
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|\<nabla\><rsub|h><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>>|<cell|=>|<cell|<around*|(|<around*|(|x<rsub|3>-\<alpha\>|)>*\<nabla\>b<rsub|\<varepsilon\>>-b<rsub|\<varepsilon\>>\<otimes\>\<nabla\>\<alpha\>,<tfrac|1|h>*b<rsub|\<varepsilon\>>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|x<rsub|3>-\<alpha\>|)>*<wide|\<nabla\>|^>b<rsub|\<varepsilon\>>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>+o<around*|(|\<varepsilon\>|)>,>>>>
+        <tformat|<table|<row|<cell|\<nabla\><rsub|h><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>>|<cell|=>|<cell|<around*|(|x<rsub|3>-\<alpha\>|)>*<wide|\<nabla\>|^>b<rsub|\<varepsilon\>>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>>>|<row|<cell|>|<cell|=>|<cell|\<varepsilon\>*<around*|(|\<alpha\>-x<rsub|3>|)>*<around*|(|<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>r<rsub|\<varepsilon\>>|)>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>.>>>>
       </eqnarray*>
 
-      where in the last equality we used that
-      <math|\<nabla\>b<rsub|\<varepsilon\>>=-\<varepsilon\>*<matrix|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<table|<row|<cell|\<nabla\><rsup|2>v>|<cell|>>|<row|<cell|0>|<cell|0>>>>>+\<cal-O\><around*|(|\<varepsilon\><rsup|2>|)>>.
-      Furthermore
+      Analogously
 
       <\equation*>
-        \<nabla\><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>
-        g|)>=\<nabla\><around*|(|<wide|g|^>+\<cal-O\><around*|(|\<varepsilon\>|)>|)>=<wide|\<nabla\>|^>g+\<cal-O\><around*|(|\<varepsilon\>|)>.
+        -\<nabla\><rsub|h><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*\<varepsilon\>*r<rsub|\<varepsilon\>>|]>=\<varepsilon\>*<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^>r<rsub|\<varepsilon\>>+\<varepsilon\>*r<rsub|\<varepsilon\>>\<otimes\><around*|(|<wide|\<nabla\>|^>\<alpha\>-<tfrac|1|h>*e<rsub|3>|)>.
       </equation*>
 
       Substituting back into the gradient yields:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|\<nabla\><rsub|h>y<rsup|h>>|<cell|=>|<cell|R<rsub|\<varepsilon\>>+\<varepsilon\>*h*<around*|[|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>+o<around*|(|1|)>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>-h*b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+\<nabla\><rsub|h>
-        D<rsup|h><eq-number><label|eq:thm:lki:grad>>>>>
+        <tformat|<table|<row|<cell|\<nabla\><rsub|h>y<rsup|h>>|<cell|=>|<cell|R<rsub|\<varepsilon\>>+\<varepsilon\>*h*<around*|[|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>+o<around*|(|1|)>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<varepsilon\>*r<rsub|\<varepsilon\>>\<otimes\><around*|(|h*<wide|\<nabla\>|^>\<alpha\>-e<rsub|3>|)>-h*b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+\<nabla\><rsub|h>
+        D<rsup|h>.<eq-number><label|eq:thm:lki:grad>>>>>
       </eqnarray*>
+
+      <todo|Need to cancel out the term <math|\<varepsilon\>r<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>>
+      using <math|D<rsup|h>> or additional term: it lacks a factor <math|h>,
+      so it will explode later.>
 
       Because we intend to use the frame invariance of the energy, we will
       need the product with <math|R<rsub|\<varepsilon\>><rsup|\<top\>>>.
-      Using <math|b<rsub|\<varepsilon\>>\<perp\>b<rsub|\<varepsilon\>,i>> and
+      Using <math|<around*|\||b<rsub|\<varepsilon\>>|\|>\<equiv\>1> and
       <math|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>,i>\<perp\>b<rsub|\<varepsilon\>>>
       we have <math|R<rsub|\<varepsilon\>><rsup|\<top\>>*b<rsub|\<varepsilon\>>=e<rsub|3>>.
-      Also: <math|R<rsub|\<varepsilon\>><rsup|\<top\>>*<wide|\<nabla\>|^><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>
-      g|)>=<wide|\<nabla\>|^>g+\<cal-O\><around*|(|\<varepsilon\>|)>>. We
-      subsume higher order terms together and obtain
+      Also: <math|R<rsub|\<varepsilon\>><rsup|\<top\>>*<wide|\<nabla\>|^>g=<wide|\<nabla\>|^>g+<wide|r|~><rsup|\<top\>><rsub|\<varepsilon\>>*<wide|\<nabla\>|^>g+\<cal-O\><around*|(|\<varepsilon\>|)>>
+      with <math|<around*|\<\|\|\>|<wide|r|~><rsup|\<top\>><rsub|\<varepsilon\>>*<wide|\<nabla\>|^>g|\<\|\|\>><rsup|2><rsub|0,2>=\<cal-O\><around*|(|\<varepsilon\><rsup|8>|)>>.
+      We subsume higher order terms together and obtain
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>y<rsup|h>>|<cell|=>|<cell|I<rsub|3>+\<varepsilon\>*h*<around|[|<wide*|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>+o<around*|(|1|)>|\<wide-squnderbrace\>><rsub|=:A<rsup|h>>|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><wide*|-h*e<rsub|3>\<otimes\><wide|\<nabla\>|^>\<alpha\>+R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>
-        D<rsup|h>|\<wide-squnderbrace\>><rsub|=:F<rsup|h>>.<eq-number><label|eq:thm:lki:grad2>>>>>
+        D<rsup|h>|\<wide-squnderbrace\>><rsub|=:F<rsup|h>>+<wide*|R<rsub|\<varepsilon\>><rsup|\<top\>>*<around*|(|r<rsub|\<varepsilon\>>\<otimes\>\<cal-O\><around*|(|\<varepsilon\>|)>|)>+\<varepsilon\>*h*<wide|r|~><rsup|\<top\>><rsub|\<varepsilon\>>*<wide|\<nabla\>|^>g|\<wide-squnderbrace\>><rsub|\<backassign\>G<rsup|h>>.<eq-number><label|eq:thm:lki:grad2>>>>>
       </eqnarray*>
+
+      For later use, note here that
+
+      <\equation*>
+        <around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\>\<varepsilon\><rsup|2>*<around*|(|<around*|\<\|\|\>|r<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>+<around*|\<\|\|\>|<wide|r|~><rsup|\<top\>><rsub|\<varepsilon\>>*r<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>+h<rsup|2>*<around*|\<\|\|\>|<wide|r|~><rsup|\<top\>><rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>|)>+\<cal-O\><around*|(|\<varepsilon\><rsup|8>|)>=\<cal-O\><around*|(|\<varepsilon\><rsup|8>|)>
+      </equation*>
+
+      where the first and last terms have already shown to be bounded, and
+      the second, is bounded by the Sobolev embedding
+      <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> since, modulo pointwise
+      bounded quantities, it is a polynomial of degree 2 in
+      <math|u<rsub|\<varepsilon\>\<nospace\>i,j>> for
+      <math|i,j\<in\><around*|{|1,2|}>>
     </step>
 
     <\step|Convergence of the energies>
@@ -2507,7 +2512,7 @@
         <math|h<rsup|2>\<ll\>\<varepsilon\>*h\<ll\>1> so we \Plose\Q the
         first two columns of <math|\<nabla\><rsub|h>D<rsup|h>>.
       </footnote> If we set <math|D<rsup|h>\<assign\>h<rsup|2>*D> for some
-      smooth <math|D>, we have
+      smooth <math|D>, we have <todo|WRONG!>
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|F<rsup|h>>|<cell|=>|<cell|h*<around*|[|D<rsub|,3>\<otimes\>e<rsub|3>+\<varepsilon\>*<around*|(|v<rsub|,1>*D<rsub|3,3>,v<rsub|,2>*D<rsub|3,3>,-v<rsub|,1>*D<rsub|1,3>-v<rsub|,2>*D<rsub|2,3>|)>\<otimes\>e<rsub|3>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|-e<rsub|3>\<otimes\><wide|\<nabla\>|^>\<alpha\>+o<around*|(|\<varepsilon\>|)>|]>>>|<row|<cell|>|<cell|=:>|<cell|h*<wide|F|~><rsup|h>,>>>>
@@ -2535,29 +2540,34 @@
         \ and \ ><wide|F|~><rsup|h>=\<cal-O\><around*|(|1|)>,
       </equation>
 
-      a fact that we will exploit next. By frame invariance,
-      <eqref|eq:thm:lki:grad2> and <math|F<rsup|h>=h*<wide|F|~><rsup|h>>, we
-      can write
+      a fact that we will exploit next. First note that\ 
+
+      <\equation*>
+        G<rsup|h>=R<rsub|\<varepsilon\>><rsup|\<top\>>*<around*|(|r<rsub|\<varepsilon\>>\<otimes\>\<cal-O\><around*|(|\<varepsilon\>|)>|)>=<around*|(|I+\<cal-O\><around*|(|\<varepsilon\>|)>+r<rsub|\<varepsilon\>>|)>
+      </equation*>
+
+      \ By frame invariance, <eqref|eq:thm:lki:grad2> and
+      <math|F<rsup|h>=h*<wide|F|~><rsup|h>>, we can write
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around|(|x<rsub|3>,I+h*<wide*|<around|(|\<varepsilon\>*<around*|(|A<rsup|h>+B<rsup|h>|)>+<wide|F|~><rsup|h>+o<around*|(|\<varepsilon\>*h|)>|)>|\<wide-squnderbrace\>><rsub|=:C<rsup|h>>|)>,>>>>
+        <tformat|<table|<row|<cell|W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around|(|x<rsub|3>,I+h*<wide*|<around|(|\<varepsilon\>*<around*|(|A<rsup|h>+B<rsup|h>|)>+<wide|F|~><rsup|h>+o<around*|(|\<varepsilon\>*h|)>|)>|\<wide-squnderbrace\>><rsub|=:C<rsup|h>>|)>.>>>>
       </eqnarray*>
 
-      whenever <math|h> is small enough that <math|I+h*C<rsup|h>> belongs to
-      the neighbourhood of <math|SO<around*|(|3|)>> where <math|W<rsub|0>> is
-      <math|C<rsup|3>>. Because of <eqref|eq:thm:lki:fh> by our choice of
-      <math|D> we need to subtract the antisymmetric part of
-      <math|<wide|F|~><rsup|h>>, which we do by means of another rotation
-      (recall Lemma <reference|lem:exponential-antisymmetric>) and frame
-      invariance:
+      Because of <eqref|eq:thm:lki:fh> by our choice of <math|D> we need to
+      subtract the antisymmetric part of <math|<wide|F|~><rsup|h>>, which we
+      do by means of another rotation (recall Lemma
+      <reference|lem:exponential-antisymmetric>) and frame invariance:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|W<rsub|0><around*|(|x<rsub|3>,I+h*C<rsup|h>|)>>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,\<mathe\><rsup|-h*<wide|F|~><rsub|a><rsup|h>>*<around*|(|I+h*C<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,<around|(|I-h*<wide|F|~><rsup|h><rsub|a>+\<cal-O\><around*|(|h<rsup|2>|)>|)>*<around*|(|I+h*C<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,I+h*C<rsup|h>-h*<wide|F|~><rsup|h><rsub|a>+\<cal-O\><around*|(|h<rsup|2>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,I+\<varepsilon\>*h*<around*|(|A<rsup|h>+B<rsup|h>|)>+o<around*|(|\<varepsilon\>*h|)>|)>.>>>>
       </eqnarray*>
 
-      Now apply Taylor's theorem and the fact that <math|Q<rsub|3>> vanishes
-      on antisymmetric matrices (Lemma <reference|lem:Q3-Q2-psd-conv-anti>)
-      to see that, as <math|h\<rightarrow\>0>:
+      Now whenever <math|h> is small enough that <math|I+h*C<rsup|h>> belongs
+      to the neighbourhood of <math|SO<around*|(|3|)>> where <math|W<rsub|0>>
+      is <math|C<rsup|2>>, we can apply Taylor's theorem and the fact that
+      <math|Q<rsub|3>> vanishes on antisymmetric matrices (Lemma
+      <reference|lem:Q3-Q2-psd-conv-anti>) to see that, as
+      <math|h\<rightarrow\>0>:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<frac|1|\<varepsilon\><rsup|2>*h<rsup|2>>*W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>|<cell|=>|<cell|<frac|1|2>*Q<rsub|3><around*|(|x<rsub|3>,<around*|(|A<rsup|h>+B<rsup|h>|)><rsub|s>|)>+o<around*|(|1|)>>>|<row|<cell|>|<cell|\<rightarrow\>>|<cell|<frac|1|2>*Q<rsub|3><around*|(|x<rsub|3>,A<rsub|s>+B<rsub|s>|)>>>>>
@@ -2632,7 +2642,7 @@
   <\theorem>
     <label|thm:upper-bound-vk><dueto|Upper bound, von Kármán regime>Let
     <math|\<alpha\>=3>, some displacements
-    <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>=3>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>
+    <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>=3>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
     and \ <math|P<rsup|h><rsub|\<theta\>><around*|(|y<rsup|h>|)>\<assign\><around*|(|u<rsup|h><rsub|\<theta\>>,v<rsup|h><rsub|\<theta\>>|)>>,
     as defined in <eqref|def:scaled-in-out-of-plane-displacements-theta>.
     There exists a sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
@@ -2676,7 +2686,7 @@
     <reference|lem:Q3-Q2-psd-conv-anti>).
 
     The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is
-    clearly continuous in <math|<wide|X|~><rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>
+    clearly continuous in <math|<wide|X|~><rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
     with the <em|strong> topologies, so we may apply Lemma
     <reference|lem:rec-seq-dense-set> and it is enough to consider
     <math|<around*|(|u,v|)>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>\<times\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\>|)>>,
@@ -2889,7 +2899,8 @@
 
       And we can proceed analogously to the preceding estimates for
       <math|d<rprime|'>> to find that <math|<around*|\<\|\|\>|d<rsub|3>|\<\|\|\>><rsub|2,2>\<leqslant\>C>
-      and therefore <math|v<rsup|h>\<rightarrow\>v> in <math|W<rsup|2,2>>.
+      and therefore <math|v<rsup|h>\<rightarrow\>v> in
+      <math|W<rsup|2,2>><todo|is this right?>.
     </step>
   </proof>
 
@@ -9488,8 +9499,7 @@
     <dueto|<cite|jerrard_critical_2009>><label|def:gamma-convergence-via-maps>Let
     <math|Y,X> be Banach spaces, <math|<around*|(|F<rsup|h>:Y\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>|)><rsub|h\<gtr\>0>>
     a family of proper functionals and \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
-    another proper functional. Define <math|X<rsub|0>\<assign\><around*|{|w\<in\>X:F<around*|(|w|)>\<less\>\<infty\>|}>>,
-    which is a closed set if <math|F> is lower semicontinuous. We say that
+    another proper functional. We say that
     <dfn|<math|<around*|(|F<rsup|h>|)><rsub|h\<gtr\>0>>
     <math|\<Gamma\>>-converges (via maps <math|P<rsup|h>,Q<rsup|h>>) to
     <math|F>> if for every <math|h\<gtr\>0> there exist a continuous map
@@ -9497,9 +9507,8 @@
     <math|Q<rsup|h>:X\<rightarrow\>Y> (which may be discontinuous) such that
 
     <\enumerate-alpha>
-      <item><dfn|Lower bound:> For every <math|w\<in\>X<rsub|0>> and every
-      sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> such
-      that
+      <item><dfn|Lower bound:> For every <math|w\<in\>X> and every sequence
+      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> such that
 
       <\equation*>
         P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w<text| in >X<text| as
@@ -9515,7 +9524,7 @@
       We say that the sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>>
       <dfn|<math|P<rsup|h>>-converges> to <math|w>.
 
-      <item><dfn|Upper bound:> For every <math|w\<in\>X<rsub|0>> it holds
+      <item><dfn|Upper bound:> For every <math|w\<in\>X> it holds
 
       <\equation*>
         P<rsup|h> Q<rsup|h><around*|(|w|)>\<rightarrow\>w<text| in >X<text|
@@ -9568,7 +9577,9 @@
 
   <\lemma>
     <label|lem:rec-seq-dense-set>It is enough to define the recovery maps
-    <math|Q<rsup|h>> on a dense subset <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>.
+    <math|Q<rsup|h>> on a subset <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>
+    which is dense wrt. the topology in which the limit functional is
+    continuous.
   </lemma>
 
   <\notation*>
