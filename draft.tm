@@ -2609,9 +2609,16 @@
       <math|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^><rsub|s>
       g+B<rsub|s>> is bounded uniformly in <math|x<rprime|'>>, by Lemma
       <reference|lem:l-q3-bounded> the map
-      <math|x\<mapsto\><big|int><rsub|0><rsup|x<rsub|3>>d<around*|(|x<rprime|'>,\<xi\>|)>*\<mathd\>\<xi\>>
+
+      <\equation*>
+        x\<mapsto\><big|int><rsub|0><rsup|x<rsub|3>>\<cal-L\><around*|(|x<rsub|3>,<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^><rsub|s>
+        g+B<rsub|s>|)>*\<mathd\>\<xi\>
+      </equation*>
+
       is in <math|W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
-      and <math|y<rsup|h>\<in\>W<rsup|1,2>> as required.
+      and <math|y<rsup|h>\<in\>W<rsup|1,2>> as required (for the derivatives
+      wrt. <math|x<rprime|'>> note that <math|v,g> are smooth and <math|B>
+      independent of <math|x<rprime|'>>).
 
       Now, by Proposition <reference|pro:elementary-quadratic-forms> and all
       quantities being bounded, by dominated convergence:
