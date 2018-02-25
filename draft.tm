@@ -4288,10 +4288,10 @@
     </equation*>
 
     where <math|F<rsub|0>,G<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>> are
-    constants depending on <math|Q<rsub|2>> and <math|B> explicitly computed
-    in Proposition <reference|pro:representation-q2bar>.The in-plane
-    displacements are only determined up to the addition of an infinitesimal
-    rotation and the out-of-plane up to an affine transformation.
+    constants depending on <math|Q<rsub|2>> and <math|B> which are explicitly
+    computed in Proposition <reference|pro:representation-q2bar>. <math|u> is
+    unique up to an infinitesimal rotation and <math|v> up to the addition of
+    an affine transformation.
   </theorem>
 
   We start with <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and,
