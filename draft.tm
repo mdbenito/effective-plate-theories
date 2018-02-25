@@ -1683,10 +1683,10 @@
   will be central in the linearised Kirchhoff theory. We will take as
   <dfn|target ambient spaces> <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
   and <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
-  respectively extending the functionals to <math|+\<infty\>> for
-  inadmissible displacements <todo|fix this> For <math|\<Gamma\>>-convergence
-  we always assume the weak topology by restricting ourselves to bounded
-  sets, where it is metrisable.<\footnote>
+  respectively defining the functionals to be <math|+\<infty\>> for
+  inadmissible displacements in <math|X<rsub|\<alpha\>>\<backslash\>X<rsub|\<alpha\>><rsup|0>>.
+  For <math|\<Gamma\>>-convergence we always assume the weak topology by
+  restricting ourselves to bounded sets, where it is metrisable.<\footnote>
     Because the weak topology is not 1<rsup|st> countable, for
     <math|\<Gamma\>>-convergence one argues that one may consider bounded
     sets, where it is metrisable. E.g. for the lower bound one must
