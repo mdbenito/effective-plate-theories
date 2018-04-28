@@ -676,8 +676,8 @@
   of a <dfn|hyperelastic> material. The function <math|W> expresses the
   relationship between <dfn|strains> (local elongations and compressions in
   each direction) and <dfn|stresses> (internal forces induced by the
-  strains). By our fundamental assumption above, <math|W> vanishes for rigid
-  motions, or <math|W<around*|(|x,\<nabla\>y|)>=0> for all
+  strains). By our fundamental assumption above, <math|W> is non-negative and
+  vanishes for rigid motions, or <math|W<around*|(|x,\<nabla\>y|)>=0> for all
   <math|\<nabla\>y\<in\>SO<around*|(|3|)>>.
 
   We model the strain by the change in metric induced by the map <math|y> in
@@ -701,7 +701,7 @@
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|W<around*|(|\<nabla\>y|)>>|<cell|=>|<cell|W<around*|(|I|)>+D
-    W<around*|(|I|)><around*|[|\<nabla\>w|]>+D<rsup|2>W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>+h.o.t.>>|<row|<cell|>|<cell|\<approx\>>|<cell|D<rsup|2>
+    W<around*|(|I|)><around*|[|\<nabla\>w|]>+<tfrac|1|2>*D<rsup|2>W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>+h.o.t.>>|<row|<cell|>|<cell|\<approx\>>|<cell|<tfrac|1|2>*D<rsup|2>
     W<around*|(|I|)><around*|[|\<nabla\>w,\<nabla\>w|]>>>|<row|<cell|>|<cell|=:>|<cell|Q<rsub|3><around*|(|\<nabla\>w|)>,>>>>
   </eqnarray*>
 
@@ -711,13 +711,13 @@
   setting we speak of <dfn|linearly elastic> materials. The form
   <math|Q<rsub|3>> vanishes exactly over the set of <dfn|linearised rigid
   motions><\footnote>
-    In the setting of very small displacements, one must exclude symmetries
-    (large displacements) from rigid motions, which means that the rotation
-    matrices <math|Q> do not have the eigenvalue <math|-1> and the maps
-    <math|I+Q> are invertible. Then we can define
-    <math|R\<assign\><around*|(|I-Q|)>*<around*|(|I+Q|)><rsup|-1>> and
-    recover <math|Q> with <dfn|Cayley's transform>
-    <math|R\<mapsto\><around*|(|I+R|)>*<around*|(|I-R|)><rsup|-1>=Q>. This
+    <todo|this is quite irrelevant>In the setting of very small
+    displacements, one must exclude symmetries (large displacements) from
+    rigid motions, which means that the rotation matrices <math|Q> do not
+    have the eigenvalue <math|-1> and the maps <math|I+Q> are invertible.
+    Then we can define <math|R\<assign\><around*|(|I-Q|)>*<around*|(|I+Q|)><rsup|-1>>
+    and recover <math|Q> with <dfn|Cayley's transform>
+    <math|R\<mapsto\><around*|(|I-R|)>*<around*|(|I+R|)><rsup|-1>=Q>. This
     bijection allows the identification of matrices <math|Q> with matrices
     <math|R>, so we can focus on maps <math|x\<mapsto\>R*x+b> with
     <math|R\<in\>so<around*|(|3|)>>. Additionally, each <math|R> is
@@ -817,8 +817,8 @@
 
   This choice of <math|W> has the ugly property of violating
   non-interpenetration but has instead the desirable one of satisfying
-  natural (from the technical point of view) <dfn|<math|p>-growth
-  conditions>:
+  natural (from the technical point of view) <dfn|<math|p>-growth conditions>
+  (for <math|p=2>):
 
   <\equation>
     <label|eq:p-growth><choice|<tformat|<table|<row|<cell|W<around*|(|F|)>>|<cell|\<geqslant\>>|<cell|\<alpha\>*<around*|\||F|\|><rsup|p>-\<beta\>,>>|<row|<cell|W<around*|(|F|)>>|<cell|\<leqslant\>>|<cell|C*<around*|(|1+<around*|\||F|\|><rsup|p>|)>.>>>>>
@@ -826,22 +826,12 @@
 
   These provide (pre-)compactness of minimising sequences and are essential
   in many proofs of existence so they have been assumed throughout the
-  literature. However they fail to be satisfied in other very important
-  cases. For instance the first one, <dfn|coercivity>, is <em|not> satisfied
-  for <math|p=2> by the energy density of a linearly elastic, isotropic and
-  homogeneous material
-
-  <\equation*>
-    W<around*|(|\<nabla\>y|)>=W<around*|(|I+\<nabla\>w|)>=\<lambda\>*tr<rsup|2>
-    e<around*|(|w|)>+2*\<mu\>*<around*|\||e<around*|(|w|)>|\|><rsup|2>,
-  </equation*>
-
-  although it does satisfy the growth condition from above
+  literature. However they fail to be satisfied in other very important cases
   <cite-detail|ciarlet_mathematical_1997|p. 349>.<\footnote>
-    Note that we are considering coercivity wrt. the deformation gradient.
-    Korn's inequality proves coercivity of
-    <math|<big|int>Q<rsub|3><around*|(|\<nabla\>w|)>> wrt. the displacements.
-    <todo|But then, how is this example relevant?>
+    Ciarlet mentions coercivity, which is <em|not> satisfied for <math|p=2>
+    by the energy density of a linearly elastic, isotropic and homogeneous
+    material. <todo|In the nonlinear setting, Neohookean materials might be
+    the example we need.>
   </footnote> It is therefore of interest to relax conditions
   <eqref|eq:p-growth> in some way \ <cite|dalmaso_linearized_2002>.
 
@@ -868,7 +858,7 @@
   plus some other technical conditions related to the fact that <math|W>
   depends on the third spatial component. This places us in the non-convex
   setting, but with the potential to model physically relevant constraints
-  like e.g. non-intepenetration.<\footnote>
+  like e.g. non-interpenetration.<\footnote>
     <todo|Can our plates model small slope + large global deformations?
     Otherwise non-interpenetration might be irrelevant. Also: what would it
     mean for a minimiser to be a cylinder if we had small deformations?>.
@@ -1151,13 +1141,15 @@
   <paragraph*|<math|\<beta\>=0>><cite|ledret_nonlinear_1995> is the first
   derivation of a nonlinear plate theory, inspired on the work in
   <cite|acerbi_variational_1991>: a <dfn|large deformation>,<\footnote>
-    After de-scaling deformations are <math|\<cal-O\><around*|(|h|)>>.
+    After de-scaling deformations are <math|\<cal-O\><around*|(|1|)>>.
   </footnote> <dfn|frame-indifferent>,<\footnote>
-    Note that, as we do later, they define frame indifference
-    <math|W<around*|(|R*F|)>=W<around*|(|F*R|)>> to hold not for all test
-    matrices <math|R> with <math|det R\<gtr\>0>, but under the stronger
-    condition that <math|R\<in\>SO<around*|(|3|)>>, the subgroup of real
-    orthogonal matrices with positive determinant.
+    Note that, as we do later, they define frame indifference as the property
+    that for every <math|F>, <math|W<around*|(|R*F|)>=W<around*|(|F|)>> holds
+    for all <math|R\<in\>SO<around*|(|3|)>>, the group of real orthogonal
+    matrices with positive determinant. We do not allow for the weaker
+    condition <math|R\<in\>O<around*|(|3|)>>, since models invariant under
+    this group violate the lower bound <math|W<around*|(|F|)>\<geqslant\>C*dist<rsup|2><around*|(|F,SO<around*|(|3|)>|)>>
+    (take <math|F=-I>).
   </footnote> <dfn|non-linear membrane theory>, whose characteristic property
   is that \Pnonlinear membranes offer no resistance to crumpling\Q. This is
   proved by characterising a subset of deformations corresponding to
@@ -1197,7 +1189,7 @@
   systematic investigation of limits for the whole range of scalings
   <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>, deriving to the first
   <strong|hierarchy> of limit models. They also provide a thorough (albeit
-  succint) overview of the state of the art around 2006. The lecture
+  succinct) overview of the state of the art around 2006. The lecture
   <cite-detail|dacorogna_vectorvalued_2017|Chapter 2> by Müller, provides a
   nice waltkthrough of this paper, as well as abundant references and open
   problems, updated to 2017.
@@ -1208,7 +1200,7 @@
   subjected to stresses (one speaks of <dfn|prestrained> or <dfn|prestressed>
   bodies) and whose energy density exhibits a dependence on the out-of-plane
   direction (modeling <dfn|multilayered> plates). Examples of these
-  situations are heated materials, cristalisations on top of a substrate and
+  situations are heated materials, crystallisations on top of a substrate and
   multilayered plates. Some of the previous work, again sorted by scaling
   regime follows:
 
@@ -1266,8 +1258,7 @@
   In this situation the ground state <math|y<around*|(|x|)>=x> has
   non-vanishing energy and <math|\<nabla\>y=Id,II<around*|(|y|)>=0
   \<Rightarrow\><around*|(|\<ldots\>|)>\<Rightarrow\>
-  Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>\<neq\>0>. In other words
-  <math|F=Id\<nin\><around*|(|1+h<rsup|\<alpha\>>*f<around*|(|x<rsub|3>|)>|)>*SO<around*|(|3|)>>.
+  Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>\<neq\>0>.
 
   <cite|schmidt_plate_2007> is a natural continuation of this work, with
   stored energy densities depending on the out-of-plane coordinate
@@ -1289,12 +1280,14 @@
   in-plane and <math|h> for out-of-plane displacements. The stored energy
   density <math|W<around*|(|\<cdot\>|)>> is then taken to depend only on
   <math|F=\<nabla\>y*<around*|(|a<rsub|h>|)><rsup|-1>>. Note that this
-  generalizes our setting in the case <math|\<alpha\>=3,\<beta\>=4> since we
-  take <math|F=\<nabla\>y*Z<rsup|h>>, with
-  <math|Z<rsup|h>=I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>>,
+  generalizes our setting in the case <math|\<alpha\>=3,\<beta\>=4> for a
+  particular form of dependence on <math|x<rsub|3>> since we take
+  <math|F=\<nabla\>y*Z<rsup|h>>, with <math|Z<rsup|h>=I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>>,
   <math|<around*|\<\|\|\>|B<rsup|h>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C>
   and for <math|h> small enough there exists
-  <math|a<rsub|h>\<assign\><around*|(|Z<rsup|h>|)><rsup|-1>>.
+  <math|a<rsub|h>\<assign\><around*|(|Z<rsup|h>|)><rsup|-1>>. Considering a
+  more general dependence on <math|x<rsub|3>> introduces additional technical
+  difficulties, as will be seen below.
 
   <subsection|A remark on shell theories>
 
@@ -1304,14 +1297,13 @@
   out-of-plane coordinate, can be considered in the framework of
   non-euclidean reference metrics for <dfn|shells>.
 
-  Shell models add a thickness parameter along which the properties of the
-  material are allowed to change and the deformed object can compress or
-  stretch along this direction. Shells have of course attracted enormous
-  attention and as a matter of fact, most of the program described above has
-  been carried through for them as well. A complete reference in the spirit
-  of <cite|friesecke_hierarchy_2006>, is <cite|lewicka_infinite_2009>, which
-  gathers known results for <math|\<beta\>\<geqslant\>2>. Closer to our
-  interpolating theory, <cite|lewicka_models_2014> continue the work in
+  Shell models assume a reference state with curved geometry. They have
+  attracted enormous attention and as a matter of fact, most of the program
+  described above has been carried through for them as well. A complete
+  reference in the spirit of <cite|friesecke_hierarchy_2006>, is
+  <cite|lewicka_infinite_2009>, which gathers known results for
+  <math|\<beta\>\<geqslant\>2>. Closer to our interpolating theory,
+  <cite|lewicka_models_2014> continue the work in
   <cite|lewicka_fopplvon_2011> that we mentioned above and obtain a family of
   theories for residually strained thin shells parametrized by an additional
   \Pshallowness parameter\Q also in the von Kármán regime.
