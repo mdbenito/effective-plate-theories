@@ -3234,8 +3234,8 @@
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
       then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
       is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-      the weak limit is in <math|X<rsub|v>>. Additionally
-      <math|u<rsub|\<theta\>>> is weakly precompact in
+      the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h>>.
+      Additionally <math|u<rsub|\<theta\>>> is weakly precompact in
       <math|W<rsup|1,2><around*|(|\<omega\>|)>>.
 
       <item>If <math|\<theta\>\<downarrow\>0> and
@@ -3291,9 +3291,25 @@
 
     Therefore a subsequence <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in
     <math|W<rsup|2,2><around*|(|\<omega\>|)>>. Since <math|X<rsub|v>> is
-    convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. Now consider
-    <eqref|eq:thm:compactness-interpolating-1> again and observe that with
-    the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
+    convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. By a diagonal
+    sequence argument we can find smooth functions
+    <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> such that
+    <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0>
+    and <math|<around*|\<\|\|\>|<wide|u|~><rsub|\<theta\>>-u<rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>
+    as <math|\<theta\>\<rightarrow\>\<infty\>>. With Lemma
+    <reference|lem:nonlinear-membrane-strain-convergence> we have
+    <math|<around*|\<\|\|\>|<wide|A|~><rsub|\<theta\>>-A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<rightarrow\>0>
+    and we can apply <eqref|eq:thm:compactness-interpolating-1>, then Lemma
+    <reference|lem:vanishing-strain-isometry> to conclude <math|det
+    \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>0> in the
+    sense of distributions. But Lemma <reference|lem:convergence-in-distribution-of-det>
+    implies that <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>det
+    \<nabla\><rsup|2>v> in <math|\<cal-D\><rprime|'>> as well, so by
+    uniqueness <math|det \<nabla\><rsup|2>v=0> a.e. and
+    <math|v\<in\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h>>.
+
+    Now consider <eqref|eq:thm:compactness-interpolating-1> again and observe
+    that with the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
     we know that
 
     <\equation*>
