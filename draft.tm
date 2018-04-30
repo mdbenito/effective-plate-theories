@@ -1395,7 +1395,7 @@
   <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.|<math|\<star\>>>
 
-  After obtaining this particular one and more general functionals in Section
+  After obtaining this and more general functionals in Section
   <reference|sec:gamma-convergence-hierarchy>, we show in Section
   <reference|sec:gamma-convergence-interpolation> that in the limit
   <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
@@ -1418,9 +1418,9 @@
   </equation*>
 
   with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, simply
-  connected, Lipschitz domain. Consequently, instead of deformations
+  connected, Lipschitz domain. Consequently, instead of maps
   <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, we consider the
-  <dfn|rescaled> ones
+  <dfn|rescaled deformations>
 
   <\equation*>
     y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,x\<mapsto\>y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>,
@@ -3178,8 +3178,8 @@
   </eqnarray*>
 
   where we set <math|z<around*|(|x|)>\<assign\><around*|(|2*v<around*|(|x|)>+a\<cdot\>x|)>*a\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
-  Therefore, if we fix <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>,v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>
-  and choose <math|g<around*|(|x|)>=-<around*|[|<around*|(|\<nabla\>v|)><rsub|\<omega\>>\<cdot\>x+<around*|(|v|)><rsub|\<omega\>>|]>>
+  Therefore, for any fixed <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>,v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>
+  one can choose <math|g<around*|(|x|)>=-<around*|[|<around*|(|\<nabla\>v|)><rsub|\<omega\>>\<cdot\>x+<around*|(|v|)><rsub|\<omega\>>|]>>
   and define
 
   <\equation*>
@@ -3189,16 +3189,19 @@
   with <math|r<around*|(|x|)>=R*x+c>, for constants
   <math|R\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>\<nabla\><rsub|a>
   u+\<nabla\><rsub|a> z*\<mathd\>x\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|ant>>
-  and <math|c\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>u<around*|(|x|)>+z<around*|(|x|)>+R*x*\<mathd\>x>,
-  then we have: on the one hand <math|<big|int><wide|u|~>=0,<big|int>\<nabla\><rsub|a>
-  <wide|u|~>=0> and <math|<big|int><wide|v|~>=0> and on the other (note that
-  <math|<value|grs> r=0>):
+  and <math|c\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>u<around*|(|x|)>+z<around*|(|x|)>+R*x*\<mathd\>x>.
+  For <math|<wide|u|~>,<wide|v|~>> we then have on the one hand
+  <math|<big|int><wide|u|~>=0,<big|int>\<nabla\><rsub|a> <wide|u|~>=0> and
+  <math|<big|int><wide|v|~>=0,<big|int>\<nabla\><wide|v|~>=0> and on the
+  other (note that <math|<value|grs> r=0>):
 
   <\equation*>
-    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<text|<eqref|eq:shifted-v-nonlinear-term>>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>.
+    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<text|<eqref|eq:shifted-v-nonlinear-term>>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>
   </equation*>
 
-  The next theorem identifies the types of convergence required in order to
+  as desired.
+
+  Our first theorem identifies the types of convergence required in order to
   obtain precompactness of sequences of bounded energy.
 
   <\theorem>
@@ -3290,11 +3293,12 @@
     An application of the triangle inequality implies then
 
     <equation-lab|<label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
-    u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C,|\<dagger\>>
+    u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C+C*<sqrt|\<theta\>>,|\<dagger\>>
 
     hence, by Poincaré-Korn (Lemma <reference|lem:korn-poincarï¿½>),
     <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is bounded
-    in <math|W<rsup|1,2>>. This concludes the proof of the first statement.
+    in <math|W<rsup|1,2>> when <math|\<theta\>\<rightarrow\>\<infty\>>. This
+    concludes the proof of the first statement.
 
     For the second statement we take <math|\<theta\>\<downarrow\>0>. It only
     remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
@@ -3486,8 +3490,8 @@
   <\lemma>
     <label|lem:vanishing-strain-isometry>Let
     <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    be a sequence of twice differentiable functions over <math|\<omega\>>
-    such that
+    be a sequence of three times differentiable functions over
+    <math|\<omega\>> such that
 
     <\equation*>
       <grs> u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>
