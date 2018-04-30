@@ -3300,10 +3300,12 @@
     <reference|lem:nonlinear-membrane-strain-convergence> we have
     <math|<around*|\<\|\|\>|<wide|A|~><rsub|\<theta\>>-A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<rightarrow\>0>
     and we can apply <eqref|eq:thm:compactness-interpolating-1>, then Lemma
-    <reference|lem:vanishing-strain-isometry> to conclude <math|det
-    \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>0> in the
-    sense of distributions. But Lemma <reference|lem:convergence-in-distribution-of-det>
-    implies that <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>det
+    <reference|lem:vanishing-strain-isometry> to
+    <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> to conclude
+    <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>0>
+    in the sense of distributions. But Lemma
+    <reference|lem:convergence-in-distribution-of-det> implies that <math|det
+    \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>det
     \<nabla\><rsup|2>v> in <math|\<cal-D\><rprime|'>> as well, so by
     uniqueness <math|det \<nabla\><rsup|2>v=0> a.e. and
     <math|v\<in\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h>>.
@@ -3391,7 +3393,7 @@
     diverges. To prove this by contradiction assume that
 
     <\equation*>
-      <below|linf|\<theta\>\<nearrow\>\<infty\>>
+      <below|linf|\<theta\>\<uparrow\>\<infty\>>
       \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>,
     </equation*>
 
@@ -3412,105 +3414,49 @@
       as >\<theta\>\<rightarrow\>\<infty\>.
     </equation*>
 
-    Suppose for the moment that we have proved:
+    Then:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\<\|\|\>|<grs>
+      <wide|u|~><rsub|\<theta\>>+<tfrac|1|2>*\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<grs>
+      <wide|u|~><rsub|\<theta\>>-<grs> u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<grs>
+      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<tfrac|1|2>*<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>,>>>>
+    </eqnarray*>
+
+    and Lemma <reference|lem:nonlinear-membrane-strain-convergence> below and
+    estimate <eqref|eq:thm:compactness-interpolating-1>,
+    <math|<around|\<\|\|\>|<grs> u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<lesssim\>\<theta\><rsup|<frac*|-1|2>>>,
+    yield the convergence:
 
     <\equation>
       <label|eq:convergence-vk-li:1><around*|\<\|\|\>|<grs>
       <wide|u|~><rsub|\<theta\>>+<tfrac|1|2>*\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<longrightarrow\>0<text|
-      as >\<theta\>\<rightarrow\>+\<infty\>.
+      as >\<theta\>\<rightarrow\>+\<infty\>,
     </equation>
 
     Because <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> are
-    smooth, we may apply Lemma <reference|lem:vanishing-strain-isometry> to
-    conclude that
+    smooth, we can use <eqref|eq:convergence-vk-li:1> to apply Lemma
+    <reference|lem:vanishing-strain-isometry> and obtain
 
     <\equation*>
-      det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<longrightarrow\>0<text|
-      in >H<rsup|-2><around*|(|\<omega\>|)>.
+      det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>><above|\<longrightarrow\>|\<cal-D\><rprime|'>>0.
     </equation*>
 
-    We know that <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C>
-    uniformly because <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0>,
-    so again by the Sobolev embeddings, <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,4>\<leqslant\>C>
-    and consequently, by Hölder's inequality, the functions <math|det
-    \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> are in <math|L<rsup|2>>:
-    <math|<around*|\<\|\|\>|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11><wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<wide|v|~><rsup|2><rsub|\<theta\>,12>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,11>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,22>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>+<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>,12>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>\<leqslant\>C>.
-    The action of <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> on
-    <math|H<rsup|2><rsub|0>> can therefore be identified with the scalar
-    product in <math|L<rsup|2>>, so the convergence in <math|H<rsup|-2>>
-    implies
-
-    <\equation*>
-      <around*|(|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>,g|)><rsub|L<rsup|2>>\<rightarrow\>0<text|
-      uniformly over all >g\<in\>H<rsup|2><rsub|0><text| with
-      ><around*|\<\|\|\>|g|\<\|\|\>><rsub|2,2>\<equallim\>1.
-    </equation*>
-
-    Because <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>> is
-    uniformly bounded in <math|L<rsup|2>> and <math|H<rsup|2><rsub|0>> is
-    dense in <math|L<rsup|2>> this implies the weak convergence<\footnote>
-      Indeed, let <math|D\<subset\>V> be a dense subset of a Banach space
-      <math|V> and let <math|f<rsub|n>\<in\>V<rprime|'>> be uniformly bounded
-      and such that <math|f<rsub|n><around*|(|g|)>\<rightarrow\>0> for all
-      <math|g\<in\>D>. Take now an arbitrary <math|g\<in\>V>: for every
-      <math|\<varepsilon\>\<gtr\>0> there is
-      <math|g<rsub|\<varepsilon\>>\<in\>D> which is
-      <math|\<varepsilon\>>-close in norm to <math|g> and we have
-      <math|<around*|\<langle\>|f<rsub|n>,g|\<rangle\>><rsub|V<rprime|'>>=<around*|\<langle\>|f<rsub|n>,g-g<rsub|\<varepsilon\>>|\<rangle\>><rsub|V<rprime|'>>+<around*|\<langle\>|f<rsub|n>,g<rsub|\<varepsilon\>>|\<rangle\>><rsub|V<rprime|'>>\<leqslant\>C*<around*|\<\|\|\>|g-g<rsub|\<varepsilon\>>|\<\|\|\>><rsub|V>+<around*|\<langle\>|f<rsub|n>,g<rsub|\<varepsilon\>>|\<rangle\>><rsub|V<rprime|'>>\<leqslant\>C*\<varepsilon\>+<around*|\<langle\>|f<rsub|n>,g<rsub|\<varepsilon\>>|\<rangle\>><rsub|V<rprime|'>>\<longrightarrow\>0>
-      as <math|n\<rightarrow\>\<infty\>>. In our setting <math|f<rsub|n>=det
-      \<nabla\><rsup|2><wide|v|~><rsub|n>>,
-      <math|D=H<rsup|2><rsub|0>\<subset\>V=L<rsup|2>> and
-      <math|<around*|\<\|\|\>|g|\<\|\|\>>*<around*|(|f<rsub|n>,g/<around*|\<\|\|\>|g|\<\|\|\>>|)><rsub|0,2>\<rightarrow\>0>
-      for all <math|g\<in\>D> by the convergence in <math|H<rsup|-2>> (which
-      means <math|sup <around*|{|<around*|\<langle\>|f<rsub|n>,g|\<rangle\>><rsub|H<rsup|-2>>:g\<in\>H<rsup|2><rsub|0>,<around*|\<\|\|\>|g|\<\|\|\>><rsub|2,2>=1|}>\<rightarrow\>0>).
+    But Lemma <reference|lem:convergence-in-distribution-of-det>
+    provides<\footnote>
+      In fact, the strong <math|L<rsup|2>> convergence
+      <math|\<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|2>v<rsub|\<theta\>>\<rightarrow\>0>
+      implies convergence in <math|L<rsup|1>> of the determinants, hence in
+      <math|\<cal-D\><rprime|'>> so the Lemma is not necessary here.
     </footnote>
-
-    <\equation*>
-      det \<nabla\><rsup|2> <wide|v|~><rsub|\<theta\>>\<rightharpoonup\>0<text|
-      in >L<rsup|2>.
-    </equation*>
-
-    But Lemma <reference|lem:convergence-in-distribution-of-det> provides
 
     <\equation*>
       det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>
       <above|\<longrightarrow\>|\<cal-D\><rprime|'>> det \<nabla\><rsup|2>v,
     </equation*>
 
-    which in turn, because <math|L<rsup|2>> convergence implies convergence
-    in the sense of distributions, yields the contradiction
-
-    <\contradiction>
-      det \<nabla\><rsup|2>v=0.
-    </contradiction>
-
-    The proof is now complete except for <eqref|eq:convergence-vk-li:1>. We
-    wish to estimate:
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|<grs>
-      <wide|u|~><rsub|\<theta\>>+<tfrac|1|2>*\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<grs>
-      <wide|u|~><rsub|\<theta\>>-<grs> u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<tfrac|1|2>*<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>.>>>>
-    </eqnarray*>
-
-    But for the first term, we note simply that
-
-    <\equation*>
-      <around*|\<\|\|\>|<grs> <wide|u|~><rsub|\<theta\>>-<grs>
-      u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<wide|u|~><rsub|\<theta\>>-u<rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<longrightarrow\>0,
-    </equation*>
-
-    whereas the second term vanishes by estimate
-    <eqref|eq:thm:compactness-interpolating-1>
-
-    <\equation*>
-      <around*|\<\|\|\>|<grs> u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<lesssim\>\<theta\><rsup|<frac*|-1|2>><below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>0,
-    </equation*>
-
-    and the third one too by Lemma <reference|lem:nonlinear-membrane-strain-convergence>
-    below, putting <math|\<varepsilon\>=\<theta\><rsup|-1>,z=\<nabla\>v,z<rsub|\<varepsilon\>>=\<nabla\>v<rsub|\<varepsilon\>>,<wide|z|~><rsub|\<varepsilon\>>=\<nabla\><wide|v|~><rsub|\<varepsilon\>>>
-    and the proof is done.
+    leading to the contradiction <math|det \<nabla\><rsup|2>v=0> and the
+    proof is complete.
   </proof>
 
   <\lemma>
