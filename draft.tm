@@ -3162,14 +3162,28 @@
     topologies.
   </definition>
 
-  Note that working in these spaces does not affect the energies. First we
-  can always add an infinitesimal rigid motion to <math|u> and and any affine
-  function to <math|v> without changing <math|<value|grs>u> or
-  <math|\<nabla\><rsup|2>v>. Second, although the nonlinear term
-  <math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change after adding an
-  affine function, the extra terms appearing happen to be a symmetric
-  gradient which can be absorbed into <math|<value|grs> u> with a little
-  help: For any <math|g<around*|(|x|)>=a\<cdot\>x+b> for
+  Additionally, from now on <em|we assume that <math|\<omega\>> is centered
+  around the origin>. This condition is inessential but simplifies some of
+  the computations by removing the need to shift functions. Finally, for the
+  limit <math|\<theta\>\<rightarrow\>\<infty\>> we recall the definition of
+  the space of maps with singular Hessian
+
+  <\equation*>
+    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
+    \<nabla\><rsup|2>v=0<text| a.e.>|}>.
+  </equation*>
+
+  <paragraph*|Warning>The space <math|Y=X<rsub|u>\<times\>X<rsub|\<nu\>>> is
+  different from the one used in the preceding sections!
+
+  Note that working in <math|X<rsub|u>\<times\>X<rsub|v>> does not affect the
+  energies. First we can always add an infinitesimal rigid motion to <math|u>
+  and and any affine function to <math|v> without changing
+  <math|<value|grs>u> or <math|\<nabla\><rsup|2>v>. Second, although the
+  nonlinear term <math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change after
+  adding an affine function, the extra terms appearing happen to be a
+  symmetric gradient which can be absorbed into <math|<value|grs> u> with a
+  little help: For any <math|g<around*|(|x|)>=a\<cdot\>x+b> for
   <math|a,b\<in\>\<bbb-R\><rsup|2>>, we have
 
   <\eqnarray*>
