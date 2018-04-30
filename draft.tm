@@ -2600,7 +2600,7 @@
       <reference|lem:relaxation-Q3>. Because the matrix
       <math|<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^><rsub|s>
       g+B<rsub|s>> is bounded uniformly in <math|x<rprime|'>>, by Lemma
-      <reference|lem:l-q3-bounded> the map
+      <reference|lem:l-bounded> the map
 
       <\equation*>
         x\<mapsto\><big|int><rsub|0><rsup|x<rsub|3>>\<cal-L\><around*|(|x<rsub|3>,<around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^><rsub|s>
@@ -2705,7 +2705,7 @@
     <reference|lem:Q3-Q2-psd-conv-anti>). Recall that
     <math|\<cal-L\><around*|(|t,\<cdot\>|)>> is linear for every <math|t> and
     that <math|<around*|\||\<cal-L\><around*|(|t,A|)>|\|>\<lesssim\><around*|\||A|\|>>
-    uniformly in <math|t> (Lemma <reference|lem:l-q3-bounded>).
+    uniformly in <math|t> (Lemma <reference|lem:l-bounded>).
 
     The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is
     clearly continuous in <math|<wide|X|~><rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
@@ -2849,8 +2849,8 @@
       <math|u<rsub|i>,v> being <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
       and <math|B<rsup|h>> as well since the sequence converges in
       <math|L<rsup|\<infty\>>> to some <math|B>. Now, by Lemma
-      <reference|lem:l-q3-bounded> the map <math|\<cal-L\>> is bounded
-      uniformly in <math|t> over sets of symmetric bounded matrices, so that
+      <reference|lem:l-bounded> the map <math|\<cal-L\>> is bounded uniformly
+      in <math|t> over sets of symmetric bounded matrices, so that
 
       <\equation*>
         <around*|\<\|\|\>|d|\<\|\|\>><rsub|0,\<infty\>>\<leqslant\>C*<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|0,\<infty\>>+\<theta\><rsup|-1>*C<around*|(|\<cal-L\>,u,v,B|)>\<leqslant\>C.
@@ -2901,7 +2901,7 @@
       zero with <math|h>. Indeed, for fixed <math|\<theta\>\<gtr\>0> (which
       we can ignore) and <math|\<alpha\>\<in\><around*|{|1,2|}>>, by the
       linearity of <math|\<cal-L\><around*|(|t,\<cdot\>|)>> and once again
-      Lemma <reference|lem:l-q3-bounded>, we have the bound:
+      Lemma <reference|lem:l-bounded>, we have the bound:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|\||d<rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>|\|><rsup|2>>|<cell|\<lesssim\>>|<cell|<frac|1|\<theta\>>*<big|int><rsub|0><rsup|<frac*|1|2>><around*|\||\<cal-L\><around*|(|t,G<rsub|0>|)>|\|><rsup|2>+<around*|\||t*\<cal-L\><around*|(|t,G<rsub|1>|)>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,<sqrt|\<theta\>>*B<rsub|s><rsup|h><around*|(|t|)>|)>|\|><rsup|2>*\<mathd\>t>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|1+<around*|\||G<rsub|0><around*|(|x<rprime|'>|)>|\|><rsup|2>+<around*|\||G<rsub|1><around*|(|x<rprime|'>|)>|\|><rsup|2>+<around*|\<\|\|\>|B|\<\|\|\>><rsup|2><rsub|\<infty\>>.>>>>
@@ -3085,8 +3085,8 @@
 
     in <math|W<rsup|1,2>>. As shown in Theorem
     <reference|thm:upper-bound-vk>, the smooth arguments and Lemma
-    <reference|lem:l-q3-bounded> imply that the integrand is uniformly
-    bounded over <math|\<omega\>>, as well as its first derivatives. Hence
+    <reference|lem:l-bounded> imply that the integrand is uniformly bounded
+    over <math|\<omega\>>, as well as its first derivatives. Hence
     <math|<around*|\<\|\|\>|v<rsup|h>-v|\<\|\|\>><rsub|1,2>=\<cal-O\><around*|(|h<rsup|2>|)>>.
     Finally, <math|u<rsup|h><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-1>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>>
     and
@@ -3236,33 +3236,29 @@
     By assumption:
 
     <\equation*>
-      C\<geqslant\><big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-t*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>.
+      C\<geqslant\><big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>
     </equation*>
 
-    Also, by Proposition <reference|lem:Q3-Q2-psd-conv-anti> and Property
-    <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>,
-    over any compact subinterval <math|<around*|[|-\<delta\>,\<delta\>|]>\<subset\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
-    we have the uniform lower bound
+    and by Lemma <reference|lem:q3-q2-uniform-lower-bound> we have the
+    uniform lower bound
 
     <\equation*>
-      Q<rsub|2><around*|(|x<rsub|3>,F|)>\<geqslant\>c<rsub|\<delta\>>*<around*|\||F|\|><rsup|2><text|
-      for all symmetric >F,
+      Q<rsub|2><around*|(|x<rsub|3>,F|)>\<gtrsim\><around*|\||F|\|><rsup|2><text|
+      for all symmetric >F<text| and >x<rsub|3>\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,
     </equation*>
 
-    with <math|c<rsub|\<delta\>>\<gtr\>0>, so that
-    <math|<big|int><rsub|-\<delta\>><rsup|\<delta\>>Q<rsub|2><around*|(|t,F<rsub|t>|)>\<gtrsim\><big|int><rsub|-\<delta\>><rsup|\<delta\>><around*|\||F<rsub|t>|\|><rsup|2>>.
-    Now restrict the inner integral above to
-    <math|<around*|[|-\<delta\>,\<delta\>|]>> split it in half, and normalize
-    to use Jensen's inequality. In the upper half:
+    so that <math|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,F<around*|(|x<rsub|3>|)>|)>\<gtrsim\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|\||F<around*|(|x<rsub|3>|)>|\|><rsup|2>>.
+    Now split the inner integral in half, and normalize to use Jensen's
+    inequality. In the upper half:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|C>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<omega\>><tfrac|1|\<delta\>>*<big|int><rsub|0><rsup|\<delta\>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-t*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>><tfrac|1|\<delta\>>*<big|int><rsub|0><rsup|\<delta\>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-t*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|\|><rsup|2>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|c<rsub|\<delta\>>*<big|int><rsub|\<omega\>><around*|\||<tfrac|1|\<delta\>>*<big|int><rsub|0><rsup|\<delta\>><sqrt|\<theta\>>*A<rsub|\<theta\>>-t*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>*\<mathd\>t|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|\<delta\>|2>*\<nabla\><rsup|2>v<rsub|\<theta\>>+c|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|\<delta\>|2>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2><rsup|2>-c<rsup|2>*<around*|\||\<omega\>|\|>.>>>>
+      <tformat|<table|<row|<cell|C>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|\|><rsup|2>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>><around*|\||2*<big|int><rsub|0><rsup|<frac*|1|2>><sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>*\<mathd\>x<rsub|3>|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>+c|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2><rsup|2>-c<rsup|2>*<around*|\||\<omega\>|\|>.>>>>
     </eqnarray*>
 
     An analogous computation for the lower half of the interval results in
 
     <\equation*>
-      C\<geqslant\><around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>+<tfrac|\<delta\>|2>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>
+      C\<geqslant\><around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>+<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>
     </equation*>
 
     and bringing both bounds together we obtain:
@@ -9242,7 +9238,45 @@
   </proof>
 
   <\lemma>
-    <label|lem:l-q3-bounded>Let <math|m\<gtr\>0> and
+    <label|lem:q3-q2-uniform-lower-bound>There exist constants
+    <math|c<rsub|1>,c<rsub|2>\<gtr\>0> such that for all
+    <math|F\<in\>\<bbb-R\><rsup|3\<times\>3><rsub|sym>,G\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    it holds that
+
+    <\equation*>
+      Q<rsub|3><around*|(|t,F|)>\<geqslant\>c<rsub|1>*<around*|\||F|\|><rsup|2>
+    </equation*>
+
+    and
+
+    <\equation*>
+      Q<rsub|2><around*|(|t,G|)>\<geqslant\>c<rsub|2>*<around*|\||G|\|><rsup|2>
+    </equation*>
+
+    uniformly in <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.\ 
+  </lemma>
+
+  <\proof>
+    Without loss of generality we can assume <math|<around*|\||F|\|>=1>. Fix
+    any <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>> and
+    <math|1\<gg\>s\<gtr\>0> and use Assumptions
+    <reference|main-assumptions>.<reference|assumption:modulus> and
+    <reference|main-assumptions>.<reference|property:energy-well-growth-below>
+    to compute
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<tfrac|1|2>*Q<rsub|3><around*|(|t,s*F|)>>|<cell|\<geqslant\>>|<cell|W<rsub|0><around*|(|t,I+s*F|)>-\<omega\><around*|(|s|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|c<rsub|1>*dist<rsup|2><around*|(|I+s*F,SO<around*|(|3|)>|)>-\<omega\><around*|(|s|)>>>|<row|<cell|>|<cell|=>|<cell|c<rsub|1>*<around*|\||s*F|\|><rsup|2>-\<omega\><around*|(|s|)>.>>>>
+    </eqnarray*>
+
+    Dividing both sides by <math|s<rsup|2>> and letting
+    <math|s\<rightarrow\>0> we obtain the first statement.
+
+    The second one holds by virtue of <math|Q<rsub|2>> being a minimal value
+    of <math|Q<rsub|3>> over a subset of <math|\<bbb-R\><rsup|3\<times\>3><rsub|sym>>.
+  </proof>
+
+  <\lemma>
+    <label|lem:l-bounded>Let <math|m\<gtr\>0> and
     <math|B<around*|(|m|)>\<assign\><around*|{|A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>:<around*|\||A|\|>\<leqslant\>m|}>>.
     Then
 
@@ -9254,36 +9288,15 @@
   </lemma>
 
   <\proof>
-    As a consequence of Lemma <reference|lem:Q3-Q2-psd-conv-anti> and
-    Property <reference|pro:elementary-quadratic-forms>.<reference|pro:qf-psd-over-ker-orth>
-    we have that, over the set of symmetric matrices,
-    <math|Q<rsub|3><around*|(|t,A|)>\<geqslant\>C<around*|(|t|)>*<around*|\||A|\|><rsup|2>>
-    for some constant <math|C<around*|(|t|)>\<gtr\>0>. If the bound is
-    uniform, <math|C<around*|(|t|)>\<equiv\>C>, then for all
-    <math|<around*|\||A|\|>\<leqslant\>m>:
+    This is an immediate consequence of the uniform bound of Lemma
+    <reference|lem:q3-q2-uniform-lower-bound>: we have for all
+    <math|<around*|\||A|\|>\<leqslant\>m>
 
     <\equation*>
       Q<rsub|3><around*|(|t,<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|)>\<gtrsim\><around*|\||<wide|A|^>+\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>\<gtrsim\><around*|\||<wide|A|^>|\|><rsup|2>+<around*|\||\<cal-L\><around*|(|t,A|)>\<otimes\>e<rsub|3>|\|><rsup|2>,
     </equation*>
 
     and the statement follows because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|9\<times\>9>|)>>.
-    We need only show that indeed <math|C<around*|(|t|)>\<equiv\>C>. If one
-    stays close to <math|SO<around*|(|3|)>> in the sense of Assumption
-    <reference|main-assumptions>.<reference|assumption:W0-smooth> then it is
-    possible to perform a Taylor expansion of the energy:
-
-    <\equation*>
-      W<rsub|0><around*|(|t,I+F|)>=<tfrac|1|2>*Q<rsub|3><around*|(|t,F|)>+o<around*|(|<around*|\||F|\|><rsup|2>|)>,
-    </equation*>
-
-    and, assuming that <math|F> is symmetric, Assumption
-    <reference|main-assumptions>.<reference|property:energy-well-growth-below>
-    provides:
-
-    <\equation*>
-      <below|ess inf|<frac*|-1|2>\<less\>t\<less\><frac*|1|2>>
-      Q<rsub|3><around*|(|t,F|)>\<gtrsim\>dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>-o<around*|(|<around*|\||F|\|><rsup|2>|)>\<simeq\><around*|\||F|\|><rsup|2>.
-    </equation*>
   </proof>
 
   <\lemma>
