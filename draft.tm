@@ -3476,8 +3476,10 @@
     <\equation*>
       det \<nabla\><rsup|2> v<rsub|\<theta\>>
       <below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>> 0<text| in
-      >H<rsup|-2><around*|(|\<omega\>|)>.
+      >H<rsup|-2><around*|(|\<omega\>|)>
     </equation*>
+
+    and therefore in the sense of distributions too.
   </lemma>
 
   <\proof>
@@ -3702,7 +3704,7 @@
 
   <\proof>
     Observe first that <math|<around*|(|\<nabla\>v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    is bounded in the <math|W<rsup|1,2>> norm so we know as before that
+    is bounded in the <math|W<rsup|2,2>> norm so we know as before that
     <math|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>\<leqslant\>C>
     by the Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>.
     Therefore we have:
@@ -3731,7 +3733,7 @@
     <reference|thm:lower-bound-vk-to-lvk>. There exist maps
     <math|Q<rsup|\<theta\>>:X\<rightarrow\>Y> such that
     <math|P<rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X> and <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|u,v|)>>.
+    in <math|X> and <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>.
   </theorem>
 
   <\proof>
@@ -3748,8 +3750,9 @@
     <\equation*>
       \<theta\><rsup|1/2>*<around*|(|<grs>
       u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>=<grs>
-      u+\<theta\><rsup|1/2>*\<nabla\>v\<otimes\>\<nabla\>v
-      <below|\<longrightarrow\>|\<theta\>\<downarrow\>0> <grs> u .
+      u+<tfrac|1|2>*\<theta\><rsup|1/2>*\<nabla\>v\<otimes\>\<nabla\>v
+      <below|\<longrightarrow\>|\<theta\>\<downarrow\>0> <grs> u
+      <text|<space|1em>a.e.>
     </equation*>
 
     Consequently, by dominated convergence
@@ -3776,9 +3779,9 @@
   approximated by smooth functions with the same property.
 
   <\theorem>
-    <label|thm:density-singular-hessian>Let <math|S\<in\>\<bbb-R\><rsup|2>>
-    be a bounded, simply connected, Lipschitz domain. Then the set
-    <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    <label|thm:density-singular-hessian>Let
+    <math|\<omega\>\<in\>\<bbb-R\><rsup|2>> be a bounded, simply connected,
+    Lipschitz domain. Then the set <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>.
   </theorem>
 
@@ -3816,7 +3819,9 @@
   </remark>
 
   <\proof>
-    Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    <\footnote>
+      We are grateful to Prof. Hornung for the help provided with this proof.
+    </footnote> Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
     and fix <math|\<varepsilon\>\<gtr\>0>. By
     <cite-detail|friesecke_hierarchy_2006|Theorem 10>, there exist functions
     <math|v<rsub|k>\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
