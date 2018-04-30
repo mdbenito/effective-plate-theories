@@ -3617,9 +3617,8 @@
 
   <\lemma>
     <label|lem:nonlinear-membrane-strain-convergence>Let
-    <math|z,z<rsub|\<varepsilon\>>,<wide|z|~><rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
-    be such that <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>
-    and <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> in
+    <math|z,z<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    be such that <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> in
     <math|W<rsup|1,2>> as <math|\<varepsilon\>\<rightarrow\>0>. Then
 
     <\equation*>
@@ -3628,72 +3627,14 @@
   </lemma>
 
   <\proof>
-    Consider the quantity:
-
-    <\equation*>
-      <around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>.
-    </equation*>
-
-    On the one hand it is equal to
+    By the Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> we
+    have <math|z<rsub|\<varepsilon\>>\<rightarrow\>z> in <math|L<rsup|4>> and
 
     <\eqnarray*>
-      <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-halign|l>|<cwith|1|1|1|1|cell-hyphen|n>|<table|<row|<cell|<application-space|3em><around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-<around*|(|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>-<wide*|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>|\<wide-squnderbrace\>><rsub|<around*|(|\<star\>|)>>,>>>>
+      <tformat|<table|<row|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-z\<otimes\>z|\|><rsup|2>>|<cell|\<leqslant\>>|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\><around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|2>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>\<otimes\>z|\|><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>*<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>*<around*|\||z|\|><rsup|4>>>|<row|<cell|>|<cell|\<rightarrow\>>|<cell|0>>>>
     </eqnarray*>
 
-    and a direct computation shows that the term
-    <math|<around*|(|\<star\>|)>> is equal to:
-
-    <\equation*>
-      <around*|\<\|\|\>|<matrix|<tformat|<table|<row|<cell|0>|<cell|-z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>>>|<row|<cell|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>>|<cell|0>>>>>|\<\|\|\>><rsub|0,2>=<sqrt|2>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>,
-    </equation*>
-
-    where <math|z<rsup|\<perp\>>\<assign\><around*|(|-z<rsub|2>,z<rsub|1>|)>>.
-    Now, repeated applications of Cauchy-Schwarz in <math|\<bbb-R\><rsup|2>>
-    and <math|L<rsup|2>>, together with the Sobolev embedding
-    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|q>> for all
-    <math|q\<in\><around*|[|1,\<infty\>|)>> yield
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>><wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>|<cell|=>|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<cdot\><around*|(|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>*<around*|\||<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|<around*|\||<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\|><rsup|2>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>*<around*|\<\|\|\>|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|0,4>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|<wide*|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2><rsup|<frac*|1|2>>|\<wide-squnderbrace\>><rsub|<text|bded.>>*<wide*|<around*|\<\|\|\>|<wide|z|~><rsup|\<perp\>><rsub|\<varepsilon\>>z<rsup|\<perp\>><rsub|\<varepsilon\>>|\<\|\|\>><rsup|<frac*|1|2>><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>,>>>>
-    </eqnarray*>
-
-    where the first term of the last line is uniformly bounded because
-    <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>v> in <math|W<rsup|2,2>>
-    and the second goes to zero by construction of
-    <math|<wide|z|~><rsub|\<varepsilon\>>>.
-
-    On the other hand, set <math|f\<assign\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>>
-    and we have that <math|f<rsub|i>\<in\>W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>
-    as above, or <math|f<rsub|i><rsup|2>\<in\>L<rsup|2>> and
-    <math|<around*|\<\|\|\>|f<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>=<around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|4><rsub|0,4>\<lesssim\><around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|4><rsub|1,2>>
-    for <math|i\<in\><around*|{|1,2|}>>. Analogously, if
-    <math|g\<assign\><wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>>,
-    then <math|g<rsub|j><rsup|2>\<in\>L<rsup|2>> and
-    <math|<around*|\<\|\|\>|g<rsup|2><rsub|,i>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|g<rsub|j>|\<\|\|\>><rsup|4><rsub|1,2>>
-    for <math|j\<in\><around*|{|1,2|}>>. Therefore, by Hölder's inequality:
-
-    <\equation*>
-      <around*|\<\|\|\>|f<rsub|i>*g<rsub|j>|\<\|\|\>><rsub|0,2><rsup|2>=<around*|\<\|\|\>|f<rsup|2><rsub|i>*g<rsup|2><rsub|j>|\<\|\|\>><rsub|0,2>\<leqslant\><around*|\<\|\|\>|f<rsup|2><rsub|i>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|g<rsup|2><rsub|j>|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|f<rsub|i>|\<\|\|\>><rsup|2><rsub|1,2>*<around*|\<\|\|\>|g<rsub|j>|\<\|\|\>><rsup|2><rsub|1,2>
-    </equation*>
-
-    and
-
-    <\equation*>
-      <around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><big|sum><rsub|i,j=1><rsup|2><wide*|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)><rsub|i>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|\<rightarrow\>0>*<wide*|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)><rsub|j>|\<\|\|\>><rsup|2><rsub|1,2>|\<wide-squnderbrace\>><rsub|<text|bded.>>\<longrightarrow\>0,
-    </equation*>
-
-    where the convergence of the first factor is by construction and the
-    second factor is bounded by the convergence of
-    <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> and
-    <math|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>.
-    But then:
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|<wide|z|~><rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<around*|(|<wide|z|~><rsub|\<varepsilon\>>-z<rsub|\<varepsilon\>>|)>\<otimes\><around*|(|<wide|z|~><rsub|\<varepsilon\>>+z<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\><wide|z|~><rsub|\<varepsilon\>>-<wide|z|~><rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>,>>|<row|<cell|>|<cell|\<longrightarrow\>>|<cell|0<text|
-      as >\<theta\>\<rightarrow\>\<infty\>,>>>>
-    </eqnarray*>
-
-    as desired.
+    as <math|\<varepsilon\>\<rightarrow\>0>.
   </proof>
 
   <\theorem>
