@@ -4238,9 +4238,10 @@
   following:
 
   <\lemma>
-    <label|lem:momenta-of-M>Let <math|M<around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
-    be positive definite for each <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>
-    and define its moments
+    <label|lem:momenta-of-M>Let <math|t\<mapsto\>M<around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
+    for <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>> be a measurable
+    map such that <math|M<around*|(|t|)>> is positive definite for each
+    <math|t> and define its moments
 
     <\equation*>
       M<rsub|0>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>,<application-space|1em>M<rsub|1>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>,<application-space|1em>M<rsub|2>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*M<around*|(|t|)>.
@@ -4662,11 +4663,19 @@
   The second main contribution of this chapter is a first study of the
   properties of minimisers in the interpolating regime, \Pclose\Q to the
   linearised von Kármán model, in the <strong|homogeneous setting> with
-  <math|Q<rsub|2>> independent of <math|x<rsub|3>>. Natural subsequent steps
-  along this line of work, which we do not take here, are to consider the
-  regime <math|\<theta\>\<rightarrow\>\<infty\>> and to investigate the
-  existence of the conjectured critical value <math|\<theta\><rsub|c>>, as
-  well as to study the heterogeneous form of the functional.
+  <math|Q<rsub|2>> independent of <math|x<rsub|3>> and linear misfit
+  <math|B<around*|(|t|)>=t*I>:
+
+  <\equation*>
+    \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.
+  </equation*>
+
+  Natural subsequent steps along this line of work, which we do not take
+  here, are to consider the regime <math|\<theta\>\<rightarrow\>\<infty\>>
+  and to investigate the existence of the conjectured critical value
+  <math|\<theta\><rsub|c>>, as well as to incorporate dependence on the
+  out-of-plane component or a more general misfit.
 
   The first goal is showing existence and uniqueness for
   <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
