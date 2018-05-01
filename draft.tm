@@ -3574,42 +3574,41 @@
     <equation-lab|<label|eq:thm:upper-bound-vk-to-lki><grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v=0.|\<dagger\>>
 
-    Using Corollary <reference|cor:representation-matrix-minimizer>, choose
-    sequences <math|\<alpha\><rsub|\<theta\>>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g<rsub|\<theta\>>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
+    Fix <math|\<delta\>\<gtr\>0> and, using Corollary
+    <reference|cor:representation-matrix-minimizer>, choose smooth functions
+    <math|\<alpha\>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
     such that
 
     <\equation*>
-      <around*|\<\|\|\>|<value|grs> g<rsub|\<theta\>>+\<alpha\><rsub|\<theta\>>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsub|0,2>\<rightarrow\>
-      0<text| as >\<theta\>\<rightarrow\>\<infty\>,
+      <around*|\<\|\|\>|<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>,
     </equation*>
 
-    where
+    where <math|A<rsub|min>\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    is defined as
 
     <\equation*>
-      A<rsub|min>=<below|argmin |A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><rsub|s>|)>*\<mathd\>t.
+      A<rsub|min>\<assign\><below|argmin |A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
     </equation*>
 
-    These sequences are therefore bounded in <math|W<rsup|2,2>>. Define
-    <math|Q<rsup|\<theta\>><around*|(|v|)>\<assign\><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
+    Define now the recovery sequence <math|Q<rsup|\<theta\>><around*|(|v|)>\<assign\><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
     with
 
     <\equation*>
-      u<rsub|\<theta\>>\<assign\>u+<tfrac|1|<sqrt|\<theta\>>>*<around*|(|\<alpha\><rsub|\<theta\>>*\<nabla\>v+g<rsub|\<theta\>>|)>,<application-space|1em>v<rsub|\<theta\>>\<assign\>v-<tfrac|1|<sqrt|\<theta\>>>*\<alpha\><rsub|\<theta\>>.
+      u<rsub|\<theta\>>\<assign\>u+<tfrac|1|<sqrt|\<theta\>>>*<around*|(|\<alpha\>*\<nabla\>v+g|)>,<application-space|1em>v<rsub|\<theta\>>\<assign\>v-<tfrac|1|<sqrt|\<theta\>>>*\<alpha\>.
     </equation*>
 
-    Clearly <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v-\<theta\><rsup|<frac*|-1|2>>*\<alpha\><rsub|\<theta\>>\<rightarrow\>v>
-    as <math|\<theta\>\<rightarrow\>\<infty\>> in <math|W<rsup|2,2>> since
-    <math|\<alpha\><rsub|\<theta\>>> is uniformly bounded in
-    <math|W<rsup|2,2>>. Furthermore
+    Clearly <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v-\<theta\><rsup|<frac*|-1|2>>*\<alpha\>\<rightarrow\>v>
+    as <math|\<theta\>\<rightarrow\>\<infty\>> in
+    <math|W<rsup|2,2><around*|(|\<omega\>|)>>. Furthermore
 
     <\equation*>
       <sqrt|\<theta\>>*<grs> u<rsub|\<theta\>>=<sqrt|\<theta\>>*<grs> u+<grs>
-      g<rsub|\<theta\>>+<around*|(|\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>v|)><rsub|s>+\<alpha\><rsub|\<theta\>>*\<nabla\><rsup|2>
+      g+<around*|(|\<nabla\>\<alpha\>\<otimes\>\<nabla\>v|)><rsub|s>+\<alpha\>*\<nabla\><rsup|2>
       v
     </equation*>
 
     <\equation*>
-      <tfrac|<sqrt|\<theta\>>|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>=<tfrac|<sqrt|\<theta\>>|2>*\<nabla\>v\<otimes\>\<nabla\>v-<tfrac|1|2*<sqrt|\<theta\>>>*\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>\<alpha\><rsub|\<theta\>>-<around*|(|\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>v|)><rsub|s>,
+      <tfrac|<sqrt|\<theta\>>|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>=<tfrac|<sqrt|\<theta\>>|2>*\<nabla\>v\<otimes\>\<nabla\>v+<tfrac|1|2*<sqrt|\<theta\>>>*\<nabla\>\<alpha\>\<otimes\>\<nabla\>\<alpha\>-<around*|(|\<nabla\>\<alpha\>\<otimes\>\<nabla\>v|)><rsub|s>,
     </equation*>
 
     and<\footnote>
@@ -3619,37 +3618,53 @@
 
     <\equation*>
       -t*\<nabla\><rsup|2> v<rsub|\<theta\>>=-t*\<nabla\><rsup|2>
-      v+<tfrac|t|<sqrt|\<theta\>>>*\<nabla\><rsup|2>
-      \<alpha\><rsub|\<theta\>>,
+      v+<tfrac|t|<sqrt|\<theta\>>>*\<nabla\><rsup|2> \<alpha\>,
     </equation*>
 
-    so that, using <eqref|eq:thm:upper-bound-vk-to-lki> and the fact that, by
-    the Sobolev embeddings, the product <math|<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>\<otimes\>\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>\<alpha\><rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>>
-    is bounded, we have
+    so that, using <eqref|eq:thm:upper-bound-vk-to-lki> and the fact that the
+    product <math|<around*|\<\|\|\>|\<nabla\>\<alpha\>\<otimes\>\<nabla\>\<alpha\>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>\<alpha\>|\<\|\|\>><rsub|0,4><rsup|2>>
+    is bounded we have
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*<around|(|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-x<rsub|3>*\<nabla\><rsup|2>
-      v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
-      g<rsub|\<theta\>>+\<alpha\><rsub|\<theta\>>*\<nabla\><rsup|2>
-      v-x<rsub|3>*\<nabla\><rsup|2> v<phantom|\<theta\><rsup|<frac*|-1|2>>>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em><around*|\<nobracket\>|+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,A<rsub|min>-x<rsub|3>*\<nabla\><rsup|2>
-      v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>,>>>>
+      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<sqrt|\<theta\>>*<around|(|<grs>
+      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-t*\<nabla\><rsup|2>
+      v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<grs>
+      g+\<alpha\>*\<nabla\><rsup|2> v-t*\<nabla\><rsup|2>
+      v<around*|\<nobracket\>|+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>>>>>
     </eqnarray*>
 
-    by dominated convergence.<\footnote>
+    Now subtract and add <math|A<rsub|min>> inside <math|Q<rsub|2>> and use
+    Cauchy's inequality (Lemma <reference|lem:q2-scalar-product>) with
+    <math|\<varepsilon\>=<sqrt|\<delta\>>>:
+
+    <\eqnarray*>
+      <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|2em><application-space|2em><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
+      g+\<alpha\>*\<nabla\><rsup|2>v-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>|<cell|\<leqslant\>>|<cell|>>|<row|<cell|<application-space|2em><application-space|2em>>|<cell|\<leqslant\>>|<cell|<around*|(|1+<sqrt|\<delta\>>|)>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|+<around*|(|1+<tfrac|1|4*<sqrt|\<delta\>>>|)>*<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
+      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|)>*\<mathd\>t|\<wide-squnderbrace\>><rsub|\<lesssim\><around*|\<\|\|\>|<value|grs>
+      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
+    </eqnarray*>
+
+    We plug this in and apply dominated convergence:<\footnote>
       Recall that <math|Q<rsub|2><around*|(|x<rsub|3>,A|)>\<lesssim\><around*|\||A|\|><rsup|2>>
       because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>>> (Assumption
       <reference|main-assumptions>.<reference|assumption:Q3-ess-bounded>).
-      Since <math|\<alpha\><rsub|\<theta\>>,g<rsub|\<theta\>>> are bounded in
-      <math|W<rsup|2,2>> and <math|B<rsup|h>\<rightarrow\>B> in
-      <math|L<rsup|\<infty\>>>, all arguments of <math|Q<rsub|2>> are
-      uniformly bounded, the domain is bounded and we can apply dominated
-      convergence.
-    </footnote>
+      Since <math|\<alpha\>,g> are bounded in <math|W<rsup|2,2>> and
+      <math|B<rsup|h>\<rightarrow\>B> in <math|L<rsup|\<infty\>>>, all
+      arguments of <math|Q<rsub|2>> are uniformly bounded, the domain is
+      bounded and we can apply dominated convergence.
+    </footnote>\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|\<leqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+\<cal-O\><around*|(|<sqrt|\<delta\>>|)>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
+    </eqnarray*>
+
+    The proof is concluded by letting <math|\<delta\>\<rightarrow\>0>.
   </proof>
 
-  We conclude the proof of Theorem <reference|thm:gamma-interpolating> with
-  the lower and upper bounds for the transition from <math|\<alpha\>=3> to
+  We finish the proof of Theorem <reference|thm:gamma-interpolating> with the
+  lower and upper bounds for the transition from <math|\<alpha\>=3> to
   <math|\<alpha\>\<gtr\>3>. The lack of constraints in the limit functional
   makes the proofs straightforward.
 
