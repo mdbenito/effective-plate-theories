@@ -4293,28 +4293,21 @@
     where we defined <math|<wide|M|~><around*|(|t|)>\<assign\>M<rsub|0><rsup|<frac*|-1|2>>*M<around*|(|t|)>*M<rsub|0><rsup|<frac*|-1|2>>\<gtr\>0>
     and its moments in the obvious manner. In particular,
     <math|<wide|M|~><rsub|0>=I>, the inequalities hold and the proof is
-    concluded.
+    finished.
 
-    Assume therefore that we have some <math|M<around*|(|t|)>> such that
-    <math|M<rsub|0>=I>. Motivated by a standard proof of the Cauchy-Schwarz
-    inequality,<\footnote>
-      Namely: in order to prove <math|<around*|(|x,y|)><rsup|2>\<leqslant\><around*|\<\|\|\>|x|\<\|\|\>><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>,
-      consider for <math|\<lambda\>\<in\>\<bbb-R\>> the quantity
-      <math|0\<leqslant\><around*|\<\|\|\>|x-\<lambda\>*y|\<\|\|\>><rsup|2>=<around*|\<\|\|\>|x|\<\|\|\>><rsup|2>-2*\<lambda\>*<around*|(|x,y|)>+\<lambda\><rsup|2>*<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>
-      and minimise in <math|\<lambda\>> to find
-      <math|\<lambda\><rsup|\<star\>>=<around*|(|x,y|)>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>.
-      Substitute then this particular value to obtain:
-      <math|0\<leqslant\><around*|\<\|\|\>|x|\<\|\|\>><rsup|2>-2*<around*|(|x,y|)><rsup|2>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>+<around*|(|x,y|)><rsup|2>/<around*|\<\|\|\>|y|\<\|\|\>><rsup|2>>
-      and, rearranging, the claim.
-    </footnote> we fix some <math|0\<leqslant\>\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-    and consider the quantity
+    It remains only to show <eqref|eq:lem:momenta:assume>, assuming that we
+    have some <math|M<around*|(|t|)>> such that <math|M<rsub|0>=I>. Fix some
+    <math|0\<leqslant\>\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    and consider the quantity<\footnote>
+      We thank Julian Braun for suggesting this approach.
+    </footnote>
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\>|)>*M<around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|M<rsub|2>-M<rsub|1>*\<Lambda\>-\<Lambda\>*M<rsub|1>+\<Lambda\>*M<rsub|0>*\<Lambda\>.>>>>
     </eqnarray*>
 
-    Choosing <math|\<Lambda\>=M<rsub|1>> and using <math|M<rsub|0>=I> we
-    obtain <eqref|eq:lem:momenta:assume>.
+    Choosing <math|\<Lambda\>=M<rsub|1>> and using the assumption
+    <math|M<rsub|0>=I> we obtain <eqref|eq:lem:momenta:assume>.
   </proof>
 
   <\render-proof|Proof of Proposition <reference|pro:effective-q2bar>>
