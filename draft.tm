@@ -3566,7 +3566,7 @@
   <\proof>
     By Theorem <reference|thm:density-singular-hessian> it is enough to
     consider smooth functions <math|v> with singular Hessian, since they are
-    also dense in the restriction to <math|X<rsub|\<nu\>>>. By
+    also dense in the restriction to <math|X<rsub|v>>. By
     <cite-detail|friesecke_hierarchy_2006|Proposition 9> there exists a
     displacement <math|u:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>> in
     <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such that
