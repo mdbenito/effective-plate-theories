@@ -3323,7 +3323,7 @@
     <equation-lab|<label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
     u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C+C*<sqrt|\<theta\>>,|\<dagger\>>
 
-    hence, by Poincaré-Korn (Lemma <reference|lem:korn-poincarï¿½>),
+    hence, by Korn-Poincaré (Corollary <reference|cor:korn-poincare>),
     <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is bounded
     in <math|W<rsup|1,2>> when <math|\<theta\>\<rightarrow\>\<infty\>>. This
     concludes the proof of the first statement.
@@ -3332,8 +3332,8 @@
     remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
     previous computation for <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     applies for all <math|\<theta\>>. But it follows directly from
-    <eqref|eq:thm:compactness-interpolating-2> above: again with Lemma
-    <reference|lem:korn-poincarï¿½>, the sequence
+    <eqref|eq:thm:compactness-interpolating-2> above: again with Corollary
+    <reference|cor:korn-poincare>, the sequence
     <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     is bounded in <math|W<rsup|1,2>>, so it contains a weakly convergent
     subsequence <math|\<theta\><rsup|1/2>*u<rsub|\<theta\>>\<rightharpoonup\>u>
@@ -5126,8 +5126,8 @@
         and ><around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>=0.
       </equation*>
 
-      The first equality implies <math|\<varphi\><rsub|2>=0> a.e. by Lemma
-      <reference|lem:korn-poincarï¿½>. The second implies
+      The first equality implies <math|\<varphi\><rsub|2>=0> a.e. by
+      Corollary <reference|cor:korn-poincare>. The second implies
       <math|\<psi\><rsub|2>=0> a.e. by one application of Poincaré's
       inequality and the second condition in the definition of
       <math|X<rsub|v>>. Consequently <math|F> is injective.
@@ -5205,7 +5205,7 @@
     As above, we write <math|<around*|\<langle\>|A|\<rangle\>>=<around*|\<langle\>|A|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,A|]>>.
 
     <no-indent><em|1.> The linear map <math|<value|grs>:X<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-    is bounded below by Lemma <reference|lem:korn-poincarï¿½>. Therefore it
+    is bounded below by Corollary <reference|cor:korn-poincare>. Therefore it
     has an inverse over its range, <math|<value|grs><rsup|-1>:SG<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>,
     which is bounded because <math|<around*|\<\|\|\>|<grs>
     u|\<\|\|\>><rsub|0,2>\<geqslant\>c<rsub|0>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>=c<rsub|0>*<around*|\<\|\|\>|<value|grs><rsup|-1>
@@ -5299,90 +5299,6 @@
     Adding the first two equations and subtracting the third yields
     <math|<around*|\<langle\>|\<pi\><around*|(|a*B|)>-a*\<pi\><around*|(|B|)>,A|\<rangle\>>=0>
     for every <math|A> and the proof is finished.
-  </proof>
-
-  The final missing ingredient in the proof of Theorem
-  <reference|th:implicit-function> was the following version of a standard
-  Korn-Poincaré inequality:
-
-  <\lemma>
-    <label|lem:korn-poincarï¿½>There is a constant
-    <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
-
-    <\equation*>
-      <around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|<grs>
-      u|\<\|\|\>><rsub|0,2><text| for all >u\<in\>X<rsub|u>.
-    </equation*>
-
-    Consequently, there is another constant
-    <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
-
-    <\equation*>
-      <around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>\<leqslant\>C*<around*|\<\|\|\>|<grs>
-      u|\<\|\|\>><rsub|1,2><text| for all >u\<in\>X<rsub|u>.
-    </equation*>
-  </lemma>
-
-  <\proof>
-    \ Notice that the second statement follows immediately from Poincaré's
-    inequality (recall that <math|u\<in\>X<rsub|u>> means
-    <math|<big|int>u=0>), Korn's first inequality (Theorem
-    <reference|th:korn1>) and the first statement:
-
-    <\equation*>
-      <around*|\<\|\|\>|u|\<\|\|\>><rsup|2><rsub|1,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>u|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\><around*|\<\|\|\>|<grs>
-      u|\<\|\|\>><rsub|0,2><rsup|2>+<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\><around*|\<\|\|\>|<grs>
-      u|\<\|\|\>><rsub|0,2><rsup|2>.
-    </equation*>
-
-    We now prove the first estimate. For this we may assume
-    <math|<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>=1> since for general
-    <math|u> one simply applies the result to
-    <math|u/<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>>. Suppose then that the
-    inequality does not hold, that is: we can find scalars
-    <math|C<rsub|n>\<rightarrow\>0> and functions
-    <math|u<rsub|n>\<in\>X<rsub|u>> such that
-    <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1> and
-    <math|<around*|\<\|\|\>|<grs> u<rsub|n>|\<\|\|\>><rsub|0,2>\<leqslant\>C<rsub|n>>.
-    By Korn's first inequality the <math|u<rsub|n>> are bounded in
-    <math|W<rsup|1,2>>:
-
-    <\equation*>
-      <around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|1,2>\<lesssim\><around*|\<\|\|\>|<grs>
-      u<rsub|n>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>\<leqslant\>C,
-    </equation*>
-
-    hence a subsequence exists (not relabelled), which converges weakly in
-    <math|W<rsup|1,2>> to some <math|u<rsub|0>>. But the constraints being
-    linear the set <math|X<rsub|u>> is convex, thus
-    <math|u<rsub|0>\<in\>X<rsub|u>>. Now, the map
-    <math|u\<mapsto\><around*|\<\|\|\>|<grs> u|\<\|\|\>><rsub|0,2><rsup|2>>
-    is w.s.l.s.c.<\footnote>
-      Indeed, it is clearly convex and continuous, so its epigraph is convex
-      and closed, consequently weakly closed, and this happens iff the
-      function is w.s.l.s.c.
-    </footnote> and we have with Korn's second inequality (Theorem
-    <reference|th:korn2>) that
-
-    <\equation*>
-      C*<below|min|A\<in\>so<around*|(|2|)>>
-      <around*|\<\|\|\>|\<nabla\>u<rsub|0>-A|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><around*|\<\|\|\>|<grs>
-      u<rsub|0>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><below|linf|n\<rightarrow\>\<infty\>>
-      <around*|\<\|\|\>|<grs> u<rsub|n>|\<\|\|\>><rsub|0,2><rsup|2>=0.
-    </equation*>
-
-    Therefore <math|\<nabla\>u<rsub|0>=A\<in\>so<around*|(|2|)>> and
-    <math|u<rsub|0><around*|(|x|)>=A*x+b>. But, because
-    <math|u<rsub|0>\<in\>X<rsub|u>> it holds that
-    <math|0=<big|int><rsub|\<omega\>><gra> u=<big|int><rsub|\<omega\>>A> so
-    <math|A> must be zero, and <math|0=<big|int><rsub|\<omega\>>u> so
-    <math|b> must be zero as well, i.e. <math|u<rsub|0>=0>.
-
-    Finally, by the compact embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|2><around*|(|\<omega\>|)>>
-    <cite-detail|adams_sobolev_2003|Ÿ6.3>, a subsequence of
-    <math|<around*|(|u<rsub|n>|)>> converges strongly in <math|L<rsup|2>> to
-    <math|u<rsub|0>>, a contradiction to the assumption
-    <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1>.
   </proof>
 
   <subsection|Local minimisers are global>
@@ -5495,8 +5411,8 @@
         \<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|e|)>>.>>>>
       </eqnarray*>
 
-      The first and last terms can be estimated using Lemma
-      <reference|lem:korn-poincarï¿½>, the bounds <eqref|eq:bounds-Q2> for
+      The first and last terms can be estimated using Corollary
+      <reference|cor:korn-poincare>, the bounds <eqref|eq:bounds-Q2> for
       <math|Q<rsub|2>> and Poincaré's inequality
       <eqref|eq:Poincarï¿½-convex>:
 
@@ -6305,7 +6221,7 @@
       <around*|\<\|\|\>|<value|grs> u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>-<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|0,4>\<leqslant\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<leqslant\>C.
     </equation*>
 
-    By Lemma <reference|lem:korn-poincarï¿½>, the Sobolev embedding
+    By Corollary <reference|cor:korn-poincare>, the Sobolev embedding
     <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> and the bound on
     <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>> we
     then have
@@ -9245,69 +9161,9 @@
   of admissible functions is invoked to show that the limit remains in it
   (e.g. convexity).
 
-  In the non-linear case, in particular the derivation of lower dimensional
-  theories, a nonlinear version of Korn's inequality by Friesecke, James and
-  Müller <cite|friesecke_theorem_2002> has enabled the application of
-  <math|\<Gamma\>>-convergence methods relying on the very same principle. In
-  an analogous role to its linear counterpart, the so-called <em|geometric
-  rigidty estimate> implies the equicoerciveness of the scaled energies, i.e.
-  precompactness of sequences of bounded energy.<\footnote>
-    We say that a family of functionals <math|F<rsup|h>:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
-    is <strong|equicoercive> if for all <math|c\<in\>\<bbb-R\>> there exists
-    a compact set <math|K<rsub|c>\<subset\>X> such that
-    <math|<around*|{|F<rsup|h>\<leqslant\>c|}>\<subset\>K<rsub|c>>. Or,
-    equivalently (in 1st countable topologies), if every sequence
-    <math|<around*|(|x<rsup|h>|)>> with <math|F<rsup|h><around*|(|x<rsup|h>|)>\<leqslant\>c>
-    has a convergent subsequence.
-  </footnote> The result is as follows:
-
-  <\theorem>
-    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>, Geometric
-    rigidity><label|thm:geometric-rigidity>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2>. There exists a constant
-    <math|C<around*|(|\<Omega\>|)>> with the following property: for each
-    <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
-    is an associated rotation <math|R\<in\>SO<around*|(|n|)>> such that
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
-      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,2>.
-    </equation*>
-  </theorem>
-
-  The inequality holds also for <math|p\<in\><around*|(|1,\<infty\>|)>>
-  \ <cite-detail|conti_rigidity_2006|p.854>, but not for <math|p=1>
-  <cite|conti_new_2005>. We can therefore write:
-
-  <\equation*>
-    <below|min|R\<in\>SO<around*|(|n|)>><around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
-    <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>.
-  </equation*>
-
-  We will see below how this is a nonlinear version of Korn's second
-  inequality, whereas the following corollary plays the same role wrt. Korn's
-  first inequality:
-
-  <\corollary>
-    <dueto|<cite-detail|jesenko_closure_2013|Theorem
-    A.8>><label|cor:geometric-rigidity-2>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2> and let <math|1\<less\>p\<less\>\<infty\>>.
-    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> such that for
-    all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
-      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
-    </equation*>
-  </corollary>
-
-  As mentioned, the previous estimates are non-linear versions of Korn's
-  inequalities, as we now see. Recall first that the tangent space to
-  <math|SO<around*|(|n|)>> at the identity is the space
-  <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>> of
-  the skew symmetric matrices (see Section
+  Recall that the tangent space to <math|SO<around*|(|n|)>> at the identity
+  is the space <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>>
+  of the skew symmetric matrices (see Section
   <reference|sec:tangent-space-so(n)>), so a way to linearise the distance to
   <math|SO<around*|(|n|)>> is to consider the distance to
   <math|so<around*|(|n|)>>. In Lemma <reference|lem:distance-to-antisymmetric>
@@ -9344,8 +9200,7 @@
     </equation>
   </theorem>
 
-  In the context of linear elasticity it is the next Theorem, mimicked by
-  Corollary <reference|cor:geometric-rigidity-2> above, which is more common:
+  In the context of linear elasticity the following is more commonly used:
 
   <\theorem>
     <dueto|Korn's first inequality><label|th:korn1>Let
@@ -9360,9 +9215,149 @@
     </equation*>
   </theorem>
 
-  Finally, we note that analogously to the geometric rigidity estimate,
-  Korn's inequality does not hold for <math|p=1>
+  We remark that Korn's inequalities do not hold for <math|p=1>
   <cite|ornstein_noninequality_1962>.
+
+  The following standard Korn-Poincaré inequality is an essential ingredient
+  in the proof of Theorem <reference|th:implicit-function>:
+
+  <\corollary>
+    <label|cor:korn-poincare>There is a constant
+    <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
+
+    <\equation*>
+      <around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|<grs>
+      u|\<\|\|\>><rsub|0,2><text| for all >u\<in\>X<rsub|u>.
+    </equation*>
+
+    Consequently, there is another constant
+    <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
+
+    <\equation*>
+      <around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>\<leqslant\>C*<around*|\<\|\|\>|<grs>
+      u|\<\|\|\>><rsub|1,2><text| for all >u\<in\>X<rsub|u>.
+    </equation*>
+  </corollary>
+
+  <\proof>
+    \ Notice that the second statement follows immediately from Poincaré's
+    inequality (recall that <math|u\<in\>X<rsub|u>> means
+    <math|<big|int>u=0>), Korn's first inequality (Theorem
+    <reference|th:korn1>) and the first statement:
+
+    <\equation*>
+      <around*|\<\|\|\>|u|\<\|\|\>><rsup|2><rsub|1,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>u|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\><around*|\<\|\|\>|<grs>
+      u|\<\|\|\>><rsub|0,2><rsup|2>+<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\><around*|\<\|\|\>|<grs>
+      u|\<\|\|\>><rsub|0,2><rsup|2>.
+    </equation*>
+
+    We now prove the first estimate. For this we may assume
+    <math|<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>=1> since for general
+    <math|u> one simply applies the result to
+    <math|u/<around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>>. Suppose then that the
+    inequality does not hold, that is: we can find scalars
+    <math|C<rsub|n>\<rightarrow\>0> and functions
+    <math|u<rsub|n>\<in\>X<rsub|u>> such that
+    <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1> and
+    <math|<around*|\<\|\|\>|<grs> u<rsub|n>|\<\|\|\>><rsub|0,2>\<leqslant\>C<rsub|n>>.
+    By Korn's first inequality the <math|u<rsub|n>> are bounded in
+    <math|W<rsup|1,2>>:
+
+    <\equation*>
+      <around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|1,2>\<lesssim\><around*|\<\|\|\>|<grs>
+      u<rsub|n>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>\<leqslant\>C,
+    </equation*>
+
+    hence a subsequence exists (not relabelled), which converges weakly in
+    <math|W<rsup|1,2>> to some <math|u<rsub|0>>. But the constraints being
+    linear the set <math|X<rsub|u>> is convex, thus
+    <math|u<rsub|0>\<in\>X<rsub|u>>. Now, the map
+    <math|u\<mapsto\><around*|\<\|\|\>|<grs> u|\<\|\|\>><rsub|0,2><rsup|2>>
+    is w.s.l.s.c.<\footnote>
+      Indeed, it is clearly convex and continuous, so its epigraph is convex
+      and closed, consequently weakly closed, and this happens iff the
+      function is w.s.l.s.c.
+    </footnote> and we have with Korn's second inequality (Theorem
+    <reference|th:korn2>) that
+
+    <\equation*>
+      C*<below|min|A\<in\>so<around*|(|2|)>>
+      <around*|\<\|\|\>|\<nabla\>u<rsub|0>-A|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><around*|\<\|\|\>|<grs>
+      u<rsub|0>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\><below|linf|n\<rightarrow\>\<infty\>>
+      <around*|\<\|\|\>|<grs> u<rsub|n>|\<\|\|\>><rsub|0,2><rsup|2>=0.
+    </equation*>
+
+    Therefore <math|\<nabla\>u<rsub|0>=A\<in\>so<around*|(|2|)>> and
+    <math|u<rsub|0><around*|(|x|)>=A*x+b>. But, because
+    <math|u<rsub|0>\<in\>X<rsub|u>> it holds that
+    <math|0=<big|int><rsub|\<omega\>><gra> u=<big|int><rsub|\<omega\>>A> so
+    <math|A> must be zero, and <math|0=<big|int><rsub|\<omega\>>u> so
+    <math|b> must be zero as well, i.e. <math|u<rsub|0>=0>.
+
+    Finally, by the compact embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|2><around*|(|\<omega\>|)>>
+    <cite-detail|adams_sobolev_2003|Ÿ6.3>, a subsequence of
+    <math|<around*|(|u<rsub|n>|)>> converges strongly in <math|L<rsup|2>> to
+    <math|u<rsub|0>>, a contradiction to the assumption
+    <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1>.
+  </proof>
+
+  In the non-linear case, in particular the derivation of lower dimensional
+  theories, a nonlinear version of Korn's inequality by Friesecke, James and
+  Müller <cite|friesecke_theorem_2002> has enabled the application of
+  <math|\<Gamma\>>-convergence methods relying on the very same principle. In
+  an analogous role to its linear counterpart, the so-called <em|geometric
+  rigidity estimate> implies the equicoerciveness of the scaled energies,
+  i.e. precompactness of sequences of bounded energy.<\footnote>
+    We say that a family of functionals <math|F<rsup|h>:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
+    is <strong|equicoercive> if for all <math|c\<in\>\<bbb-R\>> there exists
+    a compact set <math|K<rsub|c>\<subset\>X> such that
+    <math|<around*|{|F<rsup|h>\<leqslant\>c|}>\<subset\>K<rsub|c>>. Or,
+    equivalently (in 1st countable topologies), if every sequence
+    <math|<around*|(|x<rsup|h>|)>> with <math|F<rsup|h><around*|(|x<rsup|h>|)>\<leqslant\>c>
+    has a convergent subsequence.
+  </footnote> The result is as follows:
+
+  <\theorem>
+    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>, Geometric
+    rigidity><label|thm:geometric-rigidity>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2>. There exists a constant
+    <math|C<around*|(|\<Omega\>|)>> with the following property: for each
+    <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
+    is an associated rotation <math|R\<in\>SO<around*|(|n|)>> such that
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
+      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,2>.
+    </equation*>
+  </theorem>
+
+  The inequality holds also for <math|p\<in\><around*|(|1,\<infty\>|)>>
+  \ <cite-detail|conti_rigidity_2006|p.854>, but as in the linear case, not
+  for <math|p=1> <cite|conti_new_2005>. We can therefore write:
+
+  <\equation*>
+    <below|min|R\<in\>SO<around*|(|n|)>><around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
+    <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>,<text|
+    >1\<less\>p\<less\>\<infty\>.
+  </equation*>
+
+  Note how this is a nonlinear version of Korn's second inequality, whereas
+  the following corollary plays the same role wrt. Korn's first inequality:
+
+  <\corollary>
+    <dueto|<cite-detail|jesenko_closure_2013|Theorem
+    A.8>><label|cor:geometric-rigidity-2>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2> and let <math|1\<less\>p\<less\>\<infty\>>.
+    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> such that for
+    all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
+      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
+    </equation*>
+  </corollary>
 
   <section|Using Mackey convergence><label|sec:mackey>
 
@@ -10117,8 +10112,8 @@
   </equation>
 
   The induced quadratic form is positive semidefinite by Poincaré's
-  inequality <eqref|eq:Poincarï¿½-convex> and Lemma
-  <reference|lem:korn-poincarï¿½>.
+  inequality <eqref|eq:Poincarï¿½-convex> and Corollary
+  <reference|cor:korn-poincare>.
 
   <\with-toc|hide-from-toc>
     <paragraph*|Partial derivatives>Finally, at the risk of being a bit
