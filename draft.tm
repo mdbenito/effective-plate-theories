@@ -4178,14 +4178,14 @@
     <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>> are of the form
 
     <\equation*>
-      u<around*|(|x<rprime|'>|)>=F<rsub|0>*x<rprime|'><text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*G<rsub|0>*x<rprime|'>,
+      u<around*|(|x<rprime|'>|)>=E<rsub|0>*x<rprime|'><text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*F<rsub|0>*x<rprime|'>,
     </equation*>
 
-    where <math|F<rsub|0>,G<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>> are
-    constants depending on <math|Q<rsub|2>> and <math|B> which are explicitly
-    computed in Proposition <reference|pro:representation-q2bar>. <math|u> is
-    unique up to an infinitesimal rotation and <math|v> up to the addition of
-    an affine transformation.
+    where <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>>
+    are constants depending on <math|Q<rsub|2>> and <math|B> which are
+    explicitly computed in Proposition <reference|pro:representation-q2bar>.
+    <math|u> is unique up to an infinitesimal rotation and <math|v> up to the
+    addition of an affine transformation.
   </theorem>
 
   We start with <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and,
