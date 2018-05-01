@@ -8784,10 +8784,10 @@
 
   <section|On quadratic forms>
 
-  We first collect a few very elementary properties of quadratic forms, then
-  prove three lemmas related to the elastic energy densities that we consider
-  and their linearisations. A <dfn|quadratic form> is a polynomial function
-  in several variables whose terms have all degree 2.
+  A <dfn|quadratic form> is a polynomial function in several variables whose
+  terms have all degree 2 (it is <dfn|homogeneous>). First we collect a few
+  elementary properties of these objects, then prove three lemmas related to
+  the elastic energy densities that we consider and their linearisations.
 
   <\proposition>
     <label|pro:elementary-quadratic-forms>Let
@@ -8845,8 +8845,8 @@
     This property follows after a coordinate transformation: because
     <math|\<cal-Q\>> is symmetric, there exists an orthogonal matrix <math|P>
     such that <math|<wide|\<cal-Q\>|~>\<assign\>P*\<cal-Q\>*P<rsup|\<top\>>=diag<around*|(|\<lambda\><rsub|1>,\<ldots\>,\<lambda\><rsub|n>|)>>
-    with <math|\<lambda\><rsub|i>\<in\>\<sigma\><around*|(|\<cal-Q\>|)>> the
-    spectrum of <math|\<cal-Q\>>. Define <math|<wide|Q|~>> to be the
+    with <math|0\<leqslant\>\<lambda\><rsub|i>\<in\>\<sigma\><around*|(|\<cal-Q\>|)>>
+    the spectrum of <math|\<cal-Q\>>. Define <math|<wide|Q|~>> to be the
     quadratic form associated to <math|<wide|\<cal-Q\>|~>>. Then for any
     <math|<wide|x|~>=P*x> in the new coordinates:
 
@@ -8859,16 +8859,11 @@
     eigenvalues, and only those, will be zero. Without loss of generality
     assume the first <math|j> to be zero and let <math|\<lambda\><rsub|j+1>>
     be the smallest nonzero eigenvalue of <math|\<cal-Q\>>. Take any
-    <math|x\<in\>\<cal-N\><rsup|\<perp\>>> and denote by
-    <math|<around*|\||x|\|><rsub|\<cal-N\><rsup|\<perp\>>>> the norm of its
-    projection over <math|\<cal-N\><rsup|\<perp\>>>. We have
+    <math|x\<in\>\<cal-N\><rsup|\<perp\>>>. We have
 
     <\equation*>
-      <around*|\||Q<around*|(|x|)>|\|>=<around*|\||<wide|Q|~><around*|(|<wide|x|~>|)>|\|>\<geqslant\><around*|\||\<lambda\><rsub|0>|\|>*<around*|(|<wide|x|~><rsub|j+1><rsup|2>+\<cdots\>+<wide|x|~><rsub|n><rsup|2>|)>=<around*|\||\<lambda\><rsub|0>|\|>*<around*|\||P<rsub|\|\<cal-N\><rsup|\<perp\>>>*x|\|><rsup|2>\<geqslant\>c*<around*|\||x|\|><rsub|\<cal-N\><rsup|\<perp\>>><rsup|2>
+      Q<around*|(|x|)>=<wide|Q|~><around*|(|<wide|x|~>|)>\<geqslant\>\<lambda\><rsub|j+1>*<around*|(|<wide|x|~><rsub|j+1><rsup|2>+\<cdots\>+<wide|x|~><rsub|n><rsup|2>|)>=\<lambda\><rsub|j+1>*<around*|\||P*x|\|><rsup|2>=\<lambda\><rsub|j+1>*<around*|\||x|\|><rsup|2>.
     </equation*>
-
-    for some constant <math|c\<gtr\>0> independent of <math|x>, by the
-    injectivity of <math|P>.
 
     <no-indent><reference|pro:qf-lower-upper-bounds>. Define
 
