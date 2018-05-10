@@ -3760,8 +3760,9 @@
 
   <\theorem>
     <label|thm:density-singular-hessian>Let
-    <math|\<omega\>\<in\>\<bbb-R\><rsup|2>> be a bounded, simply connected,
-    Lipschitz domain. Then the set <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> be a bounded, simply
+    connected, Lipschitz domain. Then the set
+    <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>.
   </theorem>
 
@@ -3781,19 +3782,17 @@
       <around*|(|\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>\<gtr\>0,
     </equation*>
 
-    then one can easily compute <math|det
-    <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>>
+    but one can easily compute <math|det <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>>
     and the conclusion follows.<\footnote>
       One way to see this intuitively is that it shouldn't be possible to
       construct isometries from vertical displacement fields <math|v> with
-      large gradients.. A complentary view to have is that any linear map
-      with matrix <math|e\<otimes\>e> is a projection onto the vector
-      <math|e>, and has eigenvectors <math|e> and <math|e<rsup|\<perp\>>>,
-      with respective eigenvalues <math|<around*|\||e|\|><rsup|2>> and
-      <math|0>, as can be readily checked. This means that
-      <math|<around*|\||e|\|>> must be <math|\<less\>1> or
-      <math|I-e\<otimes\>e> will have one negative (or zero) eigenvalue,
-      hence negative (or zero) determinant.
+      large gradients. A complentary view to have is that any linear map with
+      matrix <math|e\<otimes\>e> is a projection onto the vector <math|e>,
+      and has eigenvectors <math|e> and <math|e<rsup|\<perp\>>>, with
+      respective eigenvalues <math|<around*|\||e|\|><rsup|2>> and <math|0>,
+      as can be readily checked. This means that <math|<around*|\||e|\|>>
+      must be <math|\<less\>1> or <math|I-e\<otimes\>e> will have one
+      negative (or zero) eigenvalue, hence negative (or zero) determinant.
     </footnote> As we see next, it is possible to exploit this result to
     reduce the proof to the approximation of isometries by smooth functions.
   </remark>
@@ -3813,30 +3812,30 @@
     Then the functions <math|<wide|v|~><rsub|k>\<assign\><around*|(|2*k|)><rsup|-1>*v<rsub|k>>
     have <math|<around*|\||\<nabla\><wide|v|~><rsub|k>|\|>\<leqslant\>1/2>
     a.e. and one can apply <cite-detail|friesecke_hierarchy_2006|Theorem 7>
-    to construct an isometry <math|y<rsub|k>> whose out-of-plane component is
-    precisely <math|<wide|v|~><rsub|k>>.<\footnote>
-      and <math|<around*|\<\|\|\>|y<rprime|'><rsub|k>-id|\<\|\|\>><rsub|2,2>\<lesssim\>1+<around*|\<\|\|\>|\<nabla\><rsup|2><wide|v|~><rsub|k>|\<\|\|\>><rsub|0,2>>
-      <todo|so what?>.
-    </footnote> By <cite-detail|pakzad_sobolev_2004|Theorem I>, there exist
-    smooth isometries <math|y<rsub|k,n>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>|)>>
-    such that for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>\<in\>\<bbb-N\>>,
-    one has <math|<around*|\<\|\|\>|y<rsub|k,n>-y<rsub|k>|\<\|\|\>><rsub|W<rsup|1,2>\<times\>W<rsup|2,2>>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
-    and in particular their out-of-plane components <math|v<rsub|k,n>>
-    fulfill <math|<around*|\<\|\|\>|v<rsub|k,n>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
-    which means that <math|<around*|\<\|\|\>|2*k*v<rsub|k,n>-v<rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
-    for all <math|n\<gtr\>n<around*|(|k,\<varepsilon\>|)>>. But then
+    to construct an isometry <math|y<rsub|k>\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|3>|)>>
+    whose out-of-plane component is precisely <math|<wide|v|~><rsub|k>>. By
+    <cite-detail|pakzad_sobolev_2004|Theorem I>, there exist smooth
+    isometries <math|y<rsub|k,m>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>><todo|careful:smoothness
+    up to the boundary explicitly excluded in Pakzad's paper, is this ok?>
+    such that for all <math|m\<gtr\>m<around*|(|k,\<varepsilon\>|)>\<in\>\<bbb-N\>>,
+    one has <math|<around*|\<\|\|\>|y<rsub|k,m>-y<rsub|k>|\<\|\|\>><rsub|W<rsup|2,2>>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
+    and in particular their out-of-plane components <math|v<rsub|k,m>>
+    fulfill <math|<around*|\<\|\|\>|v<rsub|k,m>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>,
+    which means that <math|<around*|\<\|\|\>|2*k*v<rsub|k,m>-v<rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
+    for all <math|m\<gtr\>m<around*|(|k,\<varepsilon\>|)>>. But then
 
     <\equation*>
-      <around*|\<\|\|\>|v-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,n>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>.
+      <around*|\<\|\|\>|v-2*k*v<rsub|k,m>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-v<rsub|k>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|v<rsub|k>-2*k*v<rsub|k,m>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>.
     </equation*>
 
     Finally, the approximating smooth functions have singular Hessian because
     the second fundamental form <math|\<Iota\>\<Iota\>> of any smooth
     isometric immersion <math|y> is singular and the identity
-    <math|\<nabla\><rsup|2>y<rsub|k>=\<Iota\>\<Iota\>*n<rsub|k>> holds for
-    all <math|k>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
-      See <cite-detail|friesecke_hierarchy_2006|Proposition 6> for a proof
-      for <math|W<rsup|2,2>> maps.
+    <math|\<nabla\><rsup|2>y<rsub|j>=-\<Iota\>\<Iota\><around*|(|y|)>*n<rsub|j>>
+    holds for all <math|j\<in\><around*|{|1,2,3|}>>, where
+    <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
+      See <cite-detail|muller_regularity_2005a|Proposition 3> for a proof for
+      <math|W<rsup|2,2>> isometries on Lipschitz domains.
     </footnote>
   </proof>
 
@@ -10244,14 +10243,14 @@
   they appear).
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|66>
-      <bibitem*|ABH+1><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
+    <\bib-list|65>
+      <bibitem*|ABH+15><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
       Jan Blechta, Johan Hake, August Johansson, Benjamin Kehlet, Anders
       Logg, Chris Richardson, Johannes Ring,
       Marie<nbsp>E.<nbsp>Rognes<localize|, and >Garth<nbsp>N.<nbsp>Wells.
-      <newblock>The <name|FEniCS> Project Version 1.5.
+      <newblock>The FEniCS Project Version 1.5.
       <newblock><with|font-shape|italic|Archive of Numerical Software>,
-      3(100), 2015.
+      3(100), 2015.<newblock>
 
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>E.<nbsp>Acerbi,
       G.<nbsp>Buttazzo<localize|, and >D.<nbsp>Percivale. <newblock>Thin
@@ -10551,6 +10550,11 @@
       element methods for the von Kármán equations.
       <newblock><with|font-shape|italic|Advances in Computational
       Mathematics>, 42(5):1031\U1054, oct 2016.
+      <bibitem*|MP05><label|bib-muller_regularity_2005a>Stefan
+      Müller<localize| and >Mohammad<nbsp>Reza Pakzad. <newblock>Regularity
+      properties of isometric immersions.
+      <newblock><with|font-shape|italic|Mathematische Zeitschrift>,
+      251(2):313\U331, oct 2005.<newblock>
 
       <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald Ornstein.
       <newblock>A non-inequality for differential operators in the
