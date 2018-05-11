@@ -3762,7 +3762,8 @@
     as desired.
   </proof>
 
-  <section|Approximation and representation theorems>
+  <section|Approximation and representation
+  theorems><label|sec:approximation-and-representation>
 
   <todo|Maybe add appendix with elementary facts about (smooth) isometric
   immersions and how PAK04, FJM06 generalise them to <math|W<rsup|2,2>>?,>
@@ -3818,8 +3819,8 @@
     </footnote> Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
     and fix <math|\<varepsilon\>\<gtr\>0>. By
     <cite-detail|friesecke_hierarchy_2006|Theorem 10>, there exist functions
-    <math|v<rsub|k>\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
-    with <math|<around*|\||\<nabla\>v<rsub|k>|\|>\<leqslant\>k> a.e. in
+    <math|v<rsub|k>\<in\>W<rsup|2,2><around*|(|\<omega\>|)>> with
+    <math|<around*|\||\<nabla\>v<rsub|k>|\|>\<leqslant\>k> a.e. in
     <math|\<omega\>> such that for all <math|k\<gtr\>k<around*|(|\<varepsilon\>|)>\<in\>\<bbb-N\>>
     one has <math|<around*|\<\|\|\>|v<rsub|k>-v|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
     and <math|det \<nabla\><rsup|2>v<rsub|k>=0>.
@@ -3829,13 +3830,16 @@
     a.e. and one can apply <cite-detail|friesecke_hierarchy_2006|Theorem 7>
     to construct an isometry <math|y<rsub|k>\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|3>|)>>
     whose out-of-plane component is precisely <math|<wide|v|~><rsub|k>>. By
-    <cite-detail|pakzad_sobolev_2004|Theorem I>, there exist smooth
-    isometries <math|y<rsub|k,m>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>><todo|careful:smoothness
-    up to the boundary explicitly excluded in Pakzad's paper, is this ok?>
+    <cite-detail|hornung_approximation_2011a|Theorem 1>,<\footnote>
+      It is in order to apply this theorem that we required the additional
+      regularity of the domain in the Assumptions
+      <reference|domain-assumptions>.
+    </footnote> there exist smooth isometries
+    <math|y<rsub|k,m>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     such that for all <math|m\<gtr\>m<around*|(|k,\<varepsilon\>|)>\<in\>\<bbb-N\>>,
-    one has <math|<around*|\<\|\|\>|y<rsub|k,m>-y<rsub|k>|\<\|\|\>><rsub|W<rsup|2,2>>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>
-    and in particular their out-of-plane components <math|v<rsub|k,m>>
-    fulfill <math|<around*|\<\|\|\>|v<rsub|k,m>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>,
+    one has <math|<around*|\<\|\|\>|y<rsub|k,m>-y<rsub|k>|\<\|\|\>><rsub|W<rsup|2,2>>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>.
+    In particular their out-of-plane components <math|v<rsub|k,m>> fulfill
+    <math|<around*|\<\|\|\>|v<rsub|k,m>-<wide|v|~><rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/<around*|(|4*k|)>>,
     which means that <math|<around*|\<\|\|\>|2*k*v<rsub|k,m>-v<rsub|k>|\<\|\|\>><rsub|2,2>\<leqslant\>\<varepsilon\>/2>
     for all <math|m\<gtr\>m<around*|(|k,\<varepsilon\>|)>>. But then
 
@@ -3844,14 +3848,14 @@
     </equation*>
 
     Finally, the approximating smooth functions have singular Hessian because
-    the second fundamental form <math|\<Iota\>\<Iota\>> of any smooth
-    isometric immersion <math|y> is singular and the identity
+    the second fundamental form <math|\<Iota\>\<Iota\><around*|(|y|)>> of any
+    smooth isometric immersion <math|y> is singular and the identity
     <math|\<nabla\><rsup|2>y<rsub|j>=-\<Iota\>\<Iota\><around*|(|y|)>*n<rsub|j>>
     holds for all <math|j\<in\><around*|{|1,2,3|}>>, where
     <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>.<\footnote>
       See <cite-detail|muller_regularity_2005a|Proposition 3> for a proof for
       <math|W<rsup|2,2>> isometries on Lipschitz domains.
-    </footnote>
+    </footnote> In particular <math|det \<nabla\><rsup|2>v<rsub|k,m>=det<around*|(|-II<around*|(|y<rsub|k,m>|)>*n<rsub|3>|)>=0>.
   </proof>
 
   Once one can work with smooth functions, the essential tool for the
