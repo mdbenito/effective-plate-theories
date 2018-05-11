@@ -1417,8 +1417,23 @@
     \<Omega\><rsub|1>\<assign\>\<omega\>\<times\><around*|(|-1/2,1/2|)>\<subset\>\<bbb-R\><rsup|3>
   </equation*>
 
-  with <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>> a bounded, simply
-  connected, Lipschitz domain. Consequently, instead of maps
+  where <math|\<omega\>> fulfills:
+
+  <\assumptions>
+    <label|domain-assumptions>The domain <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>>
+    is bounded and simply connected with Lipschitz boundary.
+
+    Additionally a set <math|\<Sigma\>=<wide|\<Sigma\>|\<wide-bar\>>\<subset\>\<partial\>
+    \<omega\>> with <math|\<cal-H\><rsup|1><around*|(|\<Sigma\>|)>=0> exists
+    such that on its complement on <math|\<partial\>\<omega\> \\ \<Sigma\>>
+    the outer unit normal to <math|\<omega\>> exists and is
+    continuous.<\footnote>
+      The last condition is required for the density result in Section
+      <reference|sec:approximation-and-representation>.
+    </footnote>
+  </assumptions>
+
+  As a consequence of the rescaling, instead of maps
   <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, we consider the
   <dfn|rescaled deformations>
 
