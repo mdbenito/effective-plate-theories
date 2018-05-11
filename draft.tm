@@ -10499,6 +10499,11 @@
       <newblock><with|font-shape|italic|Applied Solid Mechanics>.
       <newblock><localize|Number><nbsp>43<localize| in >Cambridge Texts in
       Applied Mathematics. Cambridge University Press, dec 2008.
+      <bibitem*|Hor11><label|bib-hornung_approximation_2011a>Peter Hornung.
+      <newblock>Approximation of flat $w<math|<wide|<text|2>|^>>,2$ isometric
+      immersions by smooth ones. <newblock><with|font-shape|italic|Archive
+      for Rational Mechanics and Analysis>, 199(3):1015\U1067, mar
+      2011.<newblock>
 
       <bibitem*|JS09><label|bib-jerrard_critical_2009>Robert
       Jerrard<localize| and >Peter Sternberg. <newblock>Critical points via
