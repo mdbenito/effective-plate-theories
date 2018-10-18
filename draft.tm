@@ -9079,7 +9079,16 @@
     Therefore:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>>|<cell|=>|<cell|<wide*|W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0>+<wide*|D\<nospace\>W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0><around*|[|G|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,F|)><around*|[|G,G|]>+o<around*|(|<around*|\||G|\|><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|o<around*|(|\<varepsilon\><rsup|4>|)>.>>>>
+      <tformat|<table|<row|<cell|W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>>|<cell|=>|<cell|<wide*|W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0>+<wide*|D\<nospace\>W<rsub|0><around*|(|t,F|)>|\<wide-squnderbrace\>><rsub|=0><around*|[|G|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,F|)><around*|[|G,G|]>+o<around*|(|<around*|\||G|\|><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|o<around*|(|\<varepsilon\><rsup|4>|)>,>>>>
+    </eqnarray*>
+
+    where we used the facts that <math|D<rsup|2>W<rsub|0><around*|(|t,F|)><around*|[|G,G|]>=D<rsup|2>W<rsub|0><around*|(|t,I|)><around*|[|G*F<rsup|-1>,G*F<rsup|-1>|]>=Q<rsub|3><around*|(|t,G*F<rsup|-1>|)>>
+    and by Assumption \ <reference|main-assumptions>.<reference|assumption:Q3-ess-bounded>
+    there exists some <math|M\<in\>\<bbb-R\><rsup|9\<times\>9>> such that for
+    a.e. <math|t>:\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|\||Q<rsub|3><around*|(|t,G*F<rsup|-1>|)>|\|>>|<cell|\<leqslant\>>|<cell|<around*|\||<around*|(|G*F<rsup|-1>|)><rsup|\<top\>>*M*<around*|(|G*F<rsup|-1>|)>|\|>>>|<row|<cell|>|<cell|=>|<cell|<around*|\||F<rsup|-\<top\>>*<around*|(|G<rsup|\<top\>>*M*G|)>*F<rsup|-1>|\|>>>|<row|<cell|>|<cell|=>|<cell|<around*|\||G<rsup|\<top\>>*M*G|\|>>>|<row|<cell|>|<cell|\<sim\>>|<cell|<around*|\||G|\|><rsup|2>>>>>
     </eqnarray*>
 
     But then, by the previous result and dividing by
