@@ -1,6 +1,6 @@
-<TeXmacs|1.99.6>
+<TeXmacs|1.99.8>
 
-<style|<tuple|svmono|extra-math|claims>>
+<style|<tuple|svmono|extra-math|claims|old-spacing>>
 
 <\body>
   <\hide-preamble>
@@ -1076,25 +1076,35 @@
   </footnote> The plane domain <math|\<omega\>\<times\><around*|{|0|}>\<subset\>\<bbb-R\><rsup|2>>
   constitutes the <dfn|mid-layer> of the plate. In order to avoid working on
   a changing domain, a rescaling <math|x<rsub|3>=z<rsub|3>/h> is performed to
-  obtain a fixed <math|\<Omega\><rsub|1>> and we consider instead of a
-  deformation <math|y:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, the
-  <dfn|rescaled> ones <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,y<rsub|h><around*|(|x|)>=y<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>>.
+  obtain a fixed <math|\<Omega\><rsub|1>>. We set
+  <math|z<rsub|h><around*|(|x<rsub|1>,x<rsub|2>,x<rsub|3>|)>=<around*|(|x<rsub|1>,x<rsub|2>,h*x<rsub|3>|)>>
+  and we consider instead of a deformation
+  <math|<wide|y|~>:\<Omega\><rsub|h>\<rightarrow\>\<bbb-R\><rsup|3>>, the
+  <dfn|rescaled> one <math|y<rsub|h>:\<Omega\><rsub|1>\<rightarrow\>\<bbb-R\><rsup|3>,y<rsub|h><around*|(|x|)>=<wide|y|~><around*|(|z<rsub|h><around*|(|x|)>|)>>.
   We assume that the body has a (possibly non-homogeneous) stored energy
   density <math|W> (precise conditions on <math|W> will be specified later)
-  and total <dfn|energy per unit volume><\footnote>
-    We will not be considering body forces for simplicity.
-  </footnote>
+  and total elastic energy given by <math|E<rsub|h><around*|(|<wide|y|~>|)>=<big|int><rsub|\<Omega\><rsub|h>>W<around*|(|z,\<nabla\><wide|y|~><around*|(|z|)>|)>*\<mathd\>z>.
+  We define the \ <dfn|energy per unit volume> as
+  <math|J<rsub|h>=<frac|1|h>*E<rsub|h>>, which after a change of variables
+  can be seen to be
 
   <\equation*>
-    J<rsub|h><around*|(|y|)>=<frac|1|h>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|x,\<nabla\><rsub|h>y|)>*\<mathd\>x,
+    J<rsub|h><around*|(|y|)>=<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|x,\<nabla\><rsub|h>y|)>*\<mathd\>x,
   </equation*>
 
-  where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>
-  is the gradient operator resulting after the change of coordinates. We are
-  therefore interested in minimal energy deformations for <math|J<rsub|h>>
-  and in their properties. The hope is to recover a lower dimensional
-  functional in the <math|\<Gamma\>>-limit <math|h\<rightarrow\>0> whose
-  minimisers solve the equations of known or novel models.
+  where <math|\<nabla\><rsub|h>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,\<partial\><rsub|3>/h|)>>.<\footnote>
+    One computes first <math|\<nabla\><rsub|x>y<rsub|h><around*|(|x|)>=\<nabla\><rsub|z><wide|y|~><around*|(|z<rsub|h><around*|(|x|)>|)>*\<nabla\><rsub|x>z<rsub|h><around*|(|x|)>>
+    and rearranges to obtain <math|\<nabla\><rsub|z><wide|y|~><around*|(|z<rsub|h><around*|(|x|)>|)>=\<nabla\><rsub|x>
+    y<rsub|h><around*|(|x|)>*<around*|(|\<nabla\><rsub|x>
+    z<rsub|h><around*|(|x|)>|)><rsup|-1>=<around*|(|\<partial\><rsub|1>,\<partial\><rsub|2>,h<rsup|-1>*\<partial\><rsub|3>|)>
+    y<rsub|h><around*|(|x|)>=\<nabla\><rsub|h>y<around*|(|x|)>>. Then
+    <math|E<rsub|h><around*|(|<wide|y|~>|)>=<big|int><rsub|\<Omega\><rsub|h>>W<around*|(|z<rsub|h><around*|(|x|)>,\<nabla\><rsub|z><wide|y|~><around*|(|z<rsub|h><around*|(|x|)>|)>|)>*<around*|\||J
+    z<rsub|h><around*|(|x|)>|\|>*\<mathd\>x=h*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|x,\<nabla\><rsub|h>y<rsub|h><around*|(|x|)>|)>*\<mathd\>x=h*J<rsub|h><around*|(|y<rsub|h>|)>>.
+  </footnote> We are interested in minimal energy deformations for
+  <math|J<rsub|h>> and their properties. The hope is to recover a lower
+  dimensional functional in the <math|\<Gamma\>>-limit
+  <math|h\<rightarrow\>0> whose minimisers solve the equations of known or
+  novel models. We will not be considering body forces for simplicity.
 
   <subsubsection|Linear models>
 
@@ -1135,7 +1145,8 @@
   <math|J<rsub|h>=<frac|1|h>*J>)
 
   <\equation*>
-    J<rsup|\<beta\>><rsub|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>+1>>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|\<nabla\>y|)>.
+    J<rsup|\<beta\>><rsub|h><around*|(|y|)>=<frac|1|h<rsup|\<beta\>>>*<big|int><rsub|\<Omega\><rsub|1>>W<around*|(|\<nabla\><rsub|h>
+    y|)>.
   </equation*>
 
   <paragraph*|<math|\<beta\>=0>><cite|ledret_nonlinear_1995> is the first
