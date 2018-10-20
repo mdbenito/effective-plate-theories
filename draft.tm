@@ -1472,7 +1472,7 @@
     If we start with the energy per unit volume
 
     <\equation*>
-      E<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<assign\><frac|1|h>*<big|int><rsub|\<Omega\><rsub|h>>W<rsup|h><rsub|\<alpha\>><around*|(|z<rsub|3>,\<nabla\>y<rsup|h><around*|(|z|)>|)>*\<mathd\>z,
+      J<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<assign\><frac|1|h>*<big|int><rsub|\<Omega\><rsub|h>>W<rsup|h><rsub|\<alpha\>><around*|(|z<rsub|3>,\<nabla\>y<rsup|h><around*|(|z|)>|)>*\<mathd\>z,
     </equation*>
 
     then we have defined, after a coordinate transformation
@@ -1510,14 +1510,15 @@
   </equation*>
 
   and we later write <math|<wide|B|~><rsup|h>=<sqrt|\<theta\>>*B<rsup|h>>.
-  Note that for the choice <math|h<rsup|\<alpha\>-1>> for the scaling of the
-  misfit, the fact that in the limit it will be again scaled quadratically
-  forces the choice of a scaling of <math|h<rsup|-2*<around*|(|\<alpha\>-1|)>>>
-  for the energy, since otherwise one would compute trivial (vanishing or
-  infinite) energies in the limits. This will become apparent in the
-  computation of the lower bounds in Theorem <reference|thm:lower-bound>. Our
-  assumptions for <math|B<rsup|h>> and <math|W<rsub|0>> are those of
-  <cite-detail|schmidt_plate_2007|Assumption 1.1>
+  Note that given the choice <math|h<rsup|\<alpha\>-1>> for the scaling of
+  the misfit, the fact that in the limit it will be again scaled
+  quadratically forces the choice of a scaling of
+  <math|h<rsup|-2*<around*|(|\<alpha\>-1|)>>> for the energy, since otherwise
+  one would compute trivial (vanishing or infinite) energies in the limits.
+  This will become apparent in the computation of the lower bounds in Theorem
+  <reference|thm:lower-bound>. Our assumptions for <math|B<rsup|h>> and
+  <math|W<rsub|0>> are those of <cite-detail|schmidt_plate_2007|Assumption
+  1.1>:
 
   <\assumptions>
     <label|main-assumptions>
@@ -1576,11 +1577,61 @@
     <math|L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\><rsup|3\<times\>3>|)>>.
   </enumerate-alpha>
 
-  We note in passing that these conditions imply that the energy
-  <math|W<rsub|0>> grows at most quadratically in a neighbourhood of
-  <math|SO<around*|(|3|)>>, i.e. for small <math|<around*|\||F|\|>> it holds
-  that:<\footnote>
-    <todo|Indeed...>
+  We note in passing two consequences of these conditions. First, frame
+  invariance (Assumption <reference|main-assumptions>.<reference|property:frame
+  invariance>) extends to the second derivative where defined,
+  i.e.<\footnote>
+    To see this, let <math|\<varepsilon\>\<gtr\>0> so that the following
+    derivatives are defined and compute
+
+    <\equation*>
+      <frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>W<rsub|0><around*|(|t,I+\<varepsilon\>*F|)>=D<rsup|2>
+      W<rsub|0><around*|(|t,I|)><around*|[|F,F|]>,
+    </equation*>
+
+    which by assumption is equal to:
+
+    <\equation*>
+      <frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>W<rsub|0><around*|(|t,R*<around*|(|I+\<varepsilon\>*F|)>|)>=D<rsup|2>
+      W<rsub|0><around*|(|t,R|)><around*|[|R*F,R*F|]>.
+    </equation*>
+  </footnote>
+
+  <\equation*>
+    D<rsup|2> W<rsub|0><around*|(|t,R|)><around*|[|F*R,F*R|]>=D<rsup|2>
+    W<rsub|0><around*|(|t,I|)><around*|[|F,F|]>=Q<rsub|3><around*|(|t,F|)>.
+  </equation*>
+
+  Second, the energy <math|W<rsub|0>> grows at most quadratically in a
+  neighbourhood of <math|SO<around*|(|3|)>>, i.e. for small
+  <math|<around*|\||F|\|>> it holds that:<\footnote>
+    Let <math|G=I+F> and let <math|P> be its projection onto the rotations
+    <math|P=P<rsub|SO<around*|(|3|)>> G>. Then we have
+    <math|dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>=<around*|\||G-P|\|><rsup|2>>.
+    If <math|<around*|\||F|\|>> is small enough for <math|I+F> to be in the
+    set where <math|W<rsub|0>> is twice differentiable (Assumption
+    <reference|main-assumptions>.<reference|assumption:W0-smooth>) we can
+    consider the Taylor expansion
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|W<rsub|0><around*|(|t,G|)>>|<cell|=>|<cell|W<rsub|0><around*|(|t,P|)>+D
+      W<rsub|0><around*|(|t,P|)><around*|[|G-P|]>+<tfrac|1|2>*D<rsup|2>
+      W<rsub|0><around*|(|t,P|)><around*|[|G-P,G-P|]>+o<around*|(|<around*|\||G-P|\|><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<tfrac|1|2>*D<rsup|2>
+      W<rsub|0><around*|(|t,P|)><around*|[|G-P,G-P|]>+o<around*|(|<around*|\||G-P|\|><rsup|2>|)>,>>>>
+    </eqnarray*>
+
+    where the first and second terms vanish because of Assumption
+    <reference|main-assumptions>.<reference|property:energy-well-growth-below>.
+    Now, by frame indifference we have <math|D<rsup|2>
+    W<rsub|0><around*|(|t,P|)><around*|[|G-P,G-P|]>=Q<rsub|3><around*|(|t,<around*|(|G-P|)>*P<rsup|-1>|)>>,
+    and by Assumption <reference|main-assumptions>.<reference|assumption:Q3-ess-bounded>,
+    we have for a.e. <math|t> the bound <math|Q<rsub|3><around*|(|t,A*P<rsup|-1>|)>\<leqslant\>C*<around*|\||A*P<rsup|-1>|\|><rsup|2>=C*<around*|\||A|\|><rsup|2>>,
+    where the last equality follows from <math|P<rsup|-1>> being orthogonal
+    (Lemma <reference|lem:some-properties-frobenius-norm>). But then
+
+    <\equation*>
+      W<rsub|0><around*|(|t,I+F|)>\<leqslant\>C*<around*|\||G-P|\|><rsup|2>+o<around*|(|<around*|\||G-P|\|><rsup|2>|)>\<leqslant\>C*dist<rsup|2><around*|(|I+F,SO<around*|(|3|)>|)>.
+    </equation*>
   </footnote>
 
   <\equation>
@@ -1615,8 +1666,13 @@
 
   where <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard
   basis vectors. This process effectively minimises away the effect of
-  transversal strain. The maps <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> are
-  positive semidefinite, convex and vanish on antisymmetric matrices (Lemma
+  transversal strain.<\footnote>
+    Indeed, with <math|F=\<nabla\>u> the components minimised away are
+    <math|<around*|(|F<rsub|13>,F<rsub|23>,F<rsub|33>|)>=<around*|(|\<partial\><rsub|z>
+    u<rsub|1>,\<partial\><rsub|z> u<rsub|2>,\<partial\><rsub|z>
+    u<rsub|3>|)>>.
+  </footnote> The maps <math|Q<rsub|2><around*|(|t,\<cdot\>|)>> are positive
+  semidefinite, convex and vanish on antisymmetric matrices (Lemma
   <reference|lem:Q3-Q2-psd-conv-anti>) and there exists a map
   <math|\<cal-L\>:I\<times\>\<bbb-R\><rsup|2\<times\>2>\<rightarrow\>\<bbb-R\><rsup|3>>,
   linear in its second argument, which attains the minimum (Lemma
@@ -1640,7 +1696,7 @@
     <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
   </equation>
 
-  For the case <math|\<alpha\>=3>, we include as announced an additional
+  For the case <math|\<alpha\>=3>, we include as discussed an additional
   parameter <math|\<theta\>\<gtr\>0>:
 
   <\equation>
@@ -1654,7 +1710,7 @@
     <math|<wide|Q|\<wide-bar\>><rsub|2>,<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
     and <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> are convex
     polynomials of degree 2 and <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>,<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>,<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>
-    in <math|L<rsup|1><around*|(|\<omega\>|)>> for all
+    are in <math|L<rsup|1><around*|(|\<omega\>|)>> for all
     <math|E,F\<in\>L<rsup|p><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>,
     <math|p\<geqslant\>2>.<nocite|fonseca_modern_2007>
   </remark>
@@ -1665,20 +1721,21 @@
   <math|P<rsup|h><rsub|\<alpha\>>> (Definition
   <reference|def:gamma-convergence-via-maps>), which will basically be
   variations of the following <dfn|scaled and averaged in-plane> and
-  <dfn|out-of-plane displacements>: for <math|\<alpha\>\<neq\>3> we set
+  <dfn|out-of-plane displacements>: for <math|\<alpha\>\<neq\>3> and
+  <math|x<rprime|'>\<in\>\<omega\>>, we set
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
   </equation>
 
-  for every <math|x<rprime|'>\<in\>\<omega\>>, where
+  where
 
   <\equation*>
     \<gamma\>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|2*<around*|(|\<alpha\>-2|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|]>,>>|<row|<cell|\<alpha\>-1>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
   </equation*>
 
-  For <math|\<alpha\>=3> we introduce again the additional parameter
-  <math|\<theta\>\<gtr\>0> and define
+  For <math|\<alpha\>=3,x<rprime|'>\<in\>\<omega\>> we introduce again the
+  additional parameter <math|\<theta\>\<gtr\>0> and define
 
   <\equation>
     <label|def:scaled-in-out-of-plane-displacements-theta><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|[|<around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|]>*\<mathd\>x<rsub|3>>>|<row|<cell|v<rsub|\<theta\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>.>>>>>|\<nobracket\>>
@@ -1700,16 +1757,16 @@
 
   will be central in the linearised Kirchhoff theory. We will take as
   <dfn|target ambient spaces> <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
-  and <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
-  respectively defining the functionals to be <math|+\<infty\>> for
-  inadmissible displacements in <math|X<rsub|\<alpha\>>\<backslash\>X<rsub|\<alpha\>><rsup|0>>.
-  For <math|\<Gamma\>>-convergence we always assume the weak topology by
+  if <math|\<alpha\>\<in\><around*|(|2,3|)>> and
+  <math|X<rsub|\<alpha\>>=W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
+  if <math|\<alpha\>\<geqslant\>3>, defining the functionals to be
+  <math|+\<infty\>> for inadmissible displacements in
+  <math|X<rsub|\<alpha\>>\<backslash\>X<rsub|\<alpha\>><rsup|0>>. For
+  <math|\<Gamma\>>-convergence we always assume the weak topology by
   restricting ourselves to bounded sets, where it is metrisable.<\footnote>
     Because the weak topology is not 1<rsup|st> countable, for
     <math|\<Gamma\>>-convergence one argues that one may consider bounded
-    sets, where it is metrisable. E.g. for the lower bound one must
-    <todo|consider arbitrary sequences NO!> but it is easy to show that in
-    fact one may consider finite energy sequences.
+    sets, where it is metrisable.
   </footnote>
 
   <section|Main results>
@@ -1722,12 +1779,23 @@
   <reference|sec:gamma-convergence-maps>.
 
   <\theorem>
-    <label|thm:gamma-hierarchy>For all <math|\<alpha\>\<in\><around*|(|2,3|)>>
-    the elastic energies <eqref|eq:scaled-elastic-energy>
-    <math|\<Gamma\>>-converge via the maps
-    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>, defined in
-    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-lki>
-    to the limiting <dfn|linearised Kirchhoff> energy
+    <label|thm:gamma-hierarchy>Let
+
+    <\equation*>
+      \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+      y<around*|(|x|)>|)>*\<mathd\>x.
+    </equation*>
+
+    For all <math|\<alpha\>\<in\><around*|(|2,3|)>> the elastic energies
+    <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converge via
+    the maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>,
+    defined in Theorems <reference|thm:lower-bound> and
+    <reference|thm:upper-bound-lki> to the limiting <dfn|linearised
+    Kirchhoff> energy<\footnote>
+      Note that in the numerical analysis literature, the denomination
+      <em|linear Kirchhoff> is sometimes used for a pure bending regime
+      without constraints.
+    </footnote>
 
     <\equation*>
       <label|eq:energy-lki>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
@@ -1754,15 +1822,11 @@
     where <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>>> is defined in
     <eqref|def:Q-bar-theta>.\ 
 
-    Finally, if <math|\<alpha\>\<gtr\>3> then the energies
-    <eqref|eq:scaled-elastic-energy> <math|\<Gamma\>>-converge via the maps
-    <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>> defined in
-    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-lvk>
-    to the <dfn|linearised von Kármán energy><\footnote>
-      In the numerical analysis literature, this pure bending regime is
-      sometimes called <em|linear Kirchhoff> even though usually that name is
-      used for the bending theory with a linearised isometry constraint.
-    </footnote>
+    Finally, if <math|\<alpha\>\<gtr\>3> then
+    <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converges via
+    the maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>
+    defined in Theorems <reference|thm:lower-bound> and
+    <reference|thm:upper-bound-lvk> to the <dfn|linearised von Kármán energy>
 
     <\equation*>
       <label|eq:energy-lvk>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
@@ -1773,20 +1837,17 @@
     <eqref|def:Q-bar>.
   </theorem>
 
-  The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is said to
-  model a <dfn|linearised Kirchhof> regime because the isometry constraint
-  <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> in Kirchhoff's model
-  (<math|\<alpha\>=2>) is replaced by its linearisation <math|det
-  \<nabla\><rsup|2>v=0>. The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
-  is a <dfn|von Kármán> type functional with in-plane and out-of-plane
-  strains interacting in a membrane energy term, and a bending energy term.
-  For simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers
-  the classical functional <eqref|eq:simple-interpolating-functional>. We say
+  The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
+  <dfn|von Kármán> type functional with in-plane and out-of-plane strains
+  interacting in a membrane energy term, and a bending energy term. For
+  simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers the
+  classical functional <eqref|eq:simple-interpolating-functional>. We say
   that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
   models a <dfn|linearised von Kármán> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
-  hierarchy in <cite|friesecke_hierarchy_2006>, since it again features an
-  interplay between in-plane and out-of-plane components.<\footnote>
+  hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
+  features an interplay between in-plane and out-of-plane
+  components.<\footnote>
     This is in contrast to <cite|friesecke_hierarchy_2006>. In our setting
     with the additional dependence on the <math|x<rsub|3>> coordinate, it is
     not possible to simply drop terms while bounding below the energy in the
@@ -8130,6 +8191,11 @@
   </equation*>
 
   since <math|A:A=tr <around*|(|A<rsup|\<top\>>*A|)>=<big|sum><rsub|i,j>A<rsub|i\<nocomma\>j><rsup|2>>.
+  That is:
+
+  <\equation*>
+    <around*|\||A|\|>=<sqrt|tr<around*|(|A<rsup|\<top\>>*A|)>>.
+  </equation*>
 
   <\remark>
     <label|not an operator norm>Although this norm is, as any norm in a
@@ -8226,12 +8292,15 @@
   </equation*>
 
   <\lemma>
-    (Some properties of the Frobenius norm). Let
-    <math|A,B\<in\>\<bbb-R\><rsup|n\<times\>n>>:
+    <label|lem:some-properties-frobenius-norm>(Some properties of the
+    Frobenius norm). Let <math|A,B\<in\>\<bbb-R\><rsup|n\<times\>n>>:
 
     <\enumerate>
+      <item><math|<around*|\||A|\|>=<around*|\||A<rsup|\<top\>>|\|>>.
+
       <item>It is invariant under orthogonal transformations. In particular
-      it is invariant under rotations.
+      it is invariant under rotations: <math|<around*|\||A|\|>=<around*|\||A*U|\|>=<around*|\||U*A|\|>>
+      for any orthogonal matrix <math|U>.
 
       <item>It is <dfn|absolute>: <math|<around*|\||A|\|>=<around*|\||<around*|[|A|]>|\|>>.
 
@@ -8252,8 +8321,10 @@
   </lemma>
 
   <\proof>
-    <with|font-shape|italic|1. >Let <math|U\<in\>\<bbb-R\><rsup|n\<times\>n>>
-    be orthogonal. Then we have
+    <with|font-shape|italic|1. ><math|<around*|\||A|\|><rsup|2>=tr<around*|(|A<rsup|\<top\>>*A|)>=tr<around*|(|<around*|(|A<rsup|\<top\>>*A|)><rsup|\<top\>>|)>=tr<around*|(|A*A<rsup|\<top\>>|)>=<around*|\||A<rsup|\<top\>>|\|><rsup|2>>.
+
+    <no-indent><with|font-shape|italic|2. >Let
+    <math|U\<in\>\<bbb-R\><rsup|n\<times\>n>> be orthogonal. Then we have
 
     <\equation*>
       <around*|\||U*A|\|><rsup|2>=tr <around*|[|<around*|(|U*A|)><rsup|\<top\>>*<around*|(|U*A|)>|]>=tr
@@ -8267,7 +8338,7 @@
       <around*|\||U<rsup|\<top\>>*A*U|\|>=<around*|\||A*U|\|>=<around*|\||U<rsup|\<top\>>*A<rsup|\<top\>>|\|>=<around*|\||A<rsup|\<top\>>|\|>=<around*|\||A|\|>.
     </equation*>
 
-    <with|font-shape|italic|<no-indent>2. >Let <math|A=U*D*V<rsup|\<top\>>>
+    <with|font-shape|italic|<no-indent>3. >Let <math|A=U*D*V<rsup|\<top\>>>
     be the singular value decomposition of <math|A> (Proposition
     <reference|pro:singular-value-decomposition>). The matrices <math|U,V>
     are orthogonal and <math|D> is diagonal with entries
@@ -8278,7 +8349,7 @@
     <around*|(|V*D<rsup|\<top\>>*D*V<rsup|\<top\>>|)>=tr<around*|(|V<rsup|\<top\>>*V*D<rsup|\<top\>>*D|)>=tr
     <around*|(|D<rsup|\<top\>>*D|)>=<big|sum><rsub|i=1><rsup|n>d<rsub|i\<nocomma\>i><rsup|2>>.
 
-    <no-indent><with|font-shape|italic|3. >Because <math|<around*|[|A|]>> is
+    <no-indent><with|font-shape|italic|4. >Because <math|<around*|[|A|]>> is
     symmetric,
 
     <\equation*>
@@ -8287,14 +8358,14 @@
       <around*|(|<around*|[|A|]><rsup|\<top\>>*<around*|[|A|]>|)>=<around*|\<\|\|\>|<around*|[|A|]>|\<\|\|\>><rsup|2>.
     </equation*>
 
-    <no-indent><todo|<with|font-shape|italic|4. >>
+    <no-indent><todo|<with|font-shape|italic|5. >>
 
-    <no-indent><with|font-shape|italic|5. >Let <math|U> be an orthogonal
+    <no-indent><with|font-shape|italic|6. >Let <math|U> be an orthogonal
     matrix such that <math|A=U<rsup|\<top\>>*D*U> and
     <math|D=diag<around*|(|\<lambda\><rsub|1>,\<ldots\>,\<lambda\><rsub|n>|)>>.
     Then, by the first property <math|<around*|\||A|\|><rsup|2>=<around*|\||U<rsup|\<top\>>*D*U|\|><rsup|2>=<around*|\||D|\|><rsup|2>=<big|sum><rsub|i=1><rsup|n>\<lambda\><rsub|i><rsup|2>>.
 
-    <no-indent><em|6. >Trivially: <math|<around*|\||A|\|><rsup|2>=tr<around*|(|A<rsup|\<top\>>*A|)>=tr<around*|(|I|)>=n>.
+    <no-indent><em|7. ><math|<around*|\||A|\|><rsup|2>=tr<around*|(|A<rsup|\<top\>>*A|)>=tr<around*|(|I|)>=n>.
   </proof>
 
   <\proposition>
@@ -10712,7 +10783,10 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
-    <associate|page-medium|papyrus>
+    <associate|page-border|attached>
+    <associate|page-medium|paper>
+    <associate|page-offset|1>
+    <associate|page-packet|2>
     <associate|page-screen-margin|false>
     <associate|page-type|b5>
     <associate|page-width-margin|true>
