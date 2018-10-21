@@ -2148,6 +2148,10 @@
       <math|L<rsup|2><around*|(|\<Omega\><rsub|1>|)>> and are close to the
       identity, as required for the identification of the limiting strain in
       Lemma <reference|lem:identification-limiting-strain>.
+
+      Note that the transformation <math|y<rsup|h>\<mapsto\><wide|y|~><rsup|h>>
+      is part of the map <math|P<rsup|h><rsub|\<alpha\>>>, and as such we
+      must show that it is continuous. <todo|In order to see this, >
     </step>
 
     <\step|Rewriting of the deformation gradient>
