@@ -3860,9 +3860,9 @@
   and
 
   <\equation*>
-    \<cal-V\><rsub|0>\<assign\><around*|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
-    such that >\<eta\>*v=y<rsub|3><text| for some
-    >y\<in\>\<cal-A\><rsub|0>|}>.
+    \<cal-V\><rsub|0>\<assign\><around|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
+    s.t. >\<eta\>*v=y<rsub|3><text| for some >y\<in\>\<cal-A\><rsub|0><text|
+    with ><around*|\<\|\|\>|\<nabla\>y<rsub|3>|\<\|\|\>><rsub|\<infty\>>\<less\><tfrac|1|2>|}>.
   </equation*>
 
   By <cite-detail|friesecke_hierarchy_2006|Theorem 7> and
@@ -3898,7 +3898,7 @@
       <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>,
     </equation*>
 
-    and the conclusion follows.<\footnote>
+    and the requirement follows.<\footnote>
       One way to see this intuitively is that it shouldn't be possible to
       construct isometries from vertical displacement fields <math|v> with
       large gradients. A complementary view to have is that any linear map
@@ -3936,13 +3936,13 @@
       <math|<around*|\<\|\|\>|y-<wide|y|~>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>
       and in particular <math|<around*|\<\|\|\>|y<rsub|3>-<wide|y|~><rsub|3>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>.
       Setting <math|\<psi\>\<assign\>y<rsub|3>/\<eta\>\<in\>\<cal-V\><rsub|0>>
+      <todo|really? Can we say anything about
+      <math|<around*|\<\|\|\>|\<nabla\>\<eta\>\<psi\>|\<\|\|\>><rsub|\<infty\>>>?>
       we conclude
 
       <\equation*>
         <around*|\<\|\|\>|v-\<psi\>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-<wide|v|~>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|<wide|v|~>-\<psi\>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>.
       </equation*>
-
-      <todo|Can we say anything about <math|<around*|\<\|\|\>|\<nabla\>\<eta\>\<psi\>|\<\|\|\>><rsub|\<infty\>>>?>
     </step>
 
     <step|Inclusion|Let <math|v\<in\>\<cal-V\><rsub|0>> with
@@ -4007,13 +4007,8 @@
     be the unit normal vector. Note that <math|n<rsub|3>=y<rsub|1,1>*y<rsub|2,2>-y<rsub|2,1>*y<rsub|1,2><rsub|>=det
     \<nabla\>u> with <math|id+u=y<rprime|'>>. Because <math|y> is an
     isometry, <math|\<nabla\><rsup|\<top\>>u*\<nabla\>u=I-\<eta\><rsup|2>*\<nabla\>v\<otimes\>\<nabla\>v>.
-    Consequently <math|det<rsup|2> \<nabla\>u=1-\<eta\><rsup|2>*<around*|\||\<nabla\>v|\|><rsup|2>\<geqslant\>1-\<eta\><rsup|2>*max
-    <around*|\||\<nabla\>v|\|><rsup|2>\<gtr\>0> for <math|\<eta\>> small
-    enough and for all <math|x<rprime|'>>.<\footnote>
-      <todo|Why can we make <math|\<eta\>> small? Or: is it possible to add
-      the condition <math|<around*|\<\|\|\>|\<nabla\>y<rsub|3>|\<\|\|\>><rsub|\<infty\>>\<less\>1>
-      to <math|\<cal-V\><rsub|0>>?>.
-    </footnote>
+    Consequently <math|det<around*|(|\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>=1-\<eta\><rsup|2>*<around*|\||\<nabla\>v|\|><rsup|2>\<geqslant\>1-\<eta\><rsup|2>*<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>><rsup|2>\<gtr\>0>
+    because <math|v\<in\>\<cal-V\><rsub|0>>.
 
     Therefore <math|n<rsub|3><around*|(|x<rprime|'>|)>\<neq\>0> for all
     <math|x<rprime|'>> and using that <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>
@@ -4036,7 +4031,7 @@
       A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v
     </equation*>
 
-    with <math|\<alpha\>\<assign\><wide|\<alpha\>|~>/n<rsub|3>>.
+    with <math|\<alpha\>\<assign\>-<wide|\<alpha\>|~>*\<eta\>/n<rsub|3>>.
   </proof>
 
   <\corollary>
