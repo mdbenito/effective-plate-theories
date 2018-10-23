@@ -1440,8 +1440,7 @@
 
   <\assumptions>
     <label|domain-assumptions>The domain <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>>
-    is bounded and <todo|convex (required for
-    <cite-detail|schmidt_plate_2007|Prop 2.3>)> with Lipschitz boundary.
+    is bounded and convex with Lipschitz boundary.
   </assumptions>
 
   As a consequence of the rescaling, instead of maps
@@ -1941,8 +1940,9 @@
   </equation*>
 
   One particular instance is having <em|<math|Q<rsub|2>> independent of
-  <math|t>>, i.e. <math|<wide|Q|~><rsub|2><around*|(|A|)>=Q<rsub|2><around*|(|A|)>>,
-  and <math|f\<equiv\>1>. Then
+  <math|t>>, i.e. the <strong|homogeneous case>
+  <math|<wide|Q|~><rsub|2><around*|(|A|)>=Q<rsub|2><around*|(|A|)>>, and
+  <math|f\<equiv\>1>. Then
 
   <\equation>
     <label|eq:energy-btI>\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
@@ -3203,7 +3203,7 @@
   <\notation*>
     Throughout this section we write <math|A<rsub|\<theta\>>\<assign\><grs>
     u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>>
-    for the strain of a pair of displacements
+    for the strain induced by a pair of displacements
     <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>. As before,
     <math|\<theta\>\<gtr\>0>.
   </notation*>
@@ -3267,44 +3267,47 @@
   <paragraph*|Warning>The space <math|Y=X<rsub|u>\<times\>X<rsub|\<nu\>>> is
   different from the one used in the preceding sections!
 
-  Note that working in <math|X<rsub|u>\<times\>X<rsub|v>> does not affect the
-  energies. First we can always add an infinitesimal rigid motion to <math|u>
-  and and any affine function to <math|v> without changing
-  <math|<value|grs>u> or <math|\<nabla\><rsup|2>v>. Second, although the
-  nonlinear term <math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change after
-  adding an affine function, the extra terms appearing happen to be a
-  symmetric gradient which can be absorbed into <math|<value|grs> u> with a
-  little help: For any <math|g<around*|(|x|)>=a\<cdot\>x+b> for
-  <math|a,b\<in\>\<bbb-R\><rsup|2>>, we have
+  <\remark>
+    <label|rem:xu-xv-spaces-energy-same>Working in
+    <math|X<rsub|u>\<times\>X<rsub|v>> does not affect the energies: First we
+    can always add an infinitesimal rigid motion to <math|u> and and any
+    affine function to <math|v> without changing <math|<value|grs>u> or
+    <math|\<nabla\><rsup|2>v>. Second, although the nonlinear term
+    <math|\<nabla\>v\<otimes\>\<nabla\>v> <em|does> change after adding an
+    affine function, the extra terms appearing happen to be a symmetric
+    gradient which can be absorbed into <math|<value|grs> u> with a little
+    help: For any <math|g<around*|(|x|)>=a\<cdot\>x+b> for
+    <math|a,b\<in\>\<bbb-R\><rsup|2>>, we have
 
-  <\eqnarray*>
-    <tformat|<table|<row|<cell|\<nabla\><around*|(|v+g|)>\<otimes\>\<nabla\><around*|(|v+g|)>>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+a\<otimes\>a+a\<otimes\>\<nabla\>v+\<nabla\>v\<otimes\>a>>|<row|<cell|>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+<value|grs>
-    z<eq-number><label|eq:shifted-v-nonlinear-term>>>>>
-  </eqnarray*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<nabla\><around*|(|v+g|)>\<otimes\>\<nabla\><around*|(|v+g|)>>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+a\<otimes\>a+a\<otimes\>\<nabla\>v+\<nabla\>v\<otimes\>a>>|<row|<cell|>|<cell|=>|<cell|\<nabla\>v\<otimes\>\<nabla\>v+<value|grs>
+      z<eq-number><label|eq:shifted-v-nonlinear-term>>>>>
+    </eqnarray*>
 
-  where we set <math|z<around*|(|x|)>\<assign\><around*|(|2*v<around*|(|x|)>+a\<cdot\>x|)>*a\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
-  Therefore, for any fixed <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>,v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>
-  one can choose <math|g<around*|(|x|)>=-<around*|[|<around*|(|\<nabla\>v|)><rsub|\<omega\>>\<cdot\>x+<around*|(|v|)><rsub|\<omega\>>|]>>
-  and define
+    where we set <math|z<around*|(|x|)>\<assign\><around*|(|2*v<around*|(|x|)>+a\<cdot\>x|)>*a\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+    Therefore, for any fixed <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>,v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>
+    one can choose <math|g<around*|(|x|)>=-<around*|[|<around*|(|\<nabla\>v|)><rsub|\<omega\>>\<cdot\>x+<around*|(|v|)><rsub|\<omega\>>|]>>
+    and define
 
-  <\equation*>
-    <wide|u|~>=u+z+r,<application-space|1em><wide|v|~>=v+g,
-  </equation*>
+    <\equation*>
+      <wide|u|~>=u+z+r,<application-space|1em><wide|v|~>=v+g,
+    </equation*>
 
-  with <math|r<around*|(|x|)>=R*x+c>, for constants
-  <math|R\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>\<nabla\><rsub|a>
-  u+\<nabla\><rsub|a> z*\<mathd\>x\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|ant>>
-  and <math|c\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>u<around*|(|x|)>+z<around*|(|x|)>+R*x*\<mathd\>x>.
-  For <math|<wide|u|~>,<wide|v|~>> we then have on the one hand
-  <math|<big|int><wide|u|~>=0,<big|int>\<nabla\><rsub|a> <wide|u|~>=0> and
-  <math|<big|int><wide|v|~>=0,<big|int>\<nabla\><wide|v|~>=0> and on the
-  other (note that <math|<value|grs> r=0>):
+    with <math|r<around*|(|x|)>=R*x+c>, for constants
+    <math|R\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>\<nabla\><rsub|a>
+    u+\<nabla\><rsub|a> z*\<mathd\>x\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|ant>>
+    and <math|c\<assign\><frac|-1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>u<around*|(|x|)>+z<around*|(|x|)>+R*x*\<mathd\>x>.
+    For <math|<wide|u|~>,<wide|v|~>> we then have on the one hand
+    <math|<big|int><wide|u|~>=0,<big|int>\<nabla\><rsub|a> <wide|u|~>=0> and
+    <math|<big|int><wide|v|~>=0,<big|int>\<nabla\><wide|v|~>=0> and on the
+    other (note that <math|<value|grs> r=0>):
 
-  <\equation*>
-    I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<text|<eqref|eq:shifted-v-nonlinear-term>>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>
-  </equation*>
+    <\equation*>
+      I<around*|(|u,v|)>=I<around*|(|<wide|u|~>-z-r,<wide|v|~>-g|)><above|=|<text|<eqref|eq:shifted-v-nonlinear-term>>>I<around*|(|<wide|u|~>-r,<wide|v|~>|)>=I<around*|(|<wide|u|~>,<wide|v|~>|)>
+    </equation*>
 
-  as desired.
+    as desired.
+  </remark>
 
   Our first theorem identifies the types of convergence required in order to
   obtain precompactness of sequences of bounded energy.
@@ -4157,11 +4160,11 @@
       <wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>=<below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
     </equation*>
 
-    There exist a strictly convex quadratic form
-    <math|Q<rsub|2><rsup|\<ast\>>> over <math|\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-    and constants <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>,
-    all explicitly computable in terms of the constants of <math|Q<rsub|2>>
-    and <math|B>, such that:
+    There exist a quadratic form <math|Q<rsub|2><rsup|\<ast\>>> strictly
+    convex over <math|\<bbb-R\><rsup|2\<times\>2><rsub|sym>> and constants
+    <math|F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2>,a<rsub|0>\<in\>\<bbb-R\>>,
+    all explicitly computable in terms of the coefficients of
+    <math|Q<rsub|2>> and <math|B>, such that:
 
     <\equation*>
       <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>+a<rsub|0><text|,
@@ -4169,9 +4172,9 @@
     </equation*>
   </proposition>
 
-  An immediate consequence is that in the homogeneous case, the linearised
-  Kirchhoff energy reduces to a pure bending energy term (cf. Section
-  <reference|sec:linear-misfit-interpolating>):
+  An immediate consequence is that in the homogeneous case (cf. Section
+  <reference|sec:linear-misfit-interpolating>), the linearised Kirchhoff
+  energy reduces to a pure bending energy term:
 
   <\corollary>
     <label|cor:lki-homogeneous>If <math|Q<rsub|2><around*|(|t,A|)>=Q<rsub|2><around*|(|A|)>>
@@ -4225,8 +4228,9 @@
 
     for some <math|\<delta\><rsub|1>\<gtr\>0>, and this concludes the proof
     for <math|M<rsub|0>> and <math|M<rsub|2>>. We now claim that in order to
-    prove that <math|M<rsup|\<ast\>>> is positive definite, one can assume
-    that <math|M<rsub|0>=I>. Indeed, suppose we have proved that for a map
+    prove that <math|M<rsup|\<ast\>>=M<rsub|2>-M<rsub|1>*M<rsub|0><rsup|-1>M<rsub|1>>
+    is positive definite, one can assume that <math|M<rsub|0>=I>. Indeed,
+    suppose we have proved that for any map
     <math|t\<mapsto\><wide|M|~><around*|(|t|)>\<in\>\<bbb-R\><rsup|n\<times\>n><rsub|sym>>
     with <math|<wide|M|~><rsub|0>=I> and <math|<wide|M|~><around*|(|t|)>\<geqslant\><wide|\<delta\>|~><around*|(|t|)>*I>\<gtr\>0
     for every <math|t>, one has
@@ -4247,22 +4251,23 @@
 
     where we defined <math|<wide|M|~><around*|(|t|)>\<assign\>M<rsub|0><rsup|<frac*|-1|2>>*M<around*|(|t|)>*M<rsub|0><rsup|<frac*|-1|2>>\<gtr\>0>
     and its moments in the obvious manner. In particular,
-    <math|<wide|M|~><rsub|0>=I>, the inequalities hold and the proof is
-    finished.
+    <math|<wide|M|~><rsub|0>=I>, the inequalities hold and with the
+    assumption <eqref|eq:lem:momenta:assume> the proof is finished.
 
     It remains only to show <eqref|eq:lem:momenta:assume>, assuming that we
-    have some <math|M<around*|(|t|)>> such that <math|M<rsub|0>=I>. Fix some
+    have some <math|<wide|M|~><around*|(|t|)>> such that
+    <math|<wide|M|~><rsub|0>=I>. Fix some
     <math|0\<leqslant\>\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
     and consider the quantity<\footnote>
       We thank Julian Braun for suggesting this approach.
     </footnote>
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\>|)>*M<around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|M<rsub|2>-M<rsub|1>*\<Lambda\>-\<Lambda\>*M<rsub|1>+\<Lambda\>*M<rsub|0>*\<Lambda\>.>>>>
+      <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*<wide|M|~><rsup|<frac*|1|2>><around*|(|t|)>-<wide|M|~><rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*<wide|M|~><rsup|<frac*|1|2>><around*|(|t|)>-<wide|M|~><rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\>|)>*<wide|M|~><around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<wide|M|~><rsub|2>-<wide|M|~><rsub|1>*\<Lambda\>-\<Lambda\>*<wide|M|~><rsub|1>+\<Lambda\>*<wide|M|~><rsub|0>*\<Lambda\>.>>>>
     </eqnarray*>
 
-    Choosing <math|\<Lambda\>=M<rsub|1>> and using the assumption
-    <math|M<rsub|0>=I> we obtain <eqref|eq:lem:momenta:assume>.
+    Choosing <math|\<Lambda\>=<wide|M|~><rsub|1>> and using the assumption
+    <math|<wide|M|~><rsub|0>=I> we obtain <eqref|eq:lem:momenta:assume>.
   </proof>
 
   <\render-proof|Proof of Proposition <reference|pro:effective-q2bar>>
@@ -4274,8 +4279,9 @@
       for >F\<in\>\<bbb-R\><rsup|2\<times\>2>.
     </equation*>
 
-    Because <math|Q<rsub|2><around*|(|t,F|)>=Q<rsub|2><around*|(|t,F<rsub|s>|)>>
-    we may restrict our attention to <math|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>.
+    Because, by Lemma <reference|lem:Q3-Q2-psd-conv-anti>,
+    <math|Q<rsub|2><around*|(|t,F|)>=Q<rsub|2><around*|(|t,F<rsub|s>|)>> we
+    may restrict our attention to <math|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>.
     From now on, we identify matrices <math|E=<around*|(|E<rsub|i\<nocomma\>j>|)><rsub|i,j=1><rsup|2>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
     with vectors in <math|\<bbb-R\><rsup|3>> via
 
@@ -4401,14 +4407,12 @@
   The next difficulty for the proof of the first main result, Theorem
   <reference|thm:lki-minimizers>, lies in excluding the possibility of
   constructing a minimiser by piecing together functions whose Hessian
-  belongs to the set <math|\<cal-N\>>, all with minimal energy but
-  consequently lacking a nice global structure. A careful analysis of the
-  proof of <cite-detail|schmidt_plate_2007|Lemma 3.3> shows that it is
-  possible to obtain a global representation of the Hessian which shows that
-  it must be constant over <math|\<omega\>>, so that minimisers are (up to an
-  affine transformation) indeed cylindrical. Next we adapt the necessary
-  steps for our setting. <todo|check that what I've done substituting
-  <math|v> for <math|y> does work!>.
+  belongs to the set <math|\<cal-N\>>, all with minimal energy but lacking a
+  nice global structure. A careful analysis of the proof of
+  <cite-detail|schmidt_plate_2007|Lemma 3.3> shows that it is possible to
+  obtain a global representation of the Hessian which shows that it must be
+  constant over <math|\<omega\>> so that minimisers are (up to an affine
+  transformation) indeed cylindrical. In order to do this we require:
 
   <\definition>
     <label|def:bodies-arms>A connected maximal subdomain of <math|\<omega\>>
@@ -4428,87 +4432,101 @@
     where <math|n<around*|(|t|)>=\<gamma\><rprime|'><around*|(|t|)><rsup|\<perp\>>>.
   </definition>
 
-  Notice that <math|\<omega\><around*|(|\<gamma\>|)>> consists of segments
-  along which <math|\<nabla\>v> is constant. We let
-  <math|\<kappa\><around*|(|t|)>> be the curvature of
-  <math|\<gamma\><around*|(|t|)>>, i.e.<\footnote>
-    Because <math|\<gamma\>> is parametrised by arc-length, we have
-    <math|0=<frac|\<mathd\>|\<mathd\>t> <frac|1|2>*<around*|\||\<gamma\><rprime|'>|\|><rsup|2>=<frac|\<mathd\>|\<mathd\>t>
-    <frac|1|2>*<around*|\<langle\>|\<gamma\><rprime|'>,\<gamma\><rprime|'>|\<rangle\>>=<around*|\<langle\>|\<gamma\><rprime|''>,\<gamma\><rprime|'>|\<rangle\>>\<Rightarrow\>\<gamma\><rprime|''>\<perp\>\<gamma\><rprime|'>\<Rightarrow\>\<gamma\><rprime|''>\<parallel\>n>.
-    For the second equality note that <math|n<rprime|'>=<around*|(|\<gamma\><rprime|''>|)><rsup|\<perp\>>=\<kappa\>*n<rsup|\<perp\>>=-\<kappa\>*\<gamma\><rprime|'>>.
-  </footnote>
+  <\theorem>
+    <label|thm:repr-hessian>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
+    Over covered domains <math|\<omega\><around*|(|\<gamma\>|)>>, there exist
+    functions <math|<wide|\<lambda\>|~>,\<kappa\>:\<bbb-R\>\<rightarrow\>\<bbb-R\>>
+    such that:
 
-  <\equation*>
-    \<gamma\><rprime|''><around*|(|t|)>=\<kappa\><around*|(|t|)>*n<around*|(|t|)><text|<space|1em>and<space|1em>>n<rprime|'><around*|(|t|)>=-\<kappa\><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
-  </equation*>
+    <\equation>
+      <label|eq:thm:repr-matrix:hessian>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
+    </equation>
 
-  <cite-detail|pakzad_sobolev_2004|Proposition 1.1> proves that
-  <math|\<nabla\>v> induces a partition of <math|\<omega\>> into bodies and
-  arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> and the
-  arguments leading to <cite-detail|schmidt_plate_2007|Proposition 2.3> show
-  that the set of maps <math|v> inducing finite partitions is
-  <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so we
-  may w.l.o.g. for the arguments below assume that we have such a map.
-  Furthermore, we may assume that at any point
-  <math|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>\<in\>\<omega\><around*|(|\<gamma\>|)>>
-  with <math|\<nabla\><rsup|2>v\<neq\>0> we have
-  <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>.
+    <todo|domain, regularity, etc.>.
+  </theorem>
 
-  <big-figure|<with|gr-mode|<tuple|edit|line>|gr-frame|<tuple|scale|1cm|<tuple|0.676685gw|0.539995gh>>|gr-geometry|<tuple|geometry|0.633684par|0.479822par|center>|gr-line-width|0.5ln|<graphics||<with|fill-color|pastel
-  yellow|<line|<point|-2.87554570710412|-2.3675089297526>|<point|0.0818162689288608|-2.75808775220069>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
-  yellow|<line|<point|-3.96096|2.38332>|<point|-1.56111057927499|1.62252751501752>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
-  yellow|<line|<point|-2.87555|-2.36751>|<point|-4.48440252992604|0.273170771853557>|<point|-3.96096|2.38332>>>|<cspline|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.36750892975261>|<point|1.92866119857124|-1.38887418970763>>|<line|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.3675089297526>|<point|1.92866119857123|-1.38887418970763>|<point|-3.96095999999999|2.38331999999998>>|<line|<point|-3.96096|2.38332>|<point|-3.96096|2.38332>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.00755642008201|-2.19069629721106>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-0.931690932057569|-1.97153851261349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|0.338862919826128|-1.71272198722978>>>|<spline|<point|-3.35043|-0.288941>|<point|-2.86477095506998|-0.183475007381245>|<point|-2.30311928160406|1.84169657710838e-5>|<point|-1.46704259822728|0.417432861489615>|<point|-1.25167986304288|0.648075839747512>>|<math-at|\<omega\>|<point|1.35631801957931|-0.158817691228999>>|<math-at|\<gamma\>|<point|-1.32393753406535|0.191246002357455>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.58631203956776|0.817651046906349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.62167627204581|1.22732656619469>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.57261894057068|1.76315102513801>>>|<with|line-width|0.5ln|<line|<point|-4.4844|0.273171>|<point|-3.31796226841668|-2.0189441831435>>>|<with|line-width|0.5ln|<line|<point|-4.48439|0.273144>|<point|-3.63827185718657|-1.66160946564763>>>|<with|line-width|0.5ln|<line|<point|-2.87555|-2.36751>|<point|-0.771140742486181|-2.85888908760793>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.94870290187194|-1.63001411004591>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.84445552415042|-1.94650560388707>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|-0.34036372497431|0.871934889604248>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|0.823220277766581|0.0159356811722091>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.17063728635081|1.94092333516273>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.74303818738241|2.18828914142888>>>>>|The
-  partition of <math|\<omega\>> into bodies and arms. <math|\<nabla\>v> is
-  constant in the bodies (colored) and along each of the straight lines
-  making up the arms (white).>
+  <\proof>
+    We adapt the necessary steps of <cite-detail|schmidt_plate_2007|Lemma
+    3.3> to our setting. <todo|check that what I've done substituting
+    <math|v> for <math|y> does work!>. Notice that
+    <math|\<omega\><around*|(|\<gamma\>|)>> consists of segments along which
+    <math|\<nabla\>v> is constant. We let <math|\<kappa\><around*|(|t|)>> be
+    the curvature of <math|\<gamma\><around*|(|t|)>>, i.e.<\footnote>
+      Because <math|\<gamma\>> is parametrised by arc-length, we have
+      <math|0=<frac|\<mathd\>|\<mathd\>t>
+      <frac|1|2>*<around*|\||\<gamma\><rprime|'>|\|><rsup|2>=<frac|\<mathd\>|\<mathd\>t>
+      <frac|1|2>*<around*|\<langle\>|\<gamma\><rprime|'>,\<gamma\><rprime|'>|\<rangle\>>=<around*|\<langle\>|\<gamma\><rprime|''>,\<gamma\><rprime|'>|\<rangle\>>\<Rightarrow\>\<gamma\><rprime|''>\<perp\>\<gamma\><rprime|'>\<Rightarrow\>\<gamma\><rprime|''>\<parallel\>n>.
+      For the second equality note that <math|n<rprime|'>=<around*|(|\<gamma\><rprime|''>|)><rsup|\<perp\>>=\<kappa\>*n<rsup|\<perp\>>=-\<kappa\>*\<gamma\><rprime|'>>.
+    </footnote>
 
-  Because <math|\<nabla\>v> is constant on the <strong|front lines>
-  <math|F<around*|(|t|)>=<around*|{|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>:s\<in\>\<bbb-R\>|}>\<cap\>\<omega\>>
-  we have that
+    <\equation*>
+      \<gamma\><rprime|''><around*|(|t|)>=\<kappa\><around*|(|t|)>*n<around*|(|t|)><text|<space|1em>and<space|1em>>n<rprime|'><around*|(|t|)>=-\<kappa\><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
+    </equation*>
 
-  <\equation*>
-    \<Gamma\><around*|(|t|)>\<assign\>\<nabla\>v<around*|(|t,s|)>=\<nabla\>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>
-  </equation*>
+    <cite-detail|pakzad_sobolev_2004|Proposition 1.1> proves that
+    <math|\<nabla\>v> induces a partition of <math|\<omega\>> into bodies and
+    arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> and the
+    arguments leading to <cite-detail|schmidt_plate_2007|Proposition 2.3>
+    show that the set of maps <math|v> inducing finite partitions is
+    <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so we
+    may w.l.o.g. for the arguments below assume that we have such a map.
+    Furthermore, we may assume that at any point
+    <math|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>\<in\>\<omega\><around*|(|\<gamma\>|)>>
+    with <math|\<nabla\><rsup|2>v\<neq\>0> we have
+    <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>.
 
-  is independent of <math|s> and consequently
+    <big-figure|<with|gr-mode|<tuple|edit|line>|gr-frame|<tuple|scale|1cm|<tuple|0.676685gw|0.539995gh>>|gr-geometry|<tuple|geometry|0.633684par|0.479822par|center>|gr-line-width|0.5ln|<graphics||<with|fill-color|pastel
+    yellow|<line|<point|-2.87554570710412|-2.3675089297526>|<point|0.0818162689288608|-2.75808775220069>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
+    yellow|<line|<point|-3.96096|2.38332>|<point|-1.56111057927499|1.62252751501752>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
+    yellow|<line|<point|-2.87555|-2.36751>|<point|-4.48440252992604|0.273170771853557>|<point|-3.96096|2.38332>>>|<cspline|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.36750892975261>|<point|1.92866119857124|-1.38887418970763>>|<line|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.3675089297526>|<point|1.92866119857123|-1.38887418970763>|<point|-3.96095999999999|2.38331999999998>>|<line|<point|-3.96096|2.38332>|<point|-3.96096|2.38332>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.00755642008201|-2.19069629721106>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-0.931690932057569|-1.97153851261349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|0.338862919826128|-1.71272198722978>>>|<spline|<point|-3.35043|-0.288941>|<point|-2.86477095506998|-0.183475007381245>|<point|-2.30311928160406|1.84169657710838e-5>|<point|-1.46704259822728|0.417432861489615>|<point|-1.25167986304288|0.648075839747512>>|<math-at|\<omega\>|<point|1.35631801957931|-0.158817691228999>>|<math-at|\<gamma\>|<point|-1.32393753406535|0.191246002357455>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.58631203956776|0.817651046906349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.62167627204581|1.22732656619469>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.57261894057068|1.76315102513801>>>|<with|line-width|0.5ln|<line|<point|-4.4844|0.273171>|<point|-3.31796226841668|-2.0189441831435>>>|<with|line-width|0.5ln|<line|<point|-4.48439|0.273144>|<point|-3.63827185718657|-1.66160946564763>>>|<with|line-width|0.5ln|<line|<point|-2.87555|-2.36751>|<point|-0.771140742486181|-2.85888908760793>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.94870290187194|-1.63001411004591>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.84445552415042|-1.94650560388707>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|-0.34036372497431|0.871934889604248>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|0.823220277766581|0.0159356811722091>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.17063728635081|1.94092333516273>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.74303818738241|2.18828914142888>>>>>|The
+    partition of <math|\<omega\>> into bodies and arms. <math|\<nabla\>v> is
+    constant in the bodies (colored) and along each of the straight lines
+    making up the arms (white).>
 
-  <\equation*>
-    <wide|0|\<vect\>>=<frac|\<mathd\>|\<mathd\>s>
-    \<Gamma\><around*|(|t|)>=\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*n<around*|(|t|)>=:H<around*|(|t,s|)>*n<around*|(|t|)>,
-  </equation*>
+    Because <math|\<nabla\>v> is constant on the <strong|front lines>
+    <math|F<around*|(|t|)>=<around*|{|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>:s\<in\>\<bbb-R\>|}>\<cap\>\<omega\>>
+    we have that
 
-  which means that the rows of <math|H> are orthogonal to <math|n> or
+    <\equation*>
+      \<Gamma\><around*|(|t|)>\<assign\>\<nabla\>v<around*|(|t,s|)>=\<nabla\>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>
+    </equation*>
 
-  <\equation*>
-    H<rsub|i:><around*|(|t,s|)>\<parallel\>\<gamma\><rprime|'><around*|(|t|)><text|
-    for all >s<space|1em>\<Rightarrow\><space|1em>\<exists\>\<alpha\><rsub|i><around*|(|t|)>\<in\>\<bbb-R\>:H<rsub|i:><around*|(|t,s|)>=\<alpha\><rsub|i><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
-  </equation*>
+    is independent of <math|s> and consequently
 
-  On the one hand, because <math|H\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-  we must have <math|H<rsub|1\<nocomma\>2>=\<alpha\><rsub|1>*\<gamma\><rprime|'><rsub|2>=H<rsub|2\<nocomma\>1>=\<alpha\><rsub|2>*\<gamma\><rsub|1><rprime|'>>,
-  hence <math|\<alpha\><rsub|i>=\<gamma\><rprime|'><rsub|i>>, i.e.
+    <\equation*>
+      <wide|0|\<vect\>>=<frac|\<mathd\>|\<mathd\>s>
+      \<Gamma\><around*|(|t|)>=\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*n<around*|(|t|)>=:H<around*|(|t,s|)>*n<around*|(|t|)>,
+    </equation*>
 
-  <\equation*>
-    H<around*|(|t,s|)>=\<lambda\><around*|(|t,s|)>*<matrix|<tformat|<table|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|1><rprime|'>>|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>>|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>|<cell|\<gamma\><rsub|2><rprime|'>*\<gamma\><rsub|2><rprime|'>>>>>><rsub|\|t>=\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>,
-  </equation*>
+    which means that the rows of <math|H> are orthogonal to <math|n> or
 
-  for some function <math|\<lambda\><around*|(|t,s|)>>, which is continuous
-  because <math|v\<in\>C<rsup|2>>. On the other hand, the derivative
+    <\equation*>
+      H<rsub|i:><around*|(|t,s|)>\<parallel\>\<gamma\><rprime|'><around*|(|t|)><text|
+      for all >s<space|1em>\<Rightarrow\><space|1em>\<exists\>\<alpha\><rsub|i><around*|(|t|)>\<in\>\<bbb-R\>:H<rsub|i:><around*|(|t,s|)>=\<alpha\><rsub|i><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
+    </equation*>
 
-  <\eqnarray*>
-    <tformat|<table|<row|<cell|\<Gamma\><rprime|'><around*|(|t|)>>|<cell|=>|<cell|\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*<around*|(|\<gamma\><rprime|'><around*|(|t|)>+s*n<rprime|'><around*|(|t|)>|)>>>|<row|<cell|>|<cell|=>|<cell|H<around*|(|t,s|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>|<row|<cell|>|<cell|=>|<cell|\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>>>
-  </eqnarray*>
+    On the one hand, because <math|H\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    we must have <math|H<rsub|1\<nocomma\>2>=\<alpha\><rsub|1>*\<gamma\><rprime|'><rsub|2>=H<rsub|2\<nocomma\>1>=\<alpha\><rsub|2>*\<gamma\><rsub|1><rprime|'>>,
+    hence <math|\<alpha\><rsub|i>=\<gamma\><rprime|'><rsub|i>>, i.e.
 
-  is also independent of <math|s>, which implies
-  <math|\<lambda\><around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>>
-  for some function <math|<wide|\<lambda\>|~><around*|(|t|)>>. This leads to
-  the representation<no-break-here>
+    <\equation*>
+      H<around*|(|t,s|)>=\<lambda\><around*|(|t,s|)>*<matrix|<tformat|<table|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|1><rprime|'>>|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>>|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>|<cell|\<gamma\><rsub|2><rprime|'>*\<gamma\><rsub|2><rprime|'>>>>>><rsub|\|t>=\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>,
+    </equation*>
+
+    for some function <math|\<lambda\><around*|(|t,s|)>>, which is continuous
+    because <math|v\<in\>C<rsup|2>>. On the other hand, the derivative
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<Gamma\><rprime|'><around*|(|t|)>>|<cell|=>|<cell|\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*<around*|(|\<gamma\><rprime|'><around*|(|t|)>+s*n<rprime|'><around*|(|t|)>|)>>>|<row|<cell|>|<cell|=>|<cell|H<around*|(|t,s|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>|<row|<cell|>|<cell|=>|<cell|\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>>>
+    </eqnarray*>
+
+    is also independent of <math|s>, which implies
+    <math|\<lambda\><around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>>
+    for some function <math|<wide|\<lambda\>|~><around*|(|t|)>>. This leads
+    to the representation <eqref|eq:thm:repr-matrix:hessian>.
+  </proof>
 
   \;
-
-  <\equation>
-    <label|eq:thm:repr-matrix:hessian>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
-  </equation>
 
   Finally, we come to the proof of Theorem <reference|thm:lki-minimizers>,
   which follows closely that of <cite-detail|schmidt_plate_2007|Proposition
@@ -4535,30 +4553,28 @@
     <math|\<lambda\>\<in\><around*|(|0,1|)>>:
 
     <\equation*>
-      Q<rsub|2><rsup|\<ast\>><around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<less\>\<lambda\>*Q<rsub|2><rsup|\<ast\>><around*|(|F|)>+<around*|(|1-\<lambda\>|)>*Q<rsub|2><rsup|\<ast\>><around*|(|G|)>=m,
+      Q<rsub|2><rsup|\<ast\>><around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<less\>\<lambda\>*Q<rsub|2><rsup|\<ast\>><around*|(|F|)>+<around*|(|1-\<lambda\>|)>*Q<rsub|2><rsup|\<ast\>><around*|(|G|)>.
     </equation*>
 
-    where the number <math|m\<assign\>min
-    \ <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
-    F=0|}>> exists and is unique by convexity. Hence
-    <math|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G\<nin\>\<cal-N\>> or else
-    <math|F,G> would not be minimisers. Because
+    Hence <math|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G\<nin\>\<cal-N\>> or
+    else <math|F,G> would not be minimisers. Because
     <math|Q<rsub|2><rsup|\<ast\>>> attains a lower value here we must have
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>\<neq\>0>.
     But then it cannot be that <math|G=\<rho\>*F> for any scalar
     <math|\<rho\>\<in\>\<bbb-R\>> or else it would hold that
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>=det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*\<rho\>*F|)>=C*det
     F=0>, a contradiction. Consequently, we have in particular
-    <math|0\<nin\>\<cal-N\>>.
+    <math|0\<nin\>\<cal-N\>> unless <math|\<cal-N\>=<around*|{|0|}>>. But in
+    that case <math|\<nabla\><rsup|2>v\<equiv\>0> and there is nothing to do.
 
     Let now <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
     <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>. We claim that there
     cannot be any bodies in the partition of <math|\<omega\>>, because in
     these, <math|\<nabla\>v> is constant and for a minimiser the condition
-    <math|\<nabla\><rsup|2>v=0> is excluded as we just saw that
+    <math|\<nabla\><rsup|2>v=0> is excluded as we just saw that w.l.o.g.
     <math|0\<nin\>\<cal-N\>>. Consider next a covered domain
     <math|\<omega\><around*|(|\<gamma\>|)>> and use the representation
-    <eqref|eq:thm:repr-matrix:hessian>. We have proved that, pointwise:
+    <eqref|eq:thm:repr-matrix:hessian>. We have seen that, pointwise:
 
     <\equation*>
       0\<neq\>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
@@ -4725,9 +4741,12 @@
   here, are to consider the regime <math|\<theta\>\<rightarrow\>\<infty\>>
   and to investigate the existence of the conjectured critical value
   <math|\<theta\><rsub|c>>, as well as to incorporate dependence on the
-  out-of-plane component or a more general misfit.
+  out-of-plane component or a more general misfit.<\footnote>
+    In Chapter <reference|chap:numerics> we conduct numerical experiments
+    supporting the conjecture that this critical value exists.
+  </footnote>
 
-  The first goal is showing existence and uniqueness for
+  The first goal is to show existence and uniqueness for
   <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
   minimisers at <math|\<theta\>=0> are not unique. \ Indeed,
 
@@ -4740,7 +4759,7 @@
   for any <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>>, as can be readily
   checked by substituting. The second goal is proving that in fact these
   minimisers are global by an application of a Taylor expansion for a
-  judiciously perturbed functional.
+  carefully perturbed functional.
 
   As before in Section <reference|sec:gamma-convergence-interpolation>, we
   must restrict the functions <math|w> to lie in the Banach space
@@ -4750,11 +4769,11 @@
   </equation*>
 
   with <math|X<rsub|u>,X<rsub|v>> as in Definition
-  <reference|def:xu-xv-spaces>, in order to apply Korn and Poincaré's
+  <reference|def:xu-xv-spaces>, in order to apply Korn's and Poincaré's
   inequalities. We give below a more natural interpretation of these
   requirements. The fact that this does not alter the properties of existence
-  and uniqueness is a consequence of the arguments after Definition
-  <reference|def:xu-xv-spaces>.\ 
+  and uniqueness is a consequence of the arguments in Remark
+  <reference|rem:xu-xv-spaces-energy-same>.
 
   <subsection|Existence and uniqueness for <math|\<theta\>\<ll\>1>>
 
@@ -4788,8 +4807,8 @@
   <eqref|eq:structure-minimisers:line-at-v0> will thwart what would be a
   natural application of the implicit function theorem. The problem manifests
   itself as a lack of injectivity of the first derivative at
-  <math|<around*|(|u,v|)>\<in\>X> for <math|\<theta\>=0>, which from
-  <eqref|eq:first-directional-derivative> we know to be
+  <math|<around*|(|u,v|)>\<in\>X> for <math|\<theta\>=0>, which from equation
+  <eqref|eq:first-directional-derivative> in the appendix we know to be
 
   <\equation*>
     D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;0|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>|]>=<frac|-1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>,
@@ -4798,11 +4817,12 @@
   and this vanishes at every
 
   <\equation*>
-    u\<in\>X<rsub|u>,<application-space|1em>v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>,
+    u\<in\>X<rsub|u>,<application-space|1em>v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>+a\<cdot\>x+b,
   </equation*>
 
-  with <math|c<rsub|0>=-<around*|(|x|)><rsub|\<omega\>>> so
-  <math|v<rsub|0>\<in\>X<rsub|v>>. Because of this the equation
+  with <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>> such that
+  <math|<big|int>v<rsub|0>=0> and <math|<big|int>\<nabla\>v<rsub|0>=0>.
+  Because of this the equation
 
   <\equation*>
     D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
@@ -4877,17 +4897,16 @@
     ><big|int><rsub|\<omega\>>\<nabla\>v=0<text| for all >v\<in\>X<rsub|v>.
   </equation*>
 
-  Finally, we will use the following additional conditions:
+  Finally, we will work with:<no-break-here>
 
   <\assumptions>
-    <label|assumption:domain-S>The domain <math|\<omega\>>:
+    <label|assumption:domain-S>The domain <math|\<omega\>> fulfils all of
+    Assumptions <reference|domain-assumptions> plus
 
     <\enumerate-alpha>
-      <item>Is convex.
+      <item>It is symmetric around the origin.
 
-      <item>Is symmetric around the origin.
-
-      <item>Has diameter <math|d\<assign\>diam <around*|(|\<omega\>|)>>
+      <item>It has diameter <math|d\<assign\>diam <around*|(|\<omega\>|)>>
       fulfilling:
 
       <\equation>
@@ -4897,16 +4916,16 @@
       where
 
       <\equation>
-        <label|eq:bounds-Q2>m\<assign\><below|min|<around*|\||F|\|>=1>
-        Q<rsub|2><around*|(|F|)><space|1em><text|and><space|1em>M\<assign\><below|max|<around*|\||F|\|>=1>
-        Q<rsub|2><around*|(|F|)>,<space|1em>F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>.
+        <label|eq:bounds-Q2>m\<assign\><below|min|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
+        Q<rsub|2><around*|(|F|)><space|1em><text|and><space|1em>M\<assign\><below|max|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
+        Q<rsub|2><around*|(|F|)>.
       </equation>
     </enumerate-alpha>
   </assumptions>
 
-  The first two conditions are inessential: First, the reason for requiring
-  convexity is that we want to use the optimal Poincaré constant for the
-  domain <cite-detail|payne_optimal_1960|eq. (1.9)>:
+  Convexity is inessential in the current context but it will provide the
+  optimal Poincaré constant for the domain
+  <cite-detail|payne_optimal_1960|eq. (1.9)>:
 
   <\equation>
     <label|eq:Poincarï¿½-convex><around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\><frac|d|\<mathpi\>>*<around*|\<\|\|\>|\<nabla\>u|\<\|\|\>><rsub|0,2><text|
@@ -4914,15 +4933,22 @@
     ><with|math-display|false|<big|int><rsub|\<omega\>>> u=0.
   </equation>
 
-  Convexity helps obtaining more precise estimates and in particular the
+  This helps in obtaining more precise estimates and in particular the
   concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
-  straightforward to dispense with it.
+  straightforward to dispense with it for the results of this section.
 
   Second, the symmetry condition provides two things that we will be using
   below: first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
-  and second, it ensures that <math|<big|int><rsub|\<omega\>>\<nabla\>v<rsub|0>=<big|int><rsub|\<omega\>>x=0>,
-  hence the displacement <math|v<rsub|0><around*|(|x<rprime|'>|)>=<frac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>+c<rsub|0>>
-  is in <math|X<rsub|v>>.
+  and second, it implies that <math|<big|int><rsub|\<omega\>>x=0>, hence the
+  displacement
+
+  <\equation*>
+    v<rsub|0><around*|(|x<rprime|'>|)>\<assign\><tfrac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>-c<rsub|0>,
+  </equation*>
+
+  with <math|c<rsub|0>\<assign\><frac|1|2>*<around*|(|<around*|\||x|\|><rsup|2>|)><rsub|\<omega\>>>
+  is in <math|X<rsub|v>> and is the only minimiser of the bending energy
+  <math|<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.>
 
   Finally, condition <eqref|eq:domain-condition-injectivity> as it stands
   will only be used later as for the next theorem the precise factor is
@@ -4943,14 +4969,21 @@
 
     <\equation*>
       D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
-      for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>.
+      for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>
     </equation*>
+
+    and <todo|<math|\<phi\>\<in\>C<rsup|\<ldots\>><around*|(|U\<times\>V\<times\>\<Theta\>|)>>>.
+    Reciprocally, if <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
+    for every ><around*|(|u,v,\<theta\>|)>\<in\>U\<times\>V\<times\><around*|[|0,\<varepsilon\>|)>>,
+    then <math|<around*|(|u,v|)>=\<phi\><around*|(|\<theta\>|)>> in this set.
   </theorem>
 
   <\proof>
     We first define a new set of equations to solve, then show that the
-    differential map is one to one and then the conclusion is exactly that of
-    the implicit function theorem. For brevity we write
+    second derivative of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+    is one to one and then the conclusion is exactly that of the implicit
+    function theorem, <todo|Theorem <inactive|<reference|>>>. For brevity we
+    write
 
     <\equation*>
       <around*|\<langle\>|F,G|\<rangle\>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|F,G|]><text|
@@ -4983,11 +5016,11 @@
         v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.>>>>
       </eqnarray*>
 
-      Here the operator <math|<around*|(|<frac|1|\<theta\>>*\<partial\><rsub|u>|)>
+      We observe first that, because <math|<around*|(|<frac|1|\<theta\>>*\<partial\><rsub|u>|)>
       \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is independent of
-      <math|\<theta\>> and therefore the right hand side makes sense even if
-      <math|\<theta\>=0>. We observe first that, for any fixed value of
-      <math|\<theta\>\<geqslant\>0>, solving the system
+      <math|\<theta\>> the right hand side makes sense even if
+      <math|\<theta\>=0>. Now, on the one hand, for any fixed value of
+      <math|\<theta\>\<geqslant\>0> solving the system
 
       <\equation*>
         <choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<around*|(|<tfrac|1|\<theta\>>*\<partial\><rsub|u>|)>
@@ -4997,7 +5030,7 @@
         >\<cal-L\><around*|(|X<rsub|v>,\<bbb-R\>|)>,>>>>>
       </equation*>
 
-      means solving:
+      implies solving:
 
       <\equation>
         <label|eq:th:implicit-function:equiv-eqs>f<around*|(|u,v;\<theta\>|)><around*|[|\<varphi\>,\<psi\>|]>=0<text|
@@ -5014,7 +5047,7 @@
         u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.>>>>
       </eqnarray*>
 
-      Finally, solving <math|f<around*|(|u,v;\<theta\>|)>=0> for
+      On the other hand, solving <math|f<around*|(|u,v;\<theta\>|)>=0> for
       <math|\<theta\>\<gtr\>0> is equivalent to solving the original problem
       <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0>
       as we desired.
@@ -5031,17 +5064,17 @@
       </equation*>
 
       We can compute a zero of <math|f<around*|(|\<cdot\>,\<cdot\>;0|)>> by
-      first considering the last term, which vanishes for
+      first considering the last term, which vanishes if and only if
 
       <\equation*>
-        v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>,
+        v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>-c<rsub|0>,
       </equation*>
 
-      which is in <math|X<rsub|v>> with <math|c<rsub|0>=-<around*|(|x|)><rsub|\<omega\>>>
-      and by the symmetry condition on <math|\<omega\>>. We next observe that
-      the first term encodes the orthogonality of <math|<value|grs>
-      u+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>> to the
-      space of symmetric gradients <math|SG<rsub|u>\<assign\><around*|{|<grs>
+      with <math|c<rsub|0>=<frac|1|2>*<around*|(|<around*|\||x|\|><rsup|2>|)><rsub|\<omega\>>>.
+      We next observe that the first term encodes the orthogonality of
+      <math|<value|grs> u+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>>
+      to the space of symmetric gradients
+      <math|SG<rsub|u>\<assign\><around*|{|<grs>
       \<varphi\>:\<varphi\>\<in\>X<rsub|u>|}>> wrt. the scalar product
       induced by <math|Q<rsub|2>>. The <math|u\<in\>X<rsub|u>> realizing this
       is attained by projecting onto <math|SG<rsub|u>>, i.e.
@@ -5050,7 +5083,7 @@
         <value|grs> u<rsub|0>=-\<pi\><around*|(|<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|)>,
       </equation*>
 
-      where <math|\<pi\>> is defined in Lemma
+      where <math|\<pi\>> is the orthogonal projection defined in Lemma
       <reference|lem:proj-q2-symgrad>. We have then
       <math|f<around*|(|u<rsub|0>,v<rsub|0>;0|)>=0> in
       <math|\<cal-L\><around*|(|X,\<bbb-R\>|)>>.
@@ -5074,7 +5107,7 @@
       <math|L<rsup|2>>: fix <math|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>\<in\>X>
       and let <math|<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>\<in\>X>
       have norm <math|<around*|\<\|\|\>|\<varphi\><rsub|2>|\<\|\|\>><rsup|2><rsub|1,2>+<around*|\<\|\|\>|\<psi\><rsub|2>|\<\|\|\>><rsub|2,2><rsup|2>\<leqslant\>1>,
-      then
+      then we can bound the first term with
 
       <\equation*>
         <around*|\<langle\>|<grs> \<varphi\><rsub|1>,<grs>
@@ -5085,7 +5118,7 @@
         \<varphi\><rsub|2>|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|\<varphi\><rsub|1>|\<\|\|\>><rsub|1,2>,
       </equation*>
 
-      and
+      and the second one with
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|\<langle\>|<value|grs>
@@ -5098,7 +5131,7 @@
       where <math|<around*|(|\<ast\>|)>> is a direct computation<\footnote>
         <math|<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>:<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>=<around*|(|v<rsub|,1>*\<psi\><rsub|,1>|)><rsup|2>+2*<frac|1|4>*<around*|(|v<rsub|,1>*\<psi\><rsub|,2>+v<rsub|,2>*\<psi\><rsub|,1>|)><rsup|2>+<around*|(|v<rsub|,2>*\<psi\><rsub|,2>|)><rsup|2>\<leqslant\><around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>><rsup|2>*<around*|(|*\<psi\><rsub|,1><rsup|2>+<frac|1|2>*<around*|(|\<psi\><rsub|,1>+\<psi\><rsub|,2>|)><rsup|2>+\<psi\><rsub|,2><rsup|2>|)>\<leqslant\><around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>><rsup|2>*<around*|(|*\<psi\><rsub|,1><rsup|2>+<frac|1|2>*<around*|(|2*\<psi\><rsup|2><rsub|,1>+2*\<psi\><rsup|2><rsub|,2>|)>+\<psi\><rsub|,2><rsup|2>|)>\<leqslant\>2*<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>><rsup|2>*<around*|\||\<nabla\>\<psi\>|\|><rsup|2>>.
       </footnote> of the product <math|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>:\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>>.
-      Furthermore
+      For the third term we have
 
       <\equation*>
         <around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>\<leqslant\>C*<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|1>|\<\|\|\>><rsub|0,2>*<around*|\<\|\|\>|\<nabla\><rsup|2>*\<psi\><rsub|2>|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|\<psi\><rsub|1>|\<\|\|\>><rsub|2,2>.
@@ -5135,7 +5168,7 @@
         \<varphi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<frac|M|4*\<varepsilon\>>*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
       </eqnarray*>
 
-      Now use the bound <math|Q<rsub|2><around*|(|F|)>\<geqslant\>m*<around*|\||F|\|><rsup|2>>
+      Now use the reverse bound <math|Q<rsub|2><around*|(|F|)>\<geqslant\>m*<around*|\||F|\|><rsup|2>>
       to estimate
 
       <\equation*>
@@ -5148,7 +5181,7 @@
       <math|X<rsub|v>> yields:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>|<cell|\<leqslant\>>|M*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>>|<row|<cell|>|<cell|<above|\<leqslant\>|<around*|(|\<ast\>|)>>>|<cell|2*M*<around*|\<\|\|\>|\<nabla\>v<rsub|0>|\<\|\|\>><rsub|0,\<infty\>,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|2*M*d<rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<frac|2*M*d<rsup|4>|\<mathpi\><rsup|2>>*<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
+        <tformat|<table|<row|<cell|<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>|<cell|\<leqslant\>>|M*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|2*M*<around*|\<\|\|\>|\<nabla\>v<rsub|0>|\<\|\|\>><rsub|0,\<infty\>><rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|2*M*d<rsup|2>*<around*|\<\|\|\>|\<nabla\>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<frac|2*M*d<rsup|4>|\<mathpi\><rsup|2>>*<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\><rsub|2>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
       </eqnarray*>
 
       We plug these estimates into <eqref|eq[th:ift]:injectivity> to obtain
@@ -10749,10 +10782,7 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
-    <associate|page-border|attached>
-    <associate|page-medium|paper>
-    <associate|page-offset|1>
-    <associate|page-packet|2>
+    <associate|page-medium|papyrus>
     <associate|page-screen-margin|false>
     <associate|page-type|b5>
     <associate|page-width-margin|true>
