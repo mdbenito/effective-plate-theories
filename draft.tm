@@ -103,91 +103,91 @@
         <yes-indent><with|font-series|bold|math-font-series|bold|<resize|1|||20pt|>Lower
         dimensional models in elasticity>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-1>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|1.1|||22.5pt|>Elasticity, in a rush
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-2>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.1.1|||30.5pt|>Some remarks on the energy
         density <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-3>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|1.2|||22.5pt|>Dimension reduction
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-5>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.2.1|||30.5pt|>Fundamental questions for
         low-dimensional models <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-6>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|1.3|||22.5pt|>Justifying lower dimensional
         theories <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-7>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.3.1|||30.5pt|>Previous work
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-8>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.3.1.1|||38pt|>Linear models
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-9>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.3.1.2|||38pt|>Nonlinear models
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-10>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.3.1.3|||38pt|>Prestrained models
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-11>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|1.3.2|||30.5pt|>A remark on shell theories
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-13>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|1.4|||22.5pt|>Outline
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-14>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|1.5|||22.5pt|>Acknowledgements
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-15>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -195,49 +195,49 @@
         <yes-indent><with|font-series|bold|math-font-series|bold|<resize|2|||20pt|>A
         hierarchy of multilayered plate models>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-16>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|2.1|||22.5pt|>The setting
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-17>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|2.2|||22.5pt|>Main results
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-18>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|2.2.1|||30.5pt|>The limit energies for a linear
         internal mismatch <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-19>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|2.3|||22.5pt|><with|mode|math|\<Gamma\>>-convergence
         of the hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-20>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|2.4|||22.5pt|><with|mode|math|\<Gamma\>>-convergence
         of the interpolating theory <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-21>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|2.5|||22.5pt|>Approximation and representation
         theorems <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-22>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -245,14 +245,14 @@
         <yes-indent><with|font-series|bold|math-font-series|bold|<resize|3|||20pt|>Properties
         and characterisation of minimisers>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-23>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|3.1|||22.5pt|>Optimal configurations in the
         linearised regimes <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-24>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -260,7 +260,7 @@
         <yes-indent><resize|3.2|||22.5pt|>The structure of minimisers for
         <with|mode|math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-26>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -268,49 +268,49 @@
         <yes-indent><resize|3.2.1|||30.5pt|>Existence and uniqueness for
         <with|mode|math|\<theta\>\<ll\>1>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-27>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|3.2.2|||30.5pt|>Local minimisers are global
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-28>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|<resize|4|||20pt|>Discretisation
         of the interpolating theory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-30>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.1|||22.5pt|>Discretisation
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-31>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.2|||22.5pt|><with|mode|math|\<Gamma\>>-convergence
         of the discrete energies <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-32>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.3|||22.5pt|>Discrete gradient flow
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-33>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.4|||22.5pt|>Experimental results
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-34>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -318,14 +318,14 @@
         <yes-indent><resize|4.4.1|||30.5pt|>An exploration of symmetry as a
         function of <with|mode|math|\<theta\>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-38>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.5|||22.5pt|>Common issues with finite element
         methods for plates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-41>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -333,35 +333,35 @@
         <yes-indent><with|font-series|bold|math-font-series|bold|Appendix
         A<space|5pt>Coda: Discretization of classical beam and plate models>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-43>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.1|||22.5pt|>Setting
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-44>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.2|||22.5pt|>Cubic Hermite elements in 2D
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-45>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.2.1|||30.5pt|>The reference simplex and shape
         functions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-46>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.2.2|||30.5pt|>The local basis over a physical
         element <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-49>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -369,119 +369,119 @@
         <yes-indent><resize|A.2.3|||30.5pt|>The global basis for
         <with|mode|math|V<rsub|\<varepsilon\>>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-50>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.2.4|||30.5pt|>The nodal interpolant
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-51>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.2.5|||30.5pt|>Imposing boundary conditions
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-52>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.2.6|||30.5pt|>Computing integrals
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-53>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.3|||22.5pt|>The Euler-Bernoulli beam model
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-54>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.3.1|||30.5pt|>Weak formulation
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-55>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.3.2|||30.5pt|>Clamped beam
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-56>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.3.3|||30.5pt|>Cantilevered beam
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-58>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.3.4|||30.5pt|>Simply supported beam
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-60>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.4|||22.5pt|>The biharmonic equation
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-62>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.5|||22.5pt|>Discrete Kirchhoff Triangles
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-66>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.6|||22.5pt|>Discrete gradients
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-67>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.6.1|||30.5pt|>Gradient of a piecewise linear
         function <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-68>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.6.2|||30.5pt|>Discrete gradient for DKT
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-69>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.7|||22.5pt|>Pure bending of a linear plate
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-70>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.7.1|||30.5pt|>Energy minimisation
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-71>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.8|||22.5pt|>Implementation details of Hermite
         elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-72>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -489,21 +489,21 @@
         <yes-indent><resize|A.8.1|||30.5pt|><with|font-shape|small-caps|FIAT>
         implementation of Hermite elements
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-73>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.8.2|||30.5pt|>Essential boundary conditions for
         Hermite elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-74>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.8.3|||30.5pt|>Automatic differentiation for
         nodal interpolation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-75>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -511,49 +511,49 @@
         <yes-indent><resize|A.9|||22.5pt|>Implementation of DKTs in
         <with|font-shape|small-caps|FEniCS>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-76>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.9.1|||30.5pt|>Discrete gradient operators
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-77>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|Appendix
         B<space|5pt>Auxiliary results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-78>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.1|||22.5pt|>Some elementary matrix properties
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-79>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|B.1.1|||30.5pt|>The norm of a real matrix
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-80>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|B.1.2|||30.5pt|>Some matrix groups
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-81>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|B.1.2.1|||38pt|>A linearisation at the identity
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-82>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -561,70 +561,70 @@
         <yes-indent><resize|B.1.2.2|||38pt|>The tangent space to
         <with|mode|math|SO<around*|(|n|)>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-83>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.2|||22.5pt|>On quadratic forms
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-84>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.3|||22.5pt|>On geometric rigidity and Korn's
         inequality <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-86>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.4|||22.5pt|>Convergence boundedly in measure
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-87>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.5|||22.5pt|><with|mode|math|\<Gamma\>>-convergence
         via maps <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-88>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.6|||22.5pt|>Compactness and identification of
         limiting strain <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-89>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|B.7|||22.5pt|>Derivatives galore
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-90>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|B.7.1|||30.5pt|>A few computations
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-91>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|Appendix
         C<space|5pt>Notation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-92>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|References>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+      </with>
     </cell>|<cell|<pageref|auto-93>>>>>>
   </table-of-contents>
 
@@ -3853,24 +3853,89 @@
   isometries which partition <math|\<omega\>> into finitely many so-called
   <em|bodies> and <em|arms>.<\footnote>
     See Definition <reference|def:bodies-arms>.
-  </footnote> Define then
+  </footnote> The space
 
   <\equation*>
     \<cal-A\><rsub|0>\<assign\><around*|{|y\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:y<text|
     is an isometry finitely partitioning >\<omega\>|}>,
   </equation*>
 
-  and
+  is known to be dense in the <math|W<rsup|2,2>>-isometries. We show first
+  that
+
+  <\equation*>
+    \<cal-A\><rsub|1>\<assign\><around*|{|y\<in\>\<cal-A\><rsub|0>:n<rsub|3>\<neq\>0<text|
+    a.e. with >n=y<rsub|,1>\<wedge\>y<rsub|,2>|}>
+  </equation*>
+
+  is dense in <math|\<cal-A\><rsub|0>>, then that
 
   <\equation*>
     \<cal-V\><rsub|0>\<assign\><around|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
-    s.t. >\<eta\>*v=y<rsub|3><text| for some >y\<in\>\<cal-A\><rsub|0><text|
-    with ><around*|\<\|\|\>|\<nabla\>y<rsub|3>|\<\|\|\>><rsub|\<infty\>>\<less\><tfrac|1|2>|}>.
+    s.t. >\<eta\>*v=y<rsub|3><text| for some >y\<in\>\<cal-A\><rsub|1>|}>
   </equation*>
 
-  By <cite-detail|friesecke_hierarchy_2006|Theorem 7> and
-  <cite-detail|schmidt_plate_2007|Proposition 2.3> this set is not empty and
-  in fact we prove the following:
+  is dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>.
+
+  <\lemma>
+    <label|lem:A1-dense-in-A0>Let <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>>
+    be a bounded, convex, Lipschitz domain. Then the set
+    <math|\<cal-A\><rsub|1>> is <math|W<rsup|2,2>>-dense in
+    <math|\<cal-A\><rsub|0>>.
+  </lemma>
+
+  <\proof>
+    Fix some <math|y\<in\>\<cal-A\><rsub|0>> and
+    <math|\<varepsilon\><rsub|0>\<gtr\>0>. We construct a rotation
+    <math|R<rsub|\<varepsilon\>>> such that
+    <math|y<rsub|\<varepsilon\>>\<assign\>R<rsub|\<varepsilon\>>*y\<in\>\<cal-A\><rsub|1>>
+    and <math|<around*|\<\|\|\>|y<rsub|\<varepsilon\>>-y|\<\|\|\>><rsub|2,2>=<around*|\<\|\|\>|<around*|(|R<rsub|\<varepsilon\>>-I|)>*y|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\><rsub|0>>.
+
+    If we denote the normal to <math|y<rsub|\<varepsilon\>><around*|(|\<omega\>|)>>
+    as <math|n<rsub|\<varepsilon\>>=R<rsub|\<varepsilon\>>*n>, then we need
+    <math|n<rsub|\<varepsilon\>>> to fulfil
+    <math|0=<around*|\||<around*|{|x<rprime|'>\<in\>\<omega\>:<around*|(|n<rsub|\<varepsilon\>>|)><rsub|3><around*|(|x<rprime|'>|)>=0|}>|\|>>.
+    The idea is to consider the set of all possible values of <math|n> where
+    <math|n<rsub|3>=0>, the plane <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>>,
+    then pick one direction in this set around which to rotate <math|y>, such
+    that no \Pfat\Q regions with <math|n<rsub|3>=0> are preserved. Thinking
+    about the surface <math|y<around*|(|\<omega\>|)>>, these bad regions are
+    flat with normal lying in <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>>.
+
+    <\big-figure|>
+      <todo|The proof of Lemma <reference|lem:A1-dense-in-A0>>
+    </big-figure>
+
+    Note first that
+
+    <\equation*>
+      <around*|{|x<rprime|'>:<around*|(|n<rsub|\<varepsilon\>>|)><rsub|3>=0|}>=<around*|{|x<rprime|'>:n<rsub|\<varepsilon\>>\<in\>\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|}>=<around*|{|x<rprime|'>:n\<in\>R<rsub|\<varepsilon\>><rsup|-1>*<around*|(|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|)>|}>.
+    </equation*>
+
+    We now claim that it is possible to find a line
+    <math|g\<subset\>\<bbb-R\><rsup|2>\<times\><around*|{|0|}>> such that
+    <math|<around*|\||<around*|{|x<rprime|'>:n<around*|(|x<rprime|'>|)>\<in\>g|}>|\|>=0>.
+    Indeed, since there are uncountably many points in the circle
+    <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>\<cap\>S<rsup|2>> (note
+    that <math|n<around*|(|\<omega\>|)>\<subset\>S<rsup|2>>), if this were
+    not the case, then <math|n> would not be measurable or
+    <math|<around*|\||\<omega\>|\|>\<gtr\>\<infty\>>, both contradictions.
+    Letting <math|<around*|{|p,q|}>=g\<cap\>S<rsup|2>> we have two \Pslim\Q
+    regions <math|n<rsup|-1><around*|(|p|)>,n<rsup|-1><around*|(|q|)>> in
+    <math|\<omega\>> (i.e. with zero measure) where <math|n<rsub|3>=0>.
+
+    Let now <math|\<delta\>\<gtr\>0> and consider the rotations around
+    <math|g> of angle <math|0\<less\>\<varepsilon\>\<less\>\<delta\>>. These
+    generate an uncountable family of sets
+    <math|\<Pi\><rsub|\<varepsilon\>>=R<rsub|\<varepsilon\>>*<around*|(|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|)>\<cap\>S<rsup|2>>
+    disjoint except at the points <math|p,q>. Again there must exist some
+    <math|\<varepsilon\>> such that <math|<around*|\||n<rsup|-1><around*|(|\<Pi\><rsub|\<varepsilon\>>|)>|\|>=0>.
+
+    Since <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|><rsup|2>=O<around*|(|1-cos
+    \<varepsilon\>|)>=O<around*|(|sin \<varepsilon\>|)>>, it is possible to
+    pick <math|\<delta\>> such that <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|>\<less\>\<varepsilon\><rsub|0>/<around*|\<\|\|\>|y|\<\|\|\>><rsub|2,2>>
+    and the proof is complete.
+  </proof>
 
   <\theorem>
     <label|thm:density-singular-hessian>Let
@@ -3938,10 +4003,10 @@
       </footnote> we find a smooth <math|y\<in\>\<cal-A\><rsub|0>> such that
       <math|<around*|\<\|\|\>|y-<wide|y|~>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>
       and in particular <math|<around*|\<\|\|\>|y<rsub|3>-<wide|y|~><rsub|3>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>.
-      Setting <math|\<psi\>\<assign\>y<rsub|3>/\<eta\>\<in\>\<cal-V\><rsub|0>>
-      <todo|really? Can we say anything about
-      <math|<around*|\<\|\|\>|\<nabla\>\<eta\>\<psi\>|\<\|\|\>><rsub|\<infty\>>>?>
-      we conclude
+      By Lemma <reference|lem:A1-dense-in-A0> we can even assume that
+      <math|y\<in\>\<cal-A\><rsub|1>>. Setting
+      <math|\<psi\>\<assign\>y<rsub|3>/\<eta\>\<in\>\<cal-V\><rsub|0>> we
+      conclude
 
       <\equation*>
         <around*|\<\|\|\>|v-\<psi\>|\<\|\|\>><rsub|2,2>\<leqslant\><around*|\<\|\|\>|v-<wide|v|~>|\<\|\|\>><rsub|2,2>+<around*|\<\|\|\>|<wide|v|~>-\<psi\>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>.
@@ -3950,7 +4015,7 @@
 
     <step|Inclusion|Let <math|v\<in\>\<cal-V\><rsub|0>> with
     <math|\<eta\>*v=y<rsub|3>,\<eta\>\<gtr\>0> for some smooth isometry
-    <math|y\<in\>\<cal-A\><rsub|0>>. Recall that the second fundamental form
+    <math|y\<in\>\<cal-A\><rsub|1>>. Recall that the second fundamental form
     <math|\<Iota\>\<Iota\><rsub|<around*|(|y|)>>> of any smooth isometric
     immersion <math|y> is singular and the identity
     <math|\<nabla\><rsup|2>y<rsub|j>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|j>>
@@ -4005,30 +4070,24 @@
   </theorem>
 
   <\proof>
-    Let <math|\<eta\>\<gtr\>0,y\<in\>\<cal-A\><rsub|0>> s.t.
-    <math|\<eta\>*v=y<rsub|3>> and let <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>>
-    be the unit normal vector. Note that <math|n<rsub|3>=y<rsub|1,1>*y<rsub|2,2>-y<rsub|2,1>*y<rsub|1,2><rsub|>=det
-    \<nabla\>u> with <math|id+u=y<rprime|'>>. Because <math|y> is an
-    isometry, <math|\<nabla\><rsup|\<top\>>u*\<nabla\>u=I-\<eta\><rsup|2>*\<nabla\>v\<otimes\>\<nabla\>v>.
-    Consequently <math|det<around*|(|\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>=1-\<eta\><rsup|2>*<around*|\||\<nabla\>v|\|><rsup|2>\<geqslant\>1-\<eta\><rsup|2>*<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>><rsup|2>\<gtr\>0>
-    because <math|v\<in\>\<cal-V\><rsub|0>>.
-
-    Therefore <math|n<rsub|3><around*|(|x<rprime|'>|)>\<neq\>0> for all
-    <math|x<rprime|'>> and using that <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>
+    Let <math|\<eta\>\<gtr\>0,y\<in\>\<cal-A\><rsub|1>> s.t.
+    <math|\<eta\>*v=y<rsub|3>> and <math|n<rsub|3>\<neq\>0> a.e. in
+    <math|\<omega\>>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>> is the
+    unit normal vector. Using that <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>
     holds by virtue of <math|y> being an isometry, we deduce
 
     <\equation*>
       <around*|{|x<rprime|'>\<in\>\<omega\>:\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>=0|}>=<around*|{|x<rprime|'>\<in\>\<omega\>:II<rsub|<around*|(|y|)>><around*|(|x<rprime|'>|)>=0|}>
     </equation*>
 
-    i.e. <math|A\<equiv\>0> in a neighbourhood of
-    <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> which coincides with
-    <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and we can apply
-    <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in order to obtain
-    functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    up to a set of measure zero. But then <math|A\<equiv\>0> in a
+    neighbourhood of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> which
+    coincides with <math|<around*|{|\<nabla\><rsup|2>v=0|}>> up to a
+    null-set, and we can apply <cite-detail|schmidt_plate_2007|Lemma 3.3>
+    <todo|check this> to <math|y> in order to obtain functions
+    <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
-    <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>=<around*|{|\<nabla\><rsup|2>v=0|}>>
-    and
+    <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
 
     <\equation*>
       A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v
@@ -4049,7 +4108,7 @@
 
     Then <math|A<rsub|min>\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     and there exist sequences of functions
-    <math|\<alpha\><rsub|k>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g<rsub|k>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
+    <math|\<alpha\><rsub|k>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g<rsub|k>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
     such that
 
     <\equation*>
@@ -4062,7 +4121,7 @@
     Let <math|k\<in\>\<bbb-N\>> be arbitrary. First, on the set
     <math|<around*|{|\<nabla\><rsup|2>v=0|}>> we trivially have
     <math|A<rsub|min>\<equiv\>A<rsub|0>> a constant matrix. Now let
-    <math|A<rsub|k>\<in\>C<rsup|2><rsub|0><around*|(|<around*|{|\<nabla\><rsup|2>
+    <math|A<rsub|k>\<in\>C<rsup|\<infty\>><rsub|0><around*|(|<around*|{|\<nabla\><rsup|2>
     v\<neq\>0|}>,\<bbb-R\><rsup|2\<times\>2>|)>> such that
 
     <\equation*>
@@ -9739,7 +9798,13 @@
   We collect here some known results proving compactness of sequences of
   scaled energy and providing explicit representations for the limit strains,
   as required for the proofs of <math|\<Gamma\>>-convergence in Chapter
-  <reference|chap:hierarchy>.
+  <reference|chap:hierarchy>. We recall the definition of the scaled elastic
+  energies <eqref|eq:scaled-elastic-energy>:
+
+  <\equation*>
+    \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+    y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>*\<mathd\>x.
+  </equation*>
 
   <\lemma>
     <dueto|<cite-detail|friesecke_hierarchy_2006|Lemma
@@ -9798,7 +9863,36 @@
 
   <\proof>
     This is exactly a particular case of <cite-detail|friesecke_hierarchy_2006|Lemma
-    1>, estimates (84) and (85) and estimates (86) and (87).
+    1>, estimates (84) and (85) and estimates (86) and (87), once we prove
+    that if <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> have finite scaled
+    <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> energy, then they have finite
+    scaled energy in the sense of <cite|friesecke_hierarchy_2006>.
+
+    We begin by bounding the energy from below with Assumption
+    <reference|main-assumptions>.<reference|property:energy-well-growth-below>:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|C*h<rsup|2*\<alpha\>-2>>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>dist<rsup|2><around*|(|\<nabla\><rsub|h>
+      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>,SO<around*|(|3|)>|)>.>>>>
+    </eqnarray*>
+
+    The goal is to show that we can bound this quantity from below by
+
+    <\equation*>
+      <big|int><rsub|\<Omega\><rsub|1>>dist<rsup|2><around*|(|\<nabla\><rsub|h>
+      y,SO<around*|(|3|)>|)>-C*h<rsup|2*\<alpha\>-2>,
+    </equation*>
+
+    <todo|since then we have<text-dots>>. Write
+    <math|d<around*|(|F|)>\<assign\>dist<around*|(|F,SO<around*|(|3|)>|)>>,
+    then
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|d<rsup|2><around*|(|F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)>>|<cell|\<geqslant\>>|<cell|<around*|(|d<around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|>|)><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>*<around*|\||1+d<rsup|2><around*|(|F|)>|\|>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|4>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>.>>>>
+    </eqnarray*>
+
+    Consequently <math|C*h<rsup|2*\<alpha\>-2>\<geqslant\><big|int><rsub|\<Omega\><rsub|1>><tfrac|1|4>*d<rsup|2><around*|(|F|)>\<geqslant\><todo|\<ldots\>>>
   </proof>
 
   <\lemma>
