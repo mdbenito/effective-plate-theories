@@ -1425,7 +1425,8 @@
   <section|The setting><label|sec:the-setting>
 
   <\note*>
-    See Appendix <reference|app:notation> for notation.
+    See Appendix <reference|app:notation> for
+    <with|font-series|bold|notation>.
   </note*>
 
   As described in Section <reference|sec:previous-work>, we consider a
@@ -1440,7 +1441,7 @@
 
   <\assumptions>
     <label|domain-assumptions>The domain <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>>
-    is bounded and convex with Lipschitz boundary.
+    is bounded with Lipschitz boundary.
   </assumptions>
 
   As a consequence of the rescaling, instead of maps
@@ -1533,6 +1534,7 @@
 
     <item>For all <math|F\<in\>\<bbb-R\><rsup|3\<times\>3>>,
     <math|W<rsub|0><around*|(|\<cdot\>,F|)>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\>|)>>.
+    <todo|needed?>
 
     <item><label|assumption:Q3-ess-bounded>The quadratic form
     <math|Q<rsub|3><around*|(|t,\<cdot\>|)>=D<rsup|2>
@@ -1619,7 +1621,7 @@
       W<rsub|0><around*|(|t,P|)><around*|[|G-P,G-P|]>+o<around*|(|<around*|\||G-P|\|><rsup|2>|)>,>>>>
     </eqnarray*>
 
-    where the first and second terms vanish because of Assumption
+    <no-indent>where the first and second terms vanish because of Assumption
     <reference|main-assumptions>.<reference|property:energy-well-growth-below>.
     Now, by frame indifference we have <math|D<rsup|2>
     W<rsub|0><around*|(|t,P|)><around*|[|G-P,G-P|]>=Q<rsub|3><around*|(|t,<around*|(|G-P|)>*P<rsup|-1>|)>>,
@@ -1663,9 +1665,9 @@
     >t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>,G\<in\>\<bbb-R\><rsup|2\<times\>2>,
   </equation*>
 
-  where <math|e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>> are the standard
-  basis vectors. This process effectively minimises away the effect of
-  transversal strain.<\footnote>
+  where <math|e<rsub|3>=<around*|(|0,0,1|)>\<in\>\<bbb-R\><rsup|3>>. This
+  process effectively minimises away the effect of transversal
+  strain.<\footnote>
     Indeed, with <math|F=\<nabla\>u> the components minimised away are
     <math|<around*|(|F<rsub|13>,F<rsub|23>,F<rsub|33>|)>=<around*|(|\<partial\><rsub|z>
     u<rsub|1>,\<partial\><rsub|z> u<rsub|2>,\<partial\><rsub|z>
@@ -1681,7 +1683,7 @@
     Q<rsub|2><around*|(|t,G|)>=Q<rsub|3><around*|(|t,<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>.
   </equation*>
 
-  For the regimes <math|\<alpha\>\<gtr\>3>, we define the effective form
+  For the regimes <math|\<alpha\>\<geqslant\>3>, we define the effective form
 
   <\equation>
     <label|def:Q-bar><wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t,
@@ -1770,7 +1772,7 @@
 
   <section|Main results><label|sec:main-results>
 
-  Our first goal is to prove that in the prestrained setting described above,
+  Our first goal is to prove that in the prestrained setting described above
   one has a hierarchy of plate models <em|� la>
   <cite|friesecke_hierarchy_2006>. The proof is split into several theorems
   in Section <reference|sec:gamma-convergence-hierarchy>. For notation and
@@ -2385,9 +2387,10 @@
 
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
-    regime>Let <math|\<alpha\>\<in\><around*|(|2,3|)>>,
+    regime>Assume <math|\<omega\>> is convex, let
+    <math|\<alpha\>\<in\><around*|(|2,3|)>>,
     <math|v\<in\>X<rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>|)>>
-    and
+    and\ 
 
     <\equation*>
       P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>
@@ -2426,12 +2429,13 @@
       The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is
       strongly continuous on <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>
       by the continuity of <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>>.
-      By Theorem <reference|thm:density-singular-hessian> the set
-      <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>\<cap\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
-      is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h>>.
-      Therefore, by the standard Lemma <reference|lem:rec-seq-dense-set> it
-      is enough to construct the recovery maps <math|Q<rsup|h>> on this set.
-      Take then a smooth function <math|v> with singular Hessian. Because
+      By Theorem <reference|thm:density-singular-hessian> we have a set
+      <math|\<cal-V\><rsub|0>> of smooth maps with singular Hessian which is
+      <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h>>, see
+      <eqref|def:V0>. Therefore, by the standard Lemma
+      <reference|lem:rec-seq-dense-set> it is enough to construct the
+      recovery maps <math|Q<rsup|h>> on this set. Take then a smooth function
+      <math|v> with singular Hessian. Because
       <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>C>,
       for <math|\<varepsilon\>> small enough there exist by
       <cite-detail|friesecke_hierarchy_2006|Theorem 7> displacements
@@ -3658,26 +3662,26 @@
   </theorem>
 
   <\proof>
-    By Theorem <reference|thm:density-singular-hessian> it is enough to
-    consider smooth functions <math|v> with singular Hessian, since they are
-    also dense in the restriction to <math|X<rsub|v>>. By
-    <cite-detail|friesecke_hierarchy_2006|Proposition 9> there exists a
-    displacement <math|u:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>> in
-    <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such that
+    By Theorem <reference|thm:density-singular-hessian> we can work with
+    functions <math|v\<in\>\<cal-V\><rsub|0>>, see <eqref|def:V0>, which are
+    smooth with singular Hessian, since they are dense in the restriction to
+    <math|X<rsub|v>>. By <cite-detail|friesecke_hierarchy_2006|Proposition 9>
+    there exists a displacement <math|u:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>>
+    in <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> such that
 
     <equation-lab|<label|eq:thm:upper-bound-vk-to-lki><grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v=0.|\<dagger\>>
 
     Fix <math|\<delta\>\<gtr\>0> and, using Corollary
     <reference|cor:representation-matrix-minimizer>, choose smooth functions
-    <math|\<alpha\>\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g\<in\>C<rsup|2><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
+    <math|\<alpha\>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
     such that
 
     <\equation*>
       <around*|\<\|\|\>|<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>,
     </equation*>
 
-    where <math|A<rsub|min>\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    where <math|A<rsub|min>\<in\>L<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     is defined as
 
     <\equation*>
@@ -3870,12 +3874,12 @@
 
   is dense in <math|\<cal-A\><rsub|0>>, then that
 
-  <\equation*>
-    \<cal-V\><rsub|0>\<assign\><around|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
+  <\equation>
+    <label|def:V0>\<cal-V\><rsub|0>\<assign\><around|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
     s.t. >\<eta\>*v=y<rsub|3><text| for some >y\<in\>\<cal-A\><rsub|1>|}>
-  </equation*>
+  </equation>
 
-  is dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>.
+  is <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>.
 
   <\lemma>
     <label|lem:A1-dense-in-A0>Let <math|\<omega\>\<subset\>\<bbb-R\><rsup|2>>
@@ -4005,8 +4009,8 @@
       whose out-of-plane component <math|<wide|y|~><rsub|3>=\<eta\>*<wide|v|~>>.
       By <cite-detail|schmidt_plate_2007|Proposition 2.3><\footnote>
         It is in order to apply this theorem that we require the additional
-        regularity of the domain in Assumption
-        <reference|domain-assumptions>.
+        assumption (wrt. Assumption <reference|domain-assumptions>) of
+        convexity of the domain.
       </footnote> we find a smooth <math|y\<in\>\<cal-A\><rsub|0>> such that
       <math|<around*|\<\|\|\>|y-<wide|y|~>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>
       and in particular <math|<around*|\<\|\|\>|y<rsub|3>-<wide|y|~><rsub|3>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>*\<eta\>/2>.
@@ -4968,6 +4972,8 @@
     Assumptions <reference|domain-assumptions> plus
 
     <\enumerate-alpha>
+      <item>It is convex.
+
       <item>It is symmetric around the origin.
 
       <item>It has diameter <math|d\<assign\>diam <around*|(|\<omega\>|)>>
@@ -5001,8 +5007,8 @@
   concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
   straightforward to dispense with it for the results of this section.
 
-  Second, the symmetry condition provides two things that we will be using
-  below: first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
+  The symmetry condition provides two things that we will be using below:
+  first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
   and second, it implies that <math|<big|int><rsub|\<omega\>>x=0>, hence the
   displacement
 
