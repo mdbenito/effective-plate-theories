@@ -3896,14 +3896,22 @@
     <math|n<rsub|\<varepsilon\>>> to fulfil
     <math|0=<around*|\||<around*|{|x<rprime|'>\<in\>\<omega\>:<around*|(|n<rsub|\<varepsilon\>>|)><rsub|3><around*|(|x<rprime|'>|)>=0|}>|\|>>.
     The idea is to consider the set of all possible values of <math|n> where
-    <math|n<rsub|3>=0>, the plane <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>>,
-    then pick one direction in this set around which to rotate <math|y>, such
-    that no \Pfat\Q regions with <math|n<rsub|3>=0> are preserved. Thinking
-    about the surface <math|y<around*|(|\<omega\>|)>>, these bad regions are
-    flat with normal lying in <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>>.
+    <math|n<rsub|3>=0>, i.e. the circle <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>\<cap\>S<rsup|2>>
+    (note that <math|n<around*|(|\<omega\>|)>\<subset\>S<rsup|2>>), then pick
+    one direction in this set around which to rotate <math|y>, such that no
+    \Pfat\Q regions with <math|n<rsub|3>=0> are preserved. Thinking about the
+    surface <math|y<around*|(|\<omega\>|)>>, these bad regions are flat with
+    normal lying in <math|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>> (e.g.
+    the flanks of a U-shaped cylinder). If we picked an axis perpendicular to
+    those, after the rotation they would still have a normal with
+    <math|n<rsub|3>=0>, which is what we want to avoid.
 
-    <\big-figure|>
-      <todo|The proof of Lemma <reference|lem:A1-dense-in-A0>>
+    <\big-figure|<with|gr-mode|<tuple|group-edit|edit-props>|gr-frame|<tuple|scale|1cm|<tuple|0.490001gw|0.480003gh>>|gr-geometry|<tuple|geometry|0.847575par|0.422181par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-point-size|1ln|gr-line-width|0.5ln|gr-snap|<tuple|control
+    point|curve-grid intersection|curve point|text border point|text
+    border>|gr-dash-style|10|<graphics||<carc|<point|-2|0>|<point|0.0|-2.0>|<point|2.0|0.0>>|<with|point-size|2ln|point-style|cross|<point|0.87209436410118|0.747509454943868>>|<with|line-width|0.5ln|<line|<point|-2.1|-1.75291641363647>|<point|0.0|0.0>|<point|1.4|1.2>>>|<with|point-size|2ln|point-style|cross|<point|-0.9|-0.751249891558487>>|<with|line-width|0.5ln|<arc|<point|-3.3|-0.246575>|<point|-3.43683026855404|-0.4924923931737>|<point|-3.4|-0.76216443312607>>>|<math-at|\<varepsilon\>|<point|-3.64493|-0.539787>>|<math-at|p|<point|-1.14777|-0.407362>>|<math-at|q|<point|0.715637|1.1912>>|<math-at|S<rsup|2>|<point|-0.996428|2.14655>>|<math-at|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|<point|3.43035|0.964182>>|<math-at|g|<point|-2.42868|-1.92517>>|<math-at|R<rsub|\<varepsilon\>><rsup|-1>*<around*|(|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|)>|<point|2.38591711866649|-1.89343712422278>>|<with|dash-style|10|line-width|0.5ln|color|dark
+    green|<csmooth|<point|-2|0>|<point|0.0|-0.8>|<point|2.0|0.0>|<point|0.0|0.8>>>|<with|dash-style|10|line-width|0.5ln|color|brown|<cline|<point|-4.5|0.0>|<point|2.8|-1.5>|<point|4.4|0.1>|<point|-2.1|1.3>>>|<with|dash-style|10|line-width|0.5ln|color|dark
+    green|<cline|<point|-4.37975315385633|-0.76216443312607>|<point|-2.42472549279005|0.765544384177801>|<point|4.30056885831459|0.746626537901839>|<point|2.62024684614367|-0.76216443312607>>>|<with|dash-style|10|line-width|0.5ln|color|brown|<csmooth|<point|-1.96241610761069|0.385905455507039>|<point|-0.9|-0.751249891558487>|<point|1.84095118401905|-0.508747850244741>|<point|0.87209436410118|0.747509454943868>>>>>>
+      The proof of Lemma <reference|lem:A1-dense-in-A0>
     </big-figure>
 
     Note first that
@@ -4074,18 +4082,16 @@
     <math|\<eta\>*v=y<rsub|3>> and <math|n<rsub|3>\<neq\>0> a.e. in
     <math|\<omega\>>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>> is the
     unit normal vector. Using that <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>
-    holds by virtue of <math|y> being an isometry, we deduce
+    holds by virtue of <math|y> being an isometry, we have that
 
     <\equation*>
       <around*|{|x<rprime|'>\<in\>\<omega\>:\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>=0|}>=<around*|{|x<rprime|'>\<in\>\<omega\>:II<rsub|<around*|(|y|)>><around*|(|x<rprime|'>|)>=0|}>
     </equation*>
 
     up to a set of measure zero. But then <math|A\<equiv\>0> in a
-    neighbourhood of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> which
-    coincides with <math|<around*|{|\<nabla\><rsup|2>v=0|}>> up to a
-    null-set, and we can apply <cite-detail|schmidt_plate_2007|Lemma 3.3>
-    <todo|check this> to <math|y> in order to obtain functions
-    <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    neighbourhood of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>>, and we
+    can apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in order
+    to obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
     <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
 
