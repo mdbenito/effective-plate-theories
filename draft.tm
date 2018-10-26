@@ -1698,18 +1698,13 @@
   </equation>
 
   For the case <math|\<alpha\>=3>, we include as discussed an additional
-  parameter <math|\<theta\>\<gtr\>0>:
-
-  <\equation>
-    <label|def:Q-bar-theta><wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>\<assign\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<sqrt|\<theta\>>*<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t
-  </equation>
-
-  and later write <math|<wide|B|~>=<sqrt|\<theta\>>*B>.
+  parameter <math|\<theta\>\<gtr\>0> and later write
+  <math|<wide|B|~>=<sqrt|\<theta\>>*B>.
 
   <\remark>
     <label|rem:integrability-effective-forms>Note that
-    <math|<wide|Q|\<wide-bar\>><rsub|2>,<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
-    and <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> are convex
+    <math|<wide|Q|\<wide-bar\>><rsub|2>> and
+    <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> are convex
     polynomials of degree 2 and <math|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>,<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>,<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>
     are in <math|L<rsup|1><around*|(|\<omega\>|)>> for all
     <math|E,F\<in\>L<rsup|p><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>,
@@ -1805,45 +1800,55 @@
     </equation*>
 
     where <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>> is defined in
-    <eqref|eq:q2bar>.
+    <eqref|eq:q2bar>. See Theorems <reference|thm:lower-bound> and
+    <reference|thm:upper-bound-lki>.
 
     If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
     <math|\<cal-I\><rsub|\<theta\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>=3><rsup|h>>
-    <math|\<Gamma\>>-converge via the maps
-    <math|P<rsub|\<theta\>><rsup|h>,Q<rsub|\<theta\>><rsup|h>> defined in
-    Theorems <reference|thm:lower-bound> and <reference|thm:upper-bound-vk>
-    to the <dfn|von K�rm�n type energy>
+    <math|\<Gamma\>>-converge to the <dfn|von K�rm�n type energy>
 
     <\equation*>
-      <label|eq:energy-vk>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2*\<theta\>>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>><around*|(|\<theta\>*<around*|(|<grs>
-      u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-<sqrt|\<theta\>>*\<nabla\><rsup|2>
+      <label|eq:energy-vk>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<sqrt|\<theta\>>*<around*|(|<grs>
+      u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>
       v|)>*\<mathd\>x<rprime|'>,
     </equation*>
 
-    where <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<theta\>>> is defined in
-    <eqref|def:Q-bar-theta>.\ 
+    if <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>>
+    or <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\>\<infty\>>
+    otherwise, where <math|<wide|Q|\<wide-bar\>><rsub|2>> is defined in
+    <eqref|def:Q-bar>. See Theorems <reference|thm:lower-bound> and
+    <reference|thm:upper-bound-vk>.
 
     Finally, if <math|\<alpha\>\<gtr\>3> then
-    <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converges via
-    the maps <math|P<rsub|\<alpha\>><rsup|h>,Q<rsub|\<alpha\>><rsup|h>>
-    defined in Theorems <reference|thm:lower-bound> and
-    <reference|thm:upper-bound-lvk> to the <dfn|linearised von K�rm�n energy>
+    <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converges to
+    the <dfn|linearised von K�rm�n energy>
 
     <\equation*>
       <label|eq:energy-lvk>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
       u,-\<nabla\><rsup|2> v|)>*\<mathd\>x<rprime|'>,
     </equation*>
 
-    where <math|<wide|Q|\<wide-bar\>><rsub|2>> is defined in
-    <eqref|def:Q-bar>.
+    if <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>>
+    or <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\>\<infty\>>
+    otherwise. See Theorems <reference|thm:lower-bound> and
+    <reference|thm:upper-bound-lvk>.
   </theorem>
 
-  The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
+  The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is said to
+  model a <strong|linearised Kirchhof> regime because the isometry condition
+  <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> of the Kirchhoff model is
+  replaced by <math|det \<nabla\><rsup|2>v=0>, a necessary and sufficient
+  condition for the existence of an in-plane displacement <math|u> such that
+  <math|\<nabla\>u+\<nabla\><rsup|\<top\>>u+\<nabla\>v\<otimes\>\<nabla\>v=0>.
+  This condition is to leading order equivalent to
+  <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> for deformations
+  <math|y=<around*|(|h<rsup|2*\<alpha\>-4>*u,h<rsup|\<alpha\>-2>*v|)>>. The
+  functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
   <dfn|von K�rm�n> type functional with in-plane and out-of-plane strains
   interacting in a membrane energy term, and a bending energy term. For
   simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers the
-  classical functional <eqref|eq:simple-interpolating-functional>. We say
-  that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
+  classical functional <eqref|eq:simple-interpolating-functional>. Finally,
+  we say that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
   models a <dfn|linearised von K�rm�n> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
   hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
@@ -1926,11 +1931,10 @@
   <paragraph*|Separate variables in <math|Q<rsub|2>>>If we \ assume that
   <math|Q<rsub|2><around*|(|t,A|)>=f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|A|)>>
   for some <em|even> function <math|f>. Then, using the definition of
-  <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> from
-  <eqref|def:Q-bar-theta> we can compute
+  <math|<wide|Q|\<wide-bar\>><rsub|2>> from <eqref|def:Q-bar> we can compute
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>**<wide|Q|~><rsub|2><around*|[|E,F+<sqrt|\<theta\>>*I|]>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+<sqrt|\<theta\>>*I|)>.>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E+t*<around*|(|F+I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*<wide|Q|~><rsub|2><around*|(|E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>f<around*|(|t|)>*t<rsup|2>*<wide|Q|~><rsub|2><around*|(|F+I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*f<around*|(|t|)>*t|\<wide-squnderbrace\>><rsub|=0>**<wide|Q|~><rsub|2><around*|[|E,F+I|]>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|C<rsub|1>*<wide|Q|~><rsub|2><around*|(|E|)>+C<rsub|2>*<wide|Q|~><rsub|2><around*|(|F+I|)>.>>>>
   </eqnarray*>
 
   And the limit energy is then
@@ -1973,7 +1977,7 @@
   we can say is:
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*<around*|(|F+<sqrt|\<theta\>>*I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t,F+<sqrt|\<theta\>>*I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*Q<rsub|2><around*|[|t,E,F+<sqrt|\<theta\>>*I|]>*\<mathd\>t.>>>>
+    <tformat|<table|<row|<cell|<wide|Q|\<wide-bar\>><rsub|2><around*|(|E,F|)>>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*<around*|(|F+I|)>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E|)>*\<mathd\>t+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*Q<rsub|2><around*|(|t,F+I|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>2*t*Q<rsub|2><around*|[|t,E,F+I|]>*\<mathd\>t.>>>>
   </eqnarray*>
 
   So that the limit energy for <math|\<alpha\>=3> is
@@ -2346,7 +2350,7 @@
       where the last estimate follows trivially from the definition of
       <math|Q<rsub|2>>.
 
-      <no-indent><strong|If <math|\<alpha\>\<geqslant\>3>>, by Lemma
+      <no-indent><strong|If <math|\<alpha\>\<gtr\>3>>, by Lemma
       <reference|lem:identification-limiting-strain> the limiting strain
       <math|<wide|G|\<check\>>> has the representation
 
@@ -2354,27 +2358,43 @@
         <wide|G|\<check\>><around*|(|x|)>=G<rsub|0><around*|(|x<rprime|'>|)>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)>,
       </equation*>
 
-      with <math|G<rsub|1>> given by <eqref|def:G1> and <math|sym G<rsub|0>>
-      given by <eqref|def:G0>. We plug both into the last integral and use
-      the fact that <math|Q<rsub|2><around*|(|x<rsub|3>,\<cdot\>|)>> vanishes
-      on antisymmetric matrices to obtain
+      with <math|G<rsub|1>> and <math|sym G<rsub|0>> given respectively by
+      <eqref|def:G1> and <eqref|def:G0> as:
+
+      <\equation*>
+        G<rsub|1>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<cwith|2|2|2|2|cell-row-span|1>|<cwith|2|2|2|2|cell-col-span|2>|<table|<row|<cell|-<sqrt|\<theta\>>*\<nabla\><rsup|2>v>|<cell|<text|if>>|<cell|\<alpha\>=3,>>|<row|<cell|-\<nabla\><rsup|2>v>|<cell|<text|else,>>|<cell|>>>>>
+      </equation*>
+
+      <\equation*>
+        sym G<rsub|0>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|\<theta\>*<around*|(|<value|grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>>|<cell|<text|if>>|<cell|\<alpha\>=3,>>|<row|<cell|<value|grs>u>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3,>>>>>
+      </equation*>
+
+      We plug both into the last integral and use the fact that
+      <math|Q<rsub|2><around*|(|x<rsub|3>,\<cdot\>|)>> vanishes on
+      antisymmetric matrices to obtain
 
       <\eqnarray*>
         <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|5em><below|linf|h\<rightarrow\>0>
         <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<application-space|1em>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2><around*|(|sym
-        G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>,>>>>
+        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<application-space|1em>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
+        G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>.>>>>
       </eqnarray*>
 
-      where <math|<wide|Q|\<wide-bar\>><rsup|<around*|(|\<theta\>|)>><rsub|2>>
-      is <math|<wide|Q|\<wide-bar\>><rsub|2>> for <math|\<alpha\>\<gtr\>3>
-      and <math|<wide|Q|\<wide-bar\>><rsup|\<theta\>><rsub|2>> if
-      <math|\<alpha\>=3>.
+      <no-indent><strong|If <math|\<alpha\>=3>>, using <eqref|def:G1> and
+      <eqref|def:G0> again and the same computation we have:
 
-      <strong|If <math|\<alpha\>\<in\><around*|(|2,3|)>>>, then <math|sym
-      G<rsub|0>> is unknown, so we must further relax the integrand. With the
-      definition of <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> we
-      see that the final integral above is
+      <\equation*>
+        <below|linf|h\<rightarrow\>0> <frac|1|\<theta\>*h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+        y<rsup|h>|)>*\<mathd\>x\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
+        G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>.
+      </equation*>
+
+      \;
+
+      <no-indent><strong|If <math|\<alpha\>\<in\><around*|(|2,3|)>>>, then
+      <math|sym G<rsub|0>> is unknown, so we must further relax the
+      integrand. With the definition of <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
+      we see that the final integral above is
 
       <\equation*>
         <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>x\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.
