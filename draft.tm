@@ -2278,7 +2278,7 @@
       essentially bounded and <math|<value|chi*><rsup|h>\<rightarrow\>1> in
       measure in <math|\<Omega\><rsub|1>> (we say that the
       <math|<value|chi*><rsup|h>> <em|converge boundedly in measure> to 1,
-      see Appendix <reference|sec:mackey>. Indeed
+      see Appendix <reference|sec:mackey>). Indeed
       <math|<around*|\||<around*|{|<around*|\||<value|chi*><rsup|h>-1|\|>\<gtr\>\<varepsilon\>|}>|\|>=<around*|\||<around*|{|<around*|\||G<rsup|h>|\|>\<gtr\>h<rsup|-1/2>|}>|\|>\<rightarrow\>0<text|
       as >h\<rightarrow\>0> because <math|<around*|\<\|\|\>|G<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<leqslant\>C>
       uniformly. Consequently (Lemma <reference|lem:using-mackey-convergence>)
@@ -2363,8 +2363,9 @@
         >h\<rightarrow\>0.
       </equation*>
 
-      But then, because <math|A<rsup|h>> converges weakly in
-      <math|L<rsup|2>>, we have <math|<around*|\<\|\|\>|<value|chi*><rsup|h>*A<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>><rsup|2>\<leqslant\>C>
+      But then, because <math|<value|chi*><rsup|h>*A<rsup|h>> converges
+      weakly in <math|L<rsup|2>>, we have
+      <math|<around*|\<\|\|\>|<value|chi*><rsup|h>*A<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>><rsup|2>\<leqslant\>C>
       and
 
       <\eqnarray*>
@@ -2470,7 +2471,7 @@
       otherwise>.>>>>>
     </equation*>
 
-    \ This defines the recovery maps
+    This defines the recovery maps
 
     <\equation*>
       Q<rsup|h>:X<rsub|\<alpha\>>\<rightarrow\>Y,<around*|(|u,v|)>\<mapsto\>y<rsup|h>.
@@ -2485,20 +2486,20 @@
     <\step|Setup and recovery sequence>
       The functional <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> is
       strongly continuous on <math|W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>>
-      by the continuity of <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>>.
+      by the continuity and 2-growth of <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>>.
       By Theorem <reference|thm:density-singular-hessian> we have a set
       <math|\<cal-V\><rsub|0>> of smooth maps with singular Hessian which is
       <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<space\>h>>, see
       <eqref|def:V0>. Therefore, by the standard Lemma
-      <reference|lem:rec-seq-dense-set> it is enough to construct the
-      recovery maps <math|Q<rsup|h>> on this set. Take then a smooth function
-      <math|v> with singular Hessian. Because
+      <reference|lem:rec-seq-dense-set> it is enough to construct here the
+      recovery maps <math|Q<rsup|h>>. Take then a smooth function
+      <math|v\<in\>\<cal-V\><rsub|0>> with singular Hessian. Because
       <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>C>,
       for <math|\<varepsilon\>> small enough there exist by
-      <cite-detail|friesecke_hierarchy_2006|Theorem 7> displacements
+      <cite-detail|friesecke_hierarchy_2006|Theorem 7> in-plane displacements
       <math|u<rsub|\<varepsilon\>>:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>>
       in <math|W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>> with
-      <math|<around*|\<\|\|\>|u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C*\<varepsilon\><rsup|2>>
+      <math|<around*|\<\|\|\>|u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C>
       such that the deformations
 
       <\equation*>
