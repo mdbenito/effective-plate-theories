@@ -2562,7 +2562,7 @@
       We will prove
 
       <\equation*>
-        \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>
+        \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|Q<rsub|\<alpha\>><rsup|h><around*|(|v|)>|)>
         <below|\<longrightarrow\>|h\<rightarrow\>0>
         \<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>.
       </equation*>
@@ -2758,30 +2758,36 @@
       Finally, as in <cite-detail|schmidt_plate_2007|Theorem 3.2> we must
       pick <math|\<alpha\><rsub|k>,g<rsub|k>> in a way that we approximate
       the minimum <math|<wide|Q|\<wide-bar\>><rsub|2>>. This is done with
-      Corollary <reference|cor:representation-matrix-minimizer>:
+      Corollary <reference|cor:representation-matrix-minimizer>, substituting
+      sequences <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
+      for the functions <math|\<alpha\>,g> in <eqref|eq:thm:lki:recovery>,
+      then:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,A<rsub|s>+B<rsub|s>|)>>|<cell|=>|<cell|<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<around*|(|\<alpha\><rsub|k>-x<rsub|3>|)>*\<nabla\><rsup|2>v+<grs>
         g<rsub|k>+<wide|B|\<check\>><rsub|s>|)>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>,>>>>
       </eqnarray*>
 
-      and by a diagonal argument we can find a sequence
-      <math|y<rsup|h<rprime|'>><rsub|k<rprime|'>>> whose energy converges to
-      <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
+      and by a diagonal argument we can find
+      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> whose energy converges
+      to <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>. We
+      use this sequence without relabeling for the definition
+      <math|Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=\<rho\><rsup|-1><around*|(|y<rsup|h>|)>>.
+      <todo|Not sure this is a good idea. Build the diagonal seq from this
+      one and the next one? But then def of <math|Q<rsup|h><rsub|\<alpha\>>>
+      ugly<text-dots>>
     </step>
 
     <\step|Convergence of the deformations: <math|P<rsup|h><rsub|\<alpha\>>
     Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>\<rightarrow\>v> in
     <math|W<rsup|1,2>>>
-      Recall <eqref|def:scaled-in-out-of-plane-displacements>,
-      <math|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>\<assign\><frac|1|\<varepsilon\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>>,
-      and note that
+      Recalling <eqref|def:scaled-in-out-of-plane-displacements>, we have
 
       <\equation*>
-        P<rsup|h><rsub|\<alpha\>> Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=<frac|1|\<varepsilon\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>
+        P<rsup|h><rsub|\<alpha\>> Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=<frac|1|\<varepsilon\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,
       </equation*>
 
-      In <eqref|eq:thm:lki:recovery> we defined
+      where in <eqref|eq:thm:lki:recovery> we defined
       <math|y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>=\<varepsilon\>*v<around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-\<alpha\><around*|(|x<rprime|'>|)>|)>*b<rsub|\<varepsilon\>\<nocomma\>3><around*|(|x<rprime|'>|)>+\<cal-O\><around*|(|\<varepsilon\>*h|)>>.
       Then:
 
