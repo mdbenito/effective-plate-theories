@@ -1772,7 +1772,7 @@
     <label|def:scaled-in-out-of-plane-displacements><around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|\<rho\><around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>
   </equation>
 
-  (notice that we use the corrected deformation <math|<wide|y|~>>), where
+  where
 
   <\equation*>
     \<gamma\>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|2*<around*|(|\<alpha\>-2|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|\<alpha\>-1>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
@@ -9810,7 +9810,7 @@
   <math|\<rho\><around*|(|y<rsup|h>|)>> from Lemma
   <reference|lem:approx-rotations>, because by the invariance of the energy
   by rotations and translations we have <math|F<rsup|h><around*|(|\<rho\><around*|(|y<rsup|h>|)>|)>=F<rsup|h><around*|(|y<rsup|h>|)>>
-  for all <math|h>.\ 
+  for all <math|h>.
 
   <section|Compactness and identification of limiting
   strain><label|sec:compactness-hierarchy>
