@@ -2436,7 +2436,7 @@
       we see that the final integral above is
 
       <\equation*>
-        <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>x\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.
+        <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>x\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.
       </equation*>
     </step>
   </proof>
