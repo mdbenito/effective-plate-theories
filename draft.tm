@@ -2746,7 +2746,7 @@
       pick <math|\<alpha\><rsub|k>,g<rsub|k>> in a way that we approximate
       the minimum <math|<wide|Q|\<wide-bar\>><rsub|2>>. This is done with
       Corollary <reference|cor:representation-matrix-minimizer>, substituting
-      sequences <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
+      sequences of smooth functions <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
       for the functions <math|\<alpha\>,g> in <eqref|eq:thm:lki:recovery>,
       then:
 
@@ -2760,9 +2760,7 @@
       to <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>. We
       use this sequence without relabeling for the definition
       <math|Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=\<rho\><rsup|-1><around*|(|y<rsup|h>|)>>.
-      <todo|Not sure this is a good idea. Build the diagonal seq from this
-      one and the next one? But then def of <math|Q<rsup|h><rsub|\<alpha\>>>
-      ugly<text-dots>>
+      <todo|check if ok>
     </step>
 
     <\step|Convergence of the deformations: <math|P<rsup|h><rsub|\<alpha\>>
@@ -4112,8 +4110,9 @@
 
     Then <math|A<rsub|min>\<in\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     and there exist sequences of functions
-    <math|\<alpha\><rsub|k>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,g<rsub|k>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>>
-    such that
+    <math|\<alpha\><rsub|k>\<in\>C<rsub|0><rsup|\<infty\>><around*|(|<around*|{|\<nabla\><rsup|2>
+    v\<neq\>0|}>|)>,g<rsub|k>\<in\>C<rsub|0><rsup|\<infty\>><around*|(|<around*|{|\<nabla\><rsup|2>
+    v\<neq\>0|}>;\<bbb-R\><rsup|2>|)>> such that
 
     <\equation*>
       <around*|\<\|\|\>|<value|grs> g<rsub|k>+\<alpha\><rsub|k>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>,\<bbb-R\><rsup|2\<times\>2>|)>>
@@ -4129,7 +4128,7 @@
     v\<neq\>0|}>,\<bbb-R\><rsup|2\<times\>2>|)>> such that
 
     <\equation*>
-      <around*|\<\|\|\>|A<rsub|k>-<around*|(|A<rsub|min>-A<rsub|0>|)>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>,\<bbb-R\><rsup|2\<times\>2>|)>>\<less\><tfrac|1|k>
+      <around*|\<\|\|\>|A<rsub|k>-<around*|(|A<rsub|min>-A<rsub|0>|)>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>\<less\><tfrac|1|k>
     </equation*>
 
     and use Theorem <reference|thm:representation-matrix> to pick smooth
