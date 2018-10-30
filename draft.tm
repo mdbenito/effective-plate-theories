@@ -1806,24 +1806,21 @@
       >\<alpha\>\<gtr\>3,>>>>>
     </equation*>
 
-    and, for <math|\<alpha\>=3>,
+    and, for <math|\<alpha\>=3>,<\footnote>
+      Note that <math|P<rsub|\<alpha\>><rsup|h>> is not defined for
+      <math|\<alpha\>=3>. In particular it is <strong|not>
+      <math|P<rsub|\<theta\>=3><rsup|h>>. <todo|sloppy?>
+    </footnote>
 
     <\equation*>
       P<rsub|\<theta\>><rsup|h>:Y\<rightarrow\>X<rsub|\<alpha\>=3>,y<rsup|h>\<mapsto\>w<rsub|\<theta\>><rsup|h>\<assign\><around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>.
     </equation*>
   </definition>
 
-  Note that <math|P<rsub|\<alpha\>><rsup|h>> is not defined for
-  <math|\<alpha\>=3>. In particular it is <strong|not>
-  <math|P<rsub|\<theta\>=3><rsup|h>>. <todo|sloppy?>In order to show that the
-  maps <math|P<rsup|h><rsub|\<alpha\>>> and <math|P<rsup|h><rsub|\<theta\>>>
-  are continuous for each <math|h> and each <math|\<alpha\>> or
-  <math|\<theta\>>, we need only show that the mapping
-
-  <\equation*>
-    y\<mapsto\>\<rho\><around*|(|y|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>
-  </equation*>
-
+  In order to show that the maps <math|P<rsup|h><rsub|\<alpha\>>> and
+  <math|P<rsup|h><rsub|\<theta\>>> are continuous for each <math|h> and each
+  <math|\<alpha\>> or <math|\<theta\>>, we need only show that the mapping
+  <math|y\<mapsto\>\<rho\><around*|(|y|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>>
   is continuous in <math|Y>, since the integrals in
   <eqref|def:scaled-in-out-of-plane-displacements> and
   <eqref|def:scaled-in-out-of-plane-displacements-theta> are clearly
