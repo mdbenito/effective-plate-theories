@@ -744,7 +744,7 @@
   </equation*>
 
   where <math|F=F<around*|(|\<nabla\>w|)>\<in\>\<bbb-R\><rsub|sym><rsup|3\<times\>3>>
-  is a strain tensor and <math|\<lambda\>,\<mu\>> are the <dfn|Lamï¿½
+  is a strain tensor and <math|\<lambda\>,\<mu\>> are the <dfn|Lamé
   constants> of the material.
 
   There are several other couples of physically meaningful magnitudes related
@@ -949,7 +949,7 @@
   technique of making principled a priori kinematical assumptions defining
   the structure of admissible displacement and stress fields. Through great
   physical intuition, theories like e.g. Bernoulli and Timoshenko beams,
-  (linear / nonlinear) Kirchhoff-Love, Reissner and Midlin and von Kï¿½rmï¿½n
+  (linear / nonlinear) Kirchhoff-Love, Reissner and Midlin and von Kármán
   plate theories were developed and have been in use for over a century.
 
   The other approach, perhaps more natural from a mathematician's point of
@@ -1036,7 +1036,7 @@
   <subsection|Previous work><label|sec:previous-work>
 
   <\footnote>
-    The following two paragraphs follow ï¿½20.2 of the course \PAdvanced Finite
+    The following two paragraphs follow Ÿ20.2 of the course \PAdvanced Finite
     Element Methods for solids, plates and shells\Q
   </footnote>A <dfn|plate> is a three-dimensional elastic body with two
   special geometric features: <dfn|flatness> (the middle layer of the body is
@@ -1064,7 +1064,7 @@
   (<dfn|pure bending>) or with it (<dfn|membrane bending> or <dfn|shell-like>
   behaviour). An inmediate step further is to consider both in-plane and
   out-of-plane loads, leading to mixed membrane and bending behaviour,
-  present e.g. in von Kï¿½rmï¿½n models, which we will focus upon in the coming
+  present e.g. in von Kármán models, which we will focus upon in the coming
   chapters.
 
   A domain <math|\<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\><rsup|3>>,
@@ -1117,7 +1117,7 @@
   indifferent) and consider energies particular to the embedding problem with
   an additional term for the surrounding body, they do not recover the
   classical Kirchhoff-Love limits nor strong convergence of solutions
-  <cite-detail|ciarlet_mathematical_1997|ï¿½1.11>.
+  <cite-detail|ciarlet_mathematical_1997|Ÿ1.11>.
 
   Some of those issues were addressed later in
   <cite|anzellotti_dimension_1994>. Jumping to more recent results in the
@@ -1202,7 +1202,7 @@
   <math|\<beta\>\<in\><around*|[|2,\<infty\>|)>>, deriving to the first
   <strong|hierarchy> of limit models. They also provide a thorough (albeit
   succinct) overview of the state of the art around 2006. The lecture
-  <cite-detail|dacorogna_vectorvalued_2017|Chapter 2> by Mï¿½ller, provides a
+  <cite-detail|dacorogna_vectorvalued_2017|Chapter 2> by Müller, provides a
   nice waltkthrough of this paper, as well as abundant references and open
   problems, updated to 2017.
 
@@ -1218,7 +1218,7 @@
 
   <paragraph*|<math|\<beta\>=2>>The study of prestrained plates in this
   regime begins in <cite|schmidt_minimal_2007> using the techniques in
-  <cite|friesecke_hierarchy_2006|pakzad_sobolev_2004>. The essential Ansï¿½tze
+  <cite|friesecke_hierarchy_2006|pakzad_sobolev_2004>. The essential Ansätze
   are that the stored energies are given either as
 
   <\equation*>
@@ -1281,14 +1281,14 @@
 
   <paragraph*|<math|\<beta\>=4>>Very closely related to our work in an
   interpolating theory (see Chapter <reference|chap:hierarchy>),
-  <cite|lewicka_fopplvon_2011> derive the von Kï¿½rmï¿½n equations for
+  <cite|lewicka_fopplvon_2011> derive the von Kármán equations for
   prestressed plates. They assume the domains <math|\<Omega\><rsub|h>> to
   \Pundergo a growth process\Q, described by a smooth tensor <math|a<rsub|h>>
   with <math|det a<rsub|h><around*|(|x|)>\<gtr\>0>. This tensor is postulated
   to be one of the factors in a multiplicative decomposition of the
   deformation gradient: <math|\<nabla\>y=F*a<rsub|h>> and to have the
   decomposition <math|a<rsub|h><around*|(|x<rprime|'>,x<rsub|3>|)>=Id+h<rsup|2>*\<epsilon\><rsub|g><around*|(|x<rprime|'>|)>+h*x<rsub|3>*\<kappa\><rsub|g><around*|(|x<rprime|'>|)>>,
-  with the scalings relevant for the von Kï¿½rmï¿½n regime: <math|h<rsup|2>> for
+  with the scalings relevant for the von Kármán regime: <math|h<rsup|2>> for
   in-plane and <math|h> for out-of-plane displacements. The stored energy
   density <math|W<around*|(|\<cdot\>|)>> is then taken to depend only on
   <math|F=\<nabla\>y*<around*|(|a<rsub|h>|)><rsup|-1>>. Note that this
@@ -1318,7 +1318,7 @@
   <cite|lewicka_models_2014> continue the work in
   <cite|lewicka_fopplvon_2011> that we mentioned above and obtain a family of
   theories for residually strained thin shells parametrized by an additional
-  \Pshallowness parameter\Q also in the von Kï¿½rmï¿½n regime.
+  \Pshallowness parameter\Q also in the von Kármán regime.
 
   <section|Outline>
 
@@ -1326,10 +1326,10 @@
   this thesis, which is an extension of <cite|schmidt_plate_2007> to the
   whole hierarchy of models for <math|\<beta\>\<geqslant\>2>, \ built upon
   the core results in <cite|friesecke_hierarchy_2006>. There we also prove
-  the existence of an intermediate von Kï¿½rmï¿½n regime at <math|\<beta\>=4>
+  the existence of an intermediate von Kármán regime at <math|\<beta\>=4>
   parametrised by a scalar <math|\<theta\>\<geqslant\>0> interpolating the
   neighbouring ones <math|\<beta\>\<less\>4> (linearised Kirchhoff) and
-  <math|\<beta\>\<gtr\>4> (linearised von Kï¿½rmï¿½n). In the simplest case of
+  <math|\<beta\>\<gtr\>4> (linearised von Kármán). In the simplest case of
   <math|x<rsub|3>>-independent stored energy density and linear internal
   mismatch, the functional obtained is (see Appendix <reference|app:notation>
   for notation)
@@ -1340,7 +1340,7 @@
   where <math|Q<rsub|2>> is the quadratic form of linear
   elasticity.<\footnote>
     For instance in an isotropic material this can be the Frobenius norm for
-    adequately chosen Lamï¿½ constants.
+    adequately chosen Lamé constants.
   </footnote> As can be seen, this incorporates both membrane and bending
   energy terms so that one expects the parameter <math|\<theta\>> to
   \Pswitch\Q between minimising configurations for one and the other at some
@@ -1400,8 +1400,8 @@
   <math|\<Gamma\>>-convergence of a complete hierarchy of effective plate
   models with a <em|prestrained> ground state and inhomogeneous energy
   density, for scalings ranging from the non-linear Kirchhoff regime to
-  linearised von Kï¿½rmï¿½n. As mentioned in the introduction, with some
-  simplifications the prototypical limit functional is of von Kï¿½rmï¿½n type:
+  linearised von Kármán. As mentioned in the introduction, with some
+  simplifications the prototypical limit functional is of von Kármán type:
 
   <equation-lab|<label|eq:simple-interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
   u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.|<math|\<star\>>>
@@ -1411,11 +1411,11 @@
   <reference|sec:gamma-convergence-hierarchy>, where we obtain
   <eqref|eq:simple-interpolating-functional> and more general functionals. In
   Section <reference|sec:gamma-convergence-interpolation> we show how the von
-  Kï¿½rmï¿½n functional interpolates between different theories: in the limit
+  Kármán functional interpolates between different theories: in the limit
   <math|\<theta\>\<rightarrow\>\<infty\>> one obtains a functional with only
   bending energy and Kirchhoff's isometry constraint, whereas in the limit
   <math|\<theta\>\<rightarrow\>0> the limit is an unconstrained, linear
-  version of von Kï¿½rmï¿½n theory. Finally, in Section
+  version of von Kármán theory. Finally, in Section
   <reference|sec:approximation-and-representation> we prove some density and
   matrix representation theorems essential for the construction of recovery
   sequences and identification of minimisers in the linearised Kirchhoff
@@ -1787,11 +1787,11 @@
   </equation>
 
   We can now define the maps <math|P<rsup|h><rsub|\<alpha\>>> required for
-  our Definition <reference|def:gamma-convergence-via-maps> of
+  Definition <reference|def:gamma-convergence-via-maps> of
   <math|\<Gamma\>>-convergence:
 
-  <\lemma>
-    <label|lem:ph-continuous>Let <math|Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
+  <\definition>
+    <label|def:ph-maps>Let <math|Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
     and
 
     <\equation*>
@@ -1811,33 +1811,24 @@
     <\equation*>
       P<rsub|\<theta\>><rsup|h>:Y\<rightarrow\>X<rsub|\<alpha\>=3>,y<rsup|h>\<mapsto\>w<rsub|\<theta\>><rsup|h>\<assign\><around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>.
     </equation*>
-
-    The maps <math|P<rsup|h><rsub|\<alpha\>>> and
-    <math|P<rsup|h><rsub|\<theta\>>> are continuous.
-  </lemma>
+  </definition>
 
   Note that <math|P<rsub|\<alpha\>><rsup|h>> is not defined for
   <math|\<alpha\>=3>. In particular it is <strong|not>
-  <math|P<rsub|\<theta\>=3><rsup|h>>. <todo|sloppy?>
+  <math|P<rsub|\<theta\>=3><rsup|h>>. <todo|sloppy?>In order to show that the
+  maps <math|P<rsup|h><rsub|\<alpha\>>> and <math|P<rsup|h><rsub|\<theta\>>>
+  are continuous for each <math|h> and each <math|\<alpha\>> or
+  <math|\<theta\>>, we need only show that the mapping
 
-  <\proof>
-    The integrals in <eqref|def:scaled-in-out-of-plane-displacements> and
-    <eqref|def:scaled-in-out-of-plane-displacements-theta> clearly being
-    continuous transformations, we need only show that the mapping
+  <\equation*>
+    y\<mapsto\>\<rho\><around*|(|y|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>
+  </equation*>
 
-    <\equation*>
-      y\<mapsto\>\<rho\><around*|(|y|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>
-    </equation*>
-
-    defined in Lemma <reference|lem:approx-rotations> is continuous in
-    <math|Y>.
-
-    To see this we show that <math|<wide|R|\<wide-bar\>><rsup|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>\<nabla\>y<rsup|h>>.
-    <todo|But where in that Lemma is this done? Why can I project onto
-    constants / SO(3) and assume I get the same
-    <math|<wide|R|\<wide-bar\>><rsup|h>>? Or is this just another way of
-    obtaining the rotation?>
-  </proof>
+  is continuous in <math|Y>, since the integrals in
+  <eqref|def:scaled-in-out-of-plane-displacements> and
+  <eqref|def:scaled-in-out-of-plane-displacements-theta> are clearly
+  continuous transformations. This is done in Lemma
+  <reference|lem:approx-rotations>.
 
   Finally, we identify what the space of <dfn|admissible displacements> for
   the limit theories will be:
@@ -1860,7 +1851,7 @@
   <section|Main results><label|sec:main-results>
 
   Our first goal is to prove that in the prestrained setting described above
-  one has a hierarchy of plate models <em|ï¿½ la>
+  one has a hierarchy of plate models <em|à la>
   <cite|friesecke_hierarchy_2006>. The proof is split into several theorems
   in Section <reference|sec:gamma-convergence-hierarchy>. For notation and
   details on <em|<math|\<Gamma\>>-convergence via maps>, see Appendix
@@ -1895,7 +1886,7 @@
 
     If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
     <math|\<cal-I\><rsub|\<theta\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>=3><rsup|h>>
-    <math|\<Gamma\>>-converge to the <dfn|von Kï¿½rmï¿½n type energy>
+    <math|\<Gamma\>>-converge to the <dfn|von Kármán type energy>
 
     <\equation>
       <label|eq:energy-vk>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><choice|<tformat|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around|(|\<theta\><rsup|1/2>*<around|(|<grs>
@@ -1911,7 +1902,7 @@
 
     Finally, if <math|\<alpha\>\<gtr\>3> then
     <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converges to
-    the <dfn|linearised von Kï¿½rmï¿½n energy>
+    the <dfn|linearised von Kármán energy>
 
     <\equation>
       <label|eq:energy-lvk>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><choice|<tformat|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
@@ -1934,12 +1925,12 @@
   <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> for deformations
   <math|y=<around*|(|h<rsup|2*\<alpha\>-4>*u,h<rsup|\<alpha\>-2>*v|)>>. The
   functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
-  <dfn|von Kï¿½rmï¿½n> type functional with in-plane and out-of-plane strains
+  <dfn|von Kármán> type functional with in-plane and out-of-plane strains
   interacting in a membrane energy term, and a bending energy term. For
   simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers the
   classical functional <eqref|eq:simple-interpolating-functional>. Finally,
   we say that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
-  models a <dfn|linearised von Kï¿½rmï¿½n> regime by analogy with the classical
+  models a <dfn|linearised von Kármán> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
   hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
   features an interplay between in-plane and out-of-plane
@@ -1970,7 +1961,7 @@
   <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> and
   <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>> as the parameter
   <math|\<theta\>> moves from <math|\<infty\>> to <math|0>, so that one can
-  say that the theory of von Kï¿½rmï¿½n type bridges the other two. More
+  say that the theory of von Kármán type bridges the other two. More
   precisely, in Section <reference|sec:gamma-convergence-interpolation> we
   prove:
 
@@ -2179,7 +2170,7 @@
     control over higher order terms.
 
     <\step|Approximation by rotations>
-      Recall that, as seen in Lemma <reference|lem:ph-continuous> we are
+      Recall that, as seen in Definition <reference|def:ph-maps> we are
       working with the corrected deformations
 
       <\equation*>
@@ -2455,7 +2446,7 @@
       P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)><around*|(|x<rprime|'>|)>\<assign\><frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>
     </equation*>
 
-    be given as in Lemma <reference|lem:ph-continuous>. There exists a
+    be given as in Definition <reference|def:ph-maps>. There exists a
     sequence <math|<around*|(|Q<rsub|\<alpha\>><rsup|h><around*|(|v|)>|)><rsub|h\<gtr\>0>\<subset\>Y>
     which <math|P<rsup|h><rsub|\<alpha\>>>-converges to <math|v> such that
 
@@ -2726,13 +2717,12 @@
 
       <\equation*>
         d<around*|(|x<rprime|'>,x<rsub|3>|)>=\<cal-L\><around*|(|x<rsub|3>,<around*|(|\<alpha\>-x<rsub|3>|)>*\<nabla\><rsup|2>v+\<nabla\><rsub|s>
-        g+<wide|B|\<check\>><rsub|s>|)>-<around*|(|B<rsub|s>|)><rsub|:3>,
+        g+<wide|B|\<check\>><rsub|s>|)>-B<rsub|:3>,
       </equation*>
 
       with <math|\<cal-L\>> the continuous map from Lemma
-      <reference|lem:relaxation-Q3> and <math|<around*|(|B<rsub|s>|)><rsub|:3>>
-      the third column of <math|B<rsub|s>>. Because the matrix
-      <math|<around*|(|\<alpha\>-x<rsub|3>|)>*\<nabla\><rsup|2>v+\<nabla\><rsub|s>
+      <reference|lem:relaxation-Q3> and <math|B<rsub|:3>> the third column of
+      <math|B>. Because the matrix <math|<around*|(|\<alpha\>-x<rsub|3>|)>*\<nabla\><rsup|2>v+\<nabla\><rsub|s>
       g+<wide|B|\<check\>><rsub|s>> is bounded uniformly in
       <math|x<rprime|'>>, by Lemma <reference|lem:l-bounded> the map
 
@@ -2803,12 +2793,12 @@
   </proof>
 
   <\theorem>
-    <label|thm:upper-bound-vk><dueto|Upper bound, von Kï¿½rmï¿½n regime>Let
+    <label|thm:upper-bound-vk><dueto|Upper bound, von Kármán regime>Let
     <math|\<alpha\>=3>, some displacements
     <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>=3>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
     and \ <math|P<rsup|h><rsub|\<theta\>><around*|(|y<rsup|h>|)>\<assign\><around*|(|u<rsup|h><rsub|\<theta\>>,v<rsup|h><rsub|\<theta\>>|)>>,
-    as defined in Lemma <reference|lem:ph-continuous>. There exists a
-    sequence <math|<around*|(|Q<rsup|h><rsub|\<alpha\>><around*|(|u,v|)>|)><rsub|h\<gtr\>0>\<subset\>Y>
+    as defined in Definition <reference|def:ph-maps>. There exists a sequence
+    <math|<around*|(|Q<rsup|h><rsub|\<alpha\>><around*|(|u,v|)>|)><rsub|h\<gtr\>0>\<subset\>Y>
     which <math|P<rsup|h><rsub|\<theta\>>>-converges to
     <math|<around*|(|u,v|)>> such that
 
@@ -3064,7 +3054,7 @@
   <math|h<rsup|\<alpha\>-1>>.
 
   <\theorem>
-    <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kï¿½rmï¿½n
+    <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kármán
     regime>Let <math|\<alpha\>\<gtr\>3>, displacements
     <math|<around*|(|u,v|)>\<in\>X<rsub|\<alpha\>>\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>
     and <math|P<rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>=<around*|(|u<rsup|h>,v<rsup|h>|)>>
@@ -3221,7 +3211,7 @@
   </notation*>
 
   We now set to prove Theorem <reference|thm:gamma-interpolating>, which
-  states that the functional of generalised von Kï¿½rmï¿½n type that we found in
+  states that the functional of generalised von Kármán type that we found in
   the preceding section,
 
   <\equation*>
@@ -3234,9 +3224,9 @@
   As <math|\<theta\>> approaches infinity, we expect the optimal energy
   configurations to approach those of the linearised Kirchhoff model, whereas
   with <math|\<theta\>> tending to zero they should approach the linearised
-  von Kï¿½rmï¿½n model.
+  von Kármán model.
 
-  For this section we must restrict ourselves to spaces where Korn-Poincarï¿½
+  For this section we must restrict ourselves to spaces where Korn-Poincaré
   type inequalities hold.
 
   <\definition>
@@ -3387,7 +3377,7 @@
       <label|eq:thm:compactness-interpolating-1><around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C<text|<space|1em>and<space|1em>><around*|\<\|\|\>|\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C.
     </equation>
 
-    Two applications of Poincarï¿½'s inequality to the second bound above now
+    Two applications of Poincaré's inequality to the second bound above now
     yield:
 
     <\equation*>
@@ -3429,7 +3419,7 @@
     <equation-lab|<label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
     u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C+C*<sqrt|\<theta\>>,|\<dagger\>>
 
-    hence, by Korn-Poincarï¿½ (Corollary <reference|cor:korn-poincare>),
+    hence, by Korn-Poincaré (Corollary <reference|cor:korn-poincare>),
     <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is bounded
     in <math|W<rsup|1,2>> when <math|\<theta\>\<rightarrow\>\<infty\>>. This
     concludes the proof of the first statement.
@@ -3452,7 +3442,7 @@
   <math|\<alpha\>\<less\>3>.
 
   <\theorem>
-    <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kï¿½rmï¿½n to
+    <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kármán to
     linearised Kirchhoff>Set <math|X\<assign\>X<rsub|v>> with weak
     convergence and define the continuous projection
     <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
@@ -3657,7 +3647,7 @@
   </proof>
 
   <\theorem>
-    <label|thm:upper-bound-vk-to-lki><dueto|Upper bound, von Kï¿½rmï¿½n to
+    <label|thm:upper-bound-vk-to-lki><dueto|Upper bound, von Kármán to
     linearised Kirchhoff>Set <math|X<rsup|0><rsub|v>\<assign\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
     Let <math|\<theta\>\<rightarrow\>\<infty\>> and fix some displacement
     <math|v\<in\>X<rsub|v>>. As in Theorem
@@ -3775,8 +3765,8 @@
   makes the proofs straightforward.
 
   <\theorem>
-    <label|thm:lower-bound-vk-to-lvk><dueto|Lower bound, von Kï¿½rmï¿½n to
-    linearised von Kï¿½rmï¿½n>Set <math|X\<assign\>X<rsub|u>\<times\>X<rsub|v>>
+    <label|thm:lower-bound-vk-to-lvk><dueto|Lower bound, von Kármán to
+    linearised von Kármán>Set <math|X\<assign\>X<rsub|u>\<times\>X<rsub|v>>
     and define the continuous maps <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
@@ -3812,8 +3802,8 @@
   </proof>
 
   <\theorem>
-    <label|thm:upper-bound-vk-to-lvk><dueto|Upper bound, von Kï¿½rmï¿½n to
-    linearised von Kï¿½rmï¿½n>Let <math|\<theta\>\<searrow\>0> and
+    <label|thm:upper-bound-vk-to-lvk><dueto|Upper bound, von Kármán to
+    linearised von Kármán>Let <math|\<theta\>\<searrow\>0> and
     <math|<around*|(|u,v|)>\<in\>X\<assign\>X<rsub|u>\<times\>X<rsub|v>>,
     <math|P<rsup|\<theta\>>> as given in Theorem
     <reference|thm:lower-bound-vk-to-lvk>. There exist maps
@@ -4804,7 +4794,7 @@
 
   The second main contribution of this chapter is a first study of the
   properties of minimisers in the interpolating regime, \Pclose\Q to the
-  linearised von Kï¿½rmï¿½n model, in the <strong|homogeneous setting> with
+  linearised von Kármán model, in the <strong|homogeneous setting> with
   <math|Q<rsub|2>> independent of <math|x<rsub|3>> and linear misfit
   <math|B<around*|(|t|)>=t*I>:
 
@@ -4845,7 +4835,7 @@
   </equation*>
 
   with <math|X<rsub|u>,X<rsub|v>> as in Definition
-  <reference|def:xu-xv-spaces>, in order to apply Korn's and Poincarï¿½'s
+  <reference|def:xu-xv-spaces>, in order to apply Korn's and Poincaré's
   inequalities. We give below a more natural interpretation of these
   requirements. The fact that this does not alter the properties of existence
   and uniqueness is a consequence of the arguments in Remark
@@ -4965,7 +4955,7 @@
   derivative we need to exclude functions
   <math|v:\<omega\>\<rightarrow\>\<bbb-R\>> such that <math|\<nabla\><rsup|2>
   v=0>, i.e. any affine transformation <math|v<around*|(|x|)>=a*x+b>. The
-  proper scalar conditions, which are those required to apply Poincarï¿½'s
+  proper scalar conditions, which are those required to apply Poincaré's
   inequality in <math|W<rsup|2,2>> are:
 
   <\equation*>
@@ -5002,7 +4992,7 @@
   </assumptions>
 
   Convexity is inessential in the current context but it will provide the
-  optimal Poincarï¿½ constant for the domain
+  optimal Poincaré constant for the domain
   <cite-detail|payne_optimal_1960|eq. (1.9)>:
 
   <\equation>
@@ -5255,7 +5245,7 @@
 
       Since we assume that <math|0\<in\>\<omega\>>, we have
       <math|d\<geqslant\><around*|\||x|\|>> for all <math|x\<in\>\<omega\>>.
-      Using this and Poincarï¿½'s inequality <eqref|eq:Poincarï¿½-convex> in
+      Using this and Poincaré's inequality <eqref|eq:Poincarï¿½-convex> in
       <math|X<rsub|v>> yields:
 
       <\eqnarray*>
@@ -5298,7 +5288,7 @@
 
       The first equality implies <math|\<varphi\><rsub|2>=0> a.e. by
       Corollary <reference|cor:korn-poincare>. The second implies
-      <math|\<psi\><rsub|2>=0> a.e. by one application of Poincarï¿½'s
+      <math|\<psi\><rsub|2>=0> a.e. by one application of Poincaré's
       inequality and the second condition in the definition of
       <math|X<rsub|v>>. Consequently <math|F> is injective.
 
@@ -5557,7 +5547,7 @@
 
       The first and last terms can be estimated using Corollary
       <reference|cor:korn-poincare>, the bounds <eqref|eq:bounds-Q2> for
-      <math|Q<rsub|2>> and Poincarï¿½'s inequality
+      <math|Q<rsub|2>> and Poincaré's inequality
       <eqref|eq:Poincarï¿½-convex>:
 
       <\equation*>
@@ -5609,7 +5599,7 @@
         <around*|\<langle\>|\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>\<leqslant\>M<big|int><rsub|\<omega\>><around*|\||\<nabla\>\<psi\>|\|><rsup|4>\<leqslant\>M*C<rsub|s>*<around*|\<\|\|\>|\<nabla\>\<psi\>|\<\|\|\>><rsub|1,2><rsup|4>,
       </equation*>
 
-      Finally, Poincarï¿½'s inequality implies
+      Finally, Poincaré's inequality implies
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|(|d|)>>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*<around*|(|<around*|\<langle\>|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>+<around*|\<langle\>|\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*M*<around*|(|<around*|\<\|\|\>|x|\<\|\|\>><rsup|4><rsub|0,4>+<around*|\<\|\|\>|\<nabla\>\<psi\>|\<\|\|\>><rsup|4><rsub|0,4>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*M*<around*|(|d<rsup|4>+C<rsub|s>*<around*|\<\|\|\>|\<nabla\><rsup|2>*\<psi\>|\<\|\|\>><rsup|4><rsub|0,2>|)>>>>>
@@ -5755,7 +5745,7 @@
       We discard the first term in the energy, recall that
       <math|v<rsub|0><around*|(|x|)>=<frac|1|2>*<around*|\||x|\|><rsup|2>+c<rsub|0>>
       and use the lower bound for <math|Q<rsub|2>> in <eqref|eq:bounds-Q2>
-      and Poincarï¿½'s inequality <eqref|eq:Poincarï¿½-convex>:
+      and Poincaré's inequality <eqref|eq:Poincarï¿½-convex>:
 
       <\equation*>
         <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\><frac|1|24>*<around*|\<langle\>|\<nabla\><rsup|2>v-I|\<rangle\>>\<geqslant\><frac|m|24>*<around*|\<\|\|\>|\<nabla\><rsup|2><around*|(|v-v<rsub|0>|)>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\>C<around*|(|Q<rsub|2>,\<omega\>|)>*\<eta\><rsup|2>.
@@ -5804,7 +5794,7 @@
       second term may be estimated once again by a combination of Cauchy's
       inequality, the bounds <eqref|eq:bounds-Q2> for <math|Q<rsub|2>>,
       Sobolev's embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
-      and Poincarï¿½'s inequality <eqref|eq:Poincarï¿½-convex>:
+      and Poincaré's inequality <eqref|eq:Poincarï¿½-convex>:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around|\<langle\>|<value|grs>
@@ -5847,10 +5837,10 @@
   numerical methods for plate models are a vast field with a long history and
   as such a comprehensive review falls well beyond the scope of this thesis.
   However, it can be said that a significant swathe of finite element
-  approaches focus on the Euler-Lagrange equations. For von Kï¿½rmï¿½n-like
+  approaches focus on the Euler-Lagrange equations. For von Kármán-like
   theories like our interpolating regime, these are transformed into an
   equivalent form in terms of the <em|Airy stress function>
-  <cite-detail|howell_applied_2008|ï¿½2.6.2>. The resulting system of equations
+  <cite-detail|howell_applied_2008|Ÿ2.6.2>. The resulting system of equations
   is of fourth order and can be solved with conforming <math|C<rsup|1>>
   elements like Argyris or specifically taylored ones. To avoid the higher
   number of degrees of freedom, non-conforming methods can be
@@ -5869,7 +5859,7 @@
   A recent line of work, upon which we heavily build in this chapter, is that
   of <cite|bartels_approximation_2013|bartels_numerical_2016>, where the
   author develops discrete gradient flows for the direct computation of
-  (local) minimisers of non-linear Kirchhoff and von Kï¿½rmï¿½n models.
+  (local) minimisers of non-linear Kirchhoff and von Kármán models.
   <math|\<Gamma\>>-convergence and compactness results are also proved
   showing the convergence of the discrete energies to the continuous ones, as
   well as their respective minimisers.<\footnote>
@@ -5994,7 +5984,7 @@
   </equation*>
 
   defined (with a slight abuse of notation) component-wise using the
-  <dfn|Clï¿½ment interpolant> <math|<wide|I|^><rsub|\<varepsilon\>>:L<rsup|1><around*|(|\<omega\>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>:
+  <dfn|Clément interpolant> <math|<wide|I|^><rsub|\<varepsilon\>>:L<rsup|1><around*|(|\<omega\>|)>\<rightarrow\>V<rsub|\<varepsilon\>>>:
   For each vertex <math|z\<in\>\<cal-N\><rsub|\<varepsilon\>>> define
   <math|\<omega\><rsub|z>> to be the union of all cells having <math|z> as a
   vertex and <math|\<pi\><rsub|z>> the local <math|L<rsup|2>> projection
@@ -6022,9 +6012,9 @@
   following standard estimates:
 
   <\lemma>
-    <dueto|Clï¿½mï¿½nt interpolation>Assume the mesh
+    <dueto|Clémént interpolation>Assume the mesh
     <math|\<cal-T\><rsub|\<varepsilon\>>> is quasi-uniform and let
-    <math|<wide|I|^><rsub|\<varepsilon\>>> be the Clï¿½mï¿½nt interpolant
+    <math|<wide|I|^><rsub|\<varepsilon\>>> be the Clémént interpolant
     <eqref|eq:nodal-interpolant>. For any
     <math|v\<in\>W<rsup|k,p><around*|(|\<omega\>|)>>,
     <math|1\<leqslant\>p\<leqslant\>\<infty\>> and
@@ -6058,7 +6048,7 @@
       kill the condition number.>
     </footnote>
 
-    Analogously, large values of the Lamï¿½ constants have a similar effect and
+    Analogously, large values of the Lamé constants have a similar effect and
     therefore hinder convergence, so one needs to scale them to the order of
     the problem. Finally, the method is sensitive to the magnitude of the
     parameter <math|\<theta\>>, which one needs to keep in a range in
@@ -6180,7 +6170,7 @@
       Let <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be
       <math|C<rsup|\<infty\>>> up to the boundary and define
       <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
-      where <math|<wide|I|^><rsub|\<varepsilon\>>> is the Clï¿½mï¿½nt interpolant
+      where <math|<wide|I|^><rsub|\<varepsilon\>>> is the Clémént interpolant
       defined in <eqref|eq:nodal-interpolant>. The interpolation estimate in
       Lemma <reference|lem:interpolation-estimate> with <math|k=2> shows
       strong convergence in <math|W<rsup|1,2>> of these sequences towards
@@ -6303,7 +6293,7 @@
   bounded energy are (weakly) precompact. The fundamental theorem of
   <math|\<Gamma\>>-convergence Appendix <reference|sec:gamma-convergence-maps>
   then shows convergence of global minimisers. In order for this to work, we
-  need to assume conditions in the space which provide Korn and Poincarï¿½
+  need to assume conditions in the space which provide Korn and Poincaré
   inequalities. We can do this using functions with zero mean, zero mean of
   the gradient or zero mean of the antisymmetric gradient, as we do in
   Section <reference|sec:gamma-convergence-interpolation> and Chapter
@@ -6338,7 +6328,7 @@
     Now, by the properties of <math|Q<rsub|2>> in Lemma
     <reference|lem:q2-scalar-product> and all terms being non-negative, we
     have <math|<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>>\<leqslant\>C>.
-    Consequently, by Poincarï¿½'s inequality
+    Consequently, by Poincaré's inequality
 
     <\equation*>
       <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<leqslant\>C.
@@ -6385,7 +6375,7 @@
 
   For each discrete problem, we compute local minimisers using gradient
   descent, for which the basic result is the following,
-  <cite-detail|bartels_numerical_2015|ï¿½4.3.1>
+  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>
 
   <\theorem>
     <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>=\<cal-S\><rsup|2><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)><rsup|2>>
@@ -6400,7 +6390,7 @@
       z<rsub|\<varepsilon\>>*curl \<psi\><rsub|\<varepsilon\>>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-gradient>>>>>
     </eqnarray*>
 
-    is the Frï¿½chet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
+    is the Fréchet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
     Given <math|w<rsub|\<varepsilon\>><rsup|0>=<around*|(|u<rsub|\<varepsilon\>><rsup|0>,v<rsub|\<varepsilon\>><rsup|0>|)>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
     the sequence defined as
 
@@ -6492,7 +6482,7 @@
   <math|V<rsub|\<varepsilon\>>> has ~7000 dofs. For this domain we use as a
   simple measure of symmetry the quotient of the lengths of the principal
   axes. We implement a general <math|Q<rsub|2>> for isotropic homogeneous
-  material with the two (scaled) Lamï¿½ constants set to those of steel at
+  material with the two (scaled) Lamé constants set to those of steel at
   standard conditions. We compute minimisers for increasing values of
   <math|\<theta\>> and <math|\<mu\>=\<theta\>/10> and examine the symmetry of
   the final solution as well as the value of the penalty term.
@@ -6653,7 +6643,7 @@
   <cite|quaglino_membrane_2012> provides a thorough and detailed analysis of
   locking in this and many other models.
 
-  Another instance of unexpected behaviour is known as the Babuï¿½ka paradox
+  Another instance of unexpected behaviour is known as the Babu²ka paradox
   <cite|babuska_plate_1990>, again a failure to converge as expected, which
   can happen in e.g. the Kirchhoff model when both vertical and tangential
   displacements are fixed at the boundaries of a polygonal domain: these
@@ -6668,7 +6658,7 @@
     analysis of locking in our setting. However, we did not observe issues
     and conjecture that it does not clearly manifest itself partly because we
     do not solve for displacements and their derivatives simultaneously.
-    Moreover our simulations will not suffer from Babuï¿½ka's paradox because
+    Moreover our simulations will not suffer from Babu²ka's paradox because
     we do not prescribe boundary conditions. <todo|see the fenics shells
     project>
   </with-toc>
@@ -6691,7 +6681,7 @@
   <dfn|physical domain>) and a <dfn|triangulation>
   <math|\<cal-T\><rsub|\<varepsilon\>>>, partitioning <math|\<omega\>> in
   triangles such that no vertex lies in the interior of any edge
-  <cite-detail|brenner_mathematical_2008|ï¿½3.3.11>. The triangulation is
+  <cite-detail|brenner_mathematical_2008|Ÿ3.3.11>. The triangulation is
   assumed to be <dfn|shape-regular>, meaning that triangles are \Pnever too
   pointy\Q in the sense that one has a lower bound
   <math|\<rho\><rsub|\<varepsilon\>>\<gtr\>0> on the minimal radius of the
@@ -6715,7 +6705,7 @@
       The polynomials of <math|<wide|\<cal-V\>|^>> are themselves expressed
       in a fixed polynomial basis with good numerical properties, in
       particular better condition numbers for the stiffness matrices than the
-      standard basis of monomials <cite-detail|logg_automated_2012|ï¿½4.3.2>.
+      standard basis of monomials <cite-detail|logg_automated_2012|Ÿ4.3.2>.
     </footnote>
 
     <item>A set of invertible affine maps
@@ -6763,7 +6753,7 @@
   <math|4<rsup|th>> order problems of interest below, since the
   discretisation will not be conforming as described above.<\footnote>
     For an introduction to approximations and errors for non-conforming
-    discretisations, see <cite-detail|grossmann_numerical_2007|ï¿½4.5>.
+    discretisations, see <cite-detail|grossmann_numerical_2007|Ÿ4.5>.
   </footnote>
 
   <section|Cubic Hermite elements in 2D>
@@ -6918,7 +6908,7 @@
     The matrix <math|H> is obtained by solving the linear system resulting
     from imposing condition <eqref|eq:delta-property> for a linear
     combination of the relevant shape functions
-    <cite-detail|solin_partial_2006|ï¿½6.4.3>. Property 1 follows from the fact
+    <cite-detail|solin_partial_2006|Ÿ6.4.3>. Property 1 follows from the fact
     that <math|\<b-x\>> is non-singular, hence <math|det H=det
     D\<b-x\>\<neq\>0>. Property 2 for the point evaluations is clear and for
     the others it is a matter of applying the chain rule:
@@ -7031,7 +7021,7 @@
   As already mentioned, at some point we must interpolate the data of the
   problem into <math|V<rsub|\<varepsilon\>>>. Here are three choices, from
   fastest and less accurate to slowest and most accurate
-  <cite-detail|solin_partial_2006|ï¿½6.3.8>.
+  <cite-detail|solin_partial_2006|Ÿ6.3.8>.
 
   <\enumerate>
     <item>If the data is smooth enough, compute the nodal interpolant.
@@ -7043,7 +7033,7 @@
 
     <item>Use a global orthogonal projection to compute the best interpolant
     in the <math|H<rsup|2>>-sense. If the boundary conditions allow it (e.g.
-    if we have Dirichlet and Poincarï¿½'s inequality holds) then one can use
+    if we have Dirichlet and Poincaré's inequality holds) then one can use
     the <math|H<rsup|2><rsub|0>> seminorm.<\footnote>
       Implementation is straightforward after defining the relevant forms in
       the UFL file and writing a small <c++> wrapper for the solution of the
@@ -7120,7 +7110,7 @@
   a point whose corresponding global dof has index <math|i<rsub|0>>, then
   this is easily achieved by setting <math|A<rsub|i<rsub|0>\<nocomma\>j>=\<delta\><rsub|i<rsub|0>\<nocomma\>j>>
   for all <math|j> and <math|b<rsub|i<rsub|0>>=g<rsub|0>> before solving the
-  system, see <cite-detail|quarteroni_numerical_2009|ï¿½8.4.5>.<\footnote>
+  system, see <cite-detail|quarteroni_numerical_2009|Ÿ8.4.5>.<\footnote>
     Actually, one would like to preserve any symmetries that the system may
     have without the boundary conditions and the operation described would
     break them. This can be avoided if the boundary condition is applied
@@ -7195,7 +7185,7 @@
   We set <math|\<omega\>\<assign\><around*|(|a,b|)>> to be the midplane of
   the beam represented by the domain <math|\<Omega\>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\><rsup|2>>.
   Conservation of momentum and linear constitutive relations yield the
-  equation <cite-detail|solin_partial_2006|ï¿½6.1.1>
+  equation <cite-detail|solin_partial_2006|Ÿ6.1.1>
 
   <\equation>
     <label|eq:euler-bernoulli><frac|\<mathd\><rsup|2>|\<mathd\>x<rsup|2>>
@@ -7282,7 +7272,7 @@
     and <math|\<gamma\><rsub|\<theta\>>\<uplus\>\<gamma\><rsub|M>=<around*|{|a,b|}>>.
   </problem>
 
-  A simple application of Hï¿½lder and Poincarï¿½ is required to check the
+  A simple application of Hölder and Poincaré is required to check the
   conditions for existence in Lax-Milgram's Lemma. For ellipticity, assume
   that <math|b> is bounded away from zero.
 
@@ -7429,7 +7419,7 @@
 
   <section|Discrete gradients>
 
-  For our application of DKTs to the linearised von Kï¿½rmï¿½n model in Section
+  For our application of DKTs to the linearised von Kármán model in Section
   <reference|sec:discrete-linear-kirchhoff> we must make first a small detour
   into an alternative way of computing gradients of discrete functions. It
   will begin with an elementary example in the case of <math|P<rsub|1>>
@@ -7546,7 +7536,7 @@
 
   In the case of Discrete Kirchhoff Triangles, it is possible to define an
   operator<\footnote>
-    See <cite-detail|bartels_numerical_2015|ï¿½8.2.1>, which we closely follow
+    See <cite-detail|bartels_numerical_2015|Ÿ8.2.1>, which we closely follow
     here, for details on this construction.
   </footnote>
 
@@ -7617,7 +7607,7 @@
   for all <math|w\<in\>H<rsup|3>>, and finally it can be shown that
   <math|w\<mapsto\><around*|\<\|\|\>|\<nabla\>\<nabla\><rsub|\<varepsilon\>>w<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>
   defines a norm on <math|W<rsub|\<varepsilon\>>> under suitable Dirichlet
-  conditions as those for Poincarï¿½ inequalities. See
+  conditions as those for Poincaré inequalities. See
   <cite-detail|bartels_numerical_2015|Lemma 8.1> for the details.
 
   Next we are concerned with how <math|\<nabla\><rsub|\<varepsilon\>>> is
@@ -9382,7 +9372,7 @@
   We remark that Korn's inequalities do not hold for <math|p=1>
   <cite|ornstein_noninequality_1962>.
 
-  The following standard Korn-Poincarï¿½ inequality is an essential ingredient
+  The following standard Korn-Poincaré inequality is an essential ingredient
   in the proof of Theorem <reference|th:implicit-function>:
 
   <\corollary>
@@ -9404,7 +9394,7 @@
   </corollary>
 
   <\proof>
-    \ Notice that the second statement follows immediately from Poincarï¿½'s
+    \ Notice that the second statement follows immediately from Poincaré's
     inequality (recall that <math|u\<in\>X<rsub|u>> means
     <math|<big|int>u=0>), Korn's first inequality (Theorem
     <reference|th:korn1>) and the first statement:
@@ -9459,7 +9449,7 @@
     <math|b> must be zero as well, i.e. <math|u<rsub|0>=0>.
 
     Finally, by the compact embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|2><around*|(|\<omega\>|)>>
-    <cite-detail|adams_sobolev_2003|ï¿½6.3>, a subsequence of
+    <cite-detail|adams_sobolev_2003|Ÿ6.3>, a subsequence of
     <math|<around*|(|u<rsub|n>|)>> converges strongly in <math|L<rsup|2>> to
     <math|u<rsub|0>>, a contradiction to the assumption
     <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1>.
@@ -9467,7 +9457,7 @@
 
   In the non-linear case, in particular the derivation of lower dimensional
   theories, a nonlinear version of Korn's inequality by Friesecke, James and
-  Mï¿½ller <cite|friesecke_theorem_2002> has enabled the application of
+  Müller <cite|friesecke_theorem_2002> has enabled the application of
   <math|\<Gamma\>>-convergence methods relying on the very same principle. In
   an analogous role to its linear counterpart, the so-called <em|geometric
   rigidity estimate> implies the equicoerciveness of the scaled energies,
@@ -9575,7 +9565,7 @@
       B<rsub|n>=<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>-G|)>*f*\<psi\>*\<mathd\>x\<rightarrow\>0.
     </equation*>
 
-    On the other hand, we use Hï¿½lder's inequality and the fact that weakly
+    On the other hand, we use Hölder's inequality and the fact that weakly
     convergent sequences are bounded:
 
     <\equation*>
@@ -9839,13 +9829,14 @@
     finite scaled <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> energy. For every
     <math|h\<gtr\>0> there exist constants
     <math|<wide|R|\<wide-bar\>><rsup|h>\<in\>SO<around*|(|3|)>> and
-    <math|c<rsup|h>\<in\>\<bbb-R\><rsup|3>> such that using the corrected
+    <math|c<rsup|h>\<in\>\<bbb-R\><rsup|3>> such that the correction for the
     deformations
 
     <\equation>
-      <label|eq:corrected-deformations><wide|y|~><rsup|h>=\<rho\><around*|(|y<rsup|h>|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>,
+      <label|eq:corrected-deformations><wide|y|~><rsup|h>=\<rho\><around*|(|y<rsup|h>|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>.
     </equation>
 
+    is a continuous map in <math|Y>. For these <math|<wide|y|~><rsup|h>>,
     there exist rotations <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
     (extended constantly along <math|x<rsub|3>> to all of
     <math|\<Omega\><rsub|1>> outside <math|<around*|{|0|}>\<times\>\<omega\>>)
@@ -9919,6 +9910,13 @@
     </eqnarray*>
 
     Consequently <math|C*h<rsup|2*\<alpha\>-2>\<geqslant\><big|int><rsub|\<Omega\><rsub|1>><tfrac|1|4>*d<rsup|2><around*|(|F|)>\<geqslant\><todo|\<ldots\>>>
+
+    To see that <math|\<rho\>:Y\<rightarrow\>Y> is continuous we show that
+    <math|<wide|R|\<wide-bar\>><rsup|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>\<nabla\>y<rsup|h>>.
+    <todo|But where in that Lemma is this done? Why can I project onto
+    constants / SO(3) and assume I get the same
+    <math|<wide|R|\<wide-bar\>><rsup|h>>? Or is this just another way of
+    obtaining the rotation?>
   </proof>
 
   <\lemma>
@@ -9995,7 +9993,7 @@
   <section|Derivatives galore><label|sec:derivatives-galore>
 
   Let <math|F:X\<rightarrow\>Y> be a map between Banach spaces and
-  <math|U\<subset\>X> open. We say that <dfn|<math|F> is Gï¿½teaux
+  <math|U\<subset\>X> open. We say that <dfn|<math|F> is Gâteaux
   differentiable at <math|w\<in\>U>> if the limit
 
   <\equation*>
@@ -10005,16 +10003,16 @@
 
   exists for all <math|\<eta\>\<in\>X> and the map
   <math|\<eta\>\<mapsto\>\<delta\>F<around*|(|w;\<eta\>|)>> is linear and
-  bounded from <math|X> to <math|Y>. We say that <dfn|<math|F> is Gï¿½teaux
+  bounded from <math|X> to <math|Y>. We say that <dfn|<math|F> is Gâteaux
   differentiable in <math|U>> iff for every <math|w\<in\>U> the map
   <math|\<delta\>F<around*|(|w|)>\<in\>\<cal-L\><around*|(|X,Y|)>>. We say
-  that <dfn|<math|F> is continuously Gï¿½teaux differentiable in <math|U>> if
+  that <dfn|<math|F> is continuously Gâteaux differentiable in <math|U>> if
   the map <math|w\<mapsto\>\<delta\>F<around*|(|w|)>> from <math|U> in
   <math|\<cal-L\><around*|(|X,Y|)>> is continuous.
 
   <\lemma>
     <label|lem:mean-value-gï¿½teaux>(Mean value theorem) Let
-    <math|F:X\<rightarrow\>Y> be Gï¿½teaux differentiable. Then
+    <math|F:X\<rightarrow\>Y> be Gâteaux differentiable. Then
 
     <\equation*>
       <around*|\<\|\|\>|F<around*|(|w<rsub|1>|)>-F<around*|(|w<rsub|2>|)>|\<\|\|\>><rsub|Y>\<leqslant\><around*|\<\|\|\>|w<rsub|1>-w<rsub|2>|\<\|\|\>><rsub|X>*<below|sup|0\<leqslant\>t\<leqslant\>1>
@@ -10053,8 +10051,8 @@
 
   <\lemma>
     <label|lem:gï¿½teaux-frï¿½chet>Let <math|F:X\<rightarrow\>Y> be
-    continuously Gï¿½teaux differentiable in an open set <math|U\<subset\>X>.
-    Then <math|F> is Frï¿½chet differentiable and its Frï¿½chet differential at
+    continuously Gâteaux differentiable in an open set <math|U\<subset\>X>.
+    Then <math|F> is Fréchet differentiable and its Fréchet differential at
     any <math|w\<in\>U> is <math|D\<nospace\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
   </lemma>
 
@@ -10071,7 +10069,7 @@
     <todo|(...)>
   </proof>
 
-  Given some fixed direction, the first Gï¿½teaux derivative or <dfn|first
+  Given some fixed direction, the first Gâteaux derivative or <dfn|first
   variation> is just a directional derivative, but for higher orders it is
   defined as
 
@@ -10095,12 +10093,12 @@
 
   <\lemma>
     <label|lem:gï¿½teaux-frï¿½chet-second>Let <math|F:X\<rightarrow\>Y> be
-    continuously Gï¿½teaux differentiable in <math|U\<subset\>X> open and
+    continuously Gâteaux differentiable in <math|U\<subset\>X> open and
     assume that for each <math|w\<in\>U>, the map
     <math|d<rsup|2>\<nospace\>F<around*|(|w|)>> is a continuous bilinear
     form. If in addition the map <math|w\<mapsto\>d<rsup|2>\<nospace\>F<around*|(|w|)>>
     is continuous from <math|U> to <math|\<cal-L\><around*|(|X\<times\>X,Y|)>>,
-    then <math|F> is twice Frï¿½chet differentiable and its second Frï¿½chet
+    then <math|F> is twice Fréchet differentiable and its second Fréchet
     differential at any <math|w\<in\>U> is
     <math|D<rsup|2>\<nospace\>F<around*|(|w|)>=d<rsup|2>\<nospace\>F<around*|(|w|)>>.
   </lemma>
@@ -10113,7 +10111,7 @@
 
   Without much attention to technicalities (e.g. differentiation under the
   integral sign), in this section we compute the first and second variation
-  and Frï¿½chet derivatives of the limit functional
+  and Fréchet derivatives of the limit functional
 
   <\equation*>
     I<around*|(|w|)>\<assign\><frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<wide*|<value|grs>
@@ -10227,17 +10225,17 @@
     \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|)>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>\<psi\>|)>.<eq-number><label|eq:second-variation-limit-energy>>>>>
   </eqnarray*>
 
-  <with-toc|hide-from-toc|<paragraph*|First Frï¿½chet derivative>The map
+  <with-toc|hide-from-toc|<paragraph*|First Fréchet derivative>The map
   <eqref|eq:first-directional-derivative> is linear in
   <math|<around*|(|\<varphi\>,\<psi\>|)>\<in\>X> and bounded, so <math|I> is
-  Gï¿½teaux differentiable with differential given by the previous equation.
+  Gâteaux differentiable with differential given by the previous equation.
   <todo|It is also continuous on <math|w=<around*|(|u,v|)>>>. Hence <math|I>
-  is Frï¿½chet differentiable in <math|X> and by Lemma
+  is Fréchet differentiable in <math|X> and by Lemma
   <reference|lem:gï¿½teaux-frï¿½chet> its differential <math|D<rsub|w>
   I<around*|(|w|)>> is given by the integral in
   <eqref|eq:first-directional-derivative>.>
 
-  <with-toc|hide-from-toc|<paragraph*|Second Frï¿½chet derivative>In order to
+  <with-toc|hide-from-toc|<paragraph*|Second Fréchet derivative>In order to
   compute <math|D<rsub|w><rsup|2> I<around*|(|w|)>> we start with the
   iterated directional derivative (but we could also compute
   <math|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
@@ -10249,7 +10247,7 @@
   </equation*>
 
   Again, the idea is that under suitable conditions the obtained map will be
-  bilinear, symmetric and continuous and coincide with the second Frï¿½chet
+  bilinear, symmetric and continuous and coincide with the second Fréchet
   differential. Though mostly trivial, the computations are tedious so we
   split them and make use of the fact that terms which are independent of
   <math|\<varepsilon\><rsub|1>> or <math|\<varepsilon\><rsub|2>> or quadratic
@@ -10304,7 +10302,7 @@
 
   This is clearly linear on <math|<around*|(|\<varphi\><rsub|i>,\<psi\><rsub|i>|)>>
   and <todo|because it is also continuous> on <math|<around*|(|u,v|)>>, it is
-  in fact the second Frï¿½chet differential of <math|I> by Lemma
+  in fact the second Fréchet differential of <math|I> by Lemma
   <reference|lem:gï¿½teaux-frï¿½chet-second>. Finally, evaluation at any
   <math|w\<in\>X> and <math|\<theta\>=0> yields
 
@@ -10313,7 +10311,7 @@
     \<psi\><rsub|1>,\<nabla\><rsup|2> \<psi\><rsub|2>|]>.
   </equation>
 
-  The induced quadratic form is positive semidefinite by Poincarï¿½'s
+  The induced quadratic form is positive semidefinite by Poincaré's
   inequality <eqref|eq:Poincarï¿½-convex> and Corollary
   <reference|cor:korn-poincare>.
 
@@ -10337,7 +10335,7 @@
   </equation*>
 
   This map is linear in <math|\<varphi\>> and bounded and it is also
-  continuous on <math|u\<in\>X<rsub|u>>. Hence <math|I> is Frï¿½chet
+  continuous on <math|u\<in\>X<rsub|u>>. Hence <math|I> is Fréchet
   differentiable wrt. <math|u\<in\>X<rsub|u>> and by Lemma
   <reference|lem:gï¿½teaux-frï¿½chet> its differential
   <math|\<partial\><rsub|u> I> at <math|<around*|(|u,v|)>> is given by the
@@ -10439,7 +10437,7 @@
   <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|k,p,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|W<rsup|k,p><around*|(|\<Omega\>|)>>>.
   We will omit the domain when it is clear from the context.
 
-  <math|\<mu\>,\<lambda\>> are the Lamï¿½ constants of an isotropic
+  <math|\<mu\>,\<lambda\>> are the Lamé constants of an isotropic
   hyperelastic material.
 
   w.s.l.s.c. Weakly sequentially lower semicontinuous.
@@ -10461,7 +10459,7 @@
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>E.<nbsp>Acerbi,
       G.<nbsp>Buttazzo<localize|, and >D.<nbsp>Percivale. <newblock>Thin
       inclusions in linear elasticity: a variational approach.
-      <newblock><with|font-shape|italic|Journal fï¿½r die reine und angewandte
+      <newblock><with|font-shape|italic|Journal für die reine und angewandte
       Mathematik>, 386:99\U115, 1988.<newblock>
 
       <bibitem*|ABP91><label|bib-acerbi_variational_1991>Emilio Acerbi,
@@ -10481,8 +10479,8 @@
       Agostiniani, Gianni Dal Maso<localize|, and >Antonio Desimone.
       <newblock>Linear elasticity obtained from finite elasticity by
       $<math|>Gamma$-Convergence under weak coerciveness conditions.
-      <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincarï¿½.
-      Analyse non linï¿½aire>, 29:715\U735, 2012.<newblock>
+      <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincaré.
+      Analyse non linéaire>, 29:715\U735, 2012.<newblock>
 
       <bibitem*|AF03><label|bib-adams_sobolev_2003>Robert<nbsp>A.<nbsp>Adams<localize|
       and >John<nbsp>J.<nbsp>F.<nbsp>Fournier.
@@ -10505,18 +10503,18 @@
       Kirchhoff Triangles. <newblock><with|font-shape|italic|SIAM Journal on
       Numerical Analysis>, 51(1):516\U525, jan 2013.<newblock>
 
-      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sï¿½ren Bartels.
+      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören Bartels.
       <newblock><with|font-shape|italic|Numerical Methods for Nonlinear
       Partial Differential Equations>, <localize|volume><nbsp>47<localize| of
       ><with|font-shape|italic|Springer Series in Computational Mathematics>.
       <newblock>Springer International Publishing, Cham, 2015.<newblock>
 
-      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sï¿½ren Bartels.
+      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören Bartels.
       <newblock>Numerical solution of a Foppl-von Karman model.
       <newblock>2016.<newblock>
 
       <bibitem*|BCDM02><label|bib-belgacem_energy_2002>Hafedh<nbsp>Ben
-      Belgacem, Sergio Conti, Antonio DeSimone<localize|, and >Stefan Mï¿½ller.
+      Belgacem, Sergio Conti, Antonio DeSimone<localize|, and >Stefan Müller.
       <newblock>Energy scaling of compressed elastic films -
       three-dimensional elasticity and reduced theories.
       <newblock><with|font-shape|italic|Archive for Rational Mechanics and
@@ -10535,12 +10533,12 @@
 
       <bibitem*|BNRS17><label|bib-brenner_interior_2017>Susanne<nbsp>C.<nbsp>Brenner,
       Michael Neilan, Armin Reiser<localize|, and >Li-Yeng Sung. <newblock>A
-      $c<math|<wide|<text|0>|^>>$ interior penalty method for a von Kï¿½rmï¿½n
+      $c<math|<wide|<text|0>|^>>$ interior penalty method for a von Kármán
       plate. <newblock><with|font-shape|italic|Numerische Mathematik>,
       135(3):803\U832, mar 2017. <newblock>Citecount: 00000.<newblock>
 
-      <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babuï¿½ka<localize|
-      and >J.<nbsp>Pitkï¿½ranta. <newblock>The plate paradox for hard and soft
+      <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babu²ka<localize|
+      and >J.<nbsp>Pitkäranta. <newblock>The plate paradox for hard and soft
       simple support. <newblock><with|font-shape|italic|SIAM Journal on
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
@@ -10553,7 +10551,7 @@
       of differential equations>, <localize|pages >101\U213. Elsevier,
       2006.<newblock>
 
-      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babuï¿½ka<localize|
+      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babu²ka<localize|
       and >Manil Suri. <newblock>On Locking and Robustness in the Finite
       Element Method. <newblock><with|font-shape|italic|SIAM Journal on
       Numerical Analysis>, 29(5):1261\U1293, 1992. <newblock>Citecount:
@@ -10628,7 +10626,7 @@
       Mathematical Sciences. Springer, 2<localize| edition>, jan
       2007.<newblock>
 
-      <bibitem*|DD12><label|bib-demengel_functional_2012>Franï¿½oise
+      <bibitem*|DD12><label|bib-demengel_functional_2012>Françoise
       Demengel<localize| and >Gilbert Demengel.
       <newblock><with|font-shape|italic|Functional Spaces for the Theory of
       Elliptic Partial Differential Equations>,
@@ -10636,8 +10634,8 @@
       ><with|font-shape|italic|Universitext>. <newblock>Springer,
       2012.<newblock>
 
-      <bibitem*|DFMï¿½17><label|bib-dacorogna_vectorvalued_2017>Bernard
-      Dacorogna, Nicola Fusco, Stefan Mï¿½ller<localize|, and >Vladimï¿½r ï¿½verï¿½k.
+      <bibitem*|DFM’17><label|bib-dacorogna_vectorvalued_2017>Bernard
+      Dacorogna, Nicola Fusco, Stefan Müller<localize|, and >Vladimír ’verák.
       <newblock><with|font-shape|italic|Vector-Valued Partial Differential
       Equations and Applications>. <newblock><localize|Number> 2179<localize|
       in >Lecture Notes in Mathematics. Springer, Cetraro, Italy 2013, 2017.
@@ -10650,14 +10648,14 @@
       10(2-3):165\U183, 2002.<newblock>
 
       <bibitem*|FJM02><label|bib-friesecke_theorem_2002>Gero Friesecke,
-      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Mï¿½ller. <newblock>A
+      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Müller. <newblock>A
       theorem on geometric rigidity and the derivation of nonlinear plate
       theory from three-dimensional elasticity.
       <newblock><with|font-shape|italic|Communications on Pure and Applied
       Mathematics>, 55(11):1461\U1506, 2002.<newblock>
 
       <bibitem*|FJM06><label|bib-friesecke_hierarchy_2006>Gero Friesecke,
-      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Mï¿½ller. <newblock>A
+      Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Müller. <newblock>A
       hierarchy of plate models derived from nonlinear elasticity by
       $<math|>Gamma$-Convergence. <newblock><with|font-shape|italic|Archive
       for Rational Mechanics and Analysis>, 180(2):183\U236, may
@@ -10676,7 +10674,7 @@
       and Applications>, 15(02):261\U277, aug 2015.<newblock>
 
       <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
-      Grossmann, Hans-Gï¿½rg Roos<localize|, and >Martin Stynes.
+      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.
       <newblock><with|font-shape|italic|Numerical Treatment of Partial
       Differential Equations>. <newblock>Universitext. Springer Berlin
       Heidelberg, Berlin, Heidelberg, 2007.<newblock>
@@ -10708,7 +10706,7 @@
 
       <bibitem*|LMP11><label|bib-lewicka_fopplvon_2011>Marta Lewicka,
       L.<nbsp>Mahadevan<localize|, and >Mohammad<nbsp>Reza Pakzad.
-      <newblock>The Fï¿½ppl-von Kï¿½rmï¿½n equations for plates with incompatible
+      <newblock>The Föppl-von Kármán equations for plates with incompatible
       strains. <newblock><with|font-shape|italic|Proceedings of the Royal
       Society of London. Series A. Mathematical, Physical and Engineering
       Sciences>, 467(2126):402\U426, 2011.<newblock>
@@ -10733,11 +10731,11 @@
       <newblock><with|font-shape|italic|ArXiv:0907.1585 [math]>, jul
       2009.<newblock>
 
-      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervï¿½ Le Dret<localize|
+      <bibitem*|LR95><label|bib-ledret_nonlinear_1995>Hervé Le Dret<localize|
       and >Annie Raoult. <newblock>The nonlinear membrane model as
       variational limit of nonlinear three-dimensional elasticity.
-      <newblock><with|font-shape|italic|Journal de mathï¿½matiques pures et
-      appliquï¿½es>, 74(6):549\U578, 1995. <newblock>Citecount:
+      <newblock><with|font-shape|italic|Journal de mathématiques pures et
+      appliquées>, 74(6):549\U578, 1995. <newblock>Citecount:
       00000.<newblock>
 
       <bibitem*|MDJ17><label|bib-maclaurin_autograd_2017>Douglas Maclaurin,
@@ -10761,13 +10759,13 @@
 
       <bibitem*|MN16b><label|bib-mallik_conforming_2016>Gouranga
       Mallik<localize| and >Neela Nataraj. <newblock>Conforming finite
-      element methods for the von Kï¿½rmï¿½n equations.
+      element methods for the von Kármán equations.
       <newblock><with|font-shape|italic|Advances in Computational
       Mathematics>, 42(5):1031\U1054, oct 2016. <newblock>Citecount:
       00000.<newblock>
 
       <bibitem*|MP05><label|bib-muller_regularity_2005>Stefan
-      Mï¿½ller<localize| and >Mohammad<nbsp>Reza Pakzad. <newblock>Regularity
+      Müller<localize| and >Mohammad<nbsp>Reza Pakzad. <newblock>Regularity
       properties of isometric immersions.
       <newblock><with|font-shape|italic|Mathematische Zeitschrift>,
       251(2):313\U331, jul 2005. <newblock>Citecount: 00044.<newblock>
@@ -10783,7 +10781,7 @@
       University Computing Laboratory, Numerical Analysis Group, dec
       2004.<newblock>
 
-      <bibitem*|ï¿½W10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>ï¿½lgaard<localize|
+      <bibitem*|ØW10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>Ølgaard<localize|
       and >Garth<nbsp>N.<nbsp>Wells. <newblock>Optimizations for Quadrature
       Representations of Finite Element Tensors Through Automated Code
       Generation. <newblock><with|font-shape|italic|ACM Trans. Math. Softw.>,
@@ -10816,7 +10814,7 @@
       Mechanics of Solids>, mar 2017.<newblock>
 
       <bibitem*|PW60><label|bib-payne_optimal_1960>L.<nbsp>E.<nbsp>Payne<localize|
-      and >H.<nbsp>F.<nbsp>Weinberger. <newblock>An optimal Poincarï¿½
+      and >H.<nbsp>F.<nbsp>Weinberger. <newblock>An optimal Poincaré
       inequality for convex domains. <newblock><with|font-shape|italic|Archive
       for Rational Mechanics and Analysis>, 5(1):286\U292, jan
       1960.<newblock>
@@ -10829,8 +10827,8 @@
 
       <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio Quaglino.
       <newblock><with|font-shape|italic|Membrane Locking in Discrete Shell
-      Theories>. <newblock>Doctoral dissertation, Georg-August-Universitï¿½t
-      Gï¿½ttingen, Gï¿½ttingen, may 2012.<newblock>
+      Theories>. <newblock>Doctoral dissertation, Georg-August-Universität
+      Göttingen, Göttingen, may 2012.<newblock>
 
       <bibitem*|Sch07a><label|bib-schmidt_minimal_2007>Bernd Schmidt.
       <newblock>Minimal energy configurations of strained multi-layers.
@@ -10840,7 +10838,7 @@
       <bibitem*|Sch07b><label|bib-schmidt_plate_2007>Bernd Schmidt.
       <newblock>Plate theory for stressed heterogeneous multilayers of finite
       bending energy. <newblock><with|font-shape|italic|Journal de
-      Mathï¿½matiques Pures et Appliquï¿½es>, 88(1):107\U122, jul 2007.<newblock>
+      Mathématiques Pures et Appliquées>, 88(1):107\U122, jul 2007.<newblock>
 
       <bibitem*|Sch09><label|bib-schmidt_derivation_2009>Bernd Schmidt.
       <newblock>On the derivation of linear elasticity from atomistic models.
@@ -10861,7 +10859,7 @@
       <newblock><with|font-shape|italic|Effective Theories for Internally
       Stressed Bodies Derived from Nonlinear Elasticity by
       $<math|>Gamma$-Convergence>. <newblock>Diplomarbeit, Technische
-      Universitï¿½t Mï¿½nchen, Munich, dec 2012.<newblock>
+      Universität München, Munich, dec 2012.<newblock>
     </bib-list>
   </bibliography>
 </body>
