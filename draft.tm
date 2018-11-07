@@ -1727,11 +1727,7 @@
   equicoercive, the essential condition for the fundamental theorem of
   <math|\<Gamma\>>-convergence showing convergence of minimisers and
   energies, cf. <cite|braides_handbook_2006> and Section
-  <reference|sec:gamma-convergence-maps>. <todo|This is at the origin of all
-  the crap with <math|P<rsup|h>>: the fact that the sequences
-  <math|y<rsup|h>> are first corrected then averaged out and scaled. i.e. it
-  is the transformation <math|y\<mapsto\><wide|y|~>\<mapsto\><around*|(|u<rsup|h>,v<rsup|h>|)>>
-  that got me completely confused in the first place.>
+  <reference|sec:gamma-convergence-maps>.
 
   This compactness takes place in adequate <dfn|target ambient spaces>
 
@@ -1809,7 +1805,7 @@
     and, for <math|\<alpha\>=3>,<\footnote>
       Note that <math|P<rsub|\<alpha\>><rsup|h>> is not defined for
       <math|\<alpha\>=3>. In particular it is <strong|not>
-      <math|P<rsub|\<theta\>=3><rsup|h>>. <todo|sloppy?>
+      <math|P<rsub|\<theta\>=3><rsup|h>>.
     </footnote>
 
     <\equation*>
@@ -1862,13 +1858,14 @@
       y<around*|(|x|)>|)>*\<mathd\>x.
     </equation*>
 
-    If <math|\<alpha\>\<in\><around*|(|2,3|)>> and <math|\<omega\>> is
-    convex, then the elastic energies <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
-    <math|\<Gamma\>>-converge to the limiting <dfn|linearised Kirchhoff>
-    energy<\footnote>
-      Note that in the numerical analysis literature, the denomination
-      <em|linear Kirchhoff> is sometimes used for a pure bending regime
-      without constraints.
+    If <math|\<alpha\>\<in\><around*|(|2,3|)>> <strong|and <math|\<omega\>>
+    is convex>, then the elastic energies
+    <math|\<cal-I\><rsub|\<alpha\>><rsup|h>> <math|\<Gamma\>>-converge to the
+    limiting <dfn|linearised Kirchhoff> energy<\footnote>
+      Notice that for <math|\<alpha\>\<in\><around*|(|2,3|)>> we assume
+      convexity of the domain: this is required for the representation
+      theorems in Section <reference|sec:approximation-and-representation>
+      which are used in the construction of the recovery sequence.
     </footnote>
 
     <\equation>
@@ -1920,13 +1917,16 @@
   <math|\<nabla\>u+\<nabla\><rsup|\<top\>>u+\<nabla\>v\<otimes\>\<nabla\>v=0>.
   This condition is to leading order equivalent to
   <math|\<nabla\><rsup|\<top\>>y*\<nabla\>y=I> for deformations
-  <math|y=<around*|(|h<rsup|2*\<alpha\>-4>*u,h<rsup|\<alpha\>-2>*v|)>>. The
-  functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
-  <dfn|von Kármán> type functional with in-plane and out-of-plane strains
-  interacting in a membrane energy term, and a bending energy term. For
-  simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers the
-  classical functional <eqref|eq:simple-interpolating-functional>. Finally,
-  we say that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
+  <math|y=<around*|(|h<rsup|2*\<alpha\>-4>*u,h<rsup|\<alpha\>-2>*v|)>>.<\footnote>
+    In the numerical analysis literature, the denomination <em|linear
+    Kirchhoff> is sometimes used for a pure bending regime without
+    constraints.
+  </footnote> The functional <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  is a <dfn|von Kármán> type functional with in-plane and out-of-plane
+  strains interacting in a membrane energy term, and a bending energy term.
+  For simple choices of <math|Q<rsub|2>> and <math|B<rsup|h>>, one recovers
+  the classical functional <eqref|eq:simple-interpolating-functional>.
+  Finally, we say that the third limit <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>,
   models a <dfn|linearised von Kármán> regime by analogy with the classical
   equivalent, but it is of a different kind than the one expected from the
   hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
@@ -2128,7 +2128,7 @@
 
   <\theorem>
     <label|thm:lower-bound><dueto|Lower bounds>Let
-    <math|\<alpha\>\<in\><around*|(|2,3|)>>. if
+    <math|\<alpha\>\<in\><around*|(|2,3|)>>. If
     <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> is a sequence
     <math|P<rsup|h><rsub|\<alpha\>>>-converging to
     <math|v\<in\>X<rsub|\<alpha\>>>, then
@@ -2430,7 +2430,9 @@
   </proof>
 
   We proceed now with the computation of the recovery sequences for each of
-  the three regimes discussed.
+  the three regimes discussed. We assume convexity of the domain in order to
+  apply the representation theorems in Section
+  <reference|sec:approximation-and-representation>.
 
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
@@ -2742,30 +2744,14 @@
         g+<wide|B|\<check\>><rsub|s>|)>.>>>>
       </eqnarray*>
 
-      Finally, as in <cite-detail|schmidt_plate_2007|Theorem 3.2> we must
-      pick <math|\<alpha\><rsub|k>,g<rsub|k>> in a way that we approximate
-      the minimum <math|<wide|Q|\<wide-bar\>><rsub|2>>. This is done with
-      Corollary <reference|cor:representation-matrix-minimizer>, substituting
-      sequences of smooth functions <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
-      for the functions <math|\<alpha\>,g> in <eqref|eq:thm:lki:recovery>,
-      then:
-
-      <\eqnarray*>
-        <tformat|<table|<row|<cell|<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,A<rsub|s>+B<rsub|s>|)>>|<cell|=>|<cell|<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<around*|(|\<alpha\><rsub|k>-x<rsub|3>|)>*\<nabla\><rsup|2>v+<grs>
-        g<rsub|k>+<wide|B|\<check\>><rsub|s>|)>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>,>>>>
-      </eqnarray*>
-
-      and by a diagonal argument we can find
-      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> whose energy converges
-      to <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>. We
-      use this sequence without relabeling for the definition
-      <math|Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=\<rho\><rsup|-1><around*|(|y<rsup|h>|)>>.
-      <todo|check if ok>
+      Note that a final step is required to obtain convergence to
+      <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
     </step>
 
     <\step|Convergence of the deformations: <math|P<rsup|h><rsub|\<alpha\>>
     Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>\<rightarrow\>v> in
     <math|W<rsup|1,2>>>
+      Define <math|Q<rsup|h><rsub|\<alpha\>><around*|(|v|)>=\<rho\><rsup|-1><around*|(|y<rsup|h>|)>>.
       Recalling <eqref|def:scaled-in-out-of-plane-displacements>, we have
 
       <\equation*>
@@ -2784,6 +2770,35 @@
       and consequently <math|<around*|\<\|\|\>|P<rsup|h><rsub|\<alpha\>><around*|(|y<rsup|h>|)>-v|\<\|\|\>><rsub|0,2>\<rightarrow\>0>.
       An analogous computation for the derivatives shows strong convergence
       in <math|W<rsup|1,2>>.
+    </step>
+
+    <\step|Simultaneous convergence>
+      Finally, as in <cite-detail|schmidt_plate_2007|Theorem 3.2>, in order
+      for the energy to converge to the true limit, we must pick
+      <math|\<alpha\>> and <math|g> in <eqref|eq:thm:lki:recovery> so as to
+      approximate the minimum <math|<wide|Q|\<wide-bar\>><rsub|2>>. This is
+      done with Corollary <reference|cor:representation-matrix-minimizer>,
+      substituting sequences of smooth functions
+      <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
+      for the functions <math|\<alpha\>,g>. Then, for each fixed <math|k> we
+      have:
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsub|k><rsup|h>|)>>|<cell|<below|\<rightarrow\>|h\<rightarrow\>0>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<around*|(|\<alpha\><rsub|k>-x<rsub|3>|)>*\<nabla\><rsup|2>v+<grs>
+        g<rsub|k>+<wide|B|\<check\>><rsub|s>|)>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>,>>>>
+      </eqnarray*>
+
+      and
+
+      <\equation*>
+        <around*|\||P<rsup|h><rsub|\<alpha\>>
+        <around*|(|\<rho\><rsup|-1><around*|(|y<rsup|h><rsub|k>|)>|)>-v|\|><rsup|2>=\<cal-O\><around*|(|\<varepsilon\><around*|(|k|)><rsup|-2>*h<around*|(|k|)><rsup|2>|)>.
+      </equation*>
+
+      And by a diagonal argument we can find
+      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> whose energy converges
+      to <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>
+      while maintaining the convergence of the deformations.
     </step>
   </proof>
 
@@ -3250,11 +3265,12 @@
     topologies.
   </definition>
 
-  Additionally, from now on <em|we assume that <math|\<omega\>> is centered
-  around the origin>. This condition is inessential but simplifies some of
-  the computations by removing the need to shift functions. Finally, for the
-  limit <math|\<theta\>\<rightarrow\>\<infty\>> we recall the definition of
-  the space of maps with singular Hessian
+  Additionally, from now on <em|we assume that <math|\<omega\>> is symmetric>
+  (i.e. <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>). This
+  condition is inessential but simplifies some of the computations by
+  removing the need to shift functions. Finally, for the limit
+  <math|\<theta\>\<rightarrow\>\<infty\>> we recall the definition of the
+  space of maps with singular Hessian
 
   <\equation*>
     W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
@@ -3616,7 +3632,7 @@
   </lemma>
 
   <\proof>
-    See <cite-detail|dacorogna_direct_2007|<todo|page...>>
+    See <cite-detail|dacorogna_direct_2007|Theorem 8.20, p. 395>.
   </proof>
 
   <\lemma>
@@ -3903,7 +3919,7 @@
     those, after the rotation they would still have a normal with
     <math|n<rsub|3>=0>, which is what we want to avoid.
 
-    <\big-figure|<with|gr-mode|<tuple|group-edit|edit-props>|gr-frame|<tuple|scale|1cm|<tuple|0.490001gw|0.480003gh>>|gr-geometry|<tuple|geometry|0.847575par|0.422181par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-point-size|1ln|gr-line-width|0.5ln|gr-snap|<tuple|control
+    <\big-figure|<with|gr-mode|<tuple|edit|spline>|gr-frame|<tuple|scale|1cm|<tuple|0.490001gw|0.480003gh>>|gr-geometry|<tuple|geometry|0.847575par|0.422181par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-point-size|1ln|gr-line-width|0.5ln|gr-snap|<tuple|control
     point|curve-grid intersection|curve point|text border point|text
     border>|gr-dash-style|10|<graphics||<carc|<point|-2|0>|<point|0.0|-2.0>|<point|2.0|0.0>>|<with|point-size|2ln|point-style|cross|<point|0.87209436410118|0.747509454943868>>|<with|line-width|0.5ln|<line|<point|-2.1|-1.75291641363647>|<point|0.0|0.0>|<point|1.4|1.2>>>|<with|point-size|2ln|point-style|cross|<point|-0.9|-0.751249891558487>>|<with|line-width|0.5ln|<arc|<point|-3.3|-0.246575>|<point|-3.43683026855404|-0.4924923931737>|<point|-3.4|-0.76216443312607>>>|<math-at|\<varepsilon\>|<point|-3.64493|-0.539787>>|<math-at|p|<point|-1.14777|-0.407362>>|<math-at|q|<point|0.715637|1.1912>>|<math-at|S<rsup|2>|<point|-0.996428|2.14655>>|<math-at|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|<point|3.43035|0.964182>>|<math-at|g|<point|-2.42868|-1.92517>>|<math-at|R<rsub|\<varepsilon\>><rsup|-1>*<around*|(|\<bbb-R\><rsup|2>\<times\><around*|{|0|}>|)>|<point|2.38591711866649|-1.89343712422278>>|<with|dash-style|10|line-width|0.5ln|color|dark
     green|<csmooth|<point|-2|0>|<point|0.0|-0.8>|<point|2.0|0.0>|<point|0.0|0.8>>>|<with|dash-style|10|line-width|0.5ln|color|brown|<cline|<point|-4.5|0.0>|<point|2.8|-1.5>|<point|4.4|0.1>|<point|-2.1|1.3>>>|<with|dash-style|10|line-width|0.5ln|color|dark
@@ -4477,118 +4493,89 @@
   transformation) indeed cylindrical. In order to do this we require:
 
   <\definition>
-    <label|def:bodies-arms>A connected maximal subdomain of <math|\<omega\>>
-    where <math|\<nabla\>v> is constant and <math|v> is affine whose boundary
-    contains more than two segments inside <math|\<omega\>> is called a
-    <dfn|body>. A <dfn|leading curve> is a curve orthogonal to the preimages
-    of <math|\<nabla\>v> on the open regions where <math|\<nabla\>v> is not
-    constant, parametrised by arc-length. We define an <dfn|arm> to be a
-    maximal subdomain <math|\<omega\><around*|(|\<gamma\>|)>> which is
-    <dfn|covered> (parametrised) by some leading curve <math|\<gamma\>> as
-    follows:
+    <label|def:bodies-arms>Let <math|y\<in\>W<rsup|1,2>> be an isometry. A
+    connected maximal subdomain of <math|\<omega\>> where <math|\<nabla\>y>
+    is constant and <math|y> is affine whose boundary contains more than two
+    segments inside <math|\<omega\>> is called a <dfn|body>. A <dfn|leading
+    curve> is a curve orthogonal to the preimages of <math|\<nabla\>y> on the
+    open regions where <math|\<nabla\>y> is not constant, parametrised by
+    arc-length. We define an <dfn|arm> to be a maximal subdomain
+    <math|\<omega\><around*|(|\<gamma\>|)>> which is <dfn|covered>
+    (parametrised) by some leading curve <math|\<gamma\>> as follows:
 
     <\equation*>
       \<omega\><around*|(|\<gamma\>|)>\<subset\><around*|{|\<phi\><rsub|\<gamma\>><around*|(|t,s|)>\<assign\>\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>:s\<in\>\<bbb-R\>,t\<in\><around*|[|0,l|]>|}>,
     </equation*>
 
     where <math|n<around*|(|t|)>=\<gamma\><rprime|'><around*|(|t|)><rsup|\<perp\>>>.
+    We also speak of a <strong|covered domain>.
   </definition>
 
+  <big-figure|<with|gr-mode|<tuple|edit|math-at>|gr-frame|<tuple|scale|0.999994cm|<tuple|0.81668gw|0.536658gh>>|gr-geometry|<tuple|geometry|0.430452par|0.3274par|center>|gr-line-width|0.5ln|gr-transformation|<tuple|<tuple|1.0|0.0|0.0|0.0>|<tuple|0.0|0.980066577841242|0.198669330795061|0.0>|<tuple|0.0|-0.198669330795061|0.980066577841242|0.0>|<tuple|0.0|0.0|0.0|1.0>>|<graphics||<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-3.81099453071979|1.23172617376616>>>|<with|magnify|0.687995664054148|<line|<point|-3.39017583172721|1.65839973945211>|<point|-2.64341550451243|-1.61014996488069>|<point|0.661858015811195|-0.936853507036988>|<point|-3.3901758317272|1.6583997394521>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-2.55225090548933|1.52421935439842>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|0.661857191199386|-0.936850624536305>|<point|-0.0986805445704286|0.0296495929488086>>>|<with|magnify|0.687995664054148|fill-color|pastel
+  yellow|<line|<point|-3.39017583172721|1.65839973945211>|<point|-1.73908983588554|1.13497780853918>|<point|0.661858015811195|-0.936853507036988>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.75029340216307|0.206607801060986>|<point|-3.16816778862988|-1.12449419431832>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-0.608763266586334|-1.87886804767253>|<point|0.675646620782343|-1.10275672666009>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-0.431916306686183|-1.15965938754571>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-1.30605184772946|-1.33772403479527>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-0.608763266586334|-1.87886804767253>|<point|0.603924876920922|-1.32050150213283>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-3.84474576206474|0.863081269318992>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-3.82041532345724|0.581226288379482>>>|<with|magnify|0.687995664054148|fill-color|pastel
+  yellow|<line|<point|-2.64341550451244|-1.61014996488069>|<point|-0.608763287963143|-1.87886650119635>|<point|0.661858015811195|-0.936853507036988>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|0.661857191199386|-0.936850624536305>|<point|-0.899221293218931|0.618573336783834>>>|<with|magnify|0.687995664054148|<line|<point|-3.39017583172721|1.65839973945211>|<point|-3.39017583172721|1.65839973945211>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-2.15844156747891|1.35403275225205>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.39017583172721|1.65839973945211>|<point|-2.04624263859578|-1.48850364034211>>>|<with|magnify|0.687995664054148|<spline|<point|-2.97013383895223|-0.18010424176889>|<point|-2.63600252183169|-0.10754409614202>|<point|-2.24958860577839|0.018698584191175>|<point|-1.67437147279839|0.30587791213715>|<point|-1.52620284479268|0.464559281123119>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-3.75030028211971|0.206626376943915>|<point|-2.94779618040123|-1.37033893057149>>>|<with|magnify|0.687995664054148|<cspline|<point|-3.39017583172721|1.65839973945211>|<point|-2.64341550451243|-1.61014996488069>|<point|0.661858015811202|-0.936853507036988>>>|<with|magnify|0.687995664054148|line-width|0.5ln|<line|<point|-2.64341845800619|-1.61015070120626>|<point|-1.19559401344128|-1.9482173828874>>>|<with|magnify|0.687995664054148|fill-color|pastel
+  yellow|<line|<point|-2.64341845800619|-1.61015070120626>|<point|-3.75030202269785|0.206626219980152>|<point|-3.39017583172721|1.65839973945211>>>|<math-at|\<gamma\>|<point|-1.95151|-0.105586>>|<math-at|\<omega\>|<point|-0.0197116|0.210924>>>>|The
+  partition of <math|\<omega\>> into bodies and arms. <math|\<nabla\>y> is
+  constant in the bodies (colored) and along each of the straight lines
+  making up the arms (white).>
+
+  The existence of covered domains for isometric immersions
+  <math|y\<in\>W<rsup|1,2>> is shown in <cite-detail|pakzad_sobolev_2004|Corollary
+  1.2> .
+
   <\theorem>
-    <label|thm:repr-hessian>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
-    Over covered domains <math|\<omega\><around*|(|\<gamma\>|)>>, there exist
-    functions <math|<wide|\<lambda\>|~>,\<kappa\>:\<bbb-R\>\<rightarrow\>\<bbb-R\>>
-    such that:
+    <label|thm:repr-hessian>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    and <math|x<rsub|0>\<in\>\<omega\>>. Assume <math|\<nabla\>v> is not
+    constant over a neighbourhood <math|U> of <math|x<rsub|0>>. There exist
+    <math|\<varepsilon\>\<gtr\>0> and maps
+    <math|\<gamma\>:<around*|(|-\<varepsilon\>,\<varepsilon\>|)>\<rightarrow\>\<omega\>>,
+    <math|\<lambda\>,\<kappa\>:<around*|(|-\<varepsilon\>,\<varepsilon\>|)>\<rightarrow\>\<bbb-R\>>
+    with <math|\<lambda\>,\<kappa\>\<in\>L<rsup|2><around*|(|<around*|(|-\<varepsilon\>,\<varepsilon\>|)>|)>>
+    and <math|\<gamma\>\<in\>W<rsup|2,2><around*|(|<around*|(|-\<varepsilon\>,\<varepsilon\>|)>,\<bbb-R\><rsup|2>|)>>
+    such that <math|U\<subseteq\>\<omega\><around*|(|\<gamma\>|)>\<subset\><around*|{|\<gamma\><around*|(|t|)>+s*\<gamma\><rprime|'><around*|(|t|)>:s\<in\>\<bbb-R\>,t\<in\><around*|(|-\<varepsilon\>,\<varepsilon\>|)>|}>>
+    and
 
     <\equation>
       <label|eq:thm:repr-matrix:hessian>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
     </equation>
-
-    <todo|domain, regularity, etc.>.
   </theorem>
 
   <\proof>
-    We adapt the necessary steps of <cite-detail|schmidt_plate_2007|Lemma
-    3.3> to our setting. <todo|check that what I've done substituting
-    <math|v> for <math|y> does work!>. Notice that
-    <math|\<omega\><around*|(|\<gamma\>|)>> consists of segments along which
-    <math|\<nabla\>v> is constant. We let <math|\<kappa\><around*|(|t|)>> be
-    the curvature of <math|\<gamma\><around*|(|t|)>>, i.e.<\footnote>
-      Because <math|\<gamma\>> is parametrised by arc-length, we have
-      <math|0=<frac|\<mathd\>|\<mathd\>t>
-      <frac|1|2>*<around*|\||\<gamma\><rprime|'>|\|><rsup|2>=<frac|\<mathd\>|\<mathd\>t>
-      <frac|1|2>*<around*|\<langle\>|\<gamma\><rprime|'>,\<gamma\><rprime|'>|\<rangle\>>=<around*|\<langle\>|\<gamma\><rprime|''>,\<gamma\><rprime|'>|\<rangle\>>\<Rightarrow\>\<gamma\><rprime|''>\<perp\>\<gamma\><rprime|'>\<Rightarrow\>\<gamma\><rprime|''>\<parallel\>n>.
-      For the second equality note that <math|n<rprime|'>=<around*|(|\<gamma\><rprime|''>|)><rsup|\<perp\>>=\<kappa\>*n<rsup|\<perp\>>=-\<kappa\>*\<gamma\><rprime|'>>.
-    </footnote>
+    Using <cite-detail|friesecke_hierarchy_2006|Theorem 10> take
+    <math|v<rsub|k>\<in\>W<rsup|2,2>\<cap\>W<rsup|1,\<infty\>>,S<rsub|k>\<subset\>\<omega\>>
+    such that <math|U\<subset\>S<rsub|k>>, <math|v<rsub|k>=v> on
+    <math|S<rsub|k>> and <math|<around*|\<\|\|\>|v<rsub|k>|\<\|\|\>><rsub|1,\<infty\>>\<leqslant\>C>.
+    By scaling <math|v<rsub|k>> with <math|\<eta\>\<gtr\>0> we can extend
+    <math|\<eta\>*v<rsub|k>> to an isometry <math|y>
+    (<cite-detail|friesecke_hierarchy_2006|Theorem 7>) with
+    <math|\<eta\>*v<rsub|k>=y<rsub|3>>. Then, because <math|y> is an
+    isometry:
 
     <\equation*>
-      \<gamma\><rprime|''><around*|(|t|)>=\<kappa\><around*|(|t|)>*n<around*|(|t|)><text|<space|1em>and<space|1em>>n<rprime|'><around*|(|t|)>=-\<kappa\><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
+      n<rsub|3>*II<rsub|<around*|(|y|)>>=\<nabla\><rsup|2>y<rsub|3>=\<eta\>*\<nabla\><rsup|2>v<text|
+      on >U\<subset\>S<rsub|k>.
     </equation*>
 
-    <cite-detail|pakzad_sobolev_2004|Proposition 1.1> proves that
-    <math|\<nabla\>v> induces a partition of <math|\<omega\>> into bodies and
-    arms and <cite-detail|pakzad_sobolev_2004|Lemmas 3.8 and 3.9> and the
-    arguments leading to <cite-detail|schmidt_plate_2007|Proposition 2.3>
-    show that the set of maps <math|v> inducing finite partitions is
-    <math|W<rsup|2,2>>-dense in <math|W<rsup|2,2><rsub|s\<nospace\>h>>, so we
-    may w.l.o.g. for the arguments below assume that we have such a map.
-    Furthermore, we may assume that at any point
-    <math|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>\<in\>\<omega\><around*|(|\<gamma\>|)>>
-    with <math|\<nabla\><rsup|2>v\<neq\>0> we have
-    <math|1-s*\<kappa\><around*|(|t|)>\<geqslant\>\<rho\>\<gtr\>0>.
-
-    <big-figure|<with|gr-mode|<tuple|edit|line>|gr-frame|<tuple|scale|1cm|<tuple|0.676685gw|0.539995gh>>|gr-geometry|<tuple|geometry|0.633684par|0.479822par|center>|gr-line-width|0.5ln|<graphics||<with|fill-color|pastel
-    yellow|<line|<point|-2.87554570710412|-2.3675089297526>|<point|0.0818162689288608|-2.75808775220069>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
-    yellow|<line|<point|-3.96096|2.38332>|<point|-1.56111057927499|1.62252751501752>|<point|1.92866119857123|-1.38887418970763>>>|<with|fill-color|pastel
-    yellow|<line|<point|-2.87555|-2.36751>|<point|-4.48440252992604|0.273170771853557>|<point|-3.96096|2.38332>>>|<cspline|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.36750892975261>|<point|1.92866119857124|-1.38887418970763>>|<line|<point|-3.96096|2.38332>|<point|-2.87554570710411|-2.3675089297526>|<point|1.92866119857123|-1.38887418970763>|<point|-3.96095999999999|2.38331999999998>>|<line|<point|-3.96096|2.38332>|<point|-3.96096|2.38332>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.00755642008201|-2.19069629721106>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-0.931690932057569|-1.97153851261349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|0.338862919826128|-1.71272198722978>>>|<spline|<point|-3.35043|-0.288941>|<point|-2.86477095506998|-0.183475007381245>|<point|-2.30311928160406|1.84169657710838e-5>|<point|-1.46704259822728|0.417432861489615>|<point|-1.25167986304288|0.648075839747512>>|<math-at|\<omega\>|<point|1.35631801957931|-0.158817691228999>>|<math-at|\<gamma\>|<point|-1.32393753406535|0.191246002357455>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.58631203956776|0.817651046906349>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.62167627204581|1.22732656619469>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-4.57261894057068|1.76315102513801>>>|<with|line-width|0.5ln|<line|<point|-4.4844|0.273171>|<point|-3.31796226841668|-2.0189441831435>>>|<with|line-width|0.5ln|<line|<point|-4.48439|0.273144>|<point|-3.63827185718657|-1.66160946564763>>>|<with|line-width|0.5ln|<line|<point|-2.87555|-2.36751>|<point|-0.771140742486181|-2.85888908760793>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.94870290187194|-1.63001411004591>>>|<with|line-width|0.5ln|<line|<point|0.0818163|-2.75809>|<point|1.84445552415042|-1.94650560388707>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|-0.34036372497431|0.871934889604248>>>|<with|line-width|0.5ln|<line|<point|1.92866|-1.38887>|<point|0.823220277766581|0.0159356811722091>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.17063728635081|1.94092333516273>>>|<with|line-width|0.5ln|<line|<point|-3.96096|2.38332>|<point|-2.74303818738241|2.18828914142888>>>>>|The
-    partition of <math|\<omega\>> into bodies and arms. <math|\<nabla\>v> is
-    constant in the bodies (colored) and along each of the straight lines
-    making up the arms (white).>
-
-    Because <math|\<nabla\>v> is constant on the <strong|front lines>
-    <math|F<around*|(|t|)>=<around*|{|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>:s\<in\>\<bbb-R\>|}>\<cap\>\<omega\>>
-    we have that
+    Over this set <math|\<nabla\>y> is not constant by assumption, hence it
+    is covered by some leading curve <math|\<gamma\>>, that is:
+    <math|U\<subset\><around*|{|\<gamma\><around*|(|t|)>+s*\<gamma\><rprime|'><around*|(|t|)>:s\<in\>\<bbb-R\>,t\<in\><around*|(|-\<varepsilon\>,\<varepsilon\>|)>|}>>
+    and, by <cite-detail|schmidt_plate_2007|<todo|XXX>>, on <math|U> we have
 
     <\equation*>
-      \<Gamma\><around*|(|t|)>\<assign\>\<nabla\>v<around*|(|t,s|)>=\<nabla\>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>
+      II<rsub|<around*|(|y|)>>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>,
     </equation*>
 
-    is independent of <math|s> and consequently
-
-    <\equation*>
-      <wide|0|\<vect\>>=<frac|\<mathd\>|\<mathd\>s>
-      \<Gamma\><around*|(|t|)>=\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*n<around*|(|t|)>=:H<around*|(|t,s|)>*n<around*|(|t|)>,
-    </equation*>
-
-    which means that the rows of <math|H> are orthogonal to <math|n> or
-
-    <\equation*>
-      H<rsub|i:><around*|(|t,s|)>\<parallel\>\<gamma\><rprime|'><around*|(|t|)><text|
-      for all >s<space|1em>\<Rightarrow\><space|1em>\<exists\>\<alpha\><rsub|i><around*|(|t|)>\<in\>\<bbb-R\>:H<rsub|i:><around*|(|t,s|)>=\<alpha\><rsub|i><around*|(|t|)>*\<gamma\><rprime|'><around*|(|t|)>.
-    </equation*>
-
-    On the one hand, because <math|H\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
-    we must have <math|H<rsub|1\<nocomma\>2>=\<alpha\><rsub|1>*\<gamma\><rprime|'><rsub|2>=H<rsub|2\<nocomma\>1>=\<alpha\><rsub|2>*\<gamma\><rsub|1><rprime|'>>,
-    hence <math|\<alpha\><rsub|i>=\<gamma\><rprime|'><rsub|i>>, i.e.
-
-    <\equation*>
-      H<around*|(|t,s|)>=\<lambda\><around*|(|t,s|)>*<matrix|<tformat|<table|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|1><rprime|'>>|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>>|<row|<cell|\<gamma\><rsub|1><rprime|'>*\<gamma\><rsub|2><rprime|'>>|<cell|\<gamma\><rsub|2><rprime|'>*\<gamma\><rsub|2><rprime|'>>>>>><rsub|\|t>=\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>,
-    </equation*>
-
-    for some function <math|\<lambda\><around*|(|t,s|)>>, which is continuous
-    because <math|v\<in\>C<rsup|2>>. On the other hand, the derivative
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|\<Gamma\><rprime|'><around*|(|t|)>>|<cell|=>|<cell|\<nabla\><rsup|2>v<around*|(|\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>|)>*<around*|(|\<gamma\><rprime|'><around*|(|t|)>+s*n<rprime|'><around*|(|t|)>|)>>>|<row|<cell|>|<cell|=>|<cell|H<around*|(|t,s|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>|<row|<cell|>|<cell|=>|<cell|\<lambda\><around*|(|t,s|)>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>*<around*|(|1-s*\<kappa\><around*|(|t|)>|)>*\<gamma\><rprime|'><around*|(|t|)>>>>>
-    </eqnarray*>
-
-    is also independent of <math|s>, which implies
-    <math|\<lambda\><around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>>
-    for some function <math|<wide|\<lambda\>|~><around*|(|t|)>>. This leads
-    to the representation <eqref|eq:thm:repr-matrix:hessian>.
+    with <math|\<kappa\>=\<gamma\><rprime|''>> and
+    <math|<wide|\<lambda\>|~>\<in\>L<rsup|2>>. Now,
+    <cite-detail|hornung_approximation_2011|<todo|Proposition <text-dots>>>
+    shows that <math|<frac|\<mathd\>|\<mathd\>s>
+    \<nabla\>y<around*|(|\<gamma\><around*|(|t|)>+s*\<gamma\><rprime|'><around*|(|t|)>|)>=0>,
+    hence <math|n<rsub|3>=<around*|(|y<rsub|,1>\<wedge\>y<rsub|,2>|)><rsub|3>>
+    is independent of <math|s>, so we can subsume it into the function
+    <math|<wide|\<lambda\>|~>> and setting
+    <math|\<lambda\><around*|(|t|)>=n<rsub|3><around*|(|t|)>*<wide|\<lambda\>|~><around*|(|t|)>/\<eta\>>
+    we obtain the representation <eqref|eq:thm:repr-matrix:hessian>.
   </proof>
-
-  \;
 
   Finally, we come to the proof of Theorem <reference|thm:lki-minimizers>,
   which follows closely that of <cite-detail|schmidt_plate_2007|Proposition
@@ -4627,19 +4614,21 @@
     <math|det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*G|)>=det<around*|(|\<lambda\>*F+<around*|(|1-\<lambda\>|)>*\<rho\>*F|)>=C*det
     F=0>, a contradiction. Consequently, we have in particular
     <math|0\<nin\>\<cal-N\>> unless <math|\<cal-N\>=<around*|{|0|}>>. But in
-    that case <math|\<nabla\><rsup|2>v\<equiv\>0> and there is nothing to do.
+    that case <math|\<nabla\><rsup|2>v\<equiv\>0> and the proof would be
+    concluded.
 
     Let now <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
-    <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>. We claim that there
-    cannot be any bodies in the partition of <math|\<omega\>>, because in
-    these, <math|\<nabla\>v> is constant and for a minimiser the condition
-    <math|\<nabla\><rsup|2>v=0> is excluded as we just saw that w.l.o.g.
-    <math|0\<nin\>\<cal-N\>>. Consider next a covered domain
-    <math|\<omega\><around*|(|\<gamma\>|)>> and use the representation
-    <eqref|eq:thm:repr-matrix:hessian>. We have seen that, pointwise:
+    <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>. Note first that
+    <math|\<nabla\>v> cannot be constant over open sets: indeed we just saw
+    that w.l.o.g. <math|0\<nin\>\<cal-N\>> and consequently the condition
+    <math|\<nabla\><rsup|2>v=0> is excluded for a minimiser. Consider then
+    some point <math|x<rsub|0>\<in\>\<omega\>> with a neighbourhood <math|U>
+    where <math|\<nabla\>v> is not constant and use the representation
+    <eqref|eq:thm:repr-matrix:hessian>. We have that, pointwise and over
+    <math|U>:
 
     <\equation*>
-      0\<neq\>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|<wide|\<lambda\>|~><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
+      0\<neq\>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|\<lambda\><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
     </equation*>
 
     Assume now <math|\<kappa\><around*|(|t<rsub|0>|)>\<neq\>0> for some
@@ -4650,14 +4639,13 @@
     that such a <math|t<rsub|0>> does not exist: the curvature
     <math|\<kappa\>> vanishes everywhere and consequently
     <math|\<gamma\><rprime|'>> must be constant. Analogously,
-    <math|<wide|\<lambda\>|~>> is also constant or again we would have points
-    at which <math|\<nabla\><rsup|2>v> is linearly dependent. Since this
-    holds locally around every <math|x<rprime|'>=\<gamma\><around*|(|t|)>+s*n<around*|(|t|)>>,
-    we obtain <math|\<nabla\><rsup|2>v<around*|(|t,s|)>\<equiv\>F<rsub|\<gamma\>>>
-    on <math|\<omega\><around*|(|\<gamma\>|)>>. Now, since there are no
-    bodies, the arms in <math|\<omega\>> share common sides, so that
-    <math|\<nabla\><rsup|2>v\<equiv\>F\<in\>\<cal-N\>> over all of
-    <math|\<omega\>>.
+    <math|\<lambda\>> is also constant or again we would have points at which
+    <math|\<nabla\><rsup|2>v> is linearly dependent. Since this holds locally
+    around every <math|x<rprime|'>=\<gamma\><around*|(|t|)>+s*\<gamma\><rprime|'><around*|(|t|)>>,
+    we deduce that <math|\<nabla\><rsup|2>v> is constant on <math|U> and
+    because we can cover <math|\<omega\>> in this manner,
+    <math|\<nabla\><rsup|2>v\<equiv\>F\<in\>\<cal-N\>> a.e. over
+    <math|\<omega\>>. <todo|check this last step>
   </render-proof>
 
   Jumping now to the regime <math|\<alpha\>\<gtr\>3>, we proceed first to
@@ -4929,19 +4917,19 @@
   with <math|<grs> w=0>, we can shift <math|u> without changing the strain:
   <math|<grs>u=<grs><around*|(|u+w|)>>, so one must exclude (at least) this
   kind of in-plane displacements from the admissible set <math|X<rsub|u>> in
-  order to even expect injectivity. Recalling that we can always decompose
-  the displacement gradient in <em|strain tensor> and <em|rotation tensor>,
-  <math|\<nabla\>u=<grs> u+<gra> u>, we see that we want to exclude those
-  <math|u> which are either constant (above) or have a vanishing strain
-  tensor and non zero rotation tensor. Such <math|u> are called
-  <em|infinitesimal rigid displacements>. They would be automatically
-  excluded by imposing Dirichlet boundary conditions on a subset of
-  <math|\<partial\>\<omega\>> with positive measure, but imposing a pointwise
-  constraint introduces serious complications for the identification of the
-  minimisers, as we saw in the proof of Theorem
-  <reference|thm:lki-minimizers>. Intuitively, the reason is that it means
-  imposing \Pinfinitely many\Q constraints, thus making the function space
-  much harder to work with. A weaker, scalar, condition is sufficient:
+  order to even expect injectivity. Since we can always decompose the
+  displacement gradient in <em|strain tensor> and <em|rotation tensor>,
+  <math|\<nabla\>u=<grs> u+<gra> u>, we want to exclude those <math|u> which
+  are either constant (above) or have a vanishing strain tensor and non zero
+  rotation tensor. Such <math|u> are called <em|infinitesimal rigid
+  displacements>. They would be automatically excluded by imposing Dirichlet
+  boundary conditions on a subset of <math|\<partial\>\<omega\>> with
+  positive measure, but imposing a pointwise constraint introduces serious
+  complications for the identification of the minimisers, as we saw in the
+  proof of Theorem <reference|thm:lki-minimizers>. Intuitively, the reason is
+  that it means imposing \Pinfinitely many\Q constraints, thus making the
+  function space much harder to work with. A weaker, scalar, condition is
+  sufficient:
 
   <\equation*>
     <big|int><rsub|\<omega\>><gra> u=0<text| for all >u\<in\>X<rsub|u>.
@@ -4987,9 +4975,11 @@
     </enumerate-alpha>
   </assumptions>
 
-  Convexity is inessential in the current context but it will provide the
-  optimal Poincaré constant for the domain
-  <cite-detail|payne_optimal_1960|eq. (1.9)>:
+  Convexity is inessential in the current context<\footnote>
+    As opposed to the construction of the recovery sequence in the linearised
+    Kirchhoff regime, Theorem <reference|thm:upper-bound-lki>.
+  </footnote> but it will provide the optimal Poincaré constant for the
+  domain <cite-detail|payne_optimal_1960|eq. (1.9)>:
 
   <\equation>
     <label|eq:Poincarï¿½-convex><around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\><frac|d|\<mathpi\>>*<around*|\<\|\|\>|\<nabla\>u|\<\|\|\>><rsub|0,2><text|
