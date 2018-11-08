@@ -7049,7 +7049,7 @@
     the interface of <cpp|ufc::function> to include differentiation? A simple
     first solution is to only allow interpolation of expressions whose
     derivative can be evaluated, e.g. via automatic differentiation. In
-    <name|Python>, using <name|autograd> <cite|maclaurin_autograd_2017> it is
+    <name|Python>, using <name|autograd> <cite|maclaurin_autograd_2014> it is
     straightforward to implemement a decorator extending any
     <python|Callable> for the evaluation of partial derivatives and this is
     the path we first take.
@@ -7871,7 +7871,7 @@
   functions expressed in the basis <math|G>.
 
   This computation can be easily done manually or using Automatic
-  Differentitation with <name|autograd> <cite|maclaurin_autograd_2017> and
+  Differentitation with <name|autograd> <cite|maclaurin_autograd_2014> and
   the following bit of code:
 
   <\python-code>
@@ -10114,16 +10114,15 @@
       f:W\<times\>\<Theta\>\<rightarrow\>Y
     </equation*>
 
-    be a <math|C<rsup|p>> map and assume there is a point
-    <math|<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>\<in\>W\<times\>\<Theta\>>
-    such that the partial derivative (in the sense of Fréchet)
+    be a <math|C<rsup|p>> map for <math|p\<geqslant\>1> and assume there is a
+    point <math|<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>\<in\>W\<times\>\<Theta\>>
+    such that the partial derivative
 
     <\equation*>
       \<partial\><rsub|w> f<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>:W\<rightarrow\>Y
     </equation*>
 
     is an isomorphism and <math|f<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>=0>.
-
     Then there exists a continuous map <math|\<phi\>:\<Theta\><rsub|0>\<rightarrow\>W>
     defined on an open neighbourhood <math|\<Theta\><rsub|0>> of
     <math|\<theta\><rsub|0>> such that <math|\<phi\><around*|(|\<theta\><rsub|0>|)>=w<rsub|0>>
@@ -10764,10 +10763,10 @@
       <newblock><with|font-shape|italic|Journal de mathématiques pures et
       appliquées>, 74(6):549\U578, 1995.<newblock>
 
-      <bibitem*|MDJ17><label|bib-maclaurin_autograd_2017>Douglas Maclaurin,
+      <bibitem*|MDJ17><label|bib-maclaurin_autograd_2014>Douglas Maclaurin,
       David Duvenaud<localize|, and >Matt Johnson. <newblock>Autograd:
       Efficient computation of derivatives of numpy code. <newblock>Harvard
-      Intelligent Probabilistic Systems Group, dec 2017.<newblock>
+      Intelligent Probabilistic Systems Group, nov 2014.<newblock>
 
       <bibitem*|MH94><label|bib-marsden_mathematical_1994>Jerrold<nbsp>E.<nbsp>Marsden<localize|
       and >Thomas<nbsp>J.<nbsp>R.<nbsp>Hughes.
