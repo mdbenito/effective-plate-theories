@@ -10687,8 +10687,8 @@
 
       <bibitem*|FL07><label|bib-fonseca_modern_2007>Irene Fonseca<localize|
       and >Giovanni Leoni. <newblock><with|font-shape|italic|Modern Methods
-      in the Calculus of Variations: L<rsup|p> Spaces>. <newblock>Springer
-      Monographs in Mathematics. Springer, 2007.<newblock>
+      in the Calculus of Variations: <math|L<rsup|p>> Spaces>.
+      <newblock>Springer Monographs in Mathematics. Springer, 2007.<newblock>
 
       <bibitem*|FP15><label|bib-falach_justification_2015>Lior Falach,
       Roberto Paroni<localize|, and >Paolo Podio-Guidugli. <newblock>A
