@@ -5012,8 +5012,6 @@
   vary greatly per unit area and it is likely that it is necessary in some
   form or another.
 
-  \;
-
   <\theorem>
     <label|th:implicit-function>Assume the domain <math|\<omega\>> fulfills
     Assumptions <reference|assumption:domain-S>. There exist open sets
@@ -5297,27 +5295,19 @@
   the orthogonal projection onto the space of symmetric gradients:
 
   <\lemma>
-    <label|lem:proj-q2-symgrad>Let <math|\<pi\>:L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-    be defined as
+    <label|lem:proj-q2-symgrad>The map <math|\<pi\>:L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    given by
 
     <\equation*>
-      \<pi\><around*|(|B|)>=<below|argmin|A\<in\>SG<rsub|u>>
+      \<pi\><around*|(|B|)>\<assign\><below|argmin|A\<in\>SG<rsub|u>>
       <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|B-A|)>=<below|argmin|A\<in\>SG<rsub|u>>
       <around*|\<langle\>|B-A|\<rangle\>><rsub|Q<rsub|2>>,
     </equation*>
 
-    where <math|SG<rsub|u>\<assign\><around*|{|<grs>u:u\<in\>X<rsub|u>|}>>.
-    Then:
-
-    <\enumerate>
-      <item><math|SG<rsub|u>> is a closed subspace of
-      <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>.
-
-      <item><math|\<pi\>> is a continuous projection onto <math|SG<rsub|u>>
-      and is orthogonal wrt. the scalar product
-      <math|<around*|\<langle\>|\<cdot\>,\<cdot\>|\<rangle\>><rsub|Q<rsub|2>>.>
-    </enumerate>
-
+    where <math|SG<rsub|u>\<assign\><around*|{|<grs>u:u\<in\>X<rsub|u>|}>>,
+    is well defined (the minimum is attained) and is a continuous projection
+    onto <math|SG<rsub|u>> and is orthogonal wrt. the scalar product
+    <math|<around*|\<langle\>|\<cdot\>,\<cdot\>|\<rangle\>><rsub|Q<rsub|2>>.>
     In particular
 
     <\equation*>
@@ -5327,103 +5317,21 @@
   </lemma>
 
   <\proof>
-    As above, we write <math|<around*|\<langle\>|A|\<rangle\>>=<around*|\<langle\>|A|\<rangle\>><rsub|Q<rsub|2>>=<around*|\<langle\>|A,A|\<rangle\>><rsub|Q<rsub|2>>=<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,A|]>>.
+    By Lemma <reference|lem:q2-scalar-product>,
+    <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    with <math|<around*|\<langle\>|A,B|\<rangle\>><rsub|Q<rsub|2>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,B|]>*\<mathd\>x<rprime|'>>
+    is a Hilbert space. By the projection theorem (see e.g.
+    <cite|alt_lineare_2012>), in order to prove the existence of a unique
+    continuous orthogonal projection onto <math|SG<rsub|u>>, it suffices to
+    prove that it is a closed subspace of <math|L<rsup|2>>, and then the
+    projection is characterised as in the statement.
 
-    <no-indent><em|1.> The linear map <math|<value|grs>:X<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-    is bounded below by Corollary <reference|cor:korn-poincare>. Therefore it
-    has an inverse over its range, <math|<value|grs><rsup|-1>:SG<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>,
-    which is bounded because <math|<around*|\<\|\|\>|<grs>
-    u|\<\|\|\>><rsub|0,2>\<geqslant\>c<rsub|0>*<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>=c<rsub|0>*<around*|\<\|\|\>|<value|grs><rsup|-1>
-    <value|grs> u|\<\|\|\>><rsub|1,2>> for every <math|u\<in\>X<rsub|u>> and
-    then <math|<around*|\<\|\|\>|<value|grs><rsup|-1>\<cdot\>|\<\|\|\>><rsub|\<cal-L\><around*|(|L<rsup|2><around*|(|\<omega\>|)>,X<rsub|u>|)>>\<leqslant\>c<rsub|0><rsup|-1>>.
-    Let now <math|<value|grs> u<rsub|n>\<in\>SG<rsub|u>> converge to some
-    <math|v> in <math|L<rsup|2>>. We have
-    <math|u<rsub|n>=<value|grs><rsup|-1> <value|grs>
-    u<rsub|n>\<rightarrow\><value|grs><rsup|-1> v=:u> by the continuity of
-    <math|<value|grs><rsup|-1>>, hence <math|v=<value|grs>
-    u\<in\>SG<rsub|u>>.
-
-    <no-indent><em|2.> Clearly <math|\<pi\><around*|(|B|)>\<in\>SG<rsub|u>>
-    for all <math|B\<in\>L<rsup|2>> and <math|\<pi\><around*|(|A|)>=A> for
-    all <math|A\<in\>SG<rsub|u>>, by the positivity of
-    <math|<around*|\<langle\>|\<cdot\>|\<rangle\>>>, so its range
-    <math|R<around*|(|\<pi\>|)>=SG<rsub|u>>. Then we immediately have
-
-    <\equation*>
-      \<pi\><rsup|2><around*|(|B|)>=<below|argmin|A\<in\>SG<rsub|u>>
-      <around*|\<langle\>|\<pi\><around*|(|B|)>-A|\<rangle\>>=\<pi\><around*|(|B|)>.
-    </equation*>
-
-    Furthermore
-
-    <\equation*>
-      ker<around*|(|\<pi\>|)>\<perp\>R<around*|(|\<pi\>|)>.
-    </equation*>
-
-    To see this recall first that for any projection <math|\<pi\>>, the range
-    <math|R<around*|(|I-\<pi\>|)>=ker<around*|(|\<pi\>|)>>. Now let
-    <math|B\<in\>L<rsup|2>> and <math|A\<in\>SG<rsub|u>> be arbitrary and let
-    <math|E=B-\<pi\><around*|(|B|)>\<in\>R<around*|(|I-\<pi\>|)>>. Then
-
-    <\equation*>
-      <around|\<langle\>|B-<wide*|<around*|(|\<pi\><around*|(|B|)>+<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|)>|\<wide-squnderbrace\>><rsub|=:
-      D>|\<rangle\>>=<around|\<langle\>|E-<frac|<around*|\<langle\>|E,A|\<rangle\>>|<around*|\<langle\>|A|\<rangle\>>>*A|\<rangle\>>=<around*|\<langle\>|E|\<rangle\>>-<frac|<around*|\<langle\>|E,A|\<rangle\>><rsup|2>|<around*|\<langle\>|A|\<rangle\>>>\<leqslant\><around*|\<langle\>|E|\<rangle\>>,
-    </equation*>
-
-    with equality only if <math|<around*|\<langle\>|E,A|\<rangle\>>=0>. But
-    <math|D\<in\>SG<rsub|u>> and <math|\<pi\><around*|(|B|)>> is the
-    minimiser of <math|<around*|\<langle\>|B-A|\<rangle\>>> over
-    <math|SG<rsub|u>>, meaning that we must indeed have
-
-    <equation-lab|<label|eq:lem:proj-q2-symgrad-1><around*|\<langle\>|E,A|\<rangle\>>=<around*|\<langle\>|B-\<pi\><around*|(|B|)>,A|\<rangle\>>=0<text|
-    for every >A\<in\>SG<rsub|u>,|\<maltese\>>
-
-    so we have <math|ker<around*|(|\<pi\>|)>\<subseteq\>R<around*|(|\<pi\>|)><rsup|\<perp\>>>.
-    Reciprocally, if <math|B\<in\>SG<rsub|u><rsup|\<perp\>>>, then
-    <math|<around*|\<langle\>|B-A|\<rangle\>>=<around*|\<langle\>|B|\<rangle\>>+<around*|\<langle\>|A|\<rangle\>>>
-    for all <math|A\<in\>SG<rsub|u>> and
-
-    <\equation*>
-      \<pi\><around*|(|B|)>=<below|argmin|A\<in\>SG<rsub|u>>
-      <around*|{|<around*|\<langle\>|B|\<rangle\>>+<around*|\<langle\>|A|\<rangle\>>|}>=0,
-    </equation*>
-
-    hence <math|ker<around*|(|\<pi\>|)>=R<around*|(|\<pi\>|)><rsup|\<perp\>>>,
-    a closed subspace, and <math|L<rsup|2>=ker<around*|(|\<pi\>|)>\<oplus\>R<around*|(|\<pi\>|)>>.
-    If <math|\<pi\>> is linear, then by the closed graph theorem it is
-    continuous, hence an orthogonal projection onto <math|SG<rsub|u>>.
-    Indeed, letting <math|B<rsub|n>\<rightarrow\>B> and
-    <math|\<pi\><around*|(|B<rsub|n>|)>\<rightarrow\>E> in <math|L<rsup|2>>,
-    we see on the one hand that <math|B<rsub|n>-\<pi\><around*|(|B<rsub|n>|)>=<around*|(|I-\<pi\>|)><around*|(|B<rsub|n>|)>\<rightarrow\>B-E\<in\>R<around*|(|I-\<pi\>|)>=ker<around*|(|\<pi\>|)>>
-    by the closedness of <math|ker <around*|(|\<pi\>|)>>. But on the other
-    hand <math|E\<in\>R<around*|(|\<pi\>|)>> by the closedness of
-    <math|R<around*|(|\<pi\>|)>>, hence we may apply <math|\<pi\>> to
-    <math|B-E> to obtain <math|0=\<pi\><around*|(|B-E|)>=\<pi\><around*|(|B|)>-\<pi\><around*|(|E|)>>,
-    for which reason <math|graph<around*|(|\<pi\>|)>> is closed and
-    <math|\<pi\>> continuous.
-
-    Finally, to check that <math|\<pi\>> is linear, take
-    <math|A\<in\>SG<rsub|u>,B,D\<in\>L<rsup|2>> and use
-    <eqref|eq:lem:proj-q2-symgrad-1> repeatedly to obtain
-    <math|<around*|\<langle\>|B+D-\<pi\><around*|(|B+D|)>,A|\<rangle\>>=0>,
-    <math|<around*|\<langle\>|B-\<pi\><around*|(|B|)>,A|\<rangle\>>=0> and
-    <math|<around*|\<langle\>|D-\<pi\><around*|(|D|)>,A|\<rangle\>>=0>.
-    Subtracting the last two expressions from the first we obtain
-    <math|<around*|\<langle\>|\<pi\><around*|(|B|)>+\<pi\><around*|(|D|)>-\<pi\><around*|(|B+D|)>,A|\<rangle\>>=0>,
-    in particular for <math|A=\<pi\><around*|(|B|)>+\<pi\><around*|(|D|)>-\<pi\><around*|(|B+D|)>\<in\>SG<rsub|u>>.
-    But then:
-
-    <\equation*>
-      \<pi\><around*|(|B|)>+\<pi\><around*|(|D|)>=\<pi\><around*|(|B+D|)>.
-    </equation*>
-
-    For the multiplication by scalars let <math|a\<in\>\<bbb-R\>> and use
-    <math|<around*|\<langle\>|B-\<pi\><around*|(|B|)>,A|\<rangle\>>=0>,
-    <math|<around*|\<langle\>|a*B-\<pi\><around*|(|a*B|)>,A|\<rangle\>>=0>
-    and <math|<around*|\<langle\>|<around*|(|1-a|)>*B-<around*|(|1-a|)>*\<pi\><around*|(|B|)>,A|\<rangle\>>=0>.
-    Adding the first two equations and subtracting the third yields
-    <math|<around*|\<langle\>|\<pi\><around*|(|a*B|)>-a*\<pi\><around*|(|B|)>,A|\<rangle\>>=0>
-    for every <math|A> and the proof is finished.
+    Now, the linear map <math|<value|grs>:X<rsub|u>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    is bounded below by Corollary <reference|cor:korn-poincare>, hence it is
+    injective and by the bounded inverse theorem it has a bounded linear
+    inverse over its range, <math|<value|grs><rsup|-1>:SG<rsub|u>\<rightarrow\>\<space\>X<rsub|u>>.
+    Consequently the set <math|SG<rsub|u>=<value|grs><rsup|-1><around*|(|X<rsub|u>|)>>
+    is closed because <math|X<rsub|u>> is.
   </proof>
 
   <subsection|Local minimisers are global>
@@ -10134,7 +10042,8 @@
 
     for all <math|\<theta\>\<in\>\<Theta\><rsub|0>>. If
     <math|\<Theta\><rsub|0>> is sufficiently small, then <math|\<phi\>> is
-    uniquely determined, and is also of class <math|C<rsup|p>>.
+    uniquely determined, and is also of class <math|C<rsup|p>>.<todo|Fix this
+    to match >
   </theorem>
 
   <subsection|A few computations>
@@ -10477,7 +10386,7 @@
   they appear).
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|68>
+    <\bib-list|69>
       <bibitem*|ABH+15><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
       Jan Blechta, Johan Hake, August Johansson, Benjamin Kehlet, Anders
       Logg, Chris Richardson, Johannes Ring,
@@ -10519,6 +10428,11 @@
       mathematics. Academic Press, Department of Mathematics, The University
       of British Columbia Vancouver, Canada, 2nd<localize| edition>,
       2003.<newblock>
+
+      <bibitem*|Alt12><label|bib-alt_lineare_2012>Hans<nbsp>Wilhelm Alt.
+      <newblock><with|font-shape|italic|Lineare Funktionalanalysis>.
+      <newblock>Springer, 6th<localize| edition>, 2012. <newblock>DOI
+      10.1007/978-3-642-22261-0.<newblock>
 
       <bibitem*|AMZ02><label|bib-arnold_range_2002>Douglas<nbsp>N.<nbsp>Arnold,
       Alexandre<nbsp>L.<nbsp>Madureira<localize|, and >Sheng Zhang.
