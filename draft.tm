@@ -4825,7 +4825,8 @@
   and uniqueness is a consequence of the arguments in Remark
   <reference|rem:xu-xv-spaces-energy-same>.
 
-  <subsection|Existence and uniqueness for <math|\<theta\>\<ll\>1>>
+  <subsection|Existence and uniqueness for
+  <math|\<theta\>\<ll\>1>><label|sec:existence-uniqueness-minimisers-small-theta>
 
   <\notation*>
     In this section, the parameter <math|\<theta\>> will be explicitly
@@ -4871,8 +4872,9 @@
   </equation*>
 
   with <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>> such that
-  <math|<big|int>v<rsub|0>=0> and <math|<big|int>\<nabla\>v<rsub|0>=0>.
-  Because of this the equation
+  <math|<big|int><rsub|\<omega\>>v<rsub|0>=0> and
+  <math|<big|int><rsub|\<omega\>>\<nabla\>v<rsub|0>=0>. Because of this the
+  equation
 
   <\equation*>
     D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
@@ -5014,30 +5016,29 @@
 
   <\theorem>
     <label|th:implicit-function>Assume the domain <math|\<omega\>> fulfills
-    Assumptions <reference|assumption:domain-S>. There exists a uniquely
-    determined map <math|\<phi\>:\<Theta\>\<rightarrow\>U\<times\>V> with
-    <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>\<subset\>\<bbb-R\>>,
-    \ <math|\<varepsilon\>\<gtr\>0>, open sets
-    <math|U\<times\>V\<subset\>X<rsub|u>\<times\>X<rsub|v>> and
-    <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
+    Assumptions <reference|assumption:domain-S>. There exist open sets
+    <math|W,\<Theta\>> in <math|X=X<rsub|u>\<times\>X<rsub|v>> and
+    <math|\<bbb-R\>> respectively, with <math|<around*|[|0,\<varepsilon\>|)>\<subset\>\<Theta\>>,
+    \ <math|\<varepsilon\>\<gtr\>0>, a point
+    <math|w<rsub|0>=<around*|(|u<rsub|0>,v<rsub|0>|)>\<in\>W> and a uniquely
+    determined <math|C<rsup|1>> map <math|\<phi\>:\<Theta\>\<rightarrow\>W>
+    such that <math|\<phi\><around*|(|0|)>=w<rsub|0>> and
 
     <\equation*>
       D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|\<phi\><around*|(|\<theta\>|)>;\<theta\>|)>=0<text|
-      for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>
+      for every >\<theta\>\<in\><around*|[|0,\<varepsilon\>|)>.
     </equation*>
 
-    and <todo|<math|\<phi\>\<in\>C<rsup|\<ldots\>><around*|(|U\<times\>V\<times\>\<Theta\>|)>>>.
-    Reciprocally, if <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v;\<theta\>|)>=0<text|
-    for every ><around*|(|u,v,\<theta\>|)>\<in\>U\<times\>V\<times\><around*|[|0,\<varepsilon\>|)>>,
-    then <math|<around*|(|u,v|)>=\<phi\><around*|(|\<theta\>|)>> in this set.
+    Reciprocally, for all <math|w\<in\>W>,
+    <math|D\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w;\<theta\>|)>=0>
+    iff <math|w=\<phi\><around*|(|\<theta\>|)>>.
   </theorem>
 
   <\proof>
     We first define a new set of equations to solve, then show that the
     second derivative of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
     is one to one and then the conclusion is exactly that of the implicit
-    function theorem, <todo|Theorem <inactive|<reference|>>>. For brevity we
-    write
+    function theorem, Theorem <reference|thm:IFT>. For brevity we write
 
     <\equation*>
       <around*|\<langle\>|F,G|\<rangle\>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|F,G|]><text|
@@ -5138,9 +5139,13 @@
       </equation*>
 
       where <math|\<pi\>> is the orthogonal projection defined in Lemma
-      <reference|lem:proj-q2-symgrad>. We have then
-      <math|f<around*|(|u<rsub|0>,v<rsub|0>;0|)>=0> in
-      <math|\<cal-L\><around*|(|X,\<bbb-R\>|)>>.
+      <reference|lem:proj-q2-symgrad>. We have then a point
+      <math|w<rsub|0>=<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
+
+      <\equation*>
+        f<around*|(|u<rsub|0>,v<rsub|0>;0|)>=0<text| in
+        >\<cal-L\><around*|(|X,\<bbb-R\>|)>.
+      </equation*>
 
       Finally, we compute <math|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
       f<around*|(|u+\<varepsilon\>*\<varphi\><rsub|2>,v+\<varepsilon\>*\<psi\><rsub|2>;0|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>
@@ -10035,6 +10040,9 @@
     because <math|<around*|\<\|\|\>|f|\<\|\|\>>\<leqslant\>1>.
   </proof>
 
+  The following Lemma relates the directional derivative to the differential
+  map in the sense of Fréchet.
+
   <\lemma>
     <label|lem:gï¿½teaux-frï¿½chet>Let <math|F:X\<rightarrow\>Y> be
     continuously Gâteaux differentiable in an open set <math|U\<subset\>X>.
@@ -10092,6 +10100,43 @@
   <\proof>
     <todo|do this>.
   </proof>
+
+  Finally, we state the classical Implicit Function Theorem, which plays a
+  fundamental role in Section <reference|sec:existence-uniqueness-minimisers-small-theta>.
+  For a proof see e.g. <cite-detail|lang_analysis_1969|p. 125>.
+
+  <\theorem>
+    <dueto|Implicit Function Theorem><label|thm:IFT>Let <math|X,Y,Z> be
+    Banach spaces and let <math|W\<subset\>X,\<Theta\>\<subset\>Z> be open
+    sets. Let
+
+    <\equation*>
+      f:W\<times\>\<Theta\>\<rightarrow\>Y
+    </equation*>
+
+    be a <math|C<rsup|p>> map and assume there is a point
+    <math|<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>\<in\>W\<times\>\<Theta\>>
+    such that the partial derivative (in the sense of Fréchet)
+
+    <\equation*>
+      \<partial\><rsub|w> f<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>:W\<rightarrow\>Y
+    </equation*>
+
+    is an isomorphism and <math|f<around*|(|w<rsub|0>,\<theta\><rsub|0>|)>=0>.
+
+    Then there exists a continuous map <math|\<phi\>:\<Theta\><rsub|0>\<rightarrow\>W>
+    defined on an open neighbourhood <math|\<Theta\><rsub|0>> of
+    <math|\<theta\><rsub|0>> such that <math|\<phi\><around*|(|\<theta\><rsub|0>|)>=w<rsub|0>>
+    and such that
+
+    <\equation*>
+      f<around*|(|\<phi\><around*|(|\<theta\>|)>,\<theta\>|)>=0
+    </equation*>
+
+    for all <math|\<theta\>\<in\>\<Theta\><rsub|0>>. If
+    <math|\<Theta\><rsub|0>> is sufficiently small, then <math|\<phi\>> is
+    uniquely determined, and is also of class <math|C<rsup|p>>.
+  </theorem>
 
   <subsection|A few computations>
 
