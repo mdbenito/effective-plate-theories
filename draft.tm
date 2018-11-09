@@ -3622,7 +3622,7 @@
       u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-t*\<nabla\><rsup|2>
       v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<grs>
       g+\<alpha\>*\<nabla\><rsup|2> v-t*\<nabla\><rsup|2>
-      v<around*|\<nobracket\>|+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>>>>>
+      v<around*|\<nobracket\>|+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>.>>>>
     </eqnarray*>
 
     Now subtract and add <math|A<rsub|min>> inside <math|Q<rsub|2>> and use
@@ -3631,20 +3631,12 @@
 
     <\eqnarray*>
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|2em><application-space|2em><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
-      g+\<alpha\>*\<nabla\><rsup|2>v-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>|<cell|\<leqslant\>>|<cell|>>|<row|<cell|<application-space|2em><application-space|2em>>|<cell|\<leqslant\>>|<cell|<around*|(|1+<sqrt|\<delta\>>|)>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|+<around*|(|1+<tfrac|1|4*<sqrt|\<delta\>>>|)>*<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
+      g+\<alpha\>*\<nabla\><rsup|2>v-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>|<cell|\<leqslant\>>|<cell|>>|<row|<cell|<application-space|2em><application-space|2em>>|<cell|\<leqslant\>>|<cell|<around*|(|1+<sqrt|\<delta\>>|)>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|+<frac|1|4*<sqrt|\<delta\>>>*<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|)>*\<mathd\>t|\<wide-squnderbrace\>><rsub|\<lesssim\><around*|\<\|\|\>|<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
     </eqnarray*>
 
-    We plug this in and apply dominated convergence:<\footnote>
-      Recall that <math|Q<rsub|2><around*|(|x<rsub|3>,A|)>\<lesssim\><around*|\||A|\|><rsup|2>>
-      because <math|Q<rsub|3>\<in\>L<rsup|\<infty\>>> (Assumption
-      <reference|main-assumptions>.<reference|assumption:Q3-ess-bounded>).
-      Since <math|\<alpha\>,g> are bounded in <math|W<rsup|2,2>> and
-      <math|B<rsup|h>\<rightarrow\>B> in <math|L<rsup|\<infty\>>>, all
-      arguments of <math|Q<rsub|2>> are uniformly bounded, the domain is
-      bounded and we can apply dominated convergence.
-    </footnote>\ 
+    We plug this in and obtain:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|\<leqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
@@ -3652,7 +3644,8 @@
       v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
     </eqnarray*>
 
-    The proof is concluded by letting <math|\<delta\>\<rightarrow\>0>.
+    The proof is concluded by letting <math|\<delta\>\<rightarrow\>0> and
+    passing to a diagonal sequence.
   </proof>
 
   We finish the proof of Theorem <reference|thm:gamma-interpolating> with the
@@ -3675,11 +3668,14 @@
   </theorem>
 
   <\proof>
-    Observe first that <math|<around*|(|\<nabla\>v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    is bounded in the <math|W<rsup|2,2>> norm so we know as before that
-    <math|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>\<leqslant\>C>
-    by the Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>.
-    Therefore we have:
+    We may assume that <math|sup<rsub|\<theta\>\<gtr\>0>
+    \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C>.
+    Then by Theorem <reference|thm:compactness-interpolating>
+    <math|<around*|(|\<nabla\>v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    is bounded in <math|W<rsup|1,2>> and by the Sobolev embedding
+    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> we have as before
+    <math|<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,4><rsup|2>\<leqslant\>C>.
+    Consequently
 
     <\equation*>
       <sqrt|\<theta\>>*A<rsub|\<theta\>>=<sqrt|\<theta\>|>*<grs>
@@ -3717,21 +3713,21 @@
     </equation*>
 
     Clearly <math|P<rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<equiv\><around*|(|u,v|)>>
-    and
+    and, using again <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>,
 
     <\equation*>
       \<theta\><rsup|1/2>*<around*|(|<grs>
       u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>=<grs>
       u+<tfrac|1|2>*\<theta\><rsup|1/2>*\<nabla\>v\<otimes\>\<nabla\>v
       <below|\<longrightarrow\>|\<theta\>\<downarrow\>0> <grs> u
-      <text|<space|1em>a.e.>
+      <text|<space|1em>in >L<rsup|2>.
     </equation*>
 
-    Consequently, by dominated convergence
+    Consequently:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*<around|(|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-t*\<nabla\><rsup|2>
+      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-x<rsub|3>*\<nabla\><rsup|2>
       v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<below|\<longrightarrow\>|\<theta\>\<downarrow\>0>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
       u-x<rsub|3>*\<nabla\><rsup|2> v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<above|=|>>|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>,>>>>
     </eqnarray*>
@@ -3747,7 +3743,7 @@
   particular, for the case <math|\<alpha\>\<in\><around*|(|2,3|)>> we obtain
   a result proving that <math|W<rsup|2,2>> maps with singular Hessian can be
   approximated by smooth functions with the same property. In order to apply
-  the results of <cite|schmidt_plate_2007> we restrict ourselves to
+  the results of <cite|schmidt_plate_2007> we may restrict ourselves to
   isometries which partition <math|\<omega\>> into finitely many so-called
   <em|bodies> and <em|arms>.<\footnote>
     See Definition <reference|def:bodies-arms>.
@@ -3853,21 +3849,21 @@
 
   <\remark>
     In <cite-detail|friesecke_hierarchy_2006|Theorem 7>, maps
-    <math|u\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>> with
-    <math|det \<nabla\>u\<gtr\>0> such that
-    <math|\<nabla\><rsup|\<top\>>u*\<nabla\>u+\<nabla\>v\<otimes\>\<nabla\>v=I>
+    <math|y<rprime|'>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    with <math|det \<nabla\>y<rprime|'>\<gtr\>0> such that
+    <math|\<nabla\><rsup|\<top\>>y<rprime|'>*\<nabla\>y<rprime|'>+\<nabla\>v\<otimes\>\<nabla\>v=I>
     are built from maps <math|v\<in\>W<rsub|s\<nospace\>h><rsup|2,2><around*|(|\<omega\>|)>>
     under the condition that <math|<around*|\<\|\|\>|\<nabla\>v|\<\|\|\>><rsub|\<infty\>>\<less\>1>.
     This additional requirement for the existence of the isometries
-    <math|y=<around*|(|id+u,v|)>> is necessary and is the reason for the
-    factor <math|\<eta\>> in the definition of <math|\<cal-V\><rsub|0>>
+    <math|y=<around*|(|y<rprime|'>,v|)>> is necessary and is the reason for
+    the factor <math|\<eta\>> in the definition of <math|\<cal-V\><rsub|0>>
     (since we want to approximate any <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h>>
     with arbitrarily large gradient). Indeed if we require <math|det
-    \<nabla\>u\<gtr\>0> then
+    \<nabla\>y<rprime|'>\<gtr\>0> then
 
     <\equation*>
-      0\<less\>det<rsup|2> \<nabla\>u=det
-      <around*|(|\<nabla\><rsup|\<top\>>u*\<nabla\>u|)>=det
+      0\<less\>det<rsup|2> \<nabla\>y<rprime|'>=det
+      <around*|(|\<nabla\><rsup|\<top\>>y<rprime|'>*\<nabla\>y<rprime|'>|)>=det
       <around*|(|I-\<nabla\>v\<otimes\>\<nabla\>v|)>=1-<around*|\||\<nabla\>v|\|><rsup|2>,
     </equation*>
 
