@@ -5291,8 +5291,10 @@
     </step>
   </proof>
 
-  Of the two pieces missing in the proof above, the first was constructing
-  the orthogonal projection onto the space of symmetric gradients:
+  There were two pieces missing in the proof above: one is a Korn-Poincaré
+  type inequality, which we leave for Appendix
+  <reference|sec:geometric-rigidity-korn>, and the other was the definition
+  of the orthogonal projection onto the space of symmetric gradients:
 
   <\lemma>
     <label|lem:proj-q2-symgrad>The map <math|\<pi\>:L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>\<rightarrow\>L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
@@ -5317,7 +5319,7 @@
   </lemma>
 
   <\proof>
-    By Lemma <reference|lem:q2-scalar-product>,
+    <todo|check / remove>By Lemma <reference|lem:q2-scalar-product>,
     <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     with <math|<around*|\<langle\>|A,B|\<rangle\>><rsub|Q<rsub|2>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,B|]>*\<mathd\>x<rprime|'>>
     is a Hilbert space. By the projection theorem (see e.g.
@@ -5351,7 +5353,7 @@
   derivative. We set
 
   <\equation*>
-    <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<tfrac|u|\<theta\>>,v|)>
+    <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|u|~>,<wide|v|~>|)>\<assign\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<tfrac|<wide|u|~>|\<theta\>>,<wide|v|~>|)>
   </equation*>
 
   and then <math|<around*|(|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>|)>>
@@ -5362,9 +5364,9 @@
   a minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, then
   <math|<wide|u|~><rsub|\<theta\>>=\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>>
   and <math|<wide|v|~><rsub|\<theta\>>=v<rsub|\<theta\>>> minimise
-  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>. For the
-  specific case of <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the new
-  minimiser for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>. In
+  particular, for <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the
+  minimiser for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>:
 
   <\equation>
     <label|eq:minimizer-rescaled-shifted-I><wide|w|~><rsub|0>\<assign\><around*|(|<wide|u|~><rsub|0>,<wide|v|~><rsub|0>|)>=<around*|(|0,v<rsub|0>|)>.
@@ -5391,10 +5393,11 @@
     minimiser and finally that of those far away. We will need the first two
     derivatives of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
     (see Appendix <reference|sec:derivatives-galore> for detailed, analogous
-    computations):
+    computations).
 
-    By the chain rule, <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
-    and:
+    For the first differential we apply the chain rule to obtain
+    <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
+    and substitute:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|D\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)><around*|[|\<varphi\>,\<psi\>|]>>|<cell|=>|<cell|<around|\<langle\>|<value|grs>
@@ -5406,7 +5409,8 @@
       v-I,\<nabla\><rsup|2> \<psi\>|\<rangle\>>.>>>>
     </eqnarray*>
 
-    For the second differential we compute
+    For the second differential we can compute (Lemma
+    <reference|lem:gï¿½teaux-frï¿½chet-second>):
 
     <\eqnarray*>
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em><frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
@@ -5414,30 +5418,32 @@
       \<varphi\><rsub|2>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>,<value|grs>
       \<varphi\><rsub|1>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+<around*|\<langle\>|<grs>
       \<varphi\><rsub|2>+\<theta\>*<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>,|\<nobracket\>><around*|\<nobracket\>|<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\><rsub|1>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+\<theta\>*<around|\<langle\>|<grs>
-      u<rsub|0>+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>\<psi\><rsub|2>\<otimes\>\<nabla\>\<psi\><rsub|1>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|2>,\<nabla\><rsup|2>
+      u<rsub|0>+<tfrac|1|\<theta\>>*<grs>
+      u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>\<psi\><rsub|2>\<otimes\>\<nabla\>\<psi\><rsub|1>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|2>,\<nabla\><rsup|2>
       \<psi\><rsub|1>|\<rangle\>>.>>>>
     </eqnarray*>
 
     <\step|<math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>
     is positive definite for <math|\<theta\>\<gtr\>0> small enough>
       Observe first that it is enough to prove the statement for arguments
-      <math|\<Phi\>\<assign\><around*|(|\<varphi\>,\<psi\>|)>> such that
+      <math|<around*|(|\<varphi\>,\<psi\>|)>> such that
       <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|1,2>=1> and
       <math|<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2,2>=1>, i.e. we want to
       show that there exists some <math|c<rsub|0>\<gtr\>0> such that
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>\<geqslant\>c<rsub|0>,
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>\<geqslant\>c<rsub|0>,
       </equation*>
 
-      for all <math|\<theta\>> in some interval and all <math|\<Phi\>> of the
-      given form. For general <math|\<Phi\>\<in\>X> the result follows by
-      linearity. For brevity, we will sometimes write
+      for all <math|\<theta\>> in some interval and all
+      <math|<around*|(|\<varphi\>,\<psi\>|)>> of the given form. For general
+      tuples <math|<around*|(|\<varphi\>,\<psi\>|)>\<in\>X> the result
+      follows by linearity. For brevity, we will sometimes write
       <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>>.
       We start proving the preceding estimate by evaluating:
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|\<Phi\>,\<Phi\>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<tfrac|1|\<theta\>>*<around*|\<langle\>|<grs>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<tfrac|1|\<theta\>>*<around*|\<langle\>|<grs>
         \<varphi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|a|)>>+<wide*|2*<around*|\<langle\>|<value|grs>
         \<varphi\>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|b|)>>+<wide*|\<theta\>*<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|c|)>><space|1em>>>|<row|<cell|>|<cell|>|<cell|<space|1em><wide*|+\<theta\>*<around|\<langle\>|<value|grs>
         u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>,\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|d|)>>+<wide*|<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
@@ -5447,7 +5453,9 @@
       The first and last terms can be estimated using Corollary
       <reference|cor:korn-poincare>, the bounds <eqref|eq:bounds-Q2> for
       <math|Q<rsub|2>> and Poincaré's inequality
-      <eqref|eq:Poincarï¿½-convex>:
+      <eqref|eq:Poincarï¿½-convex>: <todo|careful, we have
+      <math|<value|grs>>. Is <math|K> truly
+      <math|<frac|\<pi\><rsup|2>|d<rsup|2>>>?>
 
       <\equation*>
         <around*|(|a|)>\<geqslant\><frac|m|\<theta\>>*<around*|\<\|\|\>|<value|grs>
@@ -5456,10 +5464,10 @@
 
       <\equation*>
         <around*|(|e|)>\<geqslant\><frac|m|12>*<around*|\<\|\|\>|\<nabla\><rsup|2>
-        \<psi\>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\><frac|m|12>*C<rsub|1>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>\<gtr\><frac|m|12>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>,
+        \<psi\>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\><frac|m|12>*C<rsup|-1><rsub|1>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>\<gtr\><frac|m|15>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>,
       </equation*>
 
-      where <math|C<rsub|1>=1+d<rsup|2>/\<mathpi\><rsup|2>+d<rsup|4>/\<mathpi\><rsup|4>\<gtr\>1>.
+      where <math|C<rsub|1>=1+d<rsup|2>/\<mathpi\><rsup|2>+d<rsup|4>/\<mathpi\><rsup|4>\<less\>5/4>.
       Using the following computation:
 
       <\eqnarray*>
@@ -5504,9 +5512,8 @@
         <tformat|<table|<row|<cell|<around*|(|d|)>>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*<around*|(|<around*|\<langle\>|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>|\<rangle\>>+<around*|\<langle\>|\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*M*<around*|(|<around*|\<\|\|\>|x|\<\|\|\>><rsup|4><rsub|0,4>+<around*|\<\|\|\>|\<nabla\>\<psi\>|\<\|\|\>><rsup|4><rsub|0,4>|)>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|-<frac|\<theta\>|4>*M*<around*|(|d<rsup|4>+C<rsub|s>*<around*|\<\|\|\>|\<nabla\><rsup|2>*\<psi\>|\<\|\|\>><rsup|4><rsub|0,2>|)>>>>>
       </eqnarray*>
 
-      Because we assumed <math|<around*|\<\|\|\>|\<nabla\><rsup|2>
-      \<psi\>|\<\|\|\>><rsub|0>\<leqslant\>1>, bringing the previous
-      computations together we have:
+      Because we assumed <math|<around*|\<\|\|\>|\<nabla\><rsup|2>\<psi\>|\<\|\|\>><rsub|0>\<leqslant\>1>,
+      bringing the previous computations together we have:
 
       <\equation*>
         D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\><wide*|<around*|(|<frac|m|\<theta\>>-M|)>|\<wide-squnderbrace\>><rsub|<around*|(|1|)>>*K+<wide*|<frac|m|12>-M*<frac|d<rsup|4>|\<mathpi\><rsup|2>>|\<wide-squnderbrace\>><rsub|<around*|(|2|)>>-<frac|\<theta\>|4>*M*<around*|(|d<rsup|4>+C<rsub|s>|)>.
@@ -9989,13 +9996,13 @@
   </eqnarray*>
 
   If the limits exist, this defines for each <math|w\<in\>U> a map
-  <math|d<rsup|2>\<space\>F<around*|(|w|)>:X\<times\>X\<rightarrow\>Y>, which
+  <math|d<rsup|2>F<around*|(|w|)>:X\<times\>X\<rightarrow\>Y>, which
   obviously cannot be equal to the map <math|\<delta\><rsup|2>
   F<around*|(|w;\<eta\>|)>:X\<rightarrow\>Y>. We have however the following:
 
   <\lemma>
     <label|lem:gï¿½teaux-frï¿½chet-second>Let <math|F:X\<rightarrow\>Y> be
-    continuously Gâteaux differentiable in <math|U\<subset\>X> open and
+    twice continuously Gâteaux differentiable in <math|U\<subset\>X> open and
     assume that for each <math|w\<in\>U>, the map
     <math|d<rsup|2>\<nospace\>F<around*|(|w|)>> is a continuous bilinear
     form. If in addition the map <math|w\<mapsto\>d<rsup|2>\<nospace\>F<around*|(|w|)>>
