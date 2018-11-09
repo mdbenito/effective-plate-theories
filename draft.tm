@@ -3266,11 +3266,15 @@
   </definition>
 
   Additionally, from now on <em|we assume that <math|\<omega\>> is symmetric>
-  (i.e. <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>). This
-  condition is inessential but simplifies some of the computations by
-  removing the need to shift functions. Finally, for the limit
-  <math|\<theta\>\<rightarrow\>\<infty\>> we recall the definition of the
-  space of maps with singular Hessian
+  (i.e. <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>).<\footnote>
+    Actually, we only need the barycenter to be the origin so that
+    <math|<big|int><rsub|\<omega\>>x<rprime|'>*\<mathd\>x<rprime|'>=0>, but
+    for consistency with Section <reference|sec:existence-uniqueness-minimisers-small-theta>
+    we require symmetry.
+  </footnote> This condition is inessential but simplifies some of the
+  computations by removing the need to shift functions. Finally, for the
+  limit <math|\<theta\>\<rightarrow\>\<infty\>> we recall the definition of
+  the space of maps with singular Hessian
 
   <\equation*>
     W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
@@ -3341,9 +3345,9 @@
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
       then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
       is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-      the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h>>.
+      the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
       Additionally <math|u<rsub|\<theta\>>> is weakly precompact in
-      <math|W<rsup|1,2><around*|(|\<omega\>|)>>.
+      <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
 
       <item>If <math|\<theta\>\<downarrow\>0> and
       <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
@@ -3373,7 +3377,7 @@
     inequality. In the upper half:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|C>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|\|><rsup|2>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>><around*|\||2*<big|int><rsub|0><rsup|<frac*|1|2>><sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>*\<mathd\>x<rsub|3>|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>+c|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2><rsup|2>-c<rsup|2>*<around*|\||\<omega\>|\|>.>>>>
+      <tformat|<table|<row|<cell|C>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>>2*<big|int><rsub|0><rsup|<frac*|1|2>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|\|><rsup|2>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<omega\>><around*|\||2*<big|int><rsub|0><rsup|<frac*|1|2>><sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>v<rsub|\<theta\>>+<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>*\<mathd\>x<rsub|3>|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|\<omega\>><around*|\||<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>+c|\|><rsup|2>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>-<tfrac|1|4>*\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2><rsup|2>-c<rsup|2>*<around*|\||\<omega\>|\|>.>>>>
     </eqnarray*>
 
     An analogous computation for the lower half of the interval results in
@@ -3388,37 +3392,19 @@
       <label|eq:thm:compactness-interpolating-1><around*|\<\|\|\>|<sqrt|\<theta\>>*A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C<text|<space|1em>and<space|1em>><around*|\<\|\|\>|\<nabla\><rsup|2>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C.
     </equation>
 
-    Two applications of Poincaré's inequality to the second bound above now
-    yield:
+    Two applications of Poincaré's inequality to the second bound yield:
 
     <\equation*>
       <around*|\<\|\|\>|v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<leqslant\>C<text|
       for all >\<theta\>\<gtr\>0.
     </equation*>
 
-    Therefore a subsequence <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in
-    <math|W<rsup|2,2><around*|(|\<omega\>|)>>. Since <math|X<rsub|v>> is
-    convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. By a diagonal
-    sequence argument we can find smooth functions
-    <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> such that
-    <math|<around*|\<\|\|\>|<wide|v|~><rsub|\<theta\>>-v<rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0>
-    and <math|<around*|\<\|\|\>|<wide|u|~><rsub|\<theta\>>-u<rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0>
-    as <math|\<theta\>\<rightarrow\>\<infty\>>. With Lemma
-    <reference|lem:nonlinear-membrane-strain-convergence> we have
-    <math|<around*|\<\|\|\>|<wide|A|~><rsub|\<theta\>>-A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<rightarrow\>0>
-    and we can apply <eqref|eq:thm:compactness-interpolating-1>, then Lemma
-    <reference|lem:vanishing-strain-isometry> to
-    <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> to conclude
-    <math|det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>0>
-    in the sense of distributions. But Lemma
-    <reference|lem:convergence-in-distribution-of-det> implies that <math|det
-    \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>\<rightharpoonup\>det
-    \<nabla\><rsup|2>v> in <math|\<cal-D\><rprime|'>> as well, so by
-    uniqueness <math|det \<nabla\><rsup|2>v=0> a.e. and
-    <math|v\<in\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h>>.
-
-    Now consider <eqref|eq:thm:compactness-interpolating-1> again and observe
-    that with the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
+    Therefore a subsequence (not relabeled)
+    <math|v<rsub|\<theta\>>\<rightharpoonup\>v> for some
+    <math|v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>. Since <math|X<rsub|v>>
+    is convex, it is weakly closed and <math|v\<in\>X<rsub|v>>. Now consider
+    <eqref|eq:thm:compactness-interpolating-1> again and observe that with
+    the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>|)>>
     we know that
 
     <\equation*>
@@ -3430,10 +3416,25 @@
     <equation-lab|<label|eq:thm:compactness-interpolating-2><around*|\<\|\|\>|<sqrt|\<theta\>>*<grs>
     u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<leqslant\>C+C*<sqrt|\<theta\>>,|\<dagger\>>
 
-    hence, by Korn-Poincaré (Corollary <reference|cor:korn-poincare>),
-    <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>> is bounded
-    in <math|W<rsup|1,2>> when <math|\<theta\>\<rightarrow\>\<infty\>>. This
-    concludes the proof of the first statement.
+    so, by Korn-Poincaré (Corollary <reference|cor:korn-poincare>), the
+    sequence <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    is bounded in <math|W<rsup|1,2>> when
+    <math|\<theta\>\<rightarrow\>\<infty\>> and there exists a subsequence
+    (not relabeled) <math|u<rsub|\<theta\>>\<rightharpoonup\>u> for some
+    <math|u\<in\>X<rsub|u>> (again by convexity of <math|X<rsub|u>>). By
+    Lemma <reference|lem:nonlinear-membrane-strain-convergence> below we have
+    <math|\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>\<rightarrow\>\<nabla\>v\<otimes\>\<nabla\>v>
+    in <math|L<rsup|2>>, so from <eqref|eq:thm:compactness-interpolating-1>
+    and lower semicontinuity of the norm we deduce
+
+    <\equation*>
+      <around*|\<\|\|\>|<grs> u+<tfrac|1|2>\<nabla\>v\<otimes\>\<nabla\>v|\<\|\|\>><rsub|0,2>\<leqslant\><below|linf|\<theta\>\<rightarrow\>\<infty\>>
+      <around*|\<\|\|\>|A<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>=0.
+    </equation*>
+
+    By <cite-detail|friesecke_hierarchy_2006|Proposition 9>
+    <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>> and
+    this concludes the proof of the first statement.
 
     For the second statement we take <math|\<theta\>\<downarrow\>0>. It only
     remains to prove precompactness for <math|u<rsub|\<theta\>>> since the
@@ -3501,143 +3502,22 @@
 
     <\equation*>
       <below|linf|\<theta\>\<uparrow\>\<infty\>>
-      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>,
+      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<less\>\<infty\>.
     </equation*>
 
-    then there exists some subsequence (not relabelled) such that
+    But then there exists some subsequence (not relabelled) such that
 
     <\equation*>
-      sup<rsub|\<theta\>\<gtr\>0> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
+      sup<rsub|\<theta\>\<gtr\>0> \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C,
     </equation*>
 
-    By Theorem <reference|thm:compactness-interpolating> this subsequence is
-    bounded in <math|X<rsub|u>\<times\>X<rsub|v>> and we may choose
-    <math|<wide|u|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>,<wide|v|~><rsub|\<theta\>>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
-    such that
-
-    <\equation*>
-      <around*|\<\|\|\>|v<rsub|\<theta\>>-<wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|2,2>\<rightarrow\>0<text|
-      and ><around*|\<\|\|\>|u<rsub|\<theta\>>-<wide|u|~><rsub|\<theta\>>|\<\|\|\>><rsub|1,2>\<rightarrow\>0<text|
-      as >\<theta\>\<rightarrow\>\<infty\>.
-    </equation*>
-
-    Then:
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|<grs>
-      <wide|u|~><rsub|\<theta\>>+<tfrac|1|2>*\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|<grs>
-      <wide|u|~><rsub|\<theta\>>-<grs> u<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<tfrac|1|2>*<around*|\<\|\|\>|\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>-\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>,>>>>
-    </eqnarray*>
-
-    and Lemma <reference|lem:nonlinear-membrane-strain-convergence> below and
-    estimate <eqref|eq:thm:compactness-interpolating-1>,
-    <math|<around|\<\|\|\>|<grs> u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<lesssim\>\<theta\><rsup|<frac*|-1|2>>>,
-    yield the convergence:
-
-    <\equation>
-      <label|eq:convergence-vk-li:1><around*|\<\|\|\>|<grs>
-      <wide|u|~><rsub|\<theta\>>+<tfrac|1|2>*\<nabla\><wide|v|~><rsub|\<theta\>>\<otimes\>\<nabla\><wide|v|~><rsub|\<theta\>>|\<\|\|\>><rsub|0,2>\<longrightarrow\>0<text|
-      as >\<theta\>\<rightarrow\>+\<infty\>,
-    </equation>
-
-    Because <math|<wide|u|~><rsub|\<theta\>>,<wide|v|~><rsub|\<theta\>>> are
-    smooth, we can use <eqref|eq:convergence-vk-li:1> to apply Lemma
-    <reference|lem:vanishing-strain-isometry> and obtain
-
-    <\equation*>
-      det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>><above|\<longrightarrow\>|\<cal-D\><rprime|'>>0.
-    </equation*>
-
-    But Lemma <reference|lem:convergence-in-distribution-of-det>
-    provides<\footnote>
-      In fact, the strong <math|L<rsup|2>> convergence
-      <math|\<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>-\<nabla\><rsup|2>v<rsub|\<theta\>>\<rightarrow\>0>
-      implies convergence in <math|L<rsup|1>> of the determinants, hence in
-      <math|\<cal-D\><rprime|'>> so the Lemma is not necessary here.
-    </footnote>
-
-    <\equation*>
-      det \<nabla\><rsup|2><wide|v|~><rsub|\<theta\>>
-      <above|\<longrightarrow\>|\<cal-D\><rprime|'>> det \<nabla\><rsup|2>v,
-    </equation*>
-
-    leading to the contradiction <math|det \<nabla\><rsup|2>v=0> and the
-    proof is complete.
+    and by Theorem <reference|thm:compactness-interpolating>
+    <math|v\<in\>X<rsub|v><rsup|0>> in contradiction to the assumption.
   </proof>
 
   <\lemma>
-    <label|lem:vanishing-strain-isometry>Let
-    <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    be a sequence of three times differentiable functions over
-    <math|\<omega\>> such that
-
-    <\equation*>
-      <grs> u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>
-      <below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>> 0<text| in
-      >L<rsup|2><around*|(|\<omega\>|)>.
-    </equation*>
-
-    Then
-
-    <\equation*>
-      det \<nabla\><rsup|2> v<rsub|\<theta\>>
-      <below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>> 0<text| in
-      >H<rsup|-2><around*|(|\<omega\>|)>
-    </equation*>
-
-    and therefore in the sense of distributions too.
-  </lemma>
-
-  <\proof>
-    We have for the components:
-
-    <\equation*>
-      u<rsub|\<theta\>1,1>+<tfrac|1|2>*v<rsup|2><rsub|\<theta\>,1>
-      <above|\<longrightarrow\>|L<rsup|2>>
-      0,<application-space|1em>u<rsub|\<theta\>2,2>+<tfrac|1|2>*v<rsup|2><rsub|\<theta\>,2>
-      <above|\<longrightarrow\>|L<rsup|2>> 0,
-    </equation*>
-
-    <\equation*>
-      <tfrac|1|2>*<around*|(|u<rsub|\<theta\>1,2>+u<rsub|\<theta\>2,1>|)>+<tfrac|1|2>*v<rsub|\<theta\>,1>*v<rsub|\<theta\>,2>
-      <above|\<longrightarrow\>|L<rsup|2>> 0,
-    </equation*>
-
-    Taking two distributional derivatives
-
-    <\equation*>
-      u<rsub|\<theta\>1,122>+<tfrac|1|2>*<around*|(|v<rsup|2><rsub|\<theta\>,1>|)><rsub|,22>
-      <above|\<longrightarrow\>|H<rsup|-2>>
-      0,<application-space|1em>u<rsub|\<theta\>2,211>+<tfrac|1|2>*<around*|(|v<rsup|2><rsub|\<theta\>,2>|)><rsub|,11>
-      <above|\<longrightarrow\>|H<rsup|-2>> 0,
-    </equation*>
-
-    <\equation*>
-      -<around*|(|u<rsub|\<theta\>1,2>+u<rsub|\<theta\>2,1>|)><rsub|,12>-<around*|(|v<rsub|\<theta\>,1>*v<rsub|\<theta\>,2>|)><rsub|,12>
-      <above|\<longrightarrow\>|H<rsup|-2>> 0.
-    </equation*>
-
-    Adding the left hand side of these expressions together yields
-    <math|u<rsub|\<theta\>1,122>+u<rsub|\<theta\>2,211>-u<rsub|\<theta\>1,212>-u<rsub|\<theta\>2,112>+<around*|(|v<rsub|\<theta\>,1>*v<rsub|\<theta\>,12>|)><rsub|,2>+<around*|(|v<rsub|\<theta\>,2>*v<rsub|\<theta\>,21>|)><rsub|,1>-<around*|(|v<rsub|\<theta\>,11>*v<rsub|\<theta\>,2>+v<rsub|\<theta\>,1>*v<rsub|\<theta\>,21>|)><rsub|,2>=v<rsub|\<theta\>,21><rsup|2>-v<rsub|\<theta\>,11>*v<rsub|\<theta\>,22>=-det
-    \<nabla\><rsup|2> v<rsub|\<theta\>>>, and the proof is concluded.
-  </proof>
-
-  <\lemma>
-    <label|lem:convergence-in-distribution-of-det>If
-    <math|\<nabla\>f<rsub|n>\<rightharpoonup\>\<nabla\>f> in
-    <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>, then
-    <math|det \<nabla\><rsup|2> f<rsub|n>\<rightarrow\>det
-    \<nabla\><rsup|2>f> in the sense of distributions.
-  </lemma>
-
-  <\proof>
-    See <cite-detail|dacorogna_direct_2007|Theorem 8.20, p. 395>.
-  </proof>
-
-  <\lemma>
-    <label|lem:nonlinear-membrane-strain-convergence>Let
-    <math|z,z<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    <label|lem:nonlinear-membrane-strain-convergence><todo|Remove? This is
+    trivial but referenced in Ch.4>Let <math|z,z<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
     be such that <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z> in
     <math|W<rsup|1,2>> as <math|\<varepsilon\>\<rightarrow\>0>. Then
 
@@ -3647,8 +3527,9 @@
   </lemma>
 
   <\proof>
-    By the Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> we
-    have <math|z<rsub|\<varepsilon\>>\<rightarrow\>z> in <math|L<rsup|4>> and
+    By the compact Sobolev embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>
+    we have <math|z<rsub|\<varepsilon\>>\<rightarrow\>z> in <math|L<rsup|4>>
+    and
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-z\<otimes\>z|\|><rsup|2>>|<cell|\<leqslant\>>|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\><around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|2>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>\<otimes\>z|\|><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>*<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>*<around*|\||z|\|><rsup|4>>>|<row|<cell|>|<cell|\<rightarrow\>>|<cell|0>>>>
@@ -4958,7 +4839,7 @@
     <\enumerate-alpha>
       <item>It is convex.
 
-      <item>It is symmetric around the origin.
+      <item>It is symmetric: <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>.
 
       <item>It has diameter <math|d\<assign\>diam <around*|(|\<omega\>|)>>
       fulfilling:
@@ -6133,8 +6014,7 @@
       Let <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>> be sequences
       of smooth functions converging weakly in <math|W<rsup|1,2>> to
       <math|u\<in\>U,z\<in\>Z> respectively. By Lemma
-      <reference|lem:nonlinear-membrane-strain-convergence> with
-      <math|<wide|z|~><rsub|\<varepsilon\>>\<equiv\>z>, we know that
+      <reference|lem:nonlinear-membrane-strain-convergence>, we know that
       <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
       in <math|L<rsup|2>>, so we have that
       <math|A<rsub|\<varepsilon\>>\<rightharpoonup\>A> in <math|L<rsup|2>>.
@@ -10382,6 +10262,9 @@
 
   <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|k,p,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|W<rsup|k,p><around*|(|\<Omega\>|)>>>.
   We will omit the domain when it is clear from the context.
+
+  <math|<around*|(|f|)><rsub|\<omega\>>\<assign\><frac|1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>f<around*|(|x<rprime|'>|)>*\<mathd\>x<rprime|'>>
+  is the average of <math|f> over <math|\<omega\>>.
 
   <math|\<mu\>,\<lambda\>> are the Lamé constants of an isotropic
   hyperelastic material.
