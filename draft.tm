@@ -5093,15 +5093,12 @@
 
       Choose <math|\<varphi\><rsub|2>=\<varphi\><rsub|1>-<wide|\<varphi\>|~><rsub|1>,\<psi\><rsub|2>=\<psi\><rsub|1>-<wide|\<psi\>|~><rsub|1>>
       and let <math|\<varepsilon\>\<gtr\>0> (to be chosen later). By Lemma
-      <reference|lem:q2-scalar-product> and the bound
-      <math|Q<rsub|2><around*|(|F|)>\<leqslant\>M*<around*|\||F|\|><rsup|2>>
-      we have:
+      <reference|lem:q2-scalar-product>:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|\<langle\>|<value|grs>
         \<varphi\><rsub|2>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>|<cell|\<geqslant\>>|<cell|-\<varepsilon\>*<around*|\<langle\>|<value|grs>
-        \<varphi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<frac|1|4*\<varepsilon\>>*<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|-\<varepsilon\>*<around*|\<langle\>|<value|grs>
-        \<varphi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<frac|M|4*\<varepsilon\>>*<around*|\<\|\|\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<\|\|\>><rsub|0,2><rsup|2>.>>>>
+        \<varphi\><rsub|2>|\<rangle\>>-<frac|1|4*\<varepsilon\>>*<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<nobracket\>>.>>>>
       </eqnarray*>
 
       Now use the reverse bound <math|Q<rsub|2><around*|(|F|)>\<geqslant\>m*<around*|\||F|\|><rsup|2>>
@@ -5130,13 +5127,14 @@
       </eqnarray*>
 
       In order to conclude, we must choose
-      <math|0\<less\>\<varepsilon\>\<less\>1>, so we require
+      <math|0\<less\>\<varepsilon\>\<less\>1> and the other constants such
+      that
 
       <\equation*>
-        0\<less\><frac|m|12>-<frac|M*d<rsup|4>|2*\<varepsilon\>*\<mathpi\><rsup|2>>\<Leftrightarrow\>\<varepsilon\>\<gtr\><frac|6*M*d<rsup|4>|m*\<mathpi\><rsup|2>>,
+        0\<less\><frac|m|12>-<frac|M*d<rsup|4>|2*\<varepsilon\>*\<mathpi\><rsup|2>>\<Leftrightarrow\>\<varepsilon\>\<gtr\><frac|6*M*d<rsup|4>|m*\<mathpi\><rsup|2>>.
       </equation*>
 
-      and this means that we must have
+      And this implies that we must have
 
       <\equation*>
         <frac|6*M*d<rsup|4>|m*\<mathpi\><rsup|2>>\<less\>1\<Leftrightarrow\>d<rsup|4>\<less\><frac|m*\<mathpi\><rsup|2>|6*M>.
