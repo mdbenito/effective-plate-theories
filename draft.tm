@@ -4822,21 +4822,6 @@
       <item>It is convex.
 
       <item>It is symmetric: <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>.
-
-      <item>It has diameter <math|d\<assign\>diam <around*|(|\<omega\>|)>>
-      fulfilling: <todo|no longer necessary?>
-
-      <\equation>
-        <label|eq:domain-condition-injectivity>d<rsup|4>\<leqslant\><frac|4|5>*<frac|m|M>,
-      </equation>
-
-      where
-
-      <\equation>
-        <label|eq:bounds-Q2>m\<assign\><below|min|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
-        Q<rsub|2><around*|(|F|)><space|1em><text|and><space|1em>M\<assign\><below|max|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
-        Q<rsub|2><around*|(|F|)>.
-      </equation>
     </enumerate-alpha>
   </assumptions>
 
@@ -4852,8 +4837,7 @@
     ><with|math-display|false|<big|int><rsub|\<omega\>>> u=0.
   </equation>
 
-  This helps in obtaining more precise estimates and in particular the
-  concrete value in <eqref|eq:domain-condition-injectivity>, but it should be
+  This helps in obtaining more precise estimates but it should be
   straightforward to dispense with it for the results of this section.
 
   The symmetry condition provides two things that we will be using below:
@@ -4869,11 +4853,13 @@
   is in <math|X<rsub|v>> and is the only minimiser of the bending energy
   <math|<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.>
 
-  Finally, condition <eqref|eq:domain-condition-injectivity> as it stands
-  will only be used later as for the next theorem the precise factor is
-  irrelevant. Nevertheless, it encodes the requirement that stresses do not
-  vary greatly per unit area and it is likely that it is necessary in some
-  form or another.
+  Finally, we define the bounds
+
+  <\equation>
+    <label|eq:bounds-Q2>m\<assign\><below|min|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
+    Q<rsub|2><around*|(|F|)><space|1em><text|and><space|1em>M\<assign\><below|max|F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,<around*|\||F|\|>=1>
+    Q<rsub|2><around*|(|F|)>.
+  </equation>
 
   <\theorem>
     <label|th:implicit-function>Assume the domain <math|\<omega\>> fulfills
