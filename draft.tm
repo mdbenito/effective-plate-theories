@@ -4133,7 +4133,19 @@
 
   An immediate consequence is that in the homogeneous case (cf. Section
   <reference|sec:linear-misfit-interpolating>), the linearised Kirchhoff
-  energy reduces to a pure bending energy term:
+  energy reduces to a \Ppure bending\Q energy term:<\footnote>
+    <todo|remove?>This denomination is by analogy to the Euler-Bernoulli beam
+    theory (Section <reference|sec:euler-bernoulli>) where stress is a
+    function of curvature alone, i.e. of <math|\<nabla\><rsup|2> v> where
+    <math|v> is the out-of-plane displacement or deflection of the mid-plane.
+    In this theory \Ppure bending\Q is a type of stress without shear,
+    torsional or axial forces. For these beams, the bending moment is defined
+    as <math|M=-E*I*\<partial\><rsup|2>v<around*|(|x|)>> (we assume the
+    flexural rigidity <math|E*I> to be constant) and the shear moment is
+    <math|V=\<partial\><rsub|x>M>, hence a constant bending moment, or
+    <math|\<nabla\><rsup|2> v<around*|(|x|)>\<equiv\>F> as in Theorem
+    <reference|thm:lki-minimizers>, implies <math|V=0>.
+  </footnote>
 
   <\corollary>
     <label|cor:lki-homogeneous>If <math|Q<rsub|2><around*|(|t,A|)>=Q<rsub|2><around*|(|A|)>>
@@ -4387,7 +4399,7 @@
 
   The existence of covered domains for isometric immersions
   <math|y\<in\>W<rsup|1,2>> is shown in <cite-detail|pakzad_sobolev_2004|Corollary
-  1.2> .
+  1.2>.
 
   <\theorem>
     <label|thm:repr-hessian>Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
