@@ -9800,7 +9800,7 @@
     W<around*|(|t,F|)>\<assign\>W<rsub|0><around*|(|F*<around*|(|I+h<rsup|2>*<sqrt|\<theta\>>*t*I|)>|)>,
   </equation*>
 
-  with <math|\<theta\>\<gtr\>0>. Here we have made the choice
+  with <math|\<theta\>\<gtr\>0> and the misfit
 
   <\equation*>
     B<rsup|h><around*|(|t|)>=t*Id<rsub|3>.
@@ -9818,8 +9818,8 @@
       F,G|]>+Q<around*|[|F,\<partial\><rsub|\<varepsilon\>> G|]>
     </equation*>
 
-    as can be readily seen differentiating the expression in coordinates:
-    <math|Q<around*|[|F,G|]>=F<rsub|i\<nocomma\>j>*Q<rsub|i\<nocomma\>j\<nocomma\>k\<nocomma\>l>*G<rsub|k\<nocomma\>l>>.
+    <no-indent>as can be readily seen differentiating the expression in
+    coordinates: <math|Q<around*|[|F,G|]>=F<rsub|i\<nocomma\>j>*Q<rsub|i\<nocomma\>j\<nocomma\>k\<nocomma\>l>*G<rsub|k\<nocomma\>l>>.
     If <math|Q<rsub|2><around*|(|\<cdot\>|)>> is now a quadratic form with
     associated symmetric bilinear form <math|Q<rsub|2><around*|[|\<cdot\>,\<cdot\>|]>>
     one has
@@ -9879,7 +9879,8 @@
   We have then:
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<delta\> I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|<value|grs>
+    <tformat|<twith|table-hyphen|n>|<table|<row|<cell|\<delta\>
+    I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<grs>
     \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|]>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>.<eq-number><label|eq:first-directional-derivative>>>>>
   </eqnarray*>
@@ -9889,7 +9890,7 @@
   <math|A,B,C> as above we compute>
 
   <\eqnarray*>
-    <tformat|<table|<row|<cell|\<delta\><rsup|2>
+    <tformat|<twith|table-hyphen|n>|<table|<row|<cell|\<delta\><rsup|2>
     I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|<frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     I<around*|(|w+\<varepsilon\>*\<eta\>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>><frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     Q<rsub|2><around*|(|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|24>*<big|int><rsub|\<omega\>><frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
