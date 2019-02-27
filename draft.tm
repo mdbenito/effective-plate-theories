@@ -5471,15 +5471,15 @@
   As can only be expected from a topic originating in structural mechanics,
   numerical methods for plate models are a vast field with a long history and
   as such a comprehensive review falls well beyond the scope of this thesis.
-  However, it can be said that a significant swathe of finite element
+  However, it can be said that a significant portion of finite element
   approaches focus on the Euler-Lagrange equations. For von Kármán-like
   theories like our interpolating regime, these are transformed into an
   equivalent form in terms of the <em|Airy stress function>
   <cite-detail|howell_applied_2008|Ÿ2.6.2>. The resulting system of equations
   is of fourth order and can be solved with conforming <math|C<rsup|1>>
   elements like Argyris or specifically taylored ones. To avoid the higher
-  number of degrees of freedom, non-conforming methods can be
-  used,<\footnote>
+  number of degrees of freedom, non-conforming methods can be used
+  instead,<\footnote>
     See <cite|mallik_conforming_2016|mallik_nonconforming_2016> for
     particular instances of a conforming and a non-conforming method
     respectively, as well as reviews of recent literature.
@@ -5542,7 +5542,7 @@
     <cite|bartels_numerical_2016> adapted to
     <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into one of
-  constrained minimisation:
+  constrained minimisation reducing the order of the elements required.
 
   <\problem>
     <label|prob:cont-constrained-vk>Find minimisers of
@@ -5598,8 +5598,11 @@
 
     <\equation*>
       V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
-      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>
     </equation*>
+
+    and <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>> as
+    <math|\<varepsilon\>\<rightarrow\>0>.
   </problem>
 
   <math|V<rsub|\<varepsilon\>>> is the standard continuous Lagrange
@@ -5625,7 +5628,7 @@
   vertex and <math|\<pi\><rsub|z>> the local <math|L<rsup|2>> projection
   operator <math|L<rsup|1><around*|(|\<omega\><rsub|z>|)>\<rightarrow\>P<rsub|1><around*|(|\<omega\><rsub|z>|)>>,
   i.e. for <math|v\<in\>L<rsup|1><around*|(|\<omega\><rsub|z>|)>> it computes
-  the the solution of <math|<around*|(|\<pi\><rsub|z><around*|(|v|)>-v,q|)><rsub|0,2>=0>
+  the solution of <math|<around*|(|\<pi\><rsub|z><around*|(|v|)>-v,q|)><rsub|0,2>=0>
   for every <math|q\<in\>P<rsub|1><around*|(|\<omega\><rsub|z>|)>>. Define
   then
 
@@ -5697,11 +5700,12 @@
     <dueto|Automatic fulfilment of the constraint>Experiments seemed to
     indicate that under some circumstances, in particular not too
     unfavourable initialisations, one can set <math|\<mu\>=0> and still
-    obtain minimisers with vanishing <math|curl>. However, when
-    <math|\<theta\>> is increased and approaches the (conjectured) critical
-    value, long energy plateaus are traversed after which large, markedly non
-    physical deformations take place. Because the constraint is part of the
-    discretisation, we did not further investigate this phenomenon.
+    obtain minimisers with vanishing <math|curl>. However, if this is done,
+    when <math|\<theta\>> is increased and approaches the (conjectured)
+    critical value, long energy plateaus are traversed after which large,
+    markedly non physical deformations take place. Because the constraint is
+    part of the discretisation, we did not further investigate this
+    phenomenon.
   </remark>
 
   <section|<math|\<Gamma\>>-convergence of the discrete energies>
@@ -5868,15 +5872,9 @@
       <math|A<rsub|\<varepsilon\>>\<rightharpoonup\>A> in <math|L<rsup|2>>.
       Analogously <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z>
       and <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> also in
-      <math|L<rsup|2>>. <todo|WAIT: <math|\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
-      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<geqslant\>0> for
-      all <math|\<varepsilon\>>! What's with the <math|\<mu\><rsub|0>>? I can
-      just drop the term.>
-
-      Now, for fixed <math|\<mu\><rsub|0>> we have that
-      <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>\<mu\><rsub|0>> for
-      <math|\<varepsilon\>> sufficiently small and by the w.s.l.s.c. of all
-      integrands involved (<math|Q<rsub|2>> being finite and convex
+      <math|L<rsup|2>>. Dropping the (non-negative) <math|curl> term in
+      <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> and by the w.s.l.s.c. of
+      all integrands involved (<math|Q<rsub|2>> being finite and convex
       <cite|dacorogna_direct_2007>)<\footnote>
         <todo|but move all these statements about w.s.l.s.c. to a lemma
         somewhere>.
@@ -5884,17 +5882,8 @@
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<below|linf|\<varepsilon\>\<rightarrow\>0>
-        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|\<geqslant\>>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|0>*<big|int><rsub|\<omega\>><around*|\||curl
-        z|\|><rsup|2>*\<mathd\>x>>>>
+        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|\<geqslant\>>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|=>|<cell|J<rsup|\<theta\>><around*|(|u,z|)>.>>>>
       </eqnarray*>
-
-      Letting <math|\<mu\><rsub|0>\<rightarrow\>\<infty\>> the result
-      follows:
-
-      <\equation*>
-        <below|linf|\<varepsilon\>\<rightarrow\>0>
-        J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<geqslant\>J<rsup|\<theta\>><around*|(|u,z|)>.
-      </equation*>
     </step>
 
     <\step|Lower bound, infinite case>
@@ -5904,12 +5893,17 @@
       <math|E\<subset\>\<omega\>> and <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
       We need to show that the energy <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>
       diverges. Suppose that there exists a subsequence, not relabeled, such
-      that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>C>
-      but still <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> in
-      <math|L<rsup|2>>. In particular, averages over sets should converge,
-      but <math|0\<equiv\><big|int><rsub|E>curl
-      z<rsub|\<varepsilon\>>\<rightarrow\><big|int><rsub|E>curl z\<neq\>0>, a
-      contradiction.<\footnote>
+      that <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>C>.
+
+      Then <math|\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x\<leqslant\>C> implies
+      <math|<big|int><rsub|\<omega\>>curl
+      z<rsub|\<varepsilon\>>*\<mathd\>x\<rightarrow\>0> as
+      <math|\<varepsilon\>\<rightarrow\>0>. But we know that <math|curl
+      z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> in <math|L<rsup|2>> and
+      in particular, averages over sets should converge, i.e.
+      <math|<big|int><rsub|E>curl z<rsub|\<varepsilon\>>\<rightarrow\><big|int><rsub|E>curl
+      z\<neq\>0>, a contradiction.<\footnote>
         Alternatively: The <math|curl> operator is bounded from
         <math|W<rsup|1,2>> to <math|L<rsup|2>>, so <math|Z> is (strongly)
         closed and its complement <math|Z<rsup|c>=W<rsup|1,2>\\Z> (strongly)
@@ -5952,7 +5946,7 @@
     and set <math|<around*|\<\|\|\>|F|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<assign\><big|int>Q<rsub|2><around*|(|F|)>>.
     Making use of Lemma <reference|lem:numerical-integration>, we can also
     substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>.
-    With this notation, the sequence having bounded energy means:
+    With this notation, the sequence having bounded energy implies:
 
     <\equation*>
       <frac|\<theta\>|2>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+<frac|1|24>*<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
@@ -5970,9 +5964,9 @@
 
     We have then a subsequence (not relabeled) weakly converging in
     <math|W<rsup|1,2>> to some <math|z\<in\>W<rsup|1,2>>. In particular
-    <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z> in
-    <math|L<rsup|2>> and <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl
-    z>. But also\ 
+    <math|\<nabla\>z<rsub|\<varepsilon\>>\<rightharpoonup\>\<nabla\>z> and
+    <math|curl z<rsub|\<varepsilon\>>\<rightharpoonup\>curl z> in
+    <math|L<rsup|2>>. But also\ 
 
     <\equation*>
       \<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
