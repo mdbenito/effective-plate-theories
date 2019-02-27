@@ -1880,6 +1880,7 @@
 
     If <math|\<alpha\>=3> and <math|\<theta\>\<gtr\>0> then the energies
     <math|\<cal-I\><rsub|\<theta\>><rsup|h>\<assign\><frac|1|\<theta\>>*\<cal-I\><rsub|\<alpha\>=3><rsup|h>>
+    <todo|double def of <math|\<cal-I\><rsub|3><rsup|h>>>
     <math|\<Gamma\>>-converge to the <dfn|von Kármán type energy>
 
     <\equation>
@@ -1932,10 +1933,10 @@
   hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
   features an interplay between in-plane and out-of-plane
   components.<\footnote>
-    This is in contrast to <cite|friesecke_hierarchy_2006>. In our setting
-    with the additional dependence on the <math|x<rsub|3>> coordinate, it is
-    not possible to simply drop terms while bounding below the energy in the
-    proof of the lower bound as is done in
+    <todo|check this>This is in contrast to <cite|friesecke_hierarchy_2006>.
+    In our setting with the additional dependence on the <math|x<rsub|3>>
+    coordinate, it is not possible to simply drop terms while bounding below
+    the energy in the proof of the lower bound as is done in
     <cite-detail|friesecke_hierarchy_2006|p. 211> because of the difficulty
     in building recovery sequences later. For
     <math|\<alpha\>\<in\><around*|(|2,3|)>> we introduce an additional
@@ -2430,10 +2431,10 @@
     </step>
   </proof>
 
-  We proceed now with the computation of the recovery sequences for each of
-  the three regimes discussed. We assume convexity of the domain in order to
-  apply the representation theorems in Section
-  <reference|sec:approximation-and-representation>.
+  <todo|Unreadable comment in Bernd's notes, p 37>We proceed now with the
+  computation of the recovery sequences for each of the three regimes
+  discussed. We assume convexity of the domain in order to apply the
+  representation theorems in Section <reference|sec:approximation-and-representation>.
 
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
@@ -2581,7 +2582,7 @@
       </equation*>
 
       Also: <math|<frac|1|h>*\<partial\><rsub|3><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>=<frac|1|h>*b<rsub|\<varepsilon\>>>,
-      so that
+      so that <todo|Unreadable comment in Bernd's notes, p.40>
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|\<nabla\><rsub|h><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>>|<cell|=>|<cell|<around*|(|x<rsub|3>-\<alpha\>|)>*<wide|\<nabla\>|^>b<rsub|\<varepsilon\>>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<alpha\>-x<rsub|3>|)>*<around|(|\<varepsilon\>*<wide|\<nabla\>|^><rsup|2>v-<wide|\<nabla\>|^>r<rsub|\<varepsilon\>>|)>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>.>>>>
@@ -2961,7 +2962,7 @@
 
       We now choose the vector field <math|d> to cancel one term and attain
       the minimum for the others by solving for <math|\<partial\><rsub|3> d>
-      in:
+      in: <todo|Unreadable text in Bernd's notes, p.46>
 
       <\equation*>
         H<above|=|!><around*|(|\<cal-L\><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|)>\<otimes\>e<rsub|3>|)><rsub|s>,
