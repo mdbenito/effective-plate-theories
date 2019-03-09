@@ -796,7 +796,7 @@
   volumes it is actually required that<\footnote>
     One family of densities satisfying this condition while retaining other
     necessary technical properties (lower semicontinuity) consists of
-    <dfn|polyconvex> functions.
+    suitable <dfn|polyconvex> functions.
   </footnote>
 
   <\equation*>
@@ -833,7 +833,7 @@
     material. <todo|In the nonlinear setting, Neohookean materials might be
     the example we need.>
   </footnote> It is therefore of interest to relax conditions
-  <eqref|eq:p-growth> in some way \ <cite|dalmaso_linearized_2002>.
+  <eqref|eq:p-growth> in some way.
 
   Our framework essentially requires the (inhomogeneous) energy to be frame
   invariant and bounded below by the distance to
@@ -883,15 +883,10 @@
   reasonable understanding of what failure modes can be and why. For
   centuries analytically simple models were employed, for which analytic
   (approximate) solutions could be computed. Nowadays, even with vast
-  computing resources available (by today's standards anyway), many problems
-  remain technically unmanageable if their dimension is not
-  reduced.<\footnote>
-    <todo|note to self>Think e.g. of fully three dimensional multiscale
-    problems in CFD or electromagnetics which are need to be tackled with
-    sophisticated multiresolution (wavelet) / multigrid methods.
-  </footnote> Examples of two dimensional models in elasticity are
-  <em|plates> and <em|shells>, whereas <em|ribbons> and <em|rods> are typical
-  one-dimensional models.
+  computing resources available (by today's standards, anyway), many problems
+  remain technically unmanageable if their dimension is not reduced. Examples
+  of two dimensional models in elasticity are <em|plates> and <em|shells>,
+  whereas <em|ribbons> and <em|rods> are typical one-dimensional models.
 
   Given a true (physical, three dimensional) problem, the goal is to design a
   model, or <dfn|approximate problem> in a one- or two-dimensional setting,
@@ -1255,7 +1250,9 @@
   perturbation of the shape tensor <math|II> (the second fundamental form of
   <math|y>) in the bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>,
   which is determined by the <math|x<rsub|3>> dependency in the argument of
-  <math|W<rsub|0>>.
+  <math|W<rsub|0>>.<\footnote>
+    <todo|Bernd: \Psay what it is? or \Ssuitable class<text-dots>\T\Q>.
+  </footnote>
 
   One application is modeling stationary heating of a single material from
   below using a monotone <math|f>. The top layer would have a smaller factor
@@ -1371,22 +1368,22 @@
 
   Then of course, I owe my advisor a great debt of gratitude: for his
   unrelenting confidence since he welcomed me in his department, for
-  proposing such an interesting problem, for his unassuming guidance and the
+  proposing such an interesting problem, for his patient guidance and the
   many hours he has spent holding my mathematical hand through this tortuous
   path, thank you. This is a debt that I will never be able to repay. So I
   won't try, ha!
 
-  Many of the hard moments and feelings of despondency have also dissipated
-  thanks to the cheerfulness and healthy outlook on life of my colleagues, to
-  whom I am grateful for so many good moments and such an enjoyable
-  workplace.
+  Additionally, many of the hard moments and intermitent feelings of
+  despondency dissipated thanks to the cheerfulness and healthy outlook on
+  life of my colleagues, to whom I am grateful for so many good moments and
+  such an enjoyable workplace.
 
   But it has been the unyielding support, the companionship and intellectual
   crutches of Ana, my partner in life and everything which have kept me on
   track, no matter what.
 
-  And special thanks to the nice folks at the <name|DFG>, who paid my bills
-  for two years. <todo|Maybe this should be more formal...>
+  Special thanks go to the nice folks at the <name|DFG>, who paid my bills
+  for two years.
 
   Last but not least: this document was entirely prepared using the
   friction-free, high quality scientific editor for the 21st century,
