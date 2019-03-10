@@ -6361,7 +6361,7 @@
 
   In this Appendix we will be concerned with items 2, 3 and 4 in the first
   list and 1 and 3 in the second, since these require implementation for the
-  current version of <name|FEniCS>. We work in
+  current (<tt|2017.2.0.dev>) version of <name|FEniCS>. We work in
   <math|d\<in\><around*|{|1,2|}>> dimensions, with polynomials of degree
   <math|p=3> and a particular choice of degrees of freedom giving rise to the
   classic <em|Hermite finite element>. This element is a generalization of
@@ -10115,7 +10115,11 @@
     <math|\<mu\>,\<lambda\>> are the Lamé constants of an isotropic
     hyperelastic material.
 
-    w.s.l.s.c. Weakly sequentially lower semicontinuous.
+    w.s.l.s.c. \Pweakly sequentially lower semicontinuous\Q.
+
+    <with|font-shape|italic|wrt.> \Pwith respect to\Q.
+
+    <with|font-shape|italic|dof> \Pdegree of freedom\Q.
 
     (\<dagger\>),(\<ddagger\>),(\<star\>) Are references to equations valid
     only in the local scope (the innermost environment, section, etc. in
