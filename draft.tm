@@ -631,17 +631,18 @@
   <chapter|Lower dimensional models in elasticity><label|chap:lower>
 
   With the purpose of fixing notation and nomenclature, we begin by quickly
-  reviewing some fundamental notions in elasticity.<\footnote>
+  reviewing some fundamental notions in elasticity theory.<\footnote>
     A thorough introduction to elasticity can be found in
     <cite|ciarlet_mathematical_1988>, a gentle one from the perspective of
     differential geometry by <cite|ciarlet_introduction_2005> and a deeper
     one by <cite|marsden_mathematical_1994>. For a very good exposition of
     continuum mechanics with elasticity as an application see
     <cite|temam_mathematical_2005>.
-  </footnote> We then discuss dimension reduction in elasticity and its
+  </footnote> We then discuss dimension reduction in this context and its
   mathematical justification. We continue with a brief review of the
   literature using <math|\<Gamma\>>-convergence for this purpose, to conclude
-  with an outline of the present work and some aknowledgements.
+  with an outline of the present work and some acknowledgements. Please refer
+  to Appendix <reference|app:notation> for notation.
 
   <section|Elasticity, in a rush><label|sec:elasticity>
 
@@ -816,9 +817,9 @@
   </equation*>
 
   This choice of <math|W> has the ugly property of violating
-  non-interpenetration but has instead the desirable one of satisfying
-  natural (from the technical point of view) <dfn|<math|p>-growth conditions>
-  (for <math|p=2>):
+  non-interpenetration but also the desirable one of satisfying natural (from
+  the technical point of view) <dfn|<math|p>-growth conditions> (for
+  <math|p=2>):
 
   <\equation>
     <label|eq:p-growth><choice|<tformat|<table|<row|<cell|W<around*|(|F|)>>|<cell|\<geqslant\>>|<cell|\<alpha\>*<around*|\||F|\|><rsup|p>-\<beta\>,>>|<row|<cell|W<around*|(|F|)>>|<cell|\<leqslant\>>|<cell|C*<around*|(|1+<around*|\||F|\|><rsup|p>|)>.>>>>>
