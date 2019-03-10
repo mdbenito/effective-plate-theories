@@ -5585,46 +5585,31 @@
   </footnote> Such a mesh is in particular said to be, in virtue of the
   uniform upper bound, <dfn|shape-regular>. We denote by
   <math|\<cal-N\><rsub|\<varepsilon\>>> the set of all nodes of the
-  triangulation. The goal is to solve:
-
-  <\problem>
-    <label|prob:discrete-vk>Compute minimisers for the discrete energy
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
-      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
-    </eqnarray*>
-
-    defined for <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
-    with
-
-    <\equation*>
-      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
-      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>
-    </equation*>
-
-    and <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>> as
-    <math|\<varepsilon\>\<rightarrow\>0>.
-  </problem>
-
-  <math|V<rsub|\<varepsilon\>>> is the standard piecewise affine, globally
-  continuous Lagrange <math|P<rsub|1>> finite element space
-  <math|\<cal-S\><rsup|1><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>> in two
-  dimensions.<\footnote>
+  triangulation. Define <math|V<rsub|\<varepsilon\>>> to be the standard
+  piecewise affine, globally continuous Lagrange <math|P<rsub|1>> finite
+  element space <math|\<cal-S\><rsup|1><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
+  in two dimensions:<\footnote>
     Because functions in this space are Lipschitz over each compact triangle,
     they are globally Lipschitz and <math|V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
     However <math|V<rsub|\<varepsilon\>>\<nsubset\>Z> of Problem
     <reference|prob:cont-constrained-vk> since we do not impose any
     constraints, so the method will not be conforming.
-  </footnote> Quadrature rules will be chosen to be exact for this polynomial
-  degree and the integrand interpolated for this to apply by means of the
-  <dfn|interpolated quadratic form>
+  </footnote>
+
+  <\equation*>
+    V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
+    for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+  </equation*>
+
+  Quadrature rules will be chosen to be exact for this polynomial degree and
+  the first integrand in the energy interpolated for this to apply by means
+  of the <dfn|interpolated quadratic form>
 
   <\equation*>
     Q<rsup|\<varepsilon\>><rsub|2>\<assign\><wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>.
   </equation*>
 
-  This is taken (with a slight abuse of notation) component-wise using the
+  This is defined (with a slight abuse of notation) component-wise using the
   <dfn|element-wise nodal interpolant> <math|<wide|I|^><rsub|\<varepsilon\>>>,
   defined for functions <math|v\<in\>L<rsup|\<infty\>><around*|(|\<omega\>|)>>
   such that <math|v<rsub|\|T>\<in\>C<around*|(|T|)>> for all
@@ -5636,44 +5621,29 @@
 
   where <math|\<varphi\><rsub|z\|T>> is the truncation by zero outside
   <math|T> of the global basis function <math|\<varphi\><rsub|z>\<in\>\<cal-S\><rsup|1>>.
+  Because this is a linear combination of truncated global basis functions,
+  the range of <math|<wide|I|^><rsub|\<varepsilon\>>> is the space
+  <math|<wide|\<cal-S\>|^><rsup|1><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
+  of discontinuous, piecewise affine Lagrange elements. In order to control
+  the error incurred by the interpolation, one uses the standard estimates of
+  Lemma <inactive|<reference|lem:interpolation-estimate>> <todo|not clear
+  whether those work>.
 
-  \;
+  The goal is to solve:
 
-  <\equation>
-    <wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>=<big|sum><rsub|z\<in\>\<cal-N\><rsub|\<varepsilon\>>>\<pi\><rsub|z><around*|(|v|)><around*|(|z|)>*\<varphi\><rsub|z>,
-  </equation>
+  <\problem>
+    <label|prob:discrete-vk>Let <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>0>.
+    Compute minimisers of the discrete energy
 
-  where <math|\<varphi\><rsub|z>> is the nodal basis function at node
-  <math|z\<in\>\<cal-N\><rsub|\<varepsilon\>>>.<\footnote>
-    <todo|is this valid?>Note that we cannot simply use the standard nodal
-    interpolant because the integrands are not necessarily continuous after
-    taking gradients. An alternative would be to replace
-    <math|V<rsub|\<varepsilon\>>> by a discontinuous <math|P<rsub|1>> space
-    where nodal interpolation is possible, but we still would not be able to
-    apply a standard interpolation estimate which requires higher regularity.
-  </footnote> Because this is a linear combination of global basis functions,
-  the range of <math|<wide|I|^><rsub|\<varepsilon\>>> is indeed in
-  <math|V<rsub|\<varepsilon\>>>.
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
+    </eqnarray*>
 
-  In order to control the error incurred by the interpolation, one uses the
-  following standard estimates. We refer to <cite|carstensen_clement_2006>
-  for a detailed account of Clément interpolation and for
-  <cite-detail|john_numerical_2017|Theorem 6.25> for a proof of this specific
-  result.\ 
-
-  <\lemma>
-    <label|lem:clément-interpolation><dueto|Clément interpolation>Assume the
-    mesh <math|\<cal-T\><rsub|\<varepsilon\>>> is quasi-uniform and let
-    <math|<wide|I|^><rsub|\<varepsilon\>>> be the Clément interpolant
-    <eqref|eq:nodal-interpolant>. For any
-    <math|v\<in\>W<rsup|k,p><around*|(|\<omega\>|)>>,
-    <math|1\<leqslant\>p\<leqslant\>\<infty\>> and
-    <math|0\<leqslant\>l\<leqslant\>k\<leqslant\>2> one has
-
-    <\equation*>
-      <around|\<\|\|\>|D<rsup|l>*<around|(|v-<wide|I|^><rsub|\<varepsilon\>><around|(|v|)>|)>|\<\|\|\>><rsub|0,p>\<leqslant\>C*\<varepsilon\><rsup|k-l>*<around|\<\|\|\>|D<rsup|k>*v|\<\|\|\>><rsub|0,p>.
-    </equation*>
-  </lemma>
+    for <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>><rsup|2>>.
+    If <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)><rsup|2>\<backslash\>V<rsup|2><rsub|\<varepsilon\>>>,
+    then set <math|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>=+\<infty\>>.
+  </problem>
 
   <\remark>
     <dueto|Scaling of the constants>The penalty
@@ -5726,8 +5696,10 @@
 
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let
-    <todo|NO! we take <math|<value|grs>u<rsub|\<varepsilon\>>\<nin\>W<rsup|1,2>>><math|<around*|(|A<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>\<subset\>V<rsub|\<varepsilon\>>\<subset\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>
-    be a bounded sequence and let <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
+    <math|<around*|(|A<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>\<subset\>L<rsup|\<infty\>><around*|(|\<omega\>|)>>,
+    with <math|A<rsub|\<varepsilon\>\|T>\<in\>C<rsup|2><around*|(|<wide|T|\<wide-bar\>>|)>>
+    for every <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> and
+    \ <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
     as above. Then:
 
     <\equation*>
@@ -5736,31 +5708,23 @@
   </lemma>
 
   <\proof>
-    Observe first that <math|Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>>
-    is bounded in <math|W<rsup|1,1>> since
-
-    <\equation*>
-      <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<leqslant\>C,
-    </equation*>
-
-    and by Cauchy's inequality for <math|Q<rsub|2>> in Lemma
+    Fix any <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>. By Cauchy's
+    inequality for <math|Q<rsub|2>> in Lemma
     <reference|lem:q2-scalar-product>:
 
     <\equation*>
-      <around*|\<\|\|\>|D\<nospace\>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>\<simeq\><around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D\<nospace\>A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>.
+      <around*|\<\|\|\>|D\<nospace\>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,T>\<simeq\><around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D\<nospace\>A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1,T>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>.
     </equation*>
 
     The result then follows from the interpolation estimate in Lemma
-    <reference|lem:clément-interpolation> and the same computation as before:
+    <reference|lem:interpolation-estimate> applied element-wise:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|D
-      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D
-      A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>+\<varepsilon\>*<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>>>>>
+      <tformat|<table|<row|<cell|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,T>>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|(|<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>|)>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<ldots\>.>>>>
     </eqnarray*>
 
-    Because <around*|(|<math|A<rsub|\<varepsilon\>>>|)> is bounded in
-    <math|W<rsup|1,2>>, the proof is complete.
+    <todo|I'm going to need some global estimates as
+    <math|<around*|\||\<cal-T\><rsub|\<varepsilon\>>|\|>\<rightarrow\>\<infty\>>>.
   </proof>
 
   The second step is, as usual, to ensure that we can focus on smooth
