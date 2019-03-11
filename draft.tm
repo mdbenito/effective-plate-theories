@@ -5992,9 +5992,13 @@
   <\proof>
     As above, let <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>,
     and set <math|<around*|\<\|\|\>|F|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<assign\><big|int>Q<rsub|2><around*|(|F|)>>.
-    Making use of Lemma <reference|lem:numerical-integration>, we can also
-    substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>.
-    With this notation, the sequence having bounded energy implies:
+    Note that we cannot use of Lemma <reference|lem:numerical-integration> to
+    substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>
+    since we lack precisely the required bounds.
+
+    <todo|finish this>
+
+    the sequence having bounded energy implies:
 
     <\equation*>
       <frac|\<theta\>|2>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+<frac|1|24>*<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
