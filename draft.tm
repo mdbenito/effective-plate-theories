@@ -1,4 +1,4 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.8>
 
 <style|<tuple|svmono|extra-math|claims|old-spacing>>
 
@@ -828,13 +828,8 @@
   These provide (pre-)compactness of minimising sequences and are essential
   in many proofs of existence so they have been assumed throughout the
   literature. However they fail to be satisfied in other very important cases
-  <cite-detail|ciarlet_mathematical_1997|p. 349>.<\footnote>
-    Ciarlet mentions coercivity, which is <em|not> satisfied for <math|p=2>
-    by the energy density of a linearly elastic, isotropic and homogeneous
-    material. <todo|In the nonlinear setting, Neohookean materials might be
-    the example we need.>
-  </footnote> It is therefore of interest to relax conditions
-  <eqref|eq:p-growth> in some way.
+  <cite-detail|ciarlet_mathematical_1997|p. 349>. It is therefore of interest
+  to relax conditions <eqref|eq:p-growth> in some way.
 
   Our framework essentially requires the (inhomogeneous) energy to be frame
   invariant and bounded below by the distance to
@@ -1252,7 +1247,8 @@
   <math|y>) in the bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>,
   which is determined by the <math|x<rsub|3>> dependency in the argument of
   <math|W<rsub|0>>.<\footnote>
-    <todo|Bernd: \Psay what it is? or \Ssuitable class<text-dots>\T\Q>.
+    <todo|\Psay what <math|\<cal-A\>> is? or \Ssuitable class<text-dots>\T\Q.
+    <math|\<cal-A\>> Not defined yet>.
   </footnote>
 
   One application is modeling stationary heating of a single material from
@@ -1531,7 +1527,7 @@
 
     <item>For all <math|F\<in\>\<bbb-R\><rsup|3\<times\>3>>,
     <math|W<rsub|0><around*|(|\<cdot\>,F|)>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\>|)>>.
-    <todo|needed?>
+    <todo|needed? If in doubt, leave>
 
     <item><label|assumption:Q3-ess-bounded>The quadratic form
     <math|Q<rsub|3><around*|(|t,\<cdot\>|)>=D<rsup|2>
@@ -1934,10 +1930,10 @@
   hierarchy derived in <cite|friesecke_hierarchy_2006>, since it again
   features an interplay between in-plane and out-of-plane
   components.<\footnote>
-    <todo|check this>This is in contrast to <cite|friesecke_hierarchy_2006>.
-    In our setting with the additional dependence on the <math|x<rsub|3>>
-    coordinate, it is not possible to simply drop terms while bounding below
-    the energy in the proof of the lower bound as is done in
+    This is in contrast to <cite|friesecke_hierarchy_2006>. In our setting
+    with the additional dependence on the <math|x<rsub|3>> coordinate, it is
+    not possible to simply drop terms while bounding below the energy in the
+    proof of the lower bound as is done in
     <cite-detail|friesecke_hierarchy_2006|p. 211> because of the difficulty
     in building recovery sequences later. For
     <math|\<alpha\>\<in\><around*|(|2,3|)>> we introduce an additional
@@ -1952,7 +1948,8 @@
     9>). Note that even if we pick <math|Q<rsub|2>> independent of <math|t>
     and <math|B=0>, we do not recover the functional of
     <cite|friesecke_hierarchy_2006> because ours keeps track of both in-plane
-    and out-of-plane displacements.
+    and out-of-plane displacements which is essential to capture the effect
+    of pre-stressing with the internal misfit <math|B<rsup|h>>.
   </footnote>
 
   Our second goal is to show that the limiting energy
@@ -1965,8 +1962,9 @@
   prove:
 
   <\theorem>
-    <label|thm:gamma-interpolating><dueto|Interpolating regime>The following
-    two <math|\<Gamma\>>-limits hold:
+    <label|thm:gamma-interpolating><dueto|Interpolating regime>Assume
+    <math|\<omega\>> is convex. The following two <math|\<Gamma\>>-limits
+    hold:
 
     <\equation*>
       \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
@@ -1974,8 +1972,7 @@
       \<cal-I\><rsub|l\<nospace\>K\<nospace\>i>,
     </equation*>
 
-    under the assumption that <math|\<omega\>> is convex, via maps
-    <math|P<rsup|\<theta\>>,Q<rsup|\<theta\>>> given in Theorems
+    via maps <math|P<rsup|\<theta\>>,Q<rsup|\<theta\>>> given in Theorems
     <reference|thm:lower-bound-vk-to-lki> and
     <reference|thm:upper-bound-vk-to-lki>, and:
 
@@ -2432,10 +2429,10 @@
     </step>
   </proof>
 
-  <todo|Unreadable comment in Bernd's notes, p 37>We proceed now with the
-  computation of the recovery sequences for each of the three regimes
-  discussed. We assume convexity of the domain in order to apply the
-  representation theorems in Section <reference|sec:approximation-and-representation>.
+  We proceed now with the computation of the recovery sequences for each of
+  the three regimes discussed. We assume convexity of the domain in order to
+  apply the representation theorems in Section
+  <reference|sec:approximation-and-representation>.
 
   <\theorem>
     <label|thm:upper-bound-lki><dueto|Upper bound, linearised Kirchhoff
@@ -2583,7 +2580,7 @@
       </equation*>
 
       Also: <math|<frac|1|h>*\<partial\><rsub|3><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>=<frac|1|h>*b<rsub|\<varepsilon\>>>,
-      so that <todo|Unreadable comment in Bernd's notes, p.40>
+      so that
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|\<nabla\><rsub|h><around*|[|<around*|(|x<rsub|3>-\<alpha\>|)>*b<rsub|\<varepsilon\>>|]>>|<cell|=>|<cell|<around*|(|x<rsub|3>-\<alpha\>|)>*<wide|\<nabla\>|^>b<rsub|\<varepsilon\>>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<alpha\>-x<rsub|3>|)>*<around|(|\<varepsilon\>*<wide|\<nabla\>|^><rsup|2>v-<wide|\<nabla\>|^>r<rsub|\<varepsilon\>>|)>-b<rsub|\<varepsilon\>>\<otimes\><wide|\<nabla\>|^>\<alpha\>+<tfrac|1|h>*b<rsub|\<varepsilon\>>\<otimes\>e<rsub|3>.>>>>
@@ -2968,10 +2965,10 @@
 
       We now choose the vector field <math|d> to cancel one term and attain
       the minimum for the others by solving for <math|\<partial\><rsub|3> d>
-      in: <todo|Unreadable text in Bernd's notes, p.46>
+      in:
 
       <\equation*>
-        H<above|=|!><around*|(|\<cal-L\><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|)>\<otimes\>e<rsub|3>|)><rsub|s>,
+        \<theta\><rsup|<frac*|1|2>>*<around*|(|B<rsup|h><rsub|s>+<wide|<wide|B|\<check\>>|^><rsup|h><rsub|s>|)>+H<above|=|!><around*|(|\<cal-L\><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|)>\<otimes\>e<rsub|3>|)><rsub|s>,
       </equation*>
 
       that is:
@@ -3073,10 +3070,7 @@
 
   Note that it is by keeping the membrane term that our model is able to take
   into account and respond to the pre-stressing (internal misfit)
-  <math|B<rsup|h>>, e.g. compressive or tensile stresses in
-  wafers.<\footnote>
-    <todo|check comment>.
-  </footnote>
+  <math|B<rsup|h>>, e.g. compressive or tensile stresses in wafers.
 
   <\theorem>
     <label|thm:upper-bound-lvk><dueto|Upper bound, linearised von Kármán
@@ -3483,10 +3477,9 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kármán to
-    linearised Kirchhoff>Assume <math|\<omega\>> is convex.<\footnote>
-      <todo|What for?>.
-    </footnote> Set <math|X\<assign\>X<rsub|v>> with weak convergence and
-    define the continuous projection <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
+    linearised Kirchhoff>Set <math|X\<assign\>X<rsub|v>> with weak
+    convergence and define the continuous projection
+    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
     in <math|X> as <math|\<theta\>\<uparrow\>\<infty\>>. Then
@@ -4136,19 +4129,7 @@
 
   An immediate consequence is that in the homogeneous case (cf. Section
   <reference|sec:linear-misfit-interpolating>), the linearised Kirchhoff
-  energy reduces to a \Ppure bending\Q energy term:<\footnote>
-    <todo|remove?>This denomination is by analogy to the Euler-Bernoulli beam
-    theory (Section <reference|sec:euler-bernoulli>) where stress is a
-    function of curvature alone, i.e. of <math|\<nabla\><rsup|2> v> where
-    <math|v> is the out-of-plane displacement or deflection of the mid-plane.
-    In this theory \Ppure bending\Q is a type of stress without shear,
-    torsional or axial forces. For these beams, the bending moment is defined
-    as <math|M=-E*I*\<partial\><rsup|2>v<around*|(|x|)>> (we assume the
-    flexural rigidity <math|E*I> to be constant) and the shear moment is
-    <math|V=\<partial\><rsub|x>M>, hence a constant bending moment, or
-    <math|\<nabla\><rsup|2> v<around*|(|x|)>\<equiv\>F> as in Theorem
-    <reference|thm:lki-minimizers>, implies <math|V=0>.
-  </footnote>
+  energy reduces to a \Ppure bending\Q energy term:
 
   <\corollary>
     <label|cor:lki-homogeneous>If <math|Q<rsub|2><around*|(|t,A|)>=Q<rsub|2><around*|(|A|)>>
@@ -5054,8 +5035,7 @@
         <around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>\<mapsto\><around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>
       </equation*>
 
-      is an isomorphism: linearity, continuity and surjectivity are clear and
-      injectivity follows again from Poincaré's inequality.<todo|check>
+      is clearly an isomorphism.<todo|check>
     </step>
   </proof>
 
@@ -5132,10 +5112,9 @@
   a minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>, then
   <math|<wide|u|~><rsub|\<theta\>>=\<theta\>*<around*|(|u<rsub|\<theta\>>-u<rsub|0>|)>>
   and <math|<wide|v|~><rsub|\<theta\>>=v<rsub|\<theta\>>> minimise
-  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>. In
-  particular, for <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we have the
-  minimiser for <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>:
-  <todo|what's wrong here? Bernd: \P<math|\<theta\>=0>?\Q>
+  <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>.
+
+  For <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we define: <todo|blah blah>
 
   <\equation>
     <label|eq:minimizer-rescaled-shifted-I><wide|w|~><rsub|0>\<assign\><around*|(|<wide|u|~><rsub|0>,<wide|v|~><rsub|0>|)>=<around*|(|0,v<rsub|0>|)>.
@@ -5196,7 +5175,7 @@
     is positive definite for <math|\<theta\>\<gtr\>0> small enough>
       Observe first that it is enough to prove the statement for arguments
       <math|<around*|(|\<varphi\>,\<psi\>|)>> such that
-      <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsup|2><rsub|1,2>+<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|\<circ\>><rsub|2,2>=1>,
+      <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsup|2><rsub|1,2>+<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>=1>,
       i.e. we want to show that there exists some <math|c<rsub|0>\<gtr\>0>
       such that
 
@@ -5612,8 +5591,8 @@
   This is defined (with a slight abuse of notation) component-wise using the
   <dfn|element-wise nodal interpolant> <math|<wide|I|^><rsub|\<varepsilon\>>>,
   defined for functions <math|v\<in\>L<rsup|\<infty\>><around*|(|\<omega\>|)>>
-  such that <math|v<rsub|\|T>\<in\>C<around*|(|T|)>> for all
-  <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> as
+  such that <math|v<rsub|\|T>\<in\>C<around*|(|<wide|T|\<wide-bar\>>|)>> for
+  all <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> as
 
   <\equation>
     <label|eq:nodal-interpolant><wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>\<assign\><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|sum><rsub|z\<in\>\<cal-N\><rsub|\<varepsilon\>>\<cap\>T>v<rsub|\|T><around*|(|z|)>*\<varphi\><rsub|z\|T>,
@@ -5624,10 +5603,59 @@
   Because this is a linear combination of truncated global basis functions,
   the range of <math|<wide|I|^><rsub|\<varepsilon\>>> is the space
   <math|<wide|\<cal-S\>|^><rsup|1><around*|(|\<cal-T\><rsub|\<varepsilon\>>|)>>
-  of discontinuous, piecewise affine Lagrange elements. In order to control
-  the error incurred by the interpolation, one uses the standard estimates of
-  Lemma <inactive|<reference|lem:interpolation-estimate>> <todo|not clear
-  whether those work>.
+  of discontinuous, piecewise affine Lagrange elements.\ 
+
+  In cases where the function to be interpolated is continuous, the
+  element-wise nodal interpolant coincides with the <dfn|standard nodal
+  interpolant> into the space <math|\<cal-S\><rsup|1>> of globally
+  continuous, piecewise affine functions, which is defined as
+
+  <\equation*>
+    I<rsub|\<varepsilon\>><around*|(|v|)>\<assign\><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|sum><rsub|z\<in\>\<cal-N\><rsub|\<varepsilon\>>\<cap\>T>v<rsub|\|T><around*|(|z|)>*\<varphi\><rsub|z>.
+  </equation*>
+
+  Notice that the shape functions <math|\<varphi\><rsub|z>> are not
+  truncated. In order to control the error incurred by the interpolation, we
+  will use the following standard result:
+
+  <\lemma>
+    <label|lem:interpolation-estimate><dueto|Nodal interpolation
+    estimates>Let <math|v\<in\>W<rsup|2,p><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,1\<less\>p\<leqslant\>\<infty\>>
+    and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
+    triangulation of the polygonal domain
+    <math|<wide|\<omega\>|\<wide-bar\>>>. Let <math|I<rsub|\<varepsilon\>>>
+    be the standard nodal interpolation operator onto <math|P<rsub|1>>. Then
+    there exists some <math|C\<gtr\>0> independent of <math|\<varepsilon\>>
+    such that for every <math|0\<leqslant\>r\<leqslant\>2>:
+
+    <\equation*>
+      <around*|\||I<rsub|\<varepsilon\>><around*|(|v|)>-v|\|><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|2-r>*<around*|\<\|\|\>|D<rsup|2>v|\<\|\|\>><rsub|0,p>,
+    </equation*>
+
+    where <math|<around*|\||\<cdot\>|\|>> denotes the standard seminorm.
+  </lemma>
+
+  <\proof>
+    See <cite-detail|grossmann_numerical_2007|Theorem 4.28> or
+    <cite-detail|brenner_mathematical_2008|(4.4.4)>.
+  </proof>
+
+  When working with discontinuous functions in <math|<wide|S|^><rsup|1>>, we
+  will \ use the following local result. This follows from Lemma
+  <reference|lem:interpolation-estimate> or can be shown directly, e.g. in
+  <cite-detail|bartels_numerical_2015|Proposition 3.1>.
+
+  <\lemma>
+    <label|lem:local-interpolation-estimate><dueto|Local interpolation
+    estimate>Let <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> and
+    <math|v\<in\>W<rsup|1,p><around*|(|<wide|T|\<wide-bar\>>|)>>,
+    <math|1\<leqslant\>p\<leqslant\>\<infty\>>. Then
+
+    <\equation*>
+      <around*|\<\|\|\>|v-<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>|\<\|\|\>><rsub|0,p,T>\<leqslant\>C*\<varepsilon\>*<around*|\<\|\|\>|D
+      v|\<\|\|\>><rsub|0,p,T>.
+    </equation*>
+  </lemma>
 
   The goal is to solve:
 
@@ -5636,7 +5664,7 @@
     Compute minimisers of the discrete energy
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
       z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,<eq-number><label|eq:discrete-vk-curl-energy>>>>>
     </eqnarray*>
 
@@ -5668,10 +5696,9 @@
     therefore hinder convergence, so one needs to scale them to the order of
     the problem. Finally, the method is sensitive to the magnitude of the
     parameter <math|\<theta\>>, which one needs to keep in a range in
-    accordance with the rest of the constants. It is also not clear what
-    represents a \Plarge\Q value of <math|\<theta\>> for the purposes of the
-    investigation. <todo|However, a heuristic analysis of the order of
-    magnitude of the energy can provide some insight>
+    accordance with the rest of the constants. <todo|CHECK IF
+    <math|\<theta\>> does change. However, a heuristic analysis of the order
+    of magnitude of the energy can provide some insight>
   </remark>
 
   <\remark>
@@ -5696,35 +5723,95 @@
 
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let
-    <math|<around*|(|A<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>\<subset\>L<rsup|\<infty\>><around*|(|\<omega\>|)>>,
-    with <math|A<rsub|\<varepsilon\>\|T>\<in\>C<rsup|2><around*|(|<wide|T|\<wide-bar\>>|)>>
-    for every <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>> and
-    \ <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
-    as above. Then:
+    <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    be uniformly bounded and let <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
+    as above. Let <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>.
+    Then, as <math|\<varepsilon\>\<rightarrow\>0>:
 
     <\equation*>
-      <around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>=o<around*|(|\<varepsilon\>|)>.
+      <around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1>\<rightarrow\>0.
     </equation*>
   </lemma>
 
   <\proof>
-    Fix any <math|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>. By Cauchy's
-    inequality for <math|Q<rsub|2>> in Lemma
-    <reference|lem:q2-scalar-product>:
-
-    <\equation*>
-      <around*|\<\|\|\>|D\<nospace\>Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,T>\<simeq\><around*|\<\|\|\>|Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,D\<nospace\>A<rsub|\<varepsilon\>>|]>|\<\|\|\>><rsub|0,1,T>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>.
-    </equation*>
-
-    The result then follows from the interpolation estimate in Lemma
-    <reference|lem:interpolation-estimate> applied element-wise:
+    By the local interpolation estimate Lemma
+    <reference|lem:local-interpolation-estimate>:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\<\|\|\>><rsub|0,1,T>>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|(|<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>+<around*|\<\|\|\>|D\<nospace\>A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>|)>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<ldots\>.>>>>
+      <tformat|<table|<row|<cell|<big|int><rsub|\<omega\>><around*|\||Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||D
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><big|sum><rsub|i=1><rsup|2><around*|\||\<partial\><rsub|i>
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x.>>>>
     </eqnarray*>
 
-    <todo|I'm going to need some global estimates as
-    <math|<around*|\||\<cal-T\><rsub|\<varepsilon\>>|\|>\<rightarrow\>\<infty\>>>.
+    For simplicity we work we the partial derivatives for
+    <math|i\<in\><around*|{|1,2|}>>. Note first that, pointwise:
+
+    <\equation*>
+      <around*|\||\<partial\><rsub|i> Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>|]>|\|>=<around*|\||Q<rsub|2><around*|[|A<rsub|\<varepsilon\>>,\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|]>|\|>=q<rsub|j\<nocomma\>k\<nocomma\>l\<nocomma\>m>*<around*|(|A<rsub|\<varepsilon\>>|)><rsub|j\<nocomma\>k>*<around*|(|\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|)><rsub|l\<nocomma\>m>\<lesssim\><around*|\||A<rsub|\<varepsilon\>>|\|>*<around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|>,
+    </equation*>
+
+    where <math|q<rsub|j\<nocomma\>k\<nocomma\>l\<nocomma\>m>\<in\>\<bbb-R\>>
+    are the coefficients of <math|Q<rsub|2>>. Consequently, by
+    Cauchy-Schwarz, first for integrals, then for sums:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||A<rsub|\<varepsilon\>>|\|>*<around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|>*\<mathd\>x>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|(|<big|int><rsub|T><around*|\||A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x|)><rsup|<frac*|1|2>>*<around*|(|<big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x|)><rsup|<frac*|1|2>>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x|)><rsup|<frac*|1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x|)><rsup|<frac*|1|2>>.>>>>
+    </eqnarray*>
+
+    Now, the first term is simply <math|<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,\<omega\>>>
+    which is uniformly bounded since <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2>=<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4><rsup|2>\<lesssim\><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2><rsup|2>>,
+    and for the second we use that <math|<value|grs> u<rsub|\<varepsilon\>>>
+    is piecewise constant so that
+
+    <\equation*>
+      <around*|\||\<partial\><rsub|i> A<rsub|\<varepsilon\>>|\|>=<around*|\||z<rsub|\<varepsilon\>>\<otimes\>\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>+\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\|>\<lesssim\><around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>*<around*|\||\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\|><rsup|2>
+    </equation*>
+
+    and
+
+    <\equation*>
+      <big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x\<lesssim\><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>*<around*|\||\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x\<leqslant\><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,\<infty\>,T><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>.
+    </equation*>
+
+    A standard inverse estimate (see e.g.
+    <cite-detail|brenner_mathematical_2008|Section 4.5>) provides the bound
+
+    <\equation*>
+      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,\<infty\>,T>\<lesssim\><around*|(|\<varepsilon\><rsup|<frac*|-1|2>>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T>|)><rsup|2>.
+    </equation*>
+
+    We plug this into the preceding computation, apply Cauchy-Schwarz and the
+    trivial bound <math|<big|sum>a<rsub|n><rsup|2>\<leqslant\><around*|(|<big|sum>a<rsub|n>|)><rsup|2>>
+    to obtain:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|-1>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|4>|)><rsup|<frac*|1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|4>|)><rsup|<frac*|1|2>>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2,\<omega\>>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|-1>.>>>>
+    </eqnarray*>
+
+    Therefore, we conclude:
+
+    <\equation*>
+      <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x\<lesssim\><big|sum><rsub|i=1><rsup|2><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>\<varepsilon\>*<big|int><rsub|T><around*|\||\<partial\><rsub|i>
+      Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x\<lesssim\>\<varepsilon\><rsup|<frac*|1|2>>\<rightarrow\>0.
+    </equation*>
   </proof>
 
   The second step is, as usual, to ensure that we can focus on smooth
@@ -5743,7 +5830,7 @@
     to <math|\<bbb-R\><rsup|2>> <cite-detail|demengel_functional_2012|Proposition
     2.70> carries over due to the linearity of the constraint: for any
     <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<ast\>z|)>=\<rho\><rsub|\<varepsilon\>>\<ast\>
-    curl z>.
+    curl z>. <todo|NO! extension must be curl free<text-dots>>
   </proof>
 
   <\theorem>
@@ -5781,11 +5868,12 @@
       <math|C<rsup|\<infty\>>> up to the boundary and define
       <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
       where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
-      of <todo|<inactive|<reference|>>>. The interpolation estimate in Lemma
-      <reference|lem:interpolation-estimate> with <math|k=2> shows strong
-      convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
-      and <math|z> and by <eqref|eq:nonlinear-membrane-strain-convergence>,
-      we know that <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
+      of <eqref|eq:nodal-interpolant>. Note that because <math|u> and
+      <math|z> are smooth, we can apply standard nodal interpolation (Lemma
+      <reference|lem:interpolation-estimate>) to show strong convergence in
+      <math|W<rsup|1,2>> of these sequences towards <math|u> and <math|z> and
+      by <eqref|eq:nonlinear-membrane-strain-convergence>, we know that
+      <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
       in <math|L<rsup|2>>, so we have that
       <math|A<rsub|\<varepsilon\>>\<rightarrow\>A> in <math|L<rsup|2>> and by
       Cauchy's inequality for <math|Q<rsub|2>>, Lemma
@@ -6651,43 +6739,13 @@
     <python|Callable> for the evaluation of partial derivatives and this is
     the path we first take.
   </footnote> The <dfn|global interpolant> is defined analogously, over all
-  triangles. In Lemma <reference|lem:interpolation-estimate> below we see
-  that, assuming <math|g\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>, this
-  interpolant enjoys a global approximation property:
+  triangles. In Lemma <reference|lem:interpolation-estimate> we saw that,
+  assuming <math|g\<in\>W<rsup|2,2><around*|(|\<omega\>|)>>, this interpolant
+  enjoys a global approximation property:
 
   <\equation*>
     \<varepsilon\><rsup|-1>*<around*|\<\|\|\>|I<around*|(|g|)>-g|\<\|\|\>><rsub|0,2>+<around*|\<\|\|\>|D<around*|(|I<around*|(|g|)>-g|)>|\<\|\|\>><rsub|0,2>\<lesssim\>\<varepsilon\>*<around*|\<\|\|\>|D<rsup|2>g|\<\|\|\>><rsub|0,2>.
   </equation*>
-
-  <\lemma>
-    <dueto|Nodal interpolation estimate><label|lem:interpolation-estimate>Let
-    <math|v\<in\>W<rsup|m,p><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>,1\<leqslant\>p\<leqslant\>\<infty\>,m*p\<gtr\>2>
-    and let <math|\<cal-T\><rsub|\<varepsilon\>>> be a shape-regular
-    triangulation of the polygonal domain
-    <math|<wide|\<omega\>|\<wide-bar\>>>. Let
-    <math|<wide|I|^><rsub|\<varepsilon\>>> be the
-    <with|font-series|bold|nodal> interpolation operator onto
-    <math|P<rsub|m-1>>. Then there exists some <math|C\<gtr\>0> independent
-    of <math|\<varepsilon\>> such that for every
-    <math|0\<leqslant\>r\<leqslant\>m>:
-
-    <\equation*>
-      <around*|\||<wide|I|^><rsub|\<varepsilon\>><around*|(|v|)>-v|\|><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|m-r>*<around*|\<\|\|\>|D<rsup|m>v|\<\|\|\>><rsub|0,p>,
-    </equation*>
-
-    where <math|<around*|\||\<cdot\>|\|>> denotes the standard seminorm.
-  </lemma>
-
-  <\proof>
-    This follows from a standard application of the Bramble - Hilbert lemma
-    <cite-detail|grossmann_numerical_2007|Lemma 4.25> to each cell
-    <math|K\<in\>\<cal-T\><rsub|\<varepsilon\>>> after an affine
-    transformation to the reference cell <math|<wide|K|^>>. Thanks to the
-    assumption that <math|\<cal-T\><rsub|\<varepsilon\>>> is shape-regular,
-    all geometric quantities are uniformly bounded and summation over the
-    whole triangulation yields the desired estimate. Note that there are
-    counterexamples if the condition <math|m*p\<gtr\>2> is violated.
-  </proof>
 
   <subsection|Imposing boundary conditions>
 
@@ -10052,6 +10110,11 @@
     <math|<wide|\<nabla\>|^>u\<assign\><around*|(|\<nabla\><rprime|'>u|)><rsub|\<alpha\>\<nocomma\>\<beta\>>*e<rsub|\<alpha\>>\<otimes\>e<rsub|\<beta\>>\<in\>\<bbb-R\><rsup|3\<times\>3>>
     for <math|u:\<omega\>\<subset\>\<bbb-R\><rsup|2>\<rightarrow\>\<bbb-R\><rsup|2>>,
     and <math|\<alpha\>,\<beta\>\<in\><around*|{|1,2|}>,e<rsub|1>,e<rsub|2>\<in\>\<bbb-R\><rsup|3>>
+    the standard basis vectors.
+
+    <math|<wide|\<nabla\>|^>b\<assign\><around*|(|\<nabla\><rprime|'>b|)><rsub|\<alpha\>\<nocomma\>\<beta\>>*e<rsub|\<alpha\>>\<otimes\>e<rsub|\<beta\>>\<in\>\<bbb-R\><rsup|3\<times\>3>>
+    for <math|b:\<omega\>\<subset\>\<bbb-R\><rsup|2>\<rightarrow\>\<bbb-R\><rsup|3>>,
+    and <math|\<alpha\>\<in\><around*|{|1,2,3|}>,\<beta\>\<in\><around*|{|1,2|}>,e<rsub|1>,e<rsub|2>,e<rsub|3>\<in\>\<bbb-R\><rsup|3>>
     the standard basis vectors.
 
     <math|<wide|\<nabla\>|^>v\<assign\><around*|(|\<partial\><rsub|1>
