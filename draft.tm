@@ -5869,11 +5869,11 @@
       <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
       where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
       of <eqref|eq:nodal-interpolant>. Note that because <math|u> and
-      <math|z> are smooth, we can apply standard nodal interpolation (Lemma
-      <reference|lem:interpolation-estimate>) to show strong convergence in
-      <math|W<rsup|1,2>> of these sequences towards <math|u> and <math|z> and
-      by <eqref|eq:nonlinear-membrane-strain-convergence>, we know that
-      <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
+      <math|z> are smooth, we can apply standard \ theinterpolation estimates
+      of Lemma <reference|lem:interpolation-estimate> to show strong
+      convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
+      and <math|z>. By <eqref|eq:nonlinear-membrane-strain-convergence>, we
+      know that <math|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>\<rightarrow\>z\<otimes\>z>
       in <math|L<rsup|2>>, so we have that
       <math|A<rsub|\<varepsilon\>>\<rightarrow\>A> in <math|L<rsup|2>> and by
       Cauchy's inequality for <math|Q<rsub|2>>, Lemma
