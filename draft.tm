@@ -5724,7 +5724,8 @@
   <\lemma>
     <label|lem:numerical-integration><dueto|Numerical integration>Let
     <math|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
-    be uniformly bounded and let <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
+    be uniformly bounded in <math|W<rsup|1,2>> and let
+    <math|Q<rsub|2><rsup|\<varepsilon\>>=<wide|I|^><rsub|\<varepsilon\>>\<circ\>Q<rsub|2>>
     as above. Let <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>.
     Then, as <math|\<varepsilon\>\<rightarrow\>0>:
 
@@ -5994,7 +5995,7 @@
     and set <math|<around*|\<\|\|\>|F|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<assign\><big|int>Q<rsub|2><around*|(|F|)>>.
     Note that we cannot use of Lemma <reference|lem:numerical-integration> to
     substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>
-    since we lack precisely the required bounds.
+    since it\ 
 
     <todo|finish this>
 
@@ -6195,7 +6196,7 @@
   quotient of its two principal axes. The evolution as <math|\<theta\>> grows
   is depicted in Figure <reference|fig:thetas-symmetry>.
 
-  <big-figure|<image|img/theta-symmetry.eps|1par|||>|<label|fig:thetas-symmetry>Symmetry
+  <big-figure|<inactive|<image|img/theta-symmetry.eps|1par|||>>|<label|fig:thetas-symmetry>Symmetry
   of the minimiser as a function of <math|\<theta\>>. <math|\<mu\>> is set to
   <math|\<theta\>/10>.>
 
@@ -6204,8 +6205,8 @@
   limited reliability, but the method failed to converge after 30000+
   iterations to better ones.\ 
 
-  <big-figure|<image|img/theta-curl.eps|1par|||>|Deviation from the
-  constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
+  <big-figure|<inactive|<image|img/theta-curl.eps|1par|||>>|Deviation from
+  the constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
   <math|\<theta\>/10>. Note the abrupt change close to <math|\<theta\>=80>
   which is actually a flip in the sign of <math|curl z>. This coincides with
   the change in symmetry in Figure <reference|fig:thetas-symmetry>.>
