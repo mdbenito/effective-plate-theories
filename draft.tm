@@ -4968,7 +4968,7 @@
     </eqnarray*>
 
     For the second differential we can compute (Lemma
-    <reference|lem:g�teaux-fr�chet-second>):
+    <reference|lem:gateaux-frechet-second>):
 
     <\eqnarray*>
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em><frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
