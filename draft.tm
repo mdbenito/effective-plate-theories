@@ -4603,7 +4603,7 @@
 
   <\render-proof|Proof of Theorem <reference|thm:lvk-minimisers>>
     Let <math|u,u<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
-    and <math|v,v<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>|)>> choosing
+    and <math|v,v<rsub|0>\<in\>W<rsup|2,2><around*|(|\<omega\>|)>> choosing
     <math|u<rsub|0>,v<rsub|0>> such that <math|<value|grs>u<rsub|0>=-E<rsub|0>>
     and <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>> for the matrices
     <math|E<rsub|0>> and <math|F<rsub|0>> of Proposition
@@ -5114,7 +5114,8 @@
   and <math|<wide|v|~><rsub|\<theta\>>=v<rsub|\<theta\>>> minimise
   <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>.
 
-  For <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> we define: <todo|blah blah>
+  We name <math|<wide|w|~><rsub|0>> the point around which we investigate the
+  modified functional:
 
   <\equation>
     <label|eq:minimizer-rescaled-shifted-I><wide|w|~><rsub|0>\<assign\><around*|(|<wide|u|~><rsub|0>,<wide|v|~><rsub|0>|)>=<around*|(|0,v<rsub|0>|)>.
@@ -5131,16 +5132,18 @@
   <\proof>
     We proceed in three steps. First we prove that there is some
     <math|\<theta\><rsub|c>\<gtr\>0> such that
-    <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>,
-    with <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>> as defined in
-    <eqref|eq:minimizer-rescaled-shifted-I> is positive definite for all
-    <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> and we use this
-    to determine a neighbourhood of <math|<wide|w|~><rsub|0>> where (local)
-    minimisers of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
-    will be global. Then we consider the case of points close to one such
-    minimiser and finally that of those far away. We will need the first two
-    derivatives of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
-    (see Appendix <reference|sec:derivatives-galore> for detailed, analogous
+    <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>
+    is positive definite for all <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>
+    if <math|<around*|\<\|\|\>|w-<wide|w|~><rsub|0>|\<\|\|\>>\<less\>\<rho\>>
+    for some suitable <math|\<rho\>\<gtr\>0> and
+    <math|<wide|w|~><rsub|0>=<around*|(|0,v<rsub|0>|)>> as defined in
+    <eqref|eq:minimizer-rescaled-shifted-I>. Then we use this to determine a
+    neighbourhood of <math|<wide|w|~><rsub|0>> where (local) minimisers of
+    <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> will be
+    global by first considering points close to one such minimiser and
+    finally those far away. We will need the first two derivatives of
+    <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> (see
+    Appendix <reference|sec:derivatives-galore> for detailed, analogous
     computations).
 
     For the first differential we apply the chain rule to obtain
@@ -5171,8 +5174,10 @@
       \<psi\><rsub|1>|\<rangle\>>.>>>>
     </eqnarray*>
 
-    <\step|<math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>>
-    is positive definite for <math|\<theta\>\<gtr\>0> small enough>
+    <\step|There exists <math|\<rho\>\<gtr\>0> s.t.
+    <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>
+    is positive definite for <math|\<theta\>\<gtr\>0> small enough and all
+    <math|<around*|\<\|\|\>|w-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<less\>\<rho\>>>
       Observe first that it is enough to prove the statement for arguments
       <math|<around*|(|\<varphi\>,\<psi\>|)>> such that
       <math|<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsup|2><rsub|1,2>+<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsup|2><rsub|2,2>=1>,
@@ -5180,19 +5185,20 @@
       such that
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>\<geqslant\>c<rsub|0>,
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>\<geqslant\>c<rsub|0>,
       </equation*>
 
       for all <math|\<theta\>> in some interval and all
       <math|<around*|(|\<varphi\>,\<psi\>|)>> of unit norm. For brevity, we
-      will sometimes write <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)>\<geqslant\>c<rsub|0>>.
+      will sometimes write <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>\<geqslant\>c<rsub|0>>.
       We start proving the preceding estimate by evaluating:
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~><rsub|0>|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<tfrac|1|\<theta\>>*<around*|\<langle\>|<grs>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<space|2.5em>D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)><around*|[|<around*|(|\<varphi\>,\<psi\>|)>,<around*|(|\<varphi\>,\<psi\>|)>|]>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|<wide*|<tfrac|1|\<theta\>>*<around*|\<langle\>|<grs>
         \<varphi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|a|)>>+<wide*|2*<around*|\<langle\>|<value|grs>
-        \<varphi\>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|b|)>>+<wide*|\<theta\>*<around*|\<langle\>|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|c|)>><space|1em>>>|<row|<cell|>|<cell|>|<cell|<space|1em><wide*|+\<theta\>*<around|\<langle\>|<value|grs>
-        u<rsub|0>+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>,\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|d|)>>+<wide*|<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
+        \<varphi\>,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|b|)>>+<wide*|\<theta\>*<around*|\<langle\>|<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|c|)>><space|1em>>>|<row|<cell|>|<cell|>|<cell|<space|1em><wide*|+\<theta\>*<around|\<langle\>|<grs>
+        u<rsub|0>+<tfrac|1|\<theta\>>*<grs>
+        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|d|)>>+<wide*|<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
         \<psi\>|\<rangle\>>|\<wide-squnderbrace\>><rsub|<around*|(|e|)>>.>>>>
       </eqnarray*>
 
@@ -5467,10 +5473,10 @@
   </footnote> but a poor choice of finite elements can suffer from
   <em|locking>, as briefly described in Section
   <reference|sec:fem-common-issues>. Some successful classical methods employ
-  <math|C<rsup|0>> Discrete Kirchhoff triangles (DKT), which we describe and
-  apply to simpler models in Appendix <reference|app:classical-models>, but
-  it is also possible to employ standard Lagrange elements with penalty
-  methods <cite|brenner_interior_2017>, as we will do.
+  <math|C<rsup|0>> Discrete Kirchhoff triangles (DKT), which we implement in
+  <todo|<inactive|<cite|coderepo>>>, but it is also possible to employ
+  standard Lagrange elements with penalty methods
+  <cite|brenner_interior_2017>, as we will do.
 
   A recent line of work, upon which we heavily build in this chapter, is that
   of <cite|bartels_approximation_2013|bartels_numerical_2016>, where the
@@ -5494,10 +5500,9 @@
   interpolation properties circumventing the lack of <math|C<rsup|1>>
   smoothness of DKTs which would otherwise make them unsuitable to
   approximate solutions in <math|H<rsup|2>>.<\footnote>
-    As an illustration of these ideas, in Appendix
-    <reference|app:classical-models> we describe our implementation of a pure
-    bending model (Kirchhoff, without constraints) using both Hermite and DKT
-    elements developed for <name|FEniCS>. See also our online code repository
+    As an illustration of these ideas, we have implemented a pure bending
+    model (Kirchhoff, without constraints) using both Hermite and DKT
+    elements developed for <name|FEniCS>. See our online code repository
     <todo|<inactive|<cite|>>> for a preliminary implementation of
     <cite|bartels_approximation_2013>.
   </footnote> We refer to the book <cite|bartels_numerical_2015> for a
@@ -5514,12 +5519,14 @@
 
   where <math|<around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
   and <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>> is constant. We
-  implement gradient descent in a non-conforming method using
-  <math|C<rsup|0>> linear Lagrange elements.<\footnote>
+  assume that <math|\<omega\>> fulfils Assumptions
+  <reference|assumption:domain-S>. We implement gradient descent in a
+  non-conforming method using <math|C<rsup|0>> linear Lagrange
+  elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
-    into the <name|FEniCS> framework (cf. Section <reference|sec:dkts> and
-    our code repositories <todo|<inactive|<cite|>>>), we were not able to
-    implement in time a functioning version of the decoupled gradient flow in
+    into the <name|FEniCS> framework (cf. our code repositories
+    <todo|<inactive|<cite|>>>), we were not able to implement in time a
+    functioning version of the decoupled gradient flow in
     <cite|bartels_numerical_2016> adapted to
     <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into one of
@@ -5804,10 +5811,10 @@
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|4>|)><rsup|<frac*|1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|4>|)><rsup|<frac*|1|2>>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
-      z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2,\<omega\>>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|-1>.>>>>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2,\<omega\>>.>>>>
     </eqnarray*>
 
-    Therefore, we conclude:
+    The last two norms being uniformly bounded, we conclude:
 
     <\equation*>
       <big|int><rsub|\<omega\>><around*|\||Q<rsub|2><rsup|\<varepsilon\>><around*|(|A<rsub|\<varepsilon\>>|)>-Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>|\|>*\<mathd\>x\<lesssim\><big|sum><rsub|i=1><rsup|2><big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>\<varepsilon\>*<big|int><rsub|T><around*|\||\<partial\><rsub|i>
@@ -5819,19 +5826,26 @@
   functions for simplicity in the construction of the upper bound:
 
   <\lemma>
-    <label|lem:curl-free-smooth-functions-dense>The set
-    <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>\<cap\>Z>
-    is <math|W<rsup|1,2>>-dense in <math|Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
-    \<zeta\>=0|}>>.
+    <label|lem:curl-free-smooth-functions-dense>Assume <math|\<omega\>> is
+    convex. The set <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>\<cap\>Z>
+    is <math|W<rsup|1,2>>-dense in <math|Z\<assign\><around*|{|z\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+    z=0|}>>.
   </lemma>
 
   <\proof>
-    The standard proof using mollifiers <math|\<rho\><rsub|\<varepsilon\>>>
-    <cite-detail|demengel_functional_2012|Proposition 2.12> after extending
-    to <math|\<bbb-R\><rsup|2>> <cite-detail|demengel_functional_2012|Proposition
-    2.70> carries over due to the linearity of the constraint: for any
-    <math|z\<in\>Z>, <math|curl<around*|(|\<rho\><rsub|\<varepsilon\>>\<ast\>z|)>=\<rho\><rsub|\<varepsilon\>>\<ast\>
-    curl z>. <todo|NO! extension must be curl free<text-dots>>
+    Observe that <math|Z=<around*|{|\<nabla\>v:v\<in\>W<rsup|2,2><around*|(|\<omega\>|)>|}>>.
+    Now take any <math|z\<in\>Z> with <math|z=\<nabla\>v> and let
+    <math|\<varepsilon\>\<gtr\>0>. Because
+    <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>> is
+    dense in <math|W<rsup|2,2><around*|(|\<omega\>|)>>, we can find a smooth
+    <math|\<varphi\>> with <math|<around*|\<\|\|\>|\<varphi\>-v|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>>.
+    But then
+
+    <\equation*>
+      \<varepsilon\>\<gtr\><around*|\<\|\|\>|\<nabla\>\<varphi\>-\<nabla\>v|\<\|\|\>><rsub|1,2>=<around*|\<\|\|\>|\<nabla\>\<varphi\>-z|\<\|\|\>><rsub|1,2>
+    </equation*>
+
+    and the function <math|\<zeta\>\<assign\>\<nabla\>\<varphi\>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>\<cap\>Z>.
   </proof>
 
   <\theorem>
@@ -5934,10 +5948,7 @@
       <math|L<rsup|2>>. Dropping the (non-negative) <math|curl> term in
       <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> and by the w.s.l.s.c. of
       all integrands involved (<math|Q<rsub|2>> being finite and convex
-      <cite|dacorogna_direct_2007>)<\footnote>
-        <todo|but move all these statements about w.s.l.s.c. to a lemma
-        somewhere>.
-      </footnote>,
+      <cite|dacorogna_direct_2007>),
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<below|linf|\<varepsilon\>\<rightarrow\>0>
@@ -5993,27 +6004,22 @@
   <\proof>
     As above, let <math|A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<frac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>>,
     and set <math|<around*|\<\|\|\>|F|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<assign\><big|int>Q<rsub|2><around*|(|F|)>>.
-    Note that we cannot use of Lemma <reference|lem:numerical-integration> to
+    Note that we cannot use Lemma <reference|lem:numerical-integration> to
     substitute <math|Q<rsub|2>> for <math|Q<rsub|2><rsup|\<varepsilon\>>>
-    since it\ 
+    since we do not have uniform bounds in <math|W<rsup|1,2>> by assumption,
+    so we work directly with <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.\ 
 
-    <todo|finish this>
-
-    the sequence having bounded energy implies:
-
-    <\equation*>
-      <frac|\<theta\>|2>*<around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+<frac|1|24>*<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>+\<mu\><rsub|\<varepsilon\>>*<around*|\<\|\|\>|curl
-      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>\<leqslant\>C.
-    </equation*>
-
-    Now, by the properties of <math|Q<rsub|2>> in Lemma
-    <reference|lem:q2-scalar-product> and all terms being non-negative, we
-    have <math|<around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>>\<leqslant\>C>.
-    Consequently, by Poincaré's inequality
+    We begin by observing that by the properties of <math|Q<rsub|2>> in Lemma
+    <reference|lem:q2-scalar-product> and all terms being non-negative, the
+    sequence having bounded energy implies:
 
     <\equation*>
-      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<leqslant\>C.
+      <around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|0,2><rsup|2>\<lesssim\><around*|\<\|\|\>|\<nabla\>z<rsub|\<varepsilon\>>-B|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>C,
     </equation*>
+
+    and consequently, by Poincaré's inequality:
+
+    <equation-lab|<label|eq:compactness-fem-z><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>\<leqslant\>C.|\<star\>>
 
     We have then a subsequence (not relabeled) weakly converging in
     <math|W<rsup|1,2>> to some <math|z\<in\>W<rsup|1,2>>. In particular
@@ -6027,23 +6033,60 @@
       z<rsub|\<varepsilon\>>\<rightarrow\>0<text| in >L<rsup|2>,
     </equation*>
 
-    and therefore <math|curl z=0>, i.e. <math|z\<in\>Z>. Analogously, for the
-    sequence <math|u<rsub|\<varepsilon\>>> we can use
-    <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>=<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4><rsup|4>>
-    to bound
+    and therefore <math|curl z=0>, i.e. <math|z\<in\>Z>.
+
+    Now, for the sequence <math|u<rsub|\<varepsilon\>>> we must work with
+    <math|Q<rsub|2><rsup|\<varepsilon\>>> instead. First write
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|Q<rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|Q<rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<tfrac|1|2>*Q<rsub|2><around*|(|z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|Q<rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>.>>>>
+    </eqnarray*>
+
+    Since this applies pointwise, after interpolation the estimate still
+    holds:\ 
 
     <\equation*>
-      <around*|\<\|\|\>|<value|grs> u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2><rsup|2>-<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|0,4>\<leqslant\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|A<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|Q<rsub|2>>\<leqslant\>C.
+      Q<rsub|2><rsup|\<varepsilon\>><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>\<lesssim\>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>.
     </equation*>
 
-    By Corollary <reference|cor:korn-poincare>, the Sobolev embedding
-    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> and the bound on
-    <math|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|1,2>> we
-    then have
+    Note now that because <math|<value|grs> u<rsub|\<varepsilon\>>> is
+    piecewise constant, <math|Q<rsub|2><rsup|\<varepsilon\>><around*|(|<value|grs>
+    u<rsub|\<varepsilon\>>|)>=Q<rsub|2><around*|(|<value|grs>
+    u<rsub|\<varepsilon\>>|)>>, so
+
+    <\equation*>
+      <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>=<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>\<lesssim\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>\<lesssim\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>
+    </equation*>
+
+    We claim now that <math|<around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>-<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|\<\|\|\>><rsub|0,1>=\<cal-O\><around*|(|\<varepsilon\>|)>>.
+    Indeed by the local interpolation estimate and Hölder's inequality for
+    integrals and for sums:
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<big|int><rsub|\<omega\>><around*|\||<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>-<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|\|>>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<nabla\>
+      <around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|\|>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||z<rsub|\<varepsilon\>>|\|><rsup|3>*<around*|\||\<nabla\>
+      z<rsub|\<varepsilon\>>|\|>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,6,T><rsup|3>*<around*|\<\|\|\>|\<nabla\>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,6,T><rsup|6>|)><rsup|<frac*|1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<nabla\>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2,T>|)><rsup|<frac*|1|2>>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|\<varepsilon\>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|3><rsub|0,6,\<omega\>>*<around*|\<\|\|\>|\<nabla\>
+      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,\<omega\>>,>>>>
+    </eqnarray*>
+
+    and this goes to zero as <math|\<varepsilon\>\<rightarrow\>0> by
+    <eqref|eq:compactness-fem-z>. But then
+    <math|<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>\<leqslant\>C>
+    and by Corollary <reference|cor:korn-poincare>, the Sobolev embedding
+    <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> and the previous bound we
+    have
 
     <\equation*>
       <around*|\<\|\|\>|u<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|1,2>\<lesssim\><around*|\<\|\|\>|<value|grs>
-      u<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\>1+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|0,4>\<lesssim\>1+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|4><rsub|1,2>\<leqslant\>C.
+      u<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2>\<lesssim\><around*|\<\|\|\>|<value|grs>
+      u<rsub|\<varepsilon\>>|\<\|\|\>><rsub|Q<rsub|2>><rsup|2>\<lesssim\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+C\<leqslant\>C.
     </equation*>
 
     The sequence <math|<around*|(|u<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
@@ -6153,8 +6196,9 @@
   <section|Experimental results>
 
   For the implementation of the discretisation discussed, we employ a vanilla
-  <name|FEniCS> installation <em|without> our extensions described in the
-  appendices, since we do not require special finite elements.
+  <name|FEniCS> installation <em|without> our extensions described in
+  <todo|<inactive|<cite|code repos>>>, since we do not require special finite
+  elements.
 
   We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a (coarse)
   polygonal approximation of the unit disc with around 2000 nodes and test
@@ -6182,9 +6226,9 @@
 
   <big-figure|<inactive|<image|img/|1par|||>>|A pringle.>
 
-  For the third initial condition we pick an undulating plane, akin to a
-  curtain, with the addition of a fixed side. <todo|It is expected that
-  wrinkles appear, etc... Will I see locking?>
+  <todo|remove?>For the third initial condition we pick an undulating plane,
+  akin to a curtain, with the addition of a fixed side. <todo|It is expected
+  that wrinkles appear, etc... Will I see locking?>
 
   <big-figure|<inactive|<image|img/|1par|||>>|Not your average household
   curtain.>
@@ -6295,7 +6339,7 @@
   <math|<wide|w|^>> tell us the following (see
   <cite-detail|prathap_finite_2001|Ch. 5, 6> for the details):
 
-  <\itemize-dot>
+  <\enumerate>
     <item>If one uses linear elements for these quantities, then, as
     <math|\<alpha\>\<rightarrow\>\<infty\>>, both predict values several
     orders of magnitude below the analytic solution. As a matter of fact, an
@@ -6310,7 +6354,7 @@
     <math|<wide|w|^>> quadratic (with some compatibility constraints), the
     shear strain <math|<wide|\<gamma\>|^>> is linear and not artificially
     constrained anymore, so that no locking happens.
-  </itemize-dot>
+  </enumerate>
 
   This simple example shows that finite element discretisations must pay
   special attention to the choice of function spaces for each of the unknown
@@ -6329,10 +6373,7 @@
   can happen in e.g. the Kirchhoff model when both vertical and tangential
   displacements are fixed at the boundaries of a polygonal domain: these
   so-called \Phard\Q support constraints are not enforced in the same manner
-  as in the continuous model because of the approximated domain.<\footnote>
-    Cf. Appendix <reference|sec:euler-bernoulli> for the analogous definition
-    for boundary conditions in beam models.
-  </footnote>
+  as in the continuous model because of the approximated domain.
 
   <\with-toc|hide-from-toc>
     <paragraph*|Consequences for our discretisation>We have not conducted any
@@ -9489,7 +9530,7 @@
       <label|eq:corrected-deformations><wide|y|~><rsup|h>=\<rho\><around*|(|y<rsup|h>|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>.
     </equation>
 
-    is a continuous map in <math|Y>. For these <math|<wide|y|~><rsup|h>>,
+    is a continuous map in <math|Y> and for these <math|<wide|y|~><rsup|h>>,
     there exist rotations <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
     (extended constantly along <math|x<rsub|3>> to all of
     <math|\<Omega\><rsub|1>> outside <math|<around*|{|0|}>\<times\>\<omega\>>)
@@ -9538,38 +9579,39 @@
     <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> energy, then they have finite
     scaled energy in the sense of <cite|friesecke_hierarchy_2006>.
 
-    We begin by bounding the energy from below with Assumption
-    <reference|main-assumptions>.<reference|property:energy-well-growth-below>:
+    Note first that among all choices we can make for the energy
+    <math|I<rsup|h>> which fulfil the assumptions in
+    <cite|friesecke_hierarchy_2006>, we can pick
+    <math|dist<rsup|2><around*|(|\<cdot\>,SO<around*|(|3|)>|)>>. Therefore we
+    will bound this quantity. Write <math|d<around*|(|F|)>\<assign\>dist<around*|(|F,SO<around*|(|3|)>|)>>.
+    We begin by using Assumption <reference|main-assumptions>.<reference|property:energy-well-growth-below>:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|C*h<rsup|2*\<alpha\>-2>>|<cell|\<geqslant\>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>dist<rsup|2><around*|(|\<nabla\><rsub|h>
-      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>,SO<around*|(|3|)>|)>.>>>>
+      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>>>|<row|<cell|>|<cell|\<gtrsim\>>|<cell|<big|int><rsub|\<Omega\><rsub|1>>d<rsup|2><around*|(|\<nabla\><rsub|h>
+      y<around*|(|x|)>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>.>>>>
     </eqnarray*>
 
-    The goal is to show that we can bound this quantity from below by
-
-    <\equation*>
-      <big|int><rsub|\<Omega\><rsub|1>>dist<rsup|2><around*|(|\<nabla\><rsub|h>
-      y,SO<around*|(|3|)>|)>-C*h<rsup|2*\<alpha\>-2>,
-    </equation*>
-
-    <todo|since then we have<text-dots>>. Write
-    <math|d<around*|(|F|)>\<assign\>dist<around*|(|F,SO<around*|(|3|)>|)>>,
-    then
+    Consider now the following:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|d<rsup|2><around*|(|F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)>>|<cell|\<geqslant\>>|<cell|<around*|(|d<around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|>|)><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>*<around*|\||1+d<rsup|2><around*|(|F|)>|\|>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|4>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>.>>>>
     </eqnarray*>
 
-    Consequently <math|C*h<rsup|2*\<alpha\>-2>\<geqslant\><big|int><rsub|\<Omega\><rsub|1>><tfrac|1|4>*d<rsup|2><around*|(|F|)>\<geqslant\><todo|\<ldots\>>>
+    But then we are done since:
 
-    To see that <math|\<rho\>:Y\<rightarrow\>Y> is continuous we show that
-    <math|<wide|R|\<wide-bar\>><rsup|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>\<nabla\>y<rsup|h>>.
-    <todo|But where in that Lemma is this done? Why can I project onto
-    constants / SO(3) and assume I get the same
-    <math|<wide|R|\<wide-bar\>><rsup|h>>? Or is this just another way of
-    obtaining the rotation?>
+    <\equation*>
+      h<rsup|2*\<alpha\>-2>\<gtrsim\><big|int><rsub|\<Omega\><rsub|1>><tfrac|1|4>*d<rsup|2><around*|(|\<nabla\><rsub|h>
+      y|)>.
+    </equation*>
+
+    In order to conclude we need to pick explicit constants for the map
+    <math|\<rho\>>. One natural choice is
+    <math|<wide|R|\<wide-bar\>><rsup|h>=\<pi\><rsub|SO<around*|(|3|)>><around*|(|<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>\<nabla\><rsub|h>
+    y<rsup|h>|)>> and <math|c<rsub|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>y<rsup|h>>.
+    The resulting map is clearly continuous but one needs to check optimality
+    by following the arguments in <cite|friesecke_hierarchy_2006>.
+    <todo|check>
   </proof>
 
   <\lemma>
@@ -9660,69 +9702,22 @@
   differentiable in <math|U>> iff for every <math|w\<in\>U> the map
   <math|\<delta\>F<around*|(|w|)>\<in\>\<cal-L\><around*|(|X,Y|)>>. We say
   that <dfn|<math|F> is continuously Gâteaux differentiable in <math|U>> if
-  the map <math|w\<mapsto\>\<delta\>F<around*|(|w|)>> from <math|U> in
+  the map <math|w\<mapsto\>\<delta\>F<around*|(|w|)>> from <math|U> into
   <math|\<cal-L\><around*|(|X,Y|)>> is continuous.
 
-  <\lemma>
-    <label|lem:mean-value-gï¿½teaux>(Mean value theorem) Let
-    <math|F:X\<rightarrow\>Y> be Gâteaux differentiable. Then
-
-    <\equation*>
-      <around*|\<\|\|\>|F<around*|(|w<rsub|1>|)>-F<around*|(|w<rsub|2>|)>|\<\|\|\>><rsub|Y>\<leqslant\><around*|\<\|\|\>|w<rsub|1>-w<rsub|2>|\<\|\|\>><rsub|X>*<below|sup|0\<leqslant\>t\<leqslant\>1>
-      <around*|\<\|\|\>|\<delta\> F<around*|(|t*w<rsub|1>+<around*|(|1-t|)>*w<rsub|2>|)>|\<\|\|\>><rsub|\<cal-L\><around*|(|X,Y|)>>.
-    </equation*>
-  </lemma>
-
-  <\proof>
-    Fix <math|w<rsub|1>,w<rsub|2>\<in\>X>. By Hahn-Banach, there exists
-    <math|f\<in\>Y<rprime|'>> such that <math|<around*|\<\|\|\>|f|\<\|\|\>>\<leqslant\>1>
-    and <math|f<around*|(|F<around*|(|w<rsub|1>|)>-F<around*|(|w<rsub|2>|)>|)>=<around*|\<\|\|\>|F<around*|(|w<rsub|1>|)>-F<around*|(|w<rsub|2>|)>|\<\|\|\>><rsub|Y>>.
-    Define <math|g<around*|(|t|)>\<assign\>f<around*|(|F<around*|(|t*w<rsub|1>+<around*|(|1-t|)>*w<rsub|2>|)>|)>>,
-    a differentiable function by assumption with derivative
-
-    <\equation*>
-      g<rprime|'><around*|(|t|)>=f<around*|(|\<delta\>
-      F<around*|(|t*w<rsub|2>+<around*|(|1-t|)>*w<rsub|2>|)><around*|[|w<rsub|1>-w<rsub|2>|]>|)>.
-    </equation*>
-
-    But then
-
-    <\equation*>
-      <around*|\||g<around*|(|1|)>-g<around*|(|0|)>|\|>=<around*|\||f<around*|(|F<around*|(|w<rsub|1>|)>|)>-f<around*|(|F<around*|(|w<rsub|2>|)>|)>|\|>=<around*|\<\|\|\>|F<around*|(|w<rsub|1>|)>-F<around*|(|w<rsub|2>|)>|\<\|\|\>><rsub|Y>,
-    </equation*>
-
-    and the mean value theorem applied to <math|g> yields
-
-    <\equation*>
-      <around*|\||g<around*|(|1|)>-g<around*|(|0|)>|\|>\<leqslant\>sup
-      <rsub|0\<leqslant\>t\<leqslant\>1> <around*|\||g<rprime|'><around*|(|t|)>|\|>\<leqslant\><around*|\<\|\|\>|w<rsub|1>-w<rsub|2>|\<\|\|\>><rsub|X>*<around*|\<\|\|\>|\<delta\>
-      F<around*|(|t*w<rsub|2>+<around*|(|1-t|)>*w<rsub|2>|)>|\<\|\|\>><rsub|\<cal-L\><around*|(|X,Y|)>>
-    </equation*>
-
-    because <math|<around*|\<\|\|\>|f|\<\|\|\>>\<leqslant\>1>.
-  </proof>
-
-  The following Lemma relates the directional derivative to the differential
+  The following result relates the directional derivative to the differential
   map in the sense of Fréchet.
 
   <\lemma>
-    <label|lem:gï¿½teaux-frï¿½chet>Let <math|F:X\<rightarrow\>Y> be
-    continuously Gâteaux differentiable in an open set <math|U\<subset\>X>.
-    Then <math|F> is Fréchet differentiable and its Fréchet differential at
-    any <math|w\<in\>U> is <math|D\<nospace\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
+    <label|lem:gateaux-frechet>Let <math|F:X\<rightarrow\>Y> be continuously
+    Gâteaux differentiable in an open set <math|U\<subset\>X>. Then <math|F>
+    is Fréchet differentiable and its Fréchet differential at any
+    <math|w\<in\>U> is <math|D\<nospace\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
   </lemma>
 
   <\proof>
-    Fix <math|w\<in\>U> and choose <math|v\<in\>U> such that
-    <math|w+t*v\<in\>U> for all <math|t\<in\><around*|[|0,1|]>>. Then, by the
-    previous lemma
-
-    <\equation*>
-      <around*|\<\|\|\>|F<around*|(|w+v|)>-F<around*|(|w|)>|\<\|\|\>>\<leqslant\><below|sup|0\<leqslant\>t\<leqslant\>1>
-      <around*|\<\|\|\>|\<delta\> F<around*|(|w+t*<around*|(|v-w|)>|)>|\<\|\|\>>*<around*|\<\|\|\>|v|\<\|\|\>>.
-    </equation*>
-
-    <todo|(...)>
+    <todo|<inactive|<cite-detail|werner_funktionalanalysis_...|Satz
+    III.5.4>>>
   </proof>
 
   Given some fixed direction, the first Gâteaux derivative or <dfn|first
@@ -9738,29 +9733,36 @@
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|d<rsup|2>\<space\>F<around*|(|w;\<eta\><rsub|1>,\<eta\><rsub|2>|)>>|<cell|=>|<cell|<frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsub|1>*\<mathd\>\<varepsilon\><rsub|2>><move|\|<rsub|\<varepsilon\><rsub|i>=0>||-1.4spc>
-    F<around*|(|w+\<varepsilon\><rsub|1>*\<eta\><rsub|1>+\<varepsilon\><rsub|2>*\<eta\><rsub|2>|)>>>|<row|<cell|>|<cell|=>|<cell|\<delta\>\<space\><around*|(|\<delta\>F<around*|(|w;\<eta\><rsub|1>|)>|)><around*|(|w;\<eta\><rsub|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<below|lim|\<varepsilon\>\<rightarrow\>0>
+    F<around*|(|w+\<varepsilon\><rsub|1>*\<eta\><rsub|1>+\<varepsilon\><rsub|2>*\<eta\><rsub|2>|)>>>|<row|<cell|>|<cell|=>|<cell|\<delta\><around*|(|\<delta\>F<around*|(|w;\<eta\><rsub|1>|)>|)><around*|(|w;\<eta\><rsub|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<below|lim|\<varepsilon\>\<rightarrow\>0>
     <frac|\<delta\>F<around*|(|w+\<varepsilon\>*\<eta\><rsub|2>;\<eta\><rsub|1>|)>-\<delta\>F<around*|(|w;\<eta\><rsub|1>|)>|\<varepsilon\>>.>>>>
   </eqnarray*>
 
   If the limits exist, this defines for each <math|w\<in\>U> a map
-  <math|d<rsup|2>F<around*|(|w|)>:X\<times\>X\<rightarrow\>Y>, which
-  obviously cannot be equal to the map <math|\<delta\><rsup|2>
+  <math|d<rsup|2>F<around*|(|w|)>=\<delta\><around*|(|\<delta\><around*|(|w|)>|)>:X\<times\>X\<rightarrow\>Y>,
+  which obviously cannot be equal to the map <math|\<delta\><rsup|2>
   F<around*|(|w;\<eta\>|)>:X\<rightarrow\>Y>. We have however the following:
 
   <\lemma>
-    <label|lem:gï¿½teaux-frï¿½chet-second>Let <math|F:X\<rightarrow\>Y> be
-    twice continuously Gâteaux differentiable in <math|U\<subset\>X> open and
-    assume that for each <math|w\<in\>U>, the map
-    <math|d<rsup|2>\<nospace\>F<around*|(|w|)>> is a continuous bilinear
-    form. If in addition the map <math|w\<mapsto\>d<rsup|2>\<nospace\>F<around*|(|w|)>>
-    is continuous from <math|U> to <math|\<cal-L\><around*|(|X\<times\>X,Y|)>>,
-    then <math|F> is twice Fréchet differentiable and its second Fréchet
-    differential at any <math|w\<in\>U> is
-    <math|D<rsup|2>\<nospace\>F<around*|(|w|)>=d<rsup|2>\<nospace\>F<around*|(|w|)>>.
+    <label|lem:gateaux-frechet-second>Let <math|F:X\<rightarrow\>Y> and
+    <math|U\<subset\>X> open and assume that for each <math|w\<in\>U>, the
+    map <math|d<rsup|2>\<nospace\>F<around*|(|w|)>:X\<times\>X\<rightarrow\>Y>
+    is a continuous bilinear form. If in addition the map
+    <math|w\<mapsto\>d<rsup|2>\<nospace\>F<around*|(|w|)>> is continuous from
+    <math|U> to <math|\<cal-L\><around*|(|X\<times\>X,Y|)>>, then <math|F> is
+    twice Fréchet differentiable and its second Fréchet differential at any
+    <math|w\<in\>U> is <math|D<rsup|2>\<nospace\>F<around*|(|w|)>=d<rsup|2>\<nospace\>F<around*|(|w|)>>.
   </lemma>
 
   <\proof>
-    <todo|do this>.
+    Since <math|w\<mapsto\>d<rsup|2>F<around*|(|w|)>=\<delta\><around*|(|\<delta\>F|)><around*|(|w|)>=d<around*|(|\<delta\>F|)><around*|(|w|)>>
+    is assumed to be continuous, by Lemma <reference|lem:gateaux-frechet>,
+    <math|\<delta\>F> is Fréchet differentiable and
+    <math|d<around*|(|\<delta\>F|)>=D<around*|(|\<delta\>F|)>> on <math|U>.
+    In particular, <math|\<delta\>F=d\<nospace\>F> is also continuous over
+    <math|U>, hence <math|\<delta\>F=D\<nospace\>F>, again by Lemma
+    <reference|lem:gateaux-frechet>. Consequently
+    <math|D<rsup|2>\<nospace\>F<around*|(|w|)>=d<rsup|2>\<nospace\>F<around*|(|w|)>>
+    for all <math|w\<in\>U>.
   </proof>
 
   Finally, we state the classical Implicit Function Theorem, which plays a
@@ -9824,6 +9826,8 @@
   <\equation*>
     B<rsup|h><around*|(|t|)>=t*Id<rsub|3>.
   </equation*>
+
+  Throughout we assume <math|w\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>.
 
   In preparation for the computations to follow we collect the following
   results:<\footnote>
@@ -9904,29 +9908,14 @@
     \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|]>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>.<eq-number><label|eq:first-directional-derivative>>>>>
   </eqnarray*>
 
-  <with-toc|hide-from-toc|<paragraph*|Second variation>With
-  <math|w=<around*|(|u,v|)>,\<eta\>=<around*|(|\<varphi\>,\<psi\>|)>> and
-  <math|A,B,C> as above we compute>
-
-  <\eqnarray*>
-    <tformat|<twith|table-hyphen|n>|<table|<row|<cell|\<delta\><rsup|2>
-    I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|<frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    I<around*|(|w+\<varepsilon\>*\<eta\>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>><frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around*|(|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|)>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|24>*<big|int><rsub|\<omega\>><frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\><rsup|2>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around*|(|\<nabla\><rsup|2>
-    v-I+\<varepsilon\>*\<nabla\><rsup|2>\<psi\>|)>>>|<row|<cell|>|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>><around*|[|2*Q<rsub|2><around*|[|A,C|]>+Q<rsub|2><around*|(|B|)>|]>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>\<psi\>|)>>>|<row|<cell|>|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|]>>>|<row|<cell|>|<cell|>|<cell|+\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>
-    \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|)>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>\<psi\>|)>.<eq-number><label|eq:second-variation-limit-energy>>>>>
-  </eqnarray*>
-
-  <with-toc|hide-from-toc|<paragraph*|First Fréchet derivative>The map
-  <eqref|eq:first-directional-derivative> is linear in
+  <with-toc|hide-from-toc|<paragraph*|First Fréchet derivative>With estimates
+  like those in Chapter <reference|chap:minimisers> it is easy to see that
+  the map <eqref|eq:first-directional-derivative> is linear in
   <math|<around*|(|\<varphi\>,\<psi\>|)>\<in\>X> and bounded, so <math|I> is
-  Gâteaux differentiable with differential given by the previous equation.
-  <todo|It is also continuous on <math|w=<around*|(|u,v|)>>>. Hence <math|I>
-  is Fréchet differentiable in <math|X> and by Lemma
-  <reference|lem:gï¿½teaux-frï¿½chet> its differential <math|D<rsub|w>
-  I<around*|(|w|)>> is given by the integral in
+  Gâteaux differentiable with differential given by the previous equation. It
+  is also continuous in <math|w=<around*|(|u,v|)>>. Hence <math|I> is Fréchet
+  differentiable in <math|X> and by Lemma <reference|lem:gateaux-frechet> its
+  differential <math|D<rsub|w> I<around*|(|w|)>> is given by the integral in
   <eqref|eq:first-directional-derivative>.>
 
   <with-toc|hide-from-toc|<paragraph*|Second Fréchet derivative>In order to
@@ -9995,9 +9984,9 @@
   </eqnarray*>
 
   This is clearly linear on <math|<around*|(|\<varphi\><rsub|i>,\<psi\><rsub|i>|)>>
-  and <todo|because it is also continuous> on <math|<around*|(|u,v|)>>, it is
-  in fact the second Fréchet differential of <math|I> by Lemma
-  <reference|lem:gï¿½teaux-frï¿½chet-second>. Finally, evaluation at any
+  and because it is also continuous on <math|<around*|(|u,v|)>>, it is in
+  fact the second Fréchet differential of <math|I> by Lemma
+  <reference|lem:gateaux-frechet-second>. Finally, evaluation at any
   <math|w\<in\>X> and <math|\<theta\>=0> yields
 
   <\equation>
@@ -10031,10 +10020,9 @@
   This map is linear in <math|\<varphi\>> and bounded and it is also
   continuous on <math|u\<in\>X<rsub|u>>. Hence <math|I> is Fréchet
   differentiable wrt. <math|u\<in\>X<rsub|u>> and by Lemma
-  <reference|lem:gï¿½teaux-frï¿½chet> its differential
-  <math|\<partial\><rsub|u> I> at <math|<around*|(|u,v|)>> is given by the
-  previous integral. Analogously we compute for
-  <math|\<psi\>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\>|)>>:
+  <reference|lem:gateaux-frechet> its differential <math|\<partial\><rsub|u>
+  I> at <math|<around*|(|u,v|)>> is given by the previous integral.
+  Analogously we compute for <math|\<psi\>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\>|)>>:
 
   <\equation*>
     <tabular|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|-1|1|1|cell-halign|r>|<cwith|2|2|1|1|cell-width|>|<cwith|2|2|1|1|cell-hmode|auto>|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
