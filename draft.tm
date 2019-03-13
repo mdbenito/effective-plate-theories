@@ -1,4 +1,4 @@
-<TeXmacs|1.99.8>
+<TeXmacs|1.99.9>
 
 <style|<tuple|svmono|extra-math|claims|old-spacing>>
 
@@ -661,11 +661,7 @@
   plus some other technical conditions related to the fact that <math|W>
   depends on the third spatial component. This places us in the non-convex
   setting, but with the potential to model physically relevant constraints
-  like e.g. non-interpenetration.<\footnote>
-    <todo|Can our plates model small slope + large global deformations?
-    Otherwise non-interpenetration might be irrelevant. Also: what would it
-    mean for a minimiser to be a cylinder if we had small deformations?>.
-  </footnote>
+  like e.g. non-interpenetration.
 
   <section|Dimension reduction>
 
@@ -706,12 +702,7 @@
   case, whereas in the 2D limit of e.g. elastic membranes, existence can be
   shown. A related difficulty is the derivation of sufficient conditions for
   minimisers to fulfill the Euler-Lagrange equations, again often easier in
-  2D than in 3D.<\footnote>
-    <todo|One alleged reason behind this phenomenon is that lower dimensional
-    models typically exhibit non-linearities in lower order terms (they are
-    <em|semi-linear>), whereas 3D models do in higher order ones
-    (<em|quasi-linear>)>.
-  </footnote>
+  2D than in 3D.
 
   There are of course drawbacks to lower dimensional models. Obviously they
   provide only approximations to the real problems and there are generally no
@@ -1048,15 +1039,13 @@
     I<rsup|0><around*|(|y|)>\<equallim\><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>*<frac|1|24>*<big|int><rsub|S>Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>*\<mathd\>x,<space|1em><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>=<choice|<tformat|<table|<row|<cell|1,>|<cell|y\<in\>\<cal-A\>,>>|<row|<cell|\<infty\>,>|<cell|<text|else>,>>>>>
   </equation*>
 
-  where <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
+  where <math|\<cal-A\>> is a suitable class of admissible deformations and
+  <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
   can be explicitly computed. This is a \Pspherical\Q or isotropic
   perturbation of the shape tensor <math|II> (the second fundamental form of
   <math|y>) in the bending energy <math|<big|int>Q<rsub|2><around*|(|II|)>>,
   which is determined by the <math|x<rsub|3>> dependency in the argument of
-  <math|W<rsub|0>>.<\footnote>
-    <todo|\Psay what <math|\<cal-A\>> is? or \Ssuitable class<text-dots>\T\Q.
-    <math|\<cal-A\>> Not defined yet>.
-  </footnote>
+  <math|W<rsub|0>>.
 
   One application is modeling stationary heating of a single material from
   below using a monotone <math|f>. The top layer would have a smaller factor
@@ -1334,7 +1323,6 @@
 
     <item>For all <math|F\<in\>\<bbb-R\><rsup|3\<times\>3>>,
     <math|W<rsub|0><around*|(|\<cdot\>,F|)>\<in\>L<rsup|\<infty\>><around*|(|<around*|(|<frac*|-1|2>,<frac*|1|2>|)>;\<bbb-R\>|)>>.
-    <todo|needed? If in doubt, leave>
 
     <item><label|assumption:Q3-ess-bounded>The quadratic form
     <math|Q<rsub|3><around*|(|t,\<cdot\>|)>=D<rsup|2>
@@ -8015,7 +8003,8 @@
   <math|\<cal-L\><around*|(|X,Y|)>> is continuous.
 
   The following result relates the directional derivative to the differential
-  map in the sense of Fréchet.
+  map in the sense of Fréchet. For a proof see e.g.
+  <cite-detail|werner_funktionalanalysis_2007|Satz III.5.4>.
 
   <\lemma>
     <label|lem:gateaux-frechet>Let <math|F:X\<rightarrow\>Y> be continuously
@@ -8023,11 +8012,6 @@
     is Fréchet differentiable and its Fréchet differential at any
     <math|w\<in\>U> is <math|D\<nospace\>F<around*|(|w|)>=\<delta\>F<around*|(|w|)>>.
   </lemma>
-
-  <\proof>
-    <todo|<inactive|<cite-detail|werner_funktionalanalysis_...|Satz
-    III.5.4>>>
-  </proof>
 
   Given some fixed direction, the first Gâteaux derivative or <dfn|first
   variation> is just a directional derivative, but for higher orders it is
@@ -8456,7 +8440,7 @@
   </with>
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|60>
+    <\bib-list|61>
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>E.<nbsp>Acerbi,
       G.<nbsp>Buttazzo<localize|, and >D.<nbsp>Percivale. <newblock>Thin
       inclusions in linear elasticity: a variational approach.
@@ -8808,6 +8792,11 @@
       Stressed Bodies Derived from Nonlinear Elasticity by
       <math|\<Gamma\>>-Convergence>. <newblock>Diplomarbeit, Technische
       Universität München, Munich, dec 2012.<newblock>
+
+      <bibitem*|Wer07><label|bib-werner_funktionalanalysis_2007>Dirk Werner.
+      <newblock><with|font-shape|italic|Funktionalanalysis>.
+      <newblock>Springer-Lehrbuch. Springer-Verlag, Berlin Heidelberg,
+      6<localize| edition>, 2007.<newblock>
     </bib-list>
   </bibliography>
 </body>
