@@ -319,49 +319,49 @@
         function of <with|mode|math|\<theta\>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-39>>>>>>
+    </cell>|<cell|<pageref|auto-38>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|4.5|||22.5pt|>Common issues with finite element
         methods for plates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-42>>>>>>
+    </cell>|<cell|<pageref|auto-41>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|Appendix
         A<space|5pt>Auxiliary results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-44>>>>>>
+    </cell>|<cell|<pageref|auto-43>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.1|||22.5pt|>Some elementary matrix properties
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-45>>>>>>
+    </cell>|<cell|<pageref|auto-44>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.1.1|||30.5pt|>The norm of a real matrix
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-46>>>>>>
+    </cell>|<cell|<pageref|auto-45>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.1.2|||30.5pt|>Some matrix groups
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-47>>>>>>
+    </cell>|<cell|<pageref|auto-46>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.1.2.1|||38pt|>A linearisation at the identity
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-48>>>>>>
+    </cell>|<cell|<pageref|auto-47>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
@@ -369,70 +369,70 @@
         <with|mode|math|SO<around*|(|n|)>>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-49>>>>>>
+    </cell>|<cell|<pageref|auto-48>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.2|||22.5pt|>On quadratic forms
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-50>>>>>>
+    </cell>|<cell|<pageref|auto-49>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.3|||22.5pt|>On geometric rigidity and Korn's
         inequality <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-52>>>>>>
+    </cell>|<cell|<pageref|auto-51>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.4|||22.5pt|>Convergence boundedly in measure
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-53>>>>>>
+    </cell>|<cell|<pageref|auto-52>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.5|||22.5pt|><with|mode|math|\<Gamma\>>-convergence
         via maps <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-54>>>>>>
+    </cell>|<cell|<pageref|auto-53>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.6|||22.5pt|>Compactness and identification of
         limiting strain <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-55>>>>>>
+    </cell>|<cell|<pageref|auto-54>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.7|||22.5pt|>Derivatives galore
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-56>>>>>>
+    </cell>|<cell|<pageref|auto-55>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|155151>>|par-first|<quote|<tmlen|-64823.5>>|par-mode|left>
         <yes-indent><resize|A.7.1|||30.5pt|>A few computations
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-57>>>>>>
+    </cell>|<cell|<pageref|auto-56>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|Appendix
         B<space|5pt>Notation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-58>>>>>>
+    </cell>|<cell|<pageref|auto-57>>>>>>
 
     <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|References>
         <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
         </with>
-    </cell>|<cell|<pageref|auto-59>>>>>>
+    </cell>|<cell|<pageref|auto-58>>>>>>
   </table-of-contents>
 
   <chapter|Lower dimensional models in elasticity><label|chap:lower>
@@ -4830,7 +4830,9 @@
         <around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>\<mapsto\><around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>
       </equation*>
 
-      is clearly an isomorphism.<todo|check>
+      is clearly an isomorphism.
+
+      <todo|CHECK THIS LAST STEP>
     </step>
   </proof>
 
@@ -5241,8 +5243,8 @@
   <em|locking>, as briefly described in Section
   <reference|sec:fem-common-issues>. Some successful classical methods employ
   <math|C<rsup|0>> Discrete Kirchhoff triangles (DKT), which we implement in
-  <todo|<inactive|<cite|coderepo>>>, but it is also possible to employ
-  standard Lagrange elements with penalty methods
+  <cite|debenitodelgado_implementation_2017>, but it is also possible to
+  employ standard Lagrange elements with penalty methods
   <cite|brenner_interior_2017>, as we will do.
 
   A recent line of work, upon which we heavily build in this chapter, is that
@@ -5270,8 +5272,8 @@
     As an illustration of these ideas, we have implemented a pure bending
     model (Kirchhoff, without constraints) using both Hermite and DKT
     elements developed for <name|FEniCS>. See our online code repository
-    <todo|<inactive|<cite|>>> for a preliminary implementation of
-    <cite|bartels_approximation_2013>.
+    <cite|debenitodelgado_implementation_2017b> for a preliminary
+    implementation of <cite|bartels_approximation_2013>.
   </footnote> We refer to the book <cite|bartels_numerical_2015> for a
   systematic and mostly self-contained introduction to these methods.
 
@@ -5292,8 +5294,8 @@
   elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
     into the <name|FEniCS> framework (cf. our code repositories
-    <todo|<inactive|<cite|>>>), we were not able to implement in time a
-    functioning version of the decoupled gradient flow in
+    <cite|debenitodelgado_implementation_2017>), we were not able to
+    implement in time a functioning version of the decoupled gradient flow in
     <cite|bartels_numerical_2016> adapted to
     <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into one of
@@ -5959,8 +5961,9 @@
 
   For the implementation of the discretisation discussed, we employ a vanilla
   <name|FEniCS> installation <em|without> our extensions described in
-  <todo|<inactive|<cite|code repos>>>, since we do not require special finite
-  elements.
+  <cite|debenitodelgado_implementation_2017>, since we do not require special
+  finite elements. The code is available at
+  <cite|debenitodelgado_implementation_2017a>.
 
   We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a (coarse)
   polygonal approximation of the unit disc with around 2000 nodes and test
@@ -5979,21 +5982,14 @@
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
-  <big-figure|<inactive|<image|img/|1par|||>>|Final state starting with zero
-  deformation, <math|\<theta\>=1> and <math|\<mu\>=0.1>.>
+  <big-figure|<inactive|<image|img/|1par|||>>|<todo|Final state starting with
+  zero deformation, <math|\<theta\>=1> and <math|\<mu\>=0.1>.>>
 
   The second initial condition tested is an orthotropically skewed
   paraboloid. Basically, a spherical cap is pressed from the sides to obtain
   a pringle:
 
-  <big-figure|<inactive|<image|img/|1par|||>>|A pringle.>
-
-  <todo|remove?>For the third initial condition we pick an undulating plane,
-  akin to a curtain, with the addition of a fixed side. <todo|It is expected
-  that wrinkles appear, etc... Will I see locking?>
-
-  <big-figure|<inactive|<image|img/|1par|||>>|Not your average household
-  curtain.>
+  <big-figure|<inactive|<image|img/|1par|||>>|<todo|A pringle.>>
 
   <subsection|An exploration of symmetry as a function of <math|\<theta\>>>
 
@@ -6002,7 +5998,7 @@
   quotient of its two principal axes. The evolution as <math|\<theta\>> grows
   is depicted in Figure <reference|fig:thetas-symmetry>.
 
-  <big-figure|<inactive|<image|img/theta-symmetry.eps|1par|||>>|<label|fig:thetas-symmetry>Symmetry
+  <big-figure|<image|img/theta-symmetry.eps|1par|||>|<label|fig:thetas-symmetry>Symmetry
   of the minimiser as a function of <math|\<theta\>>. <math|\<mu\>> is set to
   <math|\<theta\>/10>.>
 
@@ -6011,8 +6007,8 @@
   limited reliability, but the method failed to converge after 30000+
   iterations to better ones.\ 
 
-  <big-figure|<inactive|<image|img/theta-curl.eps|1par|||>>|Deviation from
-  the constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
+  <big-figure|<image|img/theta-curl.eps|1par|||>|Deviation from the
+  constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
   <math|\<theta\>/10>. Note the abrupt change close to <math|\<theta\>=80>
   which is actually a flip in the sign of <math|curl z>. This coincides with
   the change in symmetry in Figure <reference|fig:thetas-symmetry>.>
@@ -6558,7 +6554,15 @@
   </lemma>
 
   <\proof>
-    <todo|>
+    This follows fromt the properties of the exponential map (see e.g.
+    <cite-detail|gallier_geometric_2001|Chapter 14>). For
+    <math|A\<in\>so<around*|(|n|)>> it holds <math|-A=A<rsup|\<top\>>>,
+    therefore <math|<around*|(|\<mathe\><rsup|A>|)><rsup|\<top\>>=\<mathe\><rsup|A<rsup|\<top\>>>=\<mathe\><rsup|-A>>
+    and consequently <math|<around*|(|\<mathe\><rsup|A>|)><rsup|\<top\>>*\<mathe\><rsup|A>=\<mathe\><rsup|-A+A>=I>
+    and <math|\<mathe\><rsup|A>*<around*|(|\<mathe\><rsup|A>|)><rsup|\<top\>>=I>
+    as well, so <math|A> is orthogonal. Because <math|det
+    \<mathe\><rsup|A>=\<mathe\><rsup|tr A>> and <math|tr A=0>, it is a
+    rotation.
   </proof>
 
   <\proposition>
@@ -6843,10 +6847,10 @@
 
     the set of antisymmetric matrices. Because <math|SO<around*|(|n|)>> is a
     subgroup of <math|O<around*|(|n|)>> we have <math|T<rsub|I>
-    SO<around*|(|n|)>=T<rsub|I> O<around*|(|n|)>>
+    SO<around*|(|n|)>=T<rsub|I> O<around*|(|n|)>>.
 
-    <paragraph*|<todo|To do>>At any other point
-    <math|B\<in\>SO<around*|(|n|)>>, the tangent space may be obtained as
+    At any other point <math|B\<in\>SO<around*|(|n|)>>, the tangent space may
+    be obtained as
 
     <\equation*>
       T<rsub|B> SO<around*|(|n|)>=B\<cdot\>so<around*|(|n|)>=<around*|{|B*A:A\<in\>so<around*|(|n|)>|}>=<around*|{|A*B:A\<in\>so<around*|(|n|)>|}>=so<around*|(|n|)>\<cdot\>B.
@@ -7878,7 +7882,8 @@
     y<rsup|h>|)>> and <math|c<rsub|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>y<rsup|h>>.
     The resulting map is clearly continuous but one needs to check optimality
     by following the arguments in <cite|friesecke_hierarchy_2006>.
-    <todo|check>
+
+    <todo|CHECK>
   </proof>
 
   <\lemma>
@@ -8410,7 +8415,7 @@
   </with>
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|61>
+    <\bib-list|65>
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>E.<nbsp>Acerbi,
       G.<nbsp>Buttazzo<localize|, and >D.<nbsp>Percivale. <newblock>Thin
       inclusions in linear elasticity: a variational approach.
@@ -8426,9 +8431,9 @@
       <bibitem*|ABP94><label|bib-anzellotti_dimension_1994>G.<nbsp>Anzellotti,
       S.<nbsp>Baldo<localize|, and >D.<nbsp>Percivale. <newblock>Dimension
       reduction in variational problems, asymptotic development in
-      <math|\<Gamma\>>-convergence-convergence and thin structures in
-      elasticity. <newblock><with|font-shape|italic|Asymptotic Analysis>,
-      9(1):61\U100, jan 1994.<newblock>
+      <math|\<Gamma\>>-convergence and thin structures in elasticity.
+      <newblock><with|font-shape|italic|Asymptotic Analysis>, 9(1):61\U100,
+      jan 1994.<newblock>
 
       <bibitem*|ADD12><label|bib-agostiniani_linear_2012>Virginia
       Agostiniani, Gianni Dal Maso<localize|, and >Antonio Desimone.
@@ -8567,6 +8572,21 @@
       Mathematical Sciences. Springer, 2nd<localize| edition>, jan
       2007.<newblock>
 
+      <bibitem*|dB17a><label|bib-debenitodelgado_implementation_2017a>Miguel
+      de<nbsp>Benito Delgado, Implementation of a generalised von Kármán
+      model for multilayered plates, <slink|https://bitbucket.org/mdbenito/lvk>,
+      (nov 2017).<newblock>
+
+      <bibitem*|dB17b><label|bib-debenitodelgado_implementation_2017b>Miguel
+      de<nbsp>Benito Delgado, Implementation of a nonlinear Kirchhoff plate
+      model, <slink|https://bitbucket.org/mdbenito/nonlinear-kirchhoff>, (aug
+      2017).<newblock>
+
+      <bibitem*|dB17c><label|bib-debenitodelgado_implementation_2017>Miguel
+      de<nbsp>Benito Delgado, Implementation of Hermite elements for FEniCS,
+      <slink|https://bitbucket.org/mdbenito/nonlinear-kirchhoff>, (feb
+      2017).<newblock>
+
       <bibitem*|DFM’17><label|bib-dacorogna_vectorvalued_2017>Bernard
       Dacorogna, Nicola Fusco, Stefan Müller<localize|, and >Vladimír ’verák.
       <newblock><with|font-shape|italic|Vector-Valued Partial Differential
@@ -8599,11 +8619,17 @@
       in the Calculus of Variations: <math|L<rsup|p>> Spaces>.
       <newblock>Springer Monographs in Mathematics. Springer, 2007.<newblock>
 
-      <bibitem*|FP15><label|bib-falach_justification_2015>Lior Falach,
+      <bibitem*|FPP15><label|bib-falach_justification_2015>Lior Falach,
       Roberto Paroni<localize|, and >Paolo Podio-Guidugli. <newblock>A
       justification of the Timoshenko beam model through
       <math|\<Gamma\>>-convergence. <newblock><with|font-shape|italic|Analysis
       and Applications>, 15(02):261\U277, aug 2015.<newblock>
+
+      <bibitem*|Gal01><label|bib-gallier_geometric_2001>Jean Gallier.
+      <newblock><with|font-shape|italic|Geometric Methods and Applications
+      for Computer Science and Engineering>.
+      <newblock><localize|Number><nbsp>38<localize| in >Texts in Applied
+      Mathematics. Springer-Verlag, New York, 2001.<newblock>
 
       <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
       Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.
@@ -8624,7 +8650,7 @@
 
       <bibitem*|JS09><label|bib-jerrard_critical_2009>Robert
       Jerrard<localize| and >Peter Sternberg. <newblock>Critical points via
-      <math|\<Gamma\>>-convergence: general theory and applications.
+      <math|\<gamma\>>-convergence: general theory and applications.
       <newblock><with|font-shape|italic|Journal of the European Mathematical
       Society>, <localize|pages >705\U753, 2009.<newblock>
 
@@ -8700,26 +8726,26 @@
       University Computing Laboratory, Numerical Analysis Group, dec
       2004.<newblock>
 
-      <bibitem*|P15><label|bib-paroni_variational_2015>Roberto
-      Paroni<localize| and >Paolo Podio-Guidugli. <newblock>On variational
-      dimension reduction in structure mechanics.
-      <newblock><with|font-shape|italic|Journal of Elasticity>, 118(1):1\U13,
-      jan 2015.<newblock>
-
       <bibitem*|Pak04><label|bib-pakzad_sobolev_2004>Mohammad<nbsp>Reza
       Pakzad. <newblock>On the Sobolev space of isometric immersions.
       <newblock><with|font-shape|italic|Journal of Differential Geometry>,
       66(1):47\U69, jan 2004.<newblock>
 
-      <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan Prathap.
-      <newblock>Finite element analysis as computation.
-      <newblock>2001.<newblock>
+      <bibitem*|PP15><label|bib-paroni_variational_2015>Roberto
+      Paroni<localize| and >Paolo Podio-Guidugli. <newblock>On variational
+      dimension reduction in structure mechanics.
+      <newblock><with|font-shape|italic|Journal of Elasticity>, 118(1):1\U13,
+      jan 2015.<newblock>
 
-      <bibitem*|PT07><label|bib-paroni_justification_2007>Roberto Paroni,
+      <bibitem*|PPT07><label|bib-paroni_justification_2007>Roberto Paroni,
       Paolo Podio-Guidugli<localize|, and >Giuseppe Tomassetti. <newblock>A
       justification of the Reissner-Mindlin plate theory through variational
       convergence. <newblock><with|font-shape|italic|Analysis and
       Applications>, 05(02):165\U182, apr 2007.<newblock>
+
+      <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan Prathap.
+      <newblock>Finite element analysis as computation.
+      <newblock>2001.<newblock>
 
       <bibitem*|PT17><label|bib-paroni_linear_2017>Roberto Paroni<localize|
       and >Giuseppe Tomassetti. <newblock>Linear models for thin plates of
@@ -8790,3 +8816,1882 @@
     <associate|visited-color|#00007f>
   </collection>
 </initial>
+
+<\attachments>
+  <\collection>
+    <\associate|bib-bibliography>
+      <\db-entry|+R4fjl0rDQj7nO8|book|ciarlet_mathematical_1988>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Philippe G <name|Ciarlet>>
+
+        <db-field|title|Mathematical Elasticity: Three-Dimensional
+        Elasticity>
+
+        <db-field|publisher|Elsevier>
+
+        <db-field|year|1988>
+
+        <db-field|volume|1>
+
+        <db-field|number|20>
+
+        <db-field|series|Studies in Mathematics and Its Applications>
+
+        <db-field|isbn|0-444-70259-8>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO2|book|ciarlet_introduction_2005>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Philippe G <name|Ciarlet>>
+
+        <db-field|title|An Introduction to Differential Geometry with
+        Applications to Elasticity>
+
+        <db-field|publisher|Springer>
+
+        <db-field|year|2005>
+
+        <db-field|address|City University of Hong Kong>
+
+        <db-field|month|aug>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nNy|book|marsden_mathematical_1994>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Jerrold E. <name|Marsden><name-sep>Thomas J. R.
+        <name|Hughes>>
+
+        <db-field|title|Mathematical Foundations of Elasticity>
+
+        <db-field|publisher|Dover civil and mechanical engineering>
+
+        <db-field|year|1994>
+
+        <db-field|address|California Institute of Technology, Pasadena>
+
+        <db-field|edition|Reprint of the 1983>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nNv|book|temam_mathematical_2005>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Roger <name|Temam><name-sep>Alain <name|Miranville>>
+
+        <db-field|title|Mathematical Modeling in Continuum Mechanics>
+
+        <db-field|publisher|Cambridge University Press>
+
+        <db-field|year|2005>
+
+        <db-field|edition|2nd>
+
+        <db-field|copyright|<textcopyright|> Cambridge University Press 2000,
+        2005>
+
+        <db-field|isbn|978-0-521-61723-9>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nNw|book|ciarlet_mathematical_1997>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Philippe G. <name|Ciarlet>>
+
+        <db-field|title|Mathematical Elasticity: Theory of Plates>
+
+        <db-field|publisher|North-Holland>
+
+        <db-field|year|1997>
+
+        <db-field|volume|2>
+
+        <db-field|number|27>
+
+        <db-field|series|Studies in Mathematics and Its Applications>
+
+        <db-field|isbn|978-0-444-82570-4>
+
+        <db-field|shorttitle|Theory of Plates>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOt|article|arnold_range_2002>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Douglas N. <name|Arnold><name-sep>Alexandre L.
+        <name|Madureira><name-sep>Sheng <name|Zhang>>
+
+        <db-field|title|On the range of applicability of the Reissner-Mindlin
+        and Kirchhoff-Love plate bending models>
+
+        <db-field|journal|Journal of elasticity and the physical science of
+        solids>
+
+        <db-field|year|2002>
+
+        <db-field|volume|67>
+
+        <db-field|number|3>
+
+        <db-field|pages|171\U185>
+
+        <db-field|month|jun>
+
+        <db-field|issn|0374-3535, 1573-2681>
+
+        <db-field|doi|10.1023/A:1024986427134>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOB|article|schmidt_derivation_2009>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Bernd <name|Schmidt>>
+
+        <db-field|title|On the derivation of linear elasticity from atomistic
+        models>
+
+        <db-field|journal|Networks and heterogeneous media>
+
+        <db-field|year|2009>
+
+        <db-field|volume|4>
+
+        <db-field|number|4>
+
+        <db-field|pages|789\U812>
+
+        <db-field|month|dec>
+
+        <db-field|copyright|<textcopyright|> American Institute of
+        Mathematical Sciences>
+
+        <db-field|doi|10.3934/nhm.2009.4.789>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOk|article|paroni_variational_2015>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Roberto <name|Paroni><name-sep>Paolo
+        <name|Podio-Guidugli>>
+
+        <db-field|title|On variational dimension reduction in structure
+        mechanics>
+
+        <db-field|journal|Journal of Elasticity>
+
+        <db-field|year|2015>
+
+        <db-field|volume|118>
+
+        <db-field|number|1>
+
+        <db-field|pages|1\U13>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0374-3535, 1573-2681>
+
+        <db-field|doi|10.1007/s10659-014-9473-6>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOn|article|acerbi_thin_1988>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|E. <name|Acerbi><name-sep>G.
+        <name|Buttazzo><name-sep>D. <name|Percivale>>
+
+        <db-field|title|Thin inclusions in linear elasticity: a variational
+        approach.>
+
+        <db-field|journal|Journal für die reine und angewandte Mathematik>
+
+        <db-field|year|1988>
+
+        <db-field|volume|386>
+
+        <db-field|pages|99\U115>
+
+        <db-field|issn|0075-4102; 1435-5345/e>
+
+        <db-field|shorttitle|Thin Inclusions in Linear Elasticity>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOo|article|anzellotti_dimension_1994>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|G. <name|Anzellotti><name-sep>S.
+        <name|Baldo><name-sep>D. <name|Percivale>>
+
+        <db-field|title|Dimension reduction in variational problems,
+        asymptotic development in <math|\<gamma\>>-convergence-convergence
+        and thin structures in elasticity>
+
+        <db-field|journal|Asymptotic Analysis>
+
+        <db-field|year|1994>
+
+        <db-field|volume|9>
+
+        <db-field|number|1>
+
+        <db-field|pages|61\U100>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0921-7134>
+
+        <db-field|doi|10.3233/ASY-1994-9105>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOu|article|falach_justification_2015>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Lior <name|Falach><name-sep>Roberto
+        <name|Paroni><name-sep>Paolo <name|Podio-Guidugli>>
+
+        <db-field|title|A justification of the Timoshenko beam model through
+        <math|\<gamma\>>-convergence>
+
+        <db-field|journal|Analysis and Applications>
+
+        <db-field|year|2015>
+
+        <db-field|volume|15>
+
+        <db-field|number|02>
+
+        <db-field|pages|261\U277>
+
+        <db-field|month|aug>
+
+        <db-field|archiveprefix|arXiv>
+
+        <db-field|eprinttype|arxiv>
+
+        <db-field|eprint|1502.01552>
+
+        <db-field|issn|0219-5305>
+
+        <db-field|doi|10.1142/S0219530515500207>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOr|article|paroni_justification_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Roberto <name|Paroni><name-sep>Paolo
+        <name|Podio-Guidugli><name-sep>Giuseppe <name|Tomassetti>>
+
+        <db-field|title|A justification of the Reissner-Mindlin plate theory
+        through variational convergence>
+
+        <db-field|journal|Analysis and Applications>
+
+        <db-field|year|2007>
+
+        <db-field|volume|05>
+
+        <db-field|number|02>
+
+        <db-field|pages|165\U182>
+
+        <db-field|month|apr>
+
+        <db-field|issn|0219-5305>
+
+        <db-field|doi|10.1142/S0219530507000936>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOv|article|paroni_linear_2017>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Roberto <name|Paroni><name-sep>Giuseppe
+        <name|Tomassetti>>
+
+        <db-field|title|Linear models for thin plates of polymer gels>
+
+        <db-field|journal|Mathematics and Mechanics of Solids>
+
+        <db-field|year|2017>
+
+        <db-field|month|mar>
+
+        <db-field|archiveprefix|arXiv>
+
+        <db-field|eprinttype|arxiv>
+
+        <db-field|eprint|1702.03795>
+
+        <db-field|issn|1081-2865>
+
+        <db-field|doi|10.1177/1081286517698740>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO6|article|dalmaso_linearized_2002>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|G. <name|Dal Maso><name-sep>M.
+        <name|Negri><name-sep>D. <name|Percivale>>
+
+        <db-field|title|Linearized Elasticity as <math|\<gamma\>>-Limit of
+        Finite Elasticity>
+
+        <db-field|journal|Set-Valued Analysis>
+
+        <db-field|year|2002>
+
+        <db-field|volume|10>
+
+        <db-field|number|2-3>
+
+        <db-field|pages|165\U183>
+
+        <db-field|issn|0927-6947>
+
+        <db-field|doi|10.1023/A:1016577431636>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO5|article|friesecke_theorem_2002>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Gero <name|Friesecke><name-sep>Richard D.
+        <name|James><name-sep>Stefan <name|Müller>>
+
+        <db-field|title|A theorem on geometric rigidity and the derivation of
+        nonlinear plate theory from three-dimensional elasticity>
+
+        <db-field|journal|Communications on Pure and Applied Mathematics>
+
+        <db-field|year|2002>
+
+        <db-field|volume|55>
+
+        <db-field|number|11>
+
+        <db-field|pages|1461\U1506>
+
+        <db-field|copyright|Copyright <textcopyright|> 2002 Wiley
+        Periodicals, Inc.>
+
+        <db-field|issn|1097-0312>
+
+        <db-field|doi|10.1002/cpa.10048>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nON|article|agostiniani_linear_2012>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Virginia <name|Agostiniani><name-sep>Gianni
+        <name|Dal Maso><name-sep>Antonio <name|Desimone>>
+
+        <db-field|title|Linear elasticity obtained from finite elasticity by
+        <math|\<gamma\>>-convergence under weak coerciveness conditions>
+
+        <db-field|journal|Annales de l'Institut Henri Poincaré. Analyse non
+        linéaire>
+
+        <db-field|year|2012>
+
+        <db-field|volume|29>
+
+        <db-field|pages|715\U735>
+
+        <db-field|doi|10.1016/j.anhipc.2012.04.001>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOq|article|acerbi_variational_1991>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Emilio <name|Acerbi><name-sep>Giuseppe
+        <name|Buttazzo><name-sep>Danilo <name|Percivale>>
+
+        <db-field|title|A variational definition of the strain energy for an
+        elastic string>
+
+        <db-field|journal|Journal of Elasticity>
+
+        <db-field|year|1991>
+
+        <db-field|volume|25>
+
+        <db-field|number|2>
+
+        <db-field|pages|137\U148>
+
+        <db-field|month|mar>
+
+        <db-field|issn|0374-3535, 1573-2681>
+
+        <db-field|doi|10.1007/BF00042462>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOl|article|ledret_nonlinear_1995>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Hervé <name|Le Dret><name-sep>Annie <name|Raoult>>
+
+        <db-field|title|The nonlinear membrane model as variational limit of
+        nonlinear three-dimensional elasticity>
+
+        <db-field|journal|Journal de mathématiques pures et appliquées>
+
+        <db-field|year|1995>
+
+        <db-field|volume|74>
+
+        <db-field|number|6>
+
+        <db-field|pages|549\U578>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP3|phdthesis|conti_lowenergy_2004>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sergio <name|Conti>>
+
+        <db-field|title|Low-Energy Deformations of Thin Elastic Plates:
+        Isometric Embeddings and Branching Patterns>
+
+        <db-field|school|Leipzig University>
+
+        <db-field|year|2004>
+
+        <db-field|type|habilitationsschreiben>
+
+        <db-field|shorttitle|Low-Energy Deformations of Thin Elastic Plates>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOC|article|friesecke_hierarchy_2006>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Gero <name|Friesecke><name-sep>Richard D.
+        <name|James><name-sep>Stefan <name|Müller>>
+
+        <db-field|title|A hierarchy of plate models derived from nonlinear
+        elasticity by <math|\<gamma\>>-convergence>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|2006>
+
+        <db-field|volume|180>
+
+        <db-field|number|2>
+
+        <db-field|pages|183\U236>
+
+        <db-field|month|may>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/s00205-005-0400-7>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP4|article|belgacem_energy_2002>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Hafedh Ben <name|Belgacem><name-sep>Sergio
+        <name|Conti><name-sep>Antonio <name|DeSimone><name-sep>Stefan
+        <name|Müller>>
+
+        <db-field|title|Energy scaling of compressed elastic films -
+        three-dimensional elasticity and reduced theories>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|2002>
+
+        <db-field|volume|164>
+
+        <db-field|number|1>
+
+        <db-field|pages|1\U37>
+
+        <db-field|month|aug>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/s002050200206>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOE|article|conti_confining_2008>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sergio <name|Conti><name-sep>Francesco <name|Maggi>>
+
+        <db-field|title|Confining thin elastic sheets and folding paper>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|2008>
+
+        <db-field|volume|187>
+
+        <db-field|number|1>
+
+        <db-field|pages|1\U48>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/s00205-007-0076-2>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP2|book|dacorogna_vectorvalued_2017>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Bernard <name|Dacorogna><name-sep>Nicola
+        <name|Fusco><name-sep>Stefan <name|Müller><name-sep>Vladimír
+        <name|’verák>>
+
+        <db-field|editor|John M. <name|Ball><name-sep>Paolo
+        <name|Marcellini>>
+
+        <db-field|title|Vector-Valued Partial Differential Equations and
+        Applications>
+
+        <db-field|publisher|Springer>
+
+        <db-field|year|2017>
+
+        <db-field|number|2179>
+
+        <db-field|series|Lecture Notes in Mathematics>
+
+        <db-field|address|Cetraro, Italy 2013>
+
+        <db-field|isbn|978-3-319-54514-1>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO4|article|schmidt_minimal_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Bernd <name|Schmidt>>
+
+        <db-field|title|Minimal energy configurations of strained
+        multi-layers>
+
+        <db-field|journal|Calculus of Variations and Partial Differential
+        Equations>
+
+        <db-field|year|2007>
+
+        <db-field|volume|30>
+
+        <db-field|number|4>
+
+        <db-field|pages|477\U497>
+
+        <db-field|month|dec>
+
+        <db-field|issn|0944-2669, 1432-0835>
+
+        <db-field|doi|10.1007/s00526-007-0099-4>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOD|article|pakzad_sobolev_2004>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Mohammad Reza <name|Pakzad>>
+
+        <db-field|title|On the Sobolev space of isometric immersions>
+
+        <db-field|journal|Journal of Differential Geometry>
+
+        <db-field|year|2004>
+
+        <db-field|volume|66>
+
+        <db-field|number|1>
+
+        <db-field|pages|47\U69>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0022-040X>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOL|phdthesis|vestner_effective_2012>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Matthias <name|Vestner>>
+
+        <db-field|title|Effective Theories for Internally Stressed Bodies
+        Derived from Nonlinear Elasticity by <math|\<Gamma\>>-Convergence>
+
+        <db-field|school|Technische Universität München>
+
+        <db-field|year|2012>
+
+        <db-field|address|Munich>
+
+        <db-field|month|dec>
+
+        <db-field|type|diplomarbeit>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOJ|article|schmidt_plate_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Bernd <name|Schmidt>>
+
+        <db-field|title|Plate theory for stressed heterogeneous multilayers
+        of finite bending energy>
+
+        <db-field|journal|Journal de Mathématiques Pures et Appliquées>
+
+        <db-field|year|2007>
+
+        <db-field|volume|88>
+
+        <db-field|number|1>
+
+        <db-field|pages|107\U122>
+
+        <db-field|month|jul>
+
+        <db-field|issn|0021-7824>
+
+        <db-field|doi|10.1016/j.matpur.2007.04.011>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOG|article|lewicka_fopplvon_2011>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Marta <name|Lewicka><name-sep>L.
+        <name|Mahadevan><name-sep>Mohammad Reza <name|Pakzad>>
+
+        <db-field|title|The Föppl-von Kármán equations for plates with
+        incompatible strains>
+
+        <db-field|journal|Proceedings of the Royal Society of London. Series
+        A. Mathematical, Physical and Engineering Sciences>
+
+        <db-field|year|2011>
+
+        <db-field|volume|467>
+
+        <db-field|number|2126>
+
+        <db-field|pages|402\U426>
+
+        <db-field|issn|1364-5021; 1471-2946/e>
+
+        <db-field|lccn|Zbl 1219.74027>
+
+        <db-field|doi|10.1098/rspa.2010.0138>
+
+        <db-field|language|en>
+
+        <db-field|keywords|readme,important>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO1|article|lewicka_infinite_2009>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Marta <name|Lewicka><name-sep>Reza <name|Pakzad>>
+
+        <db-field|title|The infinite hierarchy of elastic shell models: some
+        recent results and a conjecture>
+
+        <db-field|journal|arXiv:0907.1585 [math]>
+
+        <db-field|year|2009>
+
+        <db-field|month|jul>
+
+        <db-field|archiveprefix|arXiv>
+
+        <db-field|eprinttype|arxiv>
+
+        <db-field|eprint|0907.1585>
+
+        <db-field|primaryclass|math>
+
+        <db-field|shorttitle|The Infinite Hierarchy of Elastic Shell Models>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOK|article|lewicka_models_2014>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Marta <name|Lewicka><name-sep>L.
+        <name|Mahadevan><name-sep>Mohammad Reza <name|Pakzad>>
+
+        <db-field|title|Models for elastic shells with incompatible strains>
+
+        <db-field|journal|Proceedings of the Royal Society A: Mathematical,
+        Physical and Engineering Science>
+
+        <db-field|year|2014>
+
+        <db-field|volume|470>
+
+        <db-field|number|2165>
+
+        <db-field|pages|20130604>
+
+        <db-field|month|aug>
+
+        <db-field|issn|1364-5021, 1471-2946>
+
+        <db-field|doi|10.1098/rspa.2013.0604>
+
+        <db-field|language|en>
+
+        <db-field|keywords|readme>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOY|book|bartels_numerical_2015>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sören <name|Bartels>>
+
+        <db-field|title|Numerical Methods for Nonlinear Partial Differential
+        Equations>
+
+        <db-field|publisher|Springer International Publishing>
+
+        <db-field|year|2015>
+
+        <db-field|volume|47>
+
+        <db-field|series|Springer Series in Computational Mathematics>
+
+        <db-field|address|Cham>
+
+        <db-field|isbn|978-3-319-13796-4 978-3-319-13797-1>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOT|book|fonseca_modern_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Irene <name|Fonseca><name-sep>Giovanni <name|Leoni>>
+
+        <db-field|title|Modern Methods in the Calculus of Variations:
+        <math|L<rsup|p>> Spaces>
+
+        <db-field|publisher|Springer>
+
+        <db-field|year|2007>
+
+        <db-field|series|Springer Monographs in Mathematics>
+
+        <db-field|isbn|978-0-387-35784-3>
+
+        <db-field|language|en>
+
+        <db-field|doi|10.1007/978-0-387-69006-3>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOM|incollection|braides_handbook_2006>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Andrea <name|Braides>>
+
+        <db-field|title|A handbook of <math|\<gamma\>>-convergence>
+
+        <db-field|booktitle|Stationary Partial Differential Equations>
+
+        <db-field|pages|101\U213>
+
+        <db-field|publisher|Elsevier>
+
+        <db-field|year|2006>
+
+        <db-field|editor|M. <name|Chipot><name-sep>P. <name|Quittner>>
+
+        <db-field|volume|3>
+
+        <db-field|series|Handbook of Differential Equations>
+
+        <db-field|isbn|978-0-444-52846-9>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOW|book|braides_homogenization_1998>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Andrea <name|Braides><name-sep>Anneliese
+        <name|Defranceschi>>
+
+        <db-field|title|Homogenization of Multiple Integrals>
+
+        <db-field|publisher|Clarendon Press>
+
+        <db-field|year|1998>
+
+        <db-field|isbn|978-0-19-850246-3>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO9|book|dacorogna_direct_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Bernard <name|Dacorogna>>
+
+        <db-field|title|Direct Methods in the Calculus of Variations>
+
+        <db-field|publisher|Springer>
+
+        <db-field|year|2007>
+
+        <db-field|number|78>
+
+        <db-field|series|Applied Mathematical Sciences>
+
+        <db-field|edition|2nd>
+
+        <db-field|month|jan>
+
+        <db-field|copyright|<textcopyright|>2007 Springer Science+Business
+        Media, LLC>
+
+        <db-field|isbn|978-0-387-35779-9 978-0-387-55249-1>
+
+        <db-field|language|en>
+
+        <db-field|keywords|readme>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOP|article|muller_regularity_2005>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Stefan <name|Müller><name-sep>Mohammad Reza
+        <name|Pakzad>>
+
+        <db-field|title|Regularity properties of isometric immersions>
+
+        <db-field|journal|Mathematische Zeitschrift>
+
+        <db-field|year|2005>
+
+        <db-field|volume|251>
+
+        <db-field|number|2>
+
+        <db-field|pages|313\U331>
+
+        <db-field|month|jul>
+
+        <db-field|issn|0025-5874, 1432-1823>
+
+        <db-field|doi|10.1007/s00209-005-0804-y>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOI|article|hornung_approximation_2011>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Peter <name|Hornung>>
+
+        <db-field|title|Approximation of flat <math|w<rsup|2,2>> isometric
+        immersions by smooth ones>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|2011>
+
+        <db-field|volume|199>
+
+        <db-field|number|3>
+
+        <db-field|pages|1015\U1067>
+
+        <db-field|month|mar>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/s00205-010-0374-y>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOO|article|payne_optimal_1960>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|L. E. <name|Payne><name-sep>H. F. <name|Weinberger>>
+
+        <db-field|title|An optimal Poincaré inequality for convex domains>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|1960>
+
+        <db-field|volume|5>
+
+        <db-field|number|1>
+
+        <db-field|pages|286\U292>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/BF00252910>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO0|book|alt_lineare_2012>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Hans Wilhelm <name|Alt>>
+
+        <db-field|title|Lineare Funktionalanalysis>
+
+        <db-field|publisher|Springer>
+
+        <db-field|year|2012>
+
+        <db-field|edition|6th>
+
+        <db-field|note|DOI 10.1007/978-3-642-22261-0>
+
+        <db-field|copyright|<textcopyright|> Springer-Verlag Berlin
+        Heidelberg 1985, 1992, 1999, 2002, 2006, 2012>
+
+        <db-field|isbn|978-3-642-22261-0>
+
+        <db-field|language|de>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP0|book|howell_applied_2008>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Peter <name|Howell><name-sep>Gregory
+        <name|Kozyreff><name-sep>John <name|Ockendon>>
+
+        <db-field|title|Applied Solid Mechanics>
+
+        <db-field|publisher|Cambridge University Press>
+
+        <db-field|year|2008>
+
+        <db-field|number|43>
+
+        <db-field|series|Cambridge Texts in Applied Mathematics>
+
+        <db-field|month|dec>
+
+        <db-field|isbn|978-0-521-67109-5>
+
+        <db-field|language|en>
+
+        <db-field|doi|10.1017/CBO9780511611605>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOi|article|mallik_conforming_2016>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Gouranga <name|Mallik><name-sep>Neela
+        <name|Nataraj>>
+
+        <db-field|title|Conforming finite element methods for the von Kármán
+        equations>
+
+        <db-field|journal|Advances in Computational Mathematics>
+
+        <db-field|year|2016>
+
+        <db-field|volume|42>
+
+        <db-field|number|5>
+
+        <db-field|pages|1031\U1054>
+
+        <db-field|month|oct>
+
+        <db-field|issn|1019-7168, 1572-9044>
+
+        <db-field|doi|10.1007/s10444-016-9452-5>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOg|article|mallik_nonconforming_2016>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Gouranga <name|Mallik><name-sep>Neela
+        <name|Nataraj>>
+
+        <db-field|title|A nonconforming finite element approximation for the
+        von Kármán equations>
+
+        <db-field|journal|ESAIM: Mathematical Modelling and Numerical
+        Analysis>
+
+        <db-field|year|2016>
+
+        <db-field|volume|50>
+
+        <db-field|number|2>
+
+        <db-field|pages|433\U454>
+
+        <db-field|month|mar>
+
+        <db-field|copyright|<textcopyright|> EDP Sciences, SMAI 2016>
+
+        <db-field|issn|0764-583X, 1290-3841>
+
+        <db-field|doi|10.1051/m2an/2015052>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nPD|misc|debenitodelgado_implementation_2017>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Miguel <name-von|de> <name|Benito Delgado>>
+
+        <db-field|title|Implementation of Hermite elements for FEniCS>
+
+        <db-field|howpublished|<slink|https://bitbucket.org/mdbenito/nonlinear-kirchhoff>>
+
+        <db-field|month|feb>
+
+        <db-field|year|2017>
+
+        <db-field|address|Munich>
+
+        <db-field|copyright|GPL v3>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOy|article|brenner_interior_2017>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Susanne C. <name|Brenner><name-sep>Michael
+        <name|Neilan><name-sep>Armin <name|Reiser><name-sep>Li-Yeng
+        <name|Sung>>
+
+        <db-field|title|A <math|c<rsup|0>> interior penalty method for a von
+        Kármán plate>
+
+        <db-field|journal|Numerische Mathematik>
+
+        <db-field|year|2017>
+
+        <db-field|volume|135>
+
+        <db-field|number|3>
+
+        <db-field|pages|803\U832>
+
+        <db-field|month|mar>
+
+        <db-field|issn|0029-599X, 0945-3245>
+
+        <db-field|doi|10.1007/s00211-016-0817-y>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOe|article|bartels_approximation_2013>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|S. <name|Bartels>>
+
+        <db-field|title|Approximation of Large Bending Isometries with
+        Discrete Kirchhoff Triangles>
+
+        <db-field|journal|SIAM Journal on Numerical Analysis>
+
+        <db-field|year|2013>
+
+        <db-field|volume|51>
+
+        <db-field|number|1>
+
+        <db-field|pages|516\U525>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0036-1429>
+
+        <db-field|doi|10.1137/110855405>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOU|unpublished|bartels_numerical_2016>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sören <name|Bartels>>
+
+        <db-field|title|Numerical solution of a Föppl-von Kármán model>
+
+        <db-field|year|2016>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP6|techreport|ortner_gamma_2004>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Christoph <name|Ortner>>
+
+        <db-field|title|<math|\<gamma\>>-Limits of Galerkin Discretizations
+        with Quadrature>
+
+        <db-field|institution|Oxford University Computing Laboratory>
+
+        <db-field|year|2004>
+
+        <db-field|number|04/26>
+
+        <db-field|address|Numerical Analysis Group>
+
+        <db-field|month|dec>
+
+        <db-field|language|en>
+
+        <db-field|pages|22>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nPB|misc|debenitodelgado_implementation_2017b>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Miguel <name-von|de> <name|Benito Delgado>>
+
+        <db-field|title|Implementation of a nonlinear Kirchhoff plate model>
+
+        <db-field|howpublished|<slink|https://bitbucket.org/mdbenito/nonlinear-kirchhoff>>
+
+        <db-field|month|aug>
+
+        <db-field|year|2017>
+
+        <db-field|address|Munich>
+
+        <db-field|copyright|GPL v3>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO3|book|grossmann_numerical_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Christian <name|Grossmann><name-sep>Hans-Görg
+        <name|Roos><name-sep>Martin <name|Stynes>>
+
+        <db-field|title|Numerical Treatment of Partial Differential
+        Equations>
+
+        <db-field|publisher|Springer Berlin Heidelberg>
+
+        <db-field|year|2007>
+
+        <db-field|series|Universitext>
+
+        <db-field|address|Berlin, Heidelberg>
+
+        <db-field|isbn|978-3-540-71582-5>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOV|book|brenner_mathematical_2008>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Susanne C. <name|Brenner><name-sep>L. Ridgway
+        <name|Scott>>
+
+        <db-field|editor|J. E. <name|Marsden><name-sep>L.
+        <name|Sirovich><name-sep>S. S. <name|Antman>>
+
+        <db-field|title|The Mathematical Theory of Finite Element Methods>
+
+        <db-field|publisher|Springer New York>
+
+        <db-field|year|2008>
+
+        <db-field|number|15>
+
+        <db-field|series|Texts in Applied Mathematics>
+
+        <db-field|address|New York, NY>
+
+        <db-field|edition|3rd>
+
+        <db-field|isbn|978-0-387-75933-3 978-0-387-75934-0>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nPC|misc|debenitodelgado_implementation_2017a>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Miguel <name-von|de> <name|Benito Delgado>>
+
+        <db-field|title|Implementation of a generalised von Kármán model for
+        multilayered plates>
+
+        <db-field|howpublished|<slink|https://bitbucket.org/mdbenito/lvk>>
+
+        <db-field|month|nov>
+
+        <db-field|year|2017>
+
+        <db-field|address|Munich>
+
+        <db-field|copyright|GPL v3>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOf|article|babuska_locking_1992>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Ivo <name|Babu²ka><name-sep>Manil <name|Suri>>
+
+        <db-field|title|On Locking and Robustness in the Finite Element
+        Method>
+
+        <db-field|journal|SIAM Journal on Numerical Analysis>
+
+        <db-field|year|1992>
+
+        <db-field|volume|29>
+
+        <db-field|number|5>
+
+        <db-field|pages|1261\U1293>
+
+        <db-field|issn|0036-1429>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOp|unpublished|prathap_finite_2001>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Gangan <name|Prathap>>
+
+        <db-field|title|Finite element analysis as computation>
+
+        <db-field|year|2001>
+
+        <db-field|address|Bangalore>
+
+        <db-field|type|lecture notes>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOh|phdthesis|quaglino_membrane_2012>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Alessio <name|Quaglino>>
+
+        <db-field|title|Membrane Locking in Discrete Shell Theories>
+
+        <db-field|school|Georg-August-Universität Göttingen>
+
+        <db-field|year|2012>
+
+        <db-field|address|Göttingen>
+
+        <db-field|month|may>
+
+        <db-field|type|doctoral dissertation>
+
+        <db-field|copyright|<slink|http://creativecommons.org/licenses/by-nc-nd/3.0/>>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOs|article|babuska_plate_1990>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|I. <name|Babu²ka><name-sep>J. <name|Pitkäranta>>
+
+        <db-field|title|The plate paradox for hard and soft simple support>
+
+        <db-field|journal|SIAM Journal on Mathematical Analysis>
+
+        <db-field|year|1990>
+
+        <db-field|volume|21>
+
+        <db-field|number|3>
+
+        <db-field|pages|551\U576>
+
+        <db-field|month|may>
+
+        <db-field|issn|0036-1410>
+
+        <db-field|doi|10.1137/0521030>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOR|book|bhatia_positive_2009>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Rajendra <name|Bhatia>>
+
+        <db-field|title|Positive Definite Matrices>
+
+        <db-field|publisher|Princeton University Press>
+
+        <db-field|year|2009>
+
+        <db-field|series|Princeton Series in Applied Mathematics>
+
+        <db-field|month|jan>
+
+        <db-field|isbn|978-1-4008-2778-7>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nPF|book|gallier_geometric_2001>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552495264>
+      <|db-entry>
+        <db-field|author|Jean <name|Gallier>>
+
+        <db-field|title|Geometric Methods and Applications for Computer
+        Science and Engineering>
+
+        <db-field|publisher|Springer-Verlag>
+
+        <db-field|year|2001>
+
+        <db-field|number|38>
+
+        <db-field|series|Texts in Applied Mathematics>
+
+        <db-field|address|New York>
+
+        <db-field|isbn|978-1-4613-0137-0>
+
+        <db-field|shorttitle|Geometric Methods and Applications>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOA|article|ornstein_noninequality_1962>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Donald <name|Ornstein>>
+
+        <db-field|title|A non-inequality for differential operators in the
+        <math|l<rsup|1>> norm>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|1962>
+
+        <db-field|volume|11>
+
+        <db-field|number|1>
+
+        <db-field|pages|40\U49>
+
+        <db-field|month|jan>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|doi|10.1007/BF00253928>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nNx|book|adams_sobolev_2003>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Robert A. <name|Adams><name-sep>John J. F.
+        <name|Fournier>>
+
+        <db-field|title|Sobolev Spaces>
+
+        <db-field|publisher|Academic Press>
+
+        <db-field|year|2003>
+
+        <db-field|number|140>
+
+        <db-field|series|Pure and Applied Mathematics>
+
+        <db-field|address|Department of Mathematics, The University of
+        British Columbia Vancouver, Canada>
+
+        <db-field|edition|2nd>
+
+        <db-field|isbn|0-12-044143-8>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOH|article|conti_rigidity_2006>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sergio <name|Conti><name-sep>Ben <name|Schweizer>>
+
+        <db-field|title|Rigidity and <math|\<gamma\>>-convergence for
+        solid-solid phase transitions with SO(2) invariance>
+
+        <db-field|journal|Communications on Pure and Applied Mathematics>
+
+        <db-field|year|2006>
+
+        <db-field|volume|59>
+
+        <db-field|number|6>
+
+        <db-field|pages|830\U868>
+
+        <db-field|month|jun>
+
+        <db-field|copyright|Copyright <textcopyright|> 2006 Wiley
+        Periodicals, Inc.>
+
+        <db-field|issn|1097-0312>
+
+        <db-field|doi|10.1002/cpa.20115>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nO7|article|conti_new_2005>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Sergio <name|Conti><name-sep>Daniel
+        <name|Faraco><name-sep>Francesco <name|Maggi>>
+
+        <db-field|title|A new approach to counterexamples to <math|l<rsup|1>>
+        estimates: Korn's inequality, geometric rigidity, and regularity for
+        gradients of separately convex functions>
+
+        <db-field|journal|Archive for Rational Mechanics and Analysis>
+
+        <db-field|year|2005>
+
+        <db-field|volume|175>
+
+        <db-field|number|2>
+
+        <db-field|pages|287\U300>
+
+        <db-field|month|feb>
+
+        <db-field|issn|0003-9527, 1432-0673>
+
+        <db-field|shorttitle|A New Approach to Counterexamples to L 1
+        Estimates>
+
+        <db-field|doi|10.1007/s00205-004-0350-5>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOF|article|jesenko_closure_2013>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Martin <name|Jesenko><name-sep>Bernd <name|Schmidt>>
+
+        <db-field|title|Closure and commutability results for Gamma-Limits
+        and the geometric linearization and homogenization of multi-well
+        energy functionals>
+
+        <db-field|journal|arXiv:1308.0963 [cond-mat]>
+
+        <db-field|year|2013>
+
+        <db-field|month|aug>
+
+        <db-field|archiveprefix|arXiv>
+
+        <db-field|eprinttype|arxiv>
+
+        <db-field|eprint|1308.0963>
+
+        <db-field|primaryclass|cond-mat>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nOQ|article|jerrard_critical_2009>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Robert <name|Jerrard><name-sep>Peter
+        <name|Sternberg>>
+
+        <db-field|title|Critical points via <math|\<gamma\>>-convergence:
+        general theory and applications>
+
+        <db-field|journal|Journal of the European Mathematical Society>
+
+        <db-field|year|2009>
+
+        <db-field|pages|705\U753>
+
+        <db-field|issn|1435-9855>
+
+        <db-field|shorttitle|Critical Points via
+        <math|\<Gamma\>>-Convergence>
+
+        <db-field|doi|10.4171/JEMS/164>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nPA|book|werner_funktionalanalysis_2007>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Dirk <name|Werner>>
+
+        <db-field|title|Funktionalanalysis>
+
+        <db-field|publisher|Springer-Verlag>
+
+        <db-field|year|2007>
+
+        <db-field|series|Springer-Lehrbuch>
+
+        <db-field|address|Berlin Heidelberg>
+
+        <db-field|edition|6>
+
+        <db-field|isbn|978-3-540-72536-7>
+
+        <db-field|language|en>
+      </db-entry>
+
+      <\db-entry|+R4fjl0rDQj7nP7|book|lang_analysis_1969>
+        <db-field|contributor|miguel>
+
+        <db-field|modus|imported>
+
+        <db-field|date|1552494115>
+      <|db-entry>
+        <db-field|author|Serge <name|Lang>>
+
+        <db-field|title|Analysis II>
+
+        <db-field|publisher|Addison-Wesley Pub. Co.>
+
+        <db-field|year|1969>
+
+        <db-field|month|jun>
+
+        <db-field|language|en>
+      </db-entry>
+    </associate>
+  </collection>
+</attachments>
