@@ -2,9 +2,11 @@
 
 Ph.D. Thesis draft.
 
+* `draft.tm`: duh!
+* `coda.tm`: previously Appendix A: discretisation of classical...
 ## To do
 
-* Most are in the document.
 * Finish simulations and prepare final plots.
 * Prepare Docker container.
 * Cleanup other repos and make public.
+
