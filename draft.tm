@@ -1,4 +1,4 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.8>
 
 <style|<tuple|svmono|extra-math|claims|old-spacing>>
 
@@ -8589,8 +8589,7 @@
 
       <bibitem*|dB17c><label|bib-debenitodelgado_implementation_2017>Miguel
       de<nbsp>Benito Delgado, Implementation of Hermite elements for FEniCS,
-      <slink|https://bitbucket.org/mdbenito/nonlinear-kirchhoff>, (feb
-      2017).<newblock>
+      <slink|https://bitbucket.org/mdbenito/hermite>, (feb 2017).<newblock>
 
       <bibitem*|DFM’17><label|bib-dacorogna_vectorvalued_2017>Bernard
       Dacorogna, Nicola Fusco, Stefan Müller<localize|, and >Vladimír ’verák.
