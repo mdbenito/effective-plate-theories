@@ -1625,7 +1625,7 @@
   where the space of out-of-plane displacements with singular Hessian
 
   <\equation*>
-    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
+    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>:det
     \<nabla\><rsup|2>v=0<text| a.e.>|}>,
   </equation*>
 
@@ -1682,7 +1682,7 @@
       <label|eq:energy-vk>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><choice|<tformat|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around|(|\<theta\><rsup|<frac*|1|2>>*<around|(|<grs>
       u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>
       v|)>>>|<row|<cell|<text|<space|5em>if
-      ><around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>,>>|<row|<cell|\<infty\>,<text|
+      ><around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>,>>|<row|<cell|\<infty\>,<text|
       otherwise>,>>>>>
     </equation>
 
@@ -1697,7 +1697,7 @@
     <\equation>
       <label|eq:energy-lvk>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><choice|<tformat|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<grs>
       u,-\<nabla\><rsup|2> v|)>,>>|<row|<cell|<text|<space|5em>if
-      ><around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>,\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>>>|<row|<cell|\<infty\>,<text|
+      ><around*|(|u,v|)>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>>>|<row|<cell|\<infty\>,<text|
       otherwise>.>>>>>
     </equation>
 
@@ -2340,11 +2340,11 @@
       </equation*>
 
       by the same arguments as before. Now, for some smooth functions
-      <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>,\<bbb-R\>|)>>,
+      <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\>|)>>,
       <math|g\<assign\><around*|(|g<rsub|1>,g<rsub|2>|)>> and
-      <math|d\<in\>L<rsup|\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
-      with <math|\<nabla\><rprime|'>d\<in\>L<rsup|\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3\<times\>2>|)>>
-      and <math|D<rsup|h>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<Omega\>|\<wide-bar\>><rsub|1>,\<bbb-R\><rsup|3>|)>>
+      <math|d\<in\>L<rsup|\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
+      with <math|\<nabla\><rprime|'>d\<in\>L<rsup|\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3\<times\>2>|)>>
+      and <math|D<rsup|h>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<Omega\>|\<wide-bar\>><rsub|1>;\<bbb-R\><rsup|3>|)>>
       to be determined later, set
 
       <\eqnarray*>
@@ -2537,7 +2537,7 @@
         g+B<rsub|s><around*|(|\<xi\>|)>|)>*\<mathd\>\<xi\>
       </equation*>
 
-      is in <math|W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
+      is in <math|W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
       and <math|y<rsup|h>\<in\>W<rsup|1,2>> as required (for the derivatives
       wrt. <math|x<rprime|'>> note that <math|v,g> are smooth and <math|B>
       independent of <math|x<rprime|'>>).
@@ -2665,7 +2665,7 @@
       <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<table|<row|<cell|x<rprime|'>>>|<row|<cell|h*x<rsub|3>>>>>>+<matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<table|<row|<cell|\<theta\>*h<rsup|2>*u<around*|(|x<rprime|'>|)>>>|<row|<cell|<sqrt|\<theta\>>*h*v<around*|(|x<rprime|'>|)>>>>>>-<sqrt|\<theta\>>*h<rsup|2>*x<rsub|3>*<matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<cwith|1|1|1|1|cell-lsep|0px>|<cwith|1|1|1|1|cell-rsep|0px>|<cwith|1|1|1|1|cell-tsep|0px>|<cwith|1|1|1|1|cell-bsep|1px>|<table|<row|<cell|\<nabla\>v<around*|(|x<rprime|'>|)>>>|<row|<cell|0>>>>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<theta\>*h<rsup|3>*d<around*|(|x<rprime|'>,x<rsub|3>|)><eq-number><label|eq:vK-Ansatz>>>>>
     </eqnarray*>
 
-    where <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
+    where <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
     is a vector field to be determined along the proof.
 
     <\step|Approximation of the energy>
@@ -2791,7 +2791,7 @@
         Q<rsub|3><around*|(|x<rsub|3>,<wide|G|^><rsub|0>-x<rsub|3>*<wide|G|^><rsub|1>+<sqrt|\<theta\>>*B<rsub|s><around*|(|x<rsub|3>|)>+H|)>=Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s><around*|(|x<rsub|3>|)>|)>.
       </equation*>
 
-      In order to check that <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
+      In order to check that <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
       we note first that <math|G<rsub|0><around*|(|x<rprime|'>|)>,G<rsub|1><around*|(|x<rprime|'>|)>>
       are uniformly bounded over <math|\<omega\>> thanks to
       <math|u<rsub|i>,v> being <math|C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
@@ -2917,7 +2917,7 @@
       y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>\<assign\><matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<table|<row|<cell|x<rprime|'>>>|<row|<cell|h*x<rsub|3>>>>>>+<matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<table|<row|<cell|h<rsup|\<alpha\>-1>*u<around*|(|x<rprime|'>|)>>>|<row|<cell|h<rsup|\<alpha\>-2>*v<around*|(|x<rprime|'>|)>>>>>>-h<rsup|\<alpha\>-1>*x<rsub|3>*<matrix|<tformat|<cwith|2|2|1|1|cell-lsep|0px>|<cwith|2|2|1|1|cell-rsep|0px>|<cwith|1|1|1|1|cell-lsep|0px>|<cwith|1|1|1|1|cell-rsep|0px>|<cwith|1|1|1|1|cell-tsep|0px>|<cwith|1|1|1|1|cell-bsep|1px>|<table|<row|<cell|\<nabla\>v<around*|(|x<rprime|'>|)>>>|<row|<cell|0>>>>>+h<rsup|\<alpha\>>*d<around*|(|x<rprime|'>,x<rsub|3>|)>,
     </equation*>
 
-    with <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>.
+    with <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>.
     Then
 
     <\eqnarray*>
@@ -2972,7 +2972,7 @@
 
     Note that as proved in Theorem <reference|thm:upper-bound-vk>, the
     properties of <math|\<cal-L\>> imply that the function
-    <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>,\<bbb-R\><rsup|3>|)>>
+    <math|d\<in\>W<rsup|1,\<infty\>><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
     so the previous computations are justified. We have therefore
 
     <\equation*>
@@ -3092,7 +3092,7 @@
   maps with singular Hessian
 
   <\equation*>
-    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>,\<bbb-R\>|)>:det
+    W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>:det
     \<nabla\><rsup|2>v=0<text| a.e.>|}>.
   </equation*>
 
@@ -3759,7 +3759,7 @@
 
   <\theorem>
     <label|thm:representation-matrix>Let <math|v\<in\>\<cal-V\><rsub|0>> and
-    <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>,\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+    <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
     such that <math|A\<equiv\>0> in a neighbourhood of
     <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist maps
     <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
@@ -3813,7 +3813,7 @@
     v\<neq\>0|}>;\<bbb-R\><rsup|2>|)>> such that
 
     <\equation*>
-      <around*|\<\|\|\>|<value|grs> g<rsub|k>+\<alpha\><rsub|k>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>,\<bbb-R\><rsup|2\<times\>2>|)>>
+      <around*|\<\|\|\>|<value|grs> g<rsub|k>+\<alpha\><rsub|k>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>
       \<longrightarrow\> 0<text| as >k\<rightarrow\>\<infty\>.
     </equation*>
   </corollary>
@@ -3823,7 +3823,7 @@
     <math|<around*|{|\<nabla\><rsup|2>v=0|}>> we trivially have
     <math|A<rsub|min>\<equiv\>A<rsub|0>> a constant matrix. Now let
     <math|A<rsub|k>\<in\>C<rsup|\<infty\>><rsub|0><around*|(|<around*|{|\<nabla\><rsup|2>
-    v\<neq\>0|}>,\<bbb-R\><rsup|2\<times\>2>|)>> such that
+    v\<neq\>0|}>;\<bbb-R\><rsup|2\<times\>2>|)>> such that
 
     <\equation*>
       <around*|\<\|\|\>|A<rsub|k>-<around*|(|A<rsub|min>-A<rsub|0>|)>|\<\|\|\>><rsub|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2>|)>>\<less\><tfrac|1|k>
