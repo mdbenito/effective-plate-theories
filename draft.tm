@@ -3551,7 +3551,7 @@
   </footnote> The space
 
   <\equation*>
-    \<cal-A\><rsub|0>\<assign\><around*|{|y\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:y<text|
+    \<cal-A\><rsub|0>\<assign\><around*|{|y\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|3>|)>:y<text|
     is an isometry finitely partitioning >\<omega\>|}>,
   </equation*>
 
@@ -3690,11 +3690,11 @@
     <\step|Approximation>
       Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
       and <math|\<varepsilon\>\<gtr\>0>. By
-      <cite-detail|friesecke_hierarchy_2006|Theorem 10>, we can find
-      <math|\<eta\>=\<eta\><around*|(|\<varepsilon\>|)>\<gtr\>0> and
+      <cite-detail|friesecke_hierarchy_2006|Theorem 10>, we can find some
       <math|<wide|v|~>\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<cap\>W<rsup|1,\<infty\>><around*|(|\<omega\>|)>>
       s.t. <math|<around*|\<\|\|\>|v-<wide|v|~>|\<\|\|\>><rsub|2,2>\<less\>\<varepsilon\>/2>
-      and <math|<around*|\<\|\|\>|\<nabla\>\<eta\><wide|v|~>|\<\|\|\>><rsub|\<infty\>>\<less\>1/2>.
+      and, for <math|\<eta\>=\<eta\><around*|(|\<varepsilon\>|)>\<gtr\>0>
+      sufficiently small, <math|<around*|\<\|\|\>|\<nabla\>\<eta\><wide|v|~>|\<\|\|\>><rsub|\<infty\>>\<less\>1/2>.
       One can now apply <cite-detail|friesecke_hierarchy_2006|Theorem 7> to
       construct an isometry <math|<wide|y|~>\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\><rsup|3>|)>>
       whose out-of-plane component <math|<wide|y|~><rsub|3>=\<eta\>*<wide|v|~>>.
@@ -4199,7 +4199,7 @@
     <math|U> of <math|x<rsub|0>> such that, if
     <math|\<nabla\><rsup|2>v\<neq\>0> a.e. in <math|U>, then for a suitable
     <math|\<varepsilon\>\<gtr\>0> there exist maps
-    <math|\<gamma\>\<in\>W<rsup|2,2><around*|(|<around*|(|-\<varepsilon\>,\<varepsilon\>|)>,\<bbb-R\><rsup|2>|)>>
+    <math|\<gamma\>\<in\>W<rsup|2,2><around*|(|<around*|(|-\<varepsilon\>,\<varepsilon\>|)>;\<bbb-R\><rsup|2>|)>>
     and <math|\<lambda\>\<in\>L<rsup|2><around*|(|<around*|(|-\<varepsilon\>,\<varepsilon\>|)>|)>>
     such that <math|U\<subset\><around*|{|\<gamma\><around*|(|t|)>+s*\<gamma\><rprime|'><around*|(|t|)>:s\<in\>\<bbb-R\>,t\<in\><around*|(|-\<varepsilon\>,\<varepsilon\>|)>|}>>
     and
