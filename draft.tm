@@ -3633,9 +3633,9 @@
     disjoint except at the points <math|p,q>. Again there must exist some
     <math|\<varepsilon\>> such that <math|<around*|\||n<rsup|-1><around*|(|\<Pi\><rsub|\<varepsilon\>>|)>|\|>=0>.
 
-    Since <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|><rsup|2>=O<around*|(|1-cos
-    \<varepsilon\>|)>=O<around*|(|sin \<varepsilon\>|)>>, it is possible to
-    pick <math|\<delta\>> such that <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|>\<less\>\<varepsilon\><rsub|0>/<around*|\<\|\|\>|y|\<\|\|\>><rsub|2,2>>
+    Since <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|><rsup|2>=\<cal-O\><around*|(|\<varepsilon\><rsup|2>|)>>,
+    it is possible to pick <math|\<delta\>> such that
+    <math|<around*|\||R<rsub|\<varepsilon\>>-I|\|>\<less\>\<varepsilon\><rsub|0>/<around*|\<\|\|\>|y|\<\|\|\>><rsub|2,2>>
     and the proof is complete.
   </proof>
 
