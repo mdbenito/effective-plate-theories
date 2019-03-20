@@ -3263,8 +3263,8 @@
   <\theorem>
     <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kármán to
     linearised Kirchhoff>Assume <math|\<omega\>> is convex. Set
-    <math|X\<assign\>X<rsub|v>> with weak convergence and define the
-    continuous projection <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
+    <math|X\<assign\>X<rsub|v>> with weak convergence and define
+    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
     in <math|X> as <math|\<theta\>\<uparrow\>\<infty\>>. Then
@@ -3329,11 +3329,11 @@
     Let <math|\<theta\>\<rightarrow\>\<infty\>> and fix some displacement
     <math|v\<in\>X<rsub|v>>. As in Theorem
     <reference|thm:lower-bound-vk-to-lki>, let
-    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
-    There exist maps <math|Q<rsup|\<theta\>>:X<rsub|v><rsup|0>\<rightarrow\>Y>
-    such that <math|P<rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|v|)>|)>\<rightarrow\>v>
+    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
+    There exists a sequence <math|<around*|(|w<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>Y>
+    such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
     in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|v|)>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
+    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
   </theorem>
 
   <\proof>
@@ -3363,8 +3363,8 @@
       A<rsub|min>\<assign\><below|argmin |A\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A-t*\<nabla\><rsup|2>v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t.
     </equation*>
 
-    Define now the recovery sequence <math|Q<rsup|\<theta\>><around*|(|v|)>\<assign\><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
-    with
+    Define now the recovery sequence <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    as
 
     <\equation*>
       u<rsub|\<theta\>>\<assign\>u+<tfrac|1|<sqrt|\<theta\>>>*<around*|(|\<alpha\>*\<nabla\>v+g|)>,<application-space|1em>v<rsub|\<theta\>>\<assign\>v-<tfrac|1|<sqrt|\<theta\>>>*\<alpha\>.
@@ -3421,7 +3421,7 @@
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|\<leqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
-      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+\<cal-O\><around*|(|<sqrt|\<delta\>>|)>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
       v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
     </eqnarray*>
 
@@ -3436,11 +3436,11 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lvk><dueto|Lower bound, von Kármán to
-    linearised von Kármán>Set <math|X\<assign\>X<rsub|u>\<times\>X<rsub|v>>
-    and define the continuous maps <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
+    linearised von Kármán>Define <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X> as <math|\<theta\>\<downarrow\>0>. Then
+    in <math|X<rsub|u>\<times\>X<rsub|v>> as <math|\<theta\>\<downarrow\>0>.
+    Then
 
     <\equation*>
       <below|linf|\<theta\>\<downarrow\>0>
@@ -3477,23 +3477,23 @@
   <\theorem>
     <label|thm:upper-bound-vk-to-lvk><dueto|Upper bound, von Kármán to
     linearised von Kármán>Let <math|\<theta\>\<searrow\>0> and
-    <math|<around*|(|u,v|)>\<in\>X\<assign\>X<rsub|u>\<times\>X<rsub|v>>,
+    <math|<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>>,
     <math|P<rsup|\<theta\>>> as given in Theorem
-    <reference|thm:lower-bound-vk-to-lvk>. There exist maps
-    <math|Q<rsup|\<theta\>>:X\<rightarrow\>Y> such that
-    <math|P<rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X> and <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>.
+    <reference|thm:lower-bound-vk-to-lvk>. There exists a sequence
+    <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>\<subset\>X<rsub|u>\<times\>X<rsub|v>>
+    such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
+    in <math|X<rsub|u>\<times\>X<rsub|v>> and
+    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>.
   </theorem>
 
   <\proof>
-    Define <math|Q<rsup|\<theta\>><around*|(|u,v|)>=<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
-    with
+    Define
 
     <\equation*>
       u<rsub|\<theta\>>\<assign\>\<theta\><rsup|-1/2>*u<text|<space|1em>and<space|1em>>v<rsub|\<theta\>>\<assign\>v.
     </equation*>
 
-    Clearly <math|P<rsup|\<theta\>><around*|(|Q<rsup|\<theta\>><around*|(|u,v|)>|)>\<equiv\><around*|(|u,v|)>>
+    Clearly <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<equiv\><around*|(|u,v|)>>
     and, using again <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>,
 
     <\equation*>
@@ -5639,21 +5639,13 @@
       A\<assign\><value|grs>u+<tfrac|1|2>*z\<otimes\>z<text|<space|1em>and<space|1em>>A<rsub|\<varepsilon\>>\<assign\><value|grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>.
     </equation*>
 
-    <\step|Upper bound<\footnote>
-      In the notation of Definition <reference|def:gamma-convergence-via-maps>,
-      we have <math|X=W<rsup|1,2>,X<rsub|0>=Z,Y=Y<rsub|\<varepsilon\>>=V<rsub|\<varepsilon\>>>
-      and we build maps <math|Q<rsup|\<varepsilon\>>:X<rsub|0>\<rightarrow\>V<rsub|\<varepsilon\>>>
-      such that <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<assign\>P<rsup|\<varepsilon\>><around*|(|Q<rsup|\<varepsilon\>><around*|(|u,z|)>|)>\<rightarrow\><around*|(|u,z|)>>
-      in <math|W<rsup|1,2>\<times\>W<rsup|1,2>> and
-      <math|lsup<rsub|\<varepsilon\>\<rightarrow\>0>
-      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<leqslant\>J<rsup|\<theta\>><around*|(|u,z|)>>.
-    </footnote>>
+    <\step|Upper bound>
       Let <math|<around*|(|u,z|)>\<in\>U\<times\>Z> be
       <math|C<rsup|\<infty\>>> up to the boundary and define
       <math|u<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|u|)>,z<rsub|\<varepsilon\>>\<assign\><wide|I|^><rsub|\<varepsilon\>><around*|(|z|)>>,
       where <math|<wide|I|^><rsub|\<varepsilon\>>> is the nodal interpolant
       of <eqref|eq:nodal-interpolant>. Note that because <math|u> and
-      <math|z> are smooth, we can apply standard \ theinterpolation estimates
+      <math|z> are smooth, we can apply the standard interpolation estimates
       of Lemma <reference|lem:interpolation-estimate> to show strong
       convergence in <math|W<rsup|1,2>> of these sequences towards <math|u>
       and <math|z>. By <eqref|eq:nonlinear-membrane-strain-convergence>, we
