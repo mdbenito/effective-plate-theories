@@ -5740,7 +5740,7 @@
 
   The final ingredient of this subsection is a proof that sequences with
   bounded energy are (weakly) precompact. The fundamental theorem of
-  <math|\<Gamma\>>-convergence Appendix <reference|sec:gamma-convergence-maps>
+  <math|\<Gamma\>>-convergence, Lemma <reference|lem:fundamental-theorem-gamma>,
   then shows convergence of global minimisers. In order for this to work, we
   need to assume conditions in the space which provide Korn and Poincaré
   inequalities. We can do this using functions with zero mean, zero mean of
@@ -5821,7 +5821,7 @@
     <\equation*>
       <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>
       u<rsub|\<varepsilon\>>|)>=<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<value|grs>
-      u<rsub|\<varepsilon\>>|)>\<lesssim\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>\<lesssim\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>
+      u<rsub|\<varepsilon\>>|)>\<lesssim\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>\<lesssim\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>.
     </equation*>
 
     We claim now that <math|<around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>-<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|\<\|\|\>><rsub|0,1>=\<cal-O\><around*|(|\<varepsilon\>|)>>.
@@ -5859,8 +5859,8 @@
   <section|Discrete gradient flow>
 
   For each discrete problem, we compute local minimisers using gradient
-  descent, for which the basic result is the following,
-  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>
+  descent, for which the basic result is the following (see
+  <cite-detail|bartels_numerical_2015|Ÿ4.3.1>):
 
   <\theorem>
     <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>> and
