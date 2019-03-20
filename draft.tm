@@ -7865,11 +7865,11 @@
     <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> energy, then they have finite
     scaled energy in the sense of <cite|friesecke_hierarchy_2006>.
 
-    Note first that among all choices we can make for the energy
-    <math|I<rsup|h>> which fulfil the assumptions in
-    <cite|friesecke_hierarchy_2006>, we can pick
-    <math|dist<rsup|2><around*|(|\<cdot\>,SO<around*|(|3|)>|)>>. Therefore we
-    will bound this quantity. Write <math|d<around*|(|F|)>\<assign\>dist<around*|(|F,SO<around*|(|3|)>|)>>.
+    Note first that among all choices we can make for the energy density
+    <math|W> which fulfil the assumptions in <cite|friesecke_hierarchy_2006>,
+    we can pick <math|dist<rsup|2><around*|(|\<cdot\>,SO<around*|(|3|)>|)>>.
+    Therefore we will bound this quantity. Write
+    <math|d<around*|(|F|)>\<assign\>dist<around*|(|F,SO<around*|(|3|)>|)>>.
     We begin by using Assumption <reference|main-assumptions>.<reference|property:energy-well-growth-below>:
 
     <\eqnarray*>
@@ -7881,7 +7881,7 @@
     Consider now the following:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|d<rsup|2><around*|(|F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)>>|<cell|\<geqslant\>>|<cell|<around*|(|d<around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|>|)><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>*<around*|\||1+d<rsup|2><around*|(|F|)>|\|>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|4>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>.>>>>
+      <tformat|<table|<row|<cell|d<rsup|2><around*|(|F*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)>>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-<around*|\||F*h<rsup|\<alpha\>-1>*B<rsup|h>|\|><rsup|2>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|2>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>*<around*|\||1+d<rsup|2><around*|(|F|)>|\|>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<tfrac|1|4>*d<rsup|2><around*|(|F|)>-C*h<rsup|2*\<alpha\>-2>.>>>>
     </eqnarray*>
 
     But then we are done since:
@@ -8441,14 +8441,14 @@
       <bibitem*|ABP94><label|bib-anzellotti_dimension_1994>G.<nbsp>Anzellotti,
       S.<nbsp>Baldo<localize|, and >Danilo Percivale. <newblock>Dimension
       reduction in variational problems, asymptotic development in
-      <math|\<gamma\>>-convergence and thin structures in elasticity.
+      <math|\<Gamma\>>-convergence and thin structures in elasticity.
       <newblock><with|font-shape|italic|Asymptotic Analysis>, 9(1):61\U100,
       jan 1994.<newblock>
 
       <bibitem*|ADD12><label|bib-agostiniani_linear_2012>Virginia
       Agostiniani, Gianni Dal Maso<localize|, and >Antonio Desimone.
       <newblock>Linear elasticity obtained from finite elasticity by
-      <math|\<gamma\>>-convergence under weak coerciveness conditions.
+      <math|\<Gamma\>>-convergence under weak coerciveness conditions.
       <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincaré.
       Analyse non linéaire>, 29:715\U735, 2012.<newblock>
 
@@ -8516,7 +8516,7 @@
       Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
 
       <bibitem*|Bra06><label|bib-braides_handbook_2006>Andrea Braides.
-      <newblock>A handbook of <math|\<gamma\>>-convergence.
+      <newblock>A handbook of <math|\<Gamma\>>-convergence.
       <newblock><localize|In >M.<nbsp>Chipot<localize| and
       >P.<nbsp>Quittner<localize|, editors>,
       <with|font-shape|italic|Stationary Partial Differential Equations>,
@@ -8538,7 +8538,7 @@
 
       <bibitem*|CFM05><label|bib-conti_new_2005>Sergio Conti, Daniel
       Faraco<localize|, and >Francesco Maggi. <newblock>A new approach to
-      counterexamples to <math|l<rsup|1>> estimates: Korn's inequality,
+      counterexamples to <math|L<rsup|1>> estimates: Korn's inequality,
       geometric rigidity, and regularity for gradients of separately convex
       functions. <newblock><with|font-shape|italic|Archive for Rational
       Mechanics and Analysis>, 175(2):287\U300, feb 2005.<newblock>
@@ -8571,7 +8571,7 @@
       <newblock>Habilitationsschreiben, Leipzig University, 2004.<newblock>
 
       <bibitem*|CS06><label|bib-conti_rigidity_2006>Sergio Conti<localize|
-      and >Ben Schweizer. <newblock>Rigidity and <math|\<gamma\>>-convergence
+      and >Ben Schweizer. <newblock>Rigidity and <math|\<Gamma\>>-convergence
       for solid-solid phase transitions with SO(2) invariance.
       <newblock><with|font-shape|italic|Communications on Pure and Applied
       Mathematics>, 59(6):830\U868, jun 2006.<newblock>
@@ -8606,7 +8606,7 @@
 
       <bibitem*|DNP02><label|bib-dalmaso_linearized_2002>G.<nbsp>Dal Maso,
       M.<nbsp>Negri<localize|, and >Danilo Percivale. <newblock>Linearized
-      Elasticity as <math|\<gamma\>>-Limit of Finite Elasticity.
+      Elasticity as <math|\<Gamma\>>-Limit of Finite Elasticity.
       <newblock><with|font-shape|italic|Set-Valued Analysis>,
       10(2-3):165\U183, 2002.<newblock>
 
@@ -8620,7 +8620,7 @@
       <bibitem*|FJM06><label|bib-friesecke_hierarchy_2006>Gero Friesecke,
       Richard<nbsp>D.<nbsp>James<localize|, and >Stefan Müller. <newblock>A
       hierarchy of plate models derived from nonlinear elasticity by
-      <math|\<gamma\>>-convergence. <newblock><with|font-shape|italic|Archive
+      <math|\<Gamma\>>-convergence. <newblock><with|font-shape|italic|Archive
       for Rational Mechanics and Analysis>, 180(2):183\U236, may
       2006.<newblock>
 
@@ -8632,7 +8632,7 @@
       <bibitem*|FPP15><label|bib-falach_justification_2015>Lior Falach,
       Roberto Paroni<localize|, and >Paolo Podio-Guidugli. <newblock>A
       justification of the Timoshenko beam model through
-      <math|\<gamma\>>-convergence. <newblock><with|font-shape|italic|Analysis
+      <math|\<Gamma\>>-convergence. <newblock><with|font-shape|italic|Analysis
       and Applications>, 15(02):261\U277, aug 2015.<newblock>
 
       <bibitem*|Gal01><label|bib-gallier_geometric_2001>Jean Gallier.
@@ -8659,13 +8659,13 @@
       Applied Mathematics. Cambridge University Press, dec 2008.<newblock>
 
       <bibitem*|Hor11><label|bib-hornung_approximation_2011>Peter Hornung.
-      <newblock>Approximation of flat <math|w<rsup|2,2>> isometric immersions
+      <newblock>Approximation of flat <math|W<rsup|2,2>> isometric immersions
       by smooth ones. <newblock><with|font-shape|italic|Archive for Rational
       Mechanics and Analysis>, 199(3):1015\U1067, mar 2011.<newblock>
 
       <bibitem*|JS09><label|bib-jerrard_critical_2009>Robert
       Jerrard<localize| and >Peter Sternberg. <newblock>Critical points via
-      <math|\<gamma\>>-convergence: general theory and applications.
+      <math|\<Gamma\>>-convergence: general theory and applications.
       <newblock><with|font-shape|italic|Journal of the European Mathematical
       Society>, <localize|pages >705\U753, 2009.<newblock>
 
@@ -8732,7 +8732,7 @@
 
       <bibitem*|Orn62><label|bib-ornstein_noninequality_1962>Donald Ornstein.
       <newblock>A non-inequality for differential operators in the
-      <math|l<rsup|1>> norm. <newblock><with|font-shape|italic|Archive for
+      <math|L<rsup|1>> norm. <newblock><with|font-shape|italic|Archive for
       Rational Mechanics and Analysis>, 11(1):40\U49, jan 1962.<newblock>
 
       <bibitem*|Ort04><label|bib-ortner_gamma_2004>Christoph Ortner.
