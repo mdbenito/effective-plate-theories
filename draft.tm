@@ -7809,14 +7809,13 @@
     finite scaled <math|\<cal-I\><rsup|h><rsub|\<alpha\>>> energy. For every
     <math|h\<gtr\>0> there exist constants
     <math|<wide|R|\<wide-bar\>><rsup|h>\<in\>SO<around*|(|3|)>> and
-    <math|c<rsup|h>\<in\>\<bbb-R\><rsup|3>> such that the correction for the
+    <math|c<rsup|h>\<in\>\<bbb-R\><rsup|3>> such for the corrected
     deformations
 
     <\equation>
       <label|eq:corrected-deformations><wide|y|~><rsup|h>=\<rho\><around*|(|y<rsup|h>|)>\<assign\><around*|(|<wide|R|\<wide-bar\>><rsup|h>|)><rsup|\<top\>>*y<rsup|h>-c<rsup|h>.
     </equation>
 
-    is a continuous map in <math|Y> and for these <math|<wide|y|~><rsup|h>>,
     there exist rotations <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
     (extended constantly along <math|x<rsub|3>> to all of
     <math|\<Omega\><rsub|1>> outside <math|<around*|{|0|}>\<times\>\<omega\>>)
@@ -7890,15 +7889,6 @@
       h<rsup|2*\<alpha\>-2>\<gtrsim\><big|int><rsub|\<Omega\><rsub|1>><tfrac|1|4>*d<rsup|2><around*|(|\<nabla\><rsub|h>
       y|)>.
     </equation*>
-
-    In order to conclude we need to pick explicit constants for the map
-    <math|\<rho\>>. One natural choice is
-    <math|<wide|R|\<wide-bar\>><rsup|h>=\<pi\><rsub|SO<around*|(|3|)>><around*|(|<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>\<nabla\><rsub|h>
-    y<rsup|h>|)>> and <math|c<rsub|h>=<frac|1|<around*|\||\<Omega\><rsub|1>|\|>>*<big|int><rsub|\<Omega\><rsub|1>>y<rsup|h>>.
-    The resulting map is clearly continuous but one needs to check optimality
-    by following the arguments in <cite|friesecke_hierarchy_2006>.
-
-    <todo|CHECK>
   </proof>
 
   <\lemma>
