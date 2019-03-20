@@ -3757,29 +3757,34 @@
     <math|\<omega\>>, where <math|n=y<rsub|,1>\<wedge\>y<rsub|,2>> is the
     unit normal vector. Using that <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>
     holds by virtue of <math|y> being an isometry, we have that
+    <math|A\<equiv\>0> in a neighbourhood of
+    <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> and
+    <math|<around*|{|n<rsub|3>=0|}>>, and
 
     <\equation*>
       <around*|{|x<rprime|'>\<in\>\<omega\>:\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>=0|}>=<around*|{|x<rprime|'>\<in\>\<omega\>:II<rsub|<around*|(|y|)>><around*|(|x<rprime|'>|)>=0|}>
     </equation*>
 
-    up to a set of measure zero. Then <math|A\<equiv\>0> in a neighbourhood
-    of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> and also of
-    <math|<around*|{|n<rsub|3>=0|}>> again by
-    <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>.
-    We can apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in
-    order to obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    up to the set of measure zero <math|<around*|{|n<rsub|3>=0|}>>. We can
+    apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in order to
+    obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
     <math|<around*|{|\<nabla\><rsup|2>v=0|}>>.
 
-    But in the proof of this Lemma one can see that
-    <todo|<math|<wide|\<alpha\>|~>,g\<equiv\>0> in a nhood of
-    <around*|{|<math|n<rsub|3>=0>|}> because if <math|n<rsub|3>> vanishes at
-    a point then it vanishes at a whole line perpendicular to the leading
-    curve. Because <math|A=0> in a neighbourhood of this line, when solving
-    the equations in the Lemma, <math|u<rsub|2,s>=0> and
-    <math|u<rsub|2,t>=0>, and with the boundary conditions <math|u<rsub|2>=0>
-    then <math|u<rsub|1>=0> is a solution to the remaining equation. Hence
-    <math|g=0> and <math|<wide|\<alpha\>|~>=0>.>. Then we can define
+    By examining the proof of this Lemma one can see that
+    <math|<wide|\<alpha\>|~>,g\<equiv\>0> in a neighbourhood of
+    <around*|{|<math|n<rsub|3>=0>|}>: since over bodies
+    <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> by construction, we need
+    only consider arms, i.e. domains covered by a leading curve. Here, if
+    <math|n<rsub|3>> vanishes at a point then it vanishes at a whole line
+    perpendicular to the leading curve. Now, because <math|A=0> in a
+    neighbourhood of this line, when solving the equations in the proof of
+    the Lemma which determine <math|g> then <math|<wide|\<alpha\>|~>>, one
+    obtains <math|u<rsub|2,s>=0> and <math|u<rsub|2,t>=0>, and with the
+    boundary conditions <math|u<rsub|2>=0> then <math|u<rsub|1>=0> is a
+    solution to the remaining equation. Hence <math|g=0> and
+    <math|<wide|\<alpha\>|~>=0> on these lines. Since the functions so
+    obtained are <math|C<rsup|*\<infty\>>>, we can define
 
     <\equation*>
       A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v
