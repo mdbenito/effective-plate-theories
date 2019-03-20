@@ -3782,18 +3782,31 @@
       <around*|{|x<rprime|'>\<in\>\<omega\>:\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>=0|}>=<around*|{|x<rprime|'>\<in\>\<omega\>:II<rsub|<around*|(|y|)>><around*|(|x<rprime|'>|)>=0|}>
     </equation*>
 
-    up to a set of measure zero. But then <math|A\<equiv\>0> in a
-    neighbourhood of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>>, and we
-    can apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in order
-    to obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    up to a set of measure zero. Then <math|A\<equiv\>0> in a neighbourhood
+    of <math|<around*|{|II<rsub|<around*|(|y|)>>=0|}>> and also of
+    <math|<around*|{|n<rsub|3>=0|}>> again by
+    <math|\<nabla\><rsup|2>y<rsub|3>=-\<Iota\>\<Iota\><rsub|<around*|(|y|)>>*n<rsub|3>>.
+    We can apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in
+    order to obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
-    <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
+    <math|<around*|{|\<nabla\><rsup|2>v=0|}>>.
+
+    But in the proof of this Lemma one can see that
+    <todo|<math|<wide|\<alpha\>|~>,g\<equiv\>0> in a nhood of
+    <around*|{|<math|n<rsub|3>=0>|}> because if <math|n<rsub|3>> vanishes at
+    a point then it vanishes at a whole line perpendicular to the leading
+    curve. Because <math|A=0> in a neighbourhood of this line, when solving
+    the equations in the Lemma, <math|u<rsub|2,s>=0> and
+    <math|u<rsub|2,t>=0>, and with the boundary conditions <math|u<rsub|2>=0>
+    then <math|u<rsub|1>=0> is a solution to the remaining equation. Hence
+    <math|g=0> and <math|<wide|\<alpha\>|~>=0>.>. Then we can define
 
     <\equation*>
       A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v
     </equation*>
 
-    with <math|\<alpha\>\<assign\>-<wide|\<alpha\>|~>*\<eta\>/n<rsub|3>>.
+    with <math|\<alpha\>\<assign\>-<wide|\<alpha\>|~>*\<eta\>/n<rsub|3>>, a
+    smooth function.
   </proof>
 
   <\corollary>
