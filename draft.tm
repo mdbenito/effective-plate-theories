@@ -7350,8 +7350,14 @@
   in the proof of Theorem <reference|th:implicit-function>:
 
   <\corollary>
-    <label|cor:korn-poincare>There is a constant
-    <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
+    <label|cor:korn-poincare>Let
+
+    <\equation*>
+      X<rsub|u>\<assign\><around*|{|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
+      u=0<text| and ><big|int><rsub|\<omega\>>u=0|}>.
+    </equation*>
+
+    There is a constant <math|C=C<around*|(|\<omega\>|)>\<gtr\>0> such that
 
     <\equation*>
       <around*|\<\|\|\>|u|\<\|\|\>><rsub|0,2>\<leqslant\>C*<around*|\<\|\|\>|<grs>
