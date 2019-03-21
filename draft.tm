@@ -5760,7 +5760,8 @@
   <\theorem>
     <dueto|Compactness><label|thm:discrete-vk-compactness>Let
     <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
-    be a sequence in <math|<around*|(|V<rsub|\<varepsilon\>>\<cap\><around*|{|g:<big|int>g=0|}>|)><rsup|2>>
+    be a sequence in <math|<around*|(|V<rsub|\<varepsilon\>>\<cap\><around*|{|u:<big|int><rsub|\<omega\>><gra>
+    u=0<text| and ><big|int><rsub|\<omega\>>u=0|}>|)>\<times\><around*|(|V<rsub|\<varepsilon\>>\<cap\><around*|{|z:<big|int>z=0|}>|)>>
     with bounded energy. Then there exist <math|u\<in\>W<rsup|1,2>,z\<in\>Z>
     such that <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u> and
     <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z>. in <math|W<rsup|1,2>>.
