@@ -3057,8 +3057,8 @@
       <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X<rsub|u>\<times\>X<rsub|v>>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,2><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>.
     </equation*>
 
-    We set <math|Y\<assign\>X<rsub|u>\<times\>X<rsub|v>> with the weak
-    topologies.
+    We set <math|X<rsub|w>\<assign\>X<rsub|u>\<times\>X<rsub|v>> with the
+    weak topologies.
   </definition>
 
   Additionally, from now on we assume that <dfn|<math|\<omega\>> is
@@ -3077,9 +3077,6 @@
     W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>\<assign\><around*|{|v\<in\>W<rsup|2,2><around*|(|\<omega\>;\<bbb-R\>|)>:det
     \<nabla\><rsup|2>v=0<text| a.e.>|}>.
   </equation*>
-
-  <paragraph*|Warning>The space <math|Y=X<rsub|u>\<times\>X<rsub|\<nu\>>> is
-  different from the one used in the preceding sections!
 
   <\remark>
     <label|rem:xu-xv-spaces-energy-same>Working in
@@ -3124,12 +3121,14 @@
   </remark>
 
   Our first theorem identifies the types of convergence required in order to
-  obtain precompactness of sequences of bounded energy.
+  obtain precompactness of sequences of bounded energy. We use these notions
+  of <math|P<rsup|\<theta\>>>-convergence for the computation of the
+  <math|\<Gamma\>>-limits.
 
   <\theorem>
     <label|thm:compactness-interpolating><dueto|Compactness>Let
     <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    be a sequence in <math|Y> with finite energy
+    be a sequence in <math|X<rsub|w>> with finite energy
 
     <\equation*>
       <below|sup|\<theta\>\<gtr\>0> \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
@@ -3139,7 +3138,7 @@
 
     <\enumerate>
       <item>If <math|\<theta\>\<uparrow\>\<infty\>> and
-      <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
+      <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
       then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
       is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
       the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
@@ -3147,7 +3146,7 @@
       <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
 
       <item>If <math|\<theta\>\<downarrow\>0> and
-      <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
+      <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
       then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
       is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
       and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>.
@@ -3264,12 +3263,12 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kármán to
-    linearised Kirchhoff>Assume <math|\<omega\>> is convex. Set
-    <math|X\<assign\>X<rsub|v>> with weak convergence and define
-    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X:<around*|(|u,v|)>\<mapsto\>v>.
+    linearised Kirchhoff>Assume <math|\<omega\>> is convex and define
+    <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
-    in <math|X> as <math|\<theta\>\<uparrow\>\<infty\>>. Then
+    be a sequence in <math|X<rsub|w>> such that
+    <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
+    in <math|X<rsub|v>> as <math|\<theta\>\<uparrow\>\<infty\>>. Then
 
     <\equation*>
       <below|linf|\<theta\>\<uparrow\>\<infty\>>
@@ -3331,8 +3330,8 @@
     Let <math|\<theta\>\<rightarrow\>\<infty\>> and fix some displacement
     <math|v\<in\>X<rsub|v>>. As in Theorem
     <reference|thm:lower-bound-vk-to-lki>, let
-    <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
-    There exists a sequence <math|<around*|(|w<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>Y>
+    <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
+    There exists a sequence <math|<around*|(|w<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>X<rsub|w>>
     such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
     in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
     <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
@@ -3366,7 +3365,7 @@
     </equation*>
 
     Define now the recovery sequence <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    as
+    with
 
     <\equation*>
       u<rsub|\<theta\>>\<assign\>u+<tfrac|1|<sqrt|\<theta\>>>*<around*|(|\<alpha\>*\<nabla\>v+g|)>,<application-space|1em>v<rsub|\<theta\>>\<assign\>v-<tfrac|1|<sqrt|\<theta\>>>*\<alpha\>.
@@ -3401,11 +3400,10 @@
     is bounded we have
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<sqrt|\<theta\>>*<around|(|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-t*\<nabla\><rsup|2>
+      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,\<theta\><rsup|<frac*|1|2>>*A<rsub|\<theta\>>-t*\<nabla\><rsup|2>
       v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<grs>
-      g+\<alpha\>*\<nabla\><rsup|2> v-t*\<nabla\><rsup|2>
-      v<around*|\<nobracket\>|+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>.>>>>
+      g+<around*|(|\<alpha\>-t|)>*\<nabla\><rsup|2>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>.>>>>
     </eqnarray*>
 
     Now subtract and add <math|A<rsub|min>> inside <math|Q<rsub|2>> and use
@@ -3416,15 +3414,15 @@
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|2em><application-space|2em><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>|<cell|\<leqslant\>>|<cell|>>|<row|<cell|<application-space|2em><application-space|2em>>|<cell|\<leqslant\>>|<cell|<around*|(|1+<sqrt|\<delta\>>|)>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|+<frac|1|4*<sqrt|\<delta\>>>*<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|)>*\<mathd\>t|\<wide-squnderbrace\>><rsub|\<lesssim\><around*|\<\|\|\>|<value|grs>
-      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
+      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t++\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|\<delta\><rsup|<frac*|1|2>>|)>.>>>>
     </eqnarray*>
 
     We plug this in and obtain:
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|\<leqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
-      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
-      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|<sqrt|\<delta\>>|)>.>>>>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|>|<cell|<application-space|2em>+\<cal-O\><around*|(|\<theta\><rsup|<frac*|-1|2>>|)>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|\<delta\><rsup|<frac*|1|2>>|)>>>|<row|<cell|>|<cell|<above|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>
+      v+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t*\<mathd\>x<rprime|'>+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|\<delta\><rsup|<frac*|1|2>>|)>.>>>>
     </eqnarray*>
 
     The proof is concluded by letting <math|\<delta\>\<rightarrow\>0> and
@@ -3438,9 +3436,10 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lvk><dueto|Lower bound, von Kármán to
-    linearised von Kármán>Define <math|P<rsup|\<theta\>>:Y\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
+    linearised von Kármán>Define <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
     Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-    be a sequence in <math|Y> such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
+    be a sequence in <math|X<rsub|w>> such that
+    <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
     in <math|X<rsub|u>\<times\>X<rsub|v>> as <math|\<theta\>\<downarrow\>0>.
     Then
 
@@ -3499,8 +3498,7 @@
     and, using again <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>,
 
     <\equation*>
-      \<theta\><rsup|1/2>*<around*|(|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>=<grs>
+      <sqrt|\<theta\>>*A<rsub|\<theta\>>=<grs>
       u+<tfrac|1|2>*\<theta\><rsup|1/2>*\<nabla\>v\<otimes\>\<nabla\>v
       <below|\<longrightarrow\>|\<theta\>\<downarrow\>0> <grs> u
       <text|<space|1em>in >L<rsup|2>.
@@ -3509,8 +3507,7 @@
     Consequently:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*<around|(|<grs>
-      u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>|)>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em><around*|\<nobracket\>|<phantom|<tfrac|1|2>>-x<rsub|3>*\<nabla\><rsup|2>
+      <tformat|<table|<row|<cell|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<sqrt|\<theta\>>*A<rsub|\<theta\>>-x<rsub|3>*\<nabla\><rsup|2>
       v<rsub|\<theta\>>+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<below|\<longrightarrow\>|\<theta\>\<downarrow\>0>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
       u-x<rsub|3>*\<nabla\><rsup|2> v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<above|=|>>|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>,>>>>
     </eqnarray*>
@@ -8391,6 +8388,10 @@
 
     <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|k,p,\<Omega\>>=<around*|\<\|\|\>|v|\<\|\|\>><rsub|W<rsup|k,p><around*|(|\<Omega\>|)>>>.
     We will omit the domain when it is clear from the context.
+
+    <math|A<rsub|\<theta\>>\<assign\><grs>
+    u<rsub|\<theta\>>+<tfrac|1|2>*\<nabla\>v<rsub|\<theta\>>\<otimes\>\<nabla\>v<rsub|\<theta\>>>,
+    mostly in Section <reference|sec:gamma-convergence-interpolation>.
 
     <math|<around*|(|f|)><rsub|\<omega\>>\<assign\><frac|1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>>f<around*|(|x<rprime|'>|)>*\<mathd\>x<rprime|'>>
     is the average of <math|f> over <math|\<omega\>>.
