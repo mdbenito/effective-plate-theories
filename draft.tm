@@ -1,4 +1,4 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.8>
 
 <style|<tuple|svmono|extra-math|claims|old-spacing>>
 
@@ -2359,7 +2359,7 @@
 
       as well as <math|P<rsup|h><rsub|\<alpha\>>
       <around*|(|y<rsup|h>|)>\<rightarrow\>v> in <math|W<rsup|1,2>> for some
-      constants <math|R\<in\>SO<around*|(|3|)>,c\<in\>\<bbb-R\><rsup|3>>.
+      constants <math|R<rsup|h>\<in\>SO<around*|(|3|)>,c<rsup|h>\<in\>\<bbb-R\><rsup|3>>.
     </step>
 
     <\step|Preliminary computations>
@@ -2550,8 +2550,8 @@
 
     <\step|Convergence of the deformations: <math|P<rsup|h><rsub|\<alpha\>>
     <around*|(|y<rsup|h>|)>\<rightarrow\>v> in <math|W<rsup|1,2>>>
-      Choose <math|R=I\<in\>SO<around*|(|3|)>,c=0\<in\>\<bbb-R\><rsup|3>> in
-      the definition of <math|\<rho\>> for
+      Choose <math|R<rsup|h>\<equiv\>I\<in\>SO<around*|(|3|)>,c<rsup|h>\<equiv\>0\<in\>\<bbb-R\><rsup|3>>
+      in the definition of <math|\<rho\>> for
       <eqref|def:scaled-in-out-of-plane-displacements>. We have
 
       <\equation*>
@@ -2825,9 +2825,9 @@
     <\step|Convergence of the recovery sequence:
     <math|P<rsup|h><rsub|\<theta\>><around*|(|y|)>\<rightarrow\><around*|(|u,v|)>>
     in <math|X<rsub|\<alpha\>>> as <math|h\<rightarrow\>0>>
-      Choose <math|R=I\<in\>SO<around*|(|3|)>,c=0\<in\>\<bbb-R\><rsup|3>> in
-      Definition <reference|def:ph-maps>. For the in-plane displacements we
-      have by definition <eqref|def:scaled-in-out-of-plane-displacements-theta>
+      Choose <math|R<rsup|h>=I\<in\>SO<around*|(|3|)>,c<rsup|h>=0\<in\>\<bbb-R\><rsup|3>>
+      in Definition <reference|def:ph-maps>. For the in-plane displacements
+      we have by definition <eqref|def:scaled-in-out-of-plane-displacements-theta>
       of <math|><math|P<rsup|h><rsub|\<theta\>>> and <eqref|eq:vK-Ansatz>:
 
       <\eqnarray*>
