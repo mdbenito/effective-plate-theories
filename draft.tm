@@ -1554,7 +1554,9 @@
   (Definition <reference|def:gamma-convergence-via-maps>) for general
   transformations <math|\<rho\>> with arbitrary
   <math|R<around*|(|y|)>\<in\>SO<around*|(|3|)>> and
-  <math|c<around*|(|y|)>\<in\>\<bbb-R\><rsup|3>>.
+  <math|c<around*|(|y|)>\<in\>\<bbb-R\><rsup|3>>. Despite adding clutter to
+  the notation, this helps to highlight and isolate the technical requirement
+  of the sequences involved with special rigid transformations.
 
   <\definition>
     <label|def:ph-maps>Let <math|Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
@@ -1627,6 +1629,44 @@
     <reference|lem:approx-rotations>, in general we only require that there
     be <em|some> such constants for <math|P<rsup|h>>-convergence.
   </remark>
+
+  With Definition <reference|def:ph-maps> we can specify precisely what we
+  mean by <math|\<Gamma\>>-convergence of the energies
+  <eqref|eq:scaled-elastic-energy>:<\footnote>
+    We refer to the notes <cite|braides_handbook_2006> for a quick
+    introduction to <math|\<Gamma\>>-convergence. For a concise collection of
+    the results we require, adapted to this definition, see Appendix
+    <reference|sec:gamma-convergence-maps>.
+  </footnote>
+
+  <\definition>
+    <label|def:gamma-convergence-via-maps>Let <math|\<alpha\>\<gtr\>2>. We
+    say that the family of scaled elastic energies
+    <math|<around*|{|\<cal-I\><rsub|\<alpha\>><rsup|h>:Y\<rightarrow\>\<bbb-R\>|}><rsub|h\<gtr\>0>>,
+    <math|h\<gtr\>0>, <dfn|<math|\<Gamma\>>-converges via maps
+    <math|P<rsup|h>> to> <math|\<cal-I\><rsub|\<alpha\>>:X<rsub|\<alpha\>>\<rightarrow\>\<bbb-R\>>
+    iff:
+
+    <\enumerate-alpha>
+      <item><dfn|Lower bound:> For every <math|w\<in\>X<rsub|\<alpha\>>> and
+      every sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
+      which <math|P<rsup|h>>-converges to <math|w> as <math|h\<rightarrow\>0>
+      it holds that
+
+      <\equation*>
+        <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsub|\<alpha\>><around*|(|w|)>.
+      </equation*>
+
+      <item><dfn|Upper bound:> For every <math|w\<in\>X> there exists a
+      <dfn|recovery sequence> <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
+      which <math|P<rsup|h>>-converges to <math|w> as <math|h\<rightarrow\>0>
+      and
+
+      <\equation*>
+        <below|lsup|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<leqslant\>\<cal-I\><rsub|\<alpha\>><around*|(|w|)>.
+      </equation*>
+    </enumerate-alpha>
+  </definition>
 
   Finally, we identify what the space of <dfn|admissible displacements> for
   the limit theories will be:
@@ -3121,8 +3161,8 @@
   </remark>
 
   Our first theorem identifies the types of convergence required in order to
-  obtain precompactness of sequences of bounded energy. We use these notions
-  of <math|P<rsup|\<theta\>>>-convergence for the computation of the
+  obtain precompactness of sequences of bounded energy. We use these
+  definitions of convergence for the computation of the
   <math|\<Gamma\>>-limits.
 
   <\theorem>
@@ -3137,17 +3177,13 @@
     Then:
 
     <\enumerate>
-      <item>If <math|\<theta\>\<uparrow\>\<infty\>> and
-      <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>,
-      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v<rsub|\<theta\>>>
+      <item>The sequence <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
       is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
       the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
-      Additionally <math|u<rsub|\<theta\>>> is weakly precompact in
-      <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+      Additionally <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
+      is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
 
-      <item>If <math|\<theta\>\<downarrow\>0> and
-      <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>,
-      then the sequence <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>
+      <item>The sequence <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<downarrow\>0>>
       is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
       and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>.
     </enumerate>
@@ -3263,12 +3299,11 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lki><dueto|Lower bound, von Kármán to
-    linearised Kirchhoff>Assume <math|\<omega\>> is convex and define
-    <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
-    Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    linearised Kirchhoff>Assume <math|\<omega\>> is convex and let
+    <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|X<rsub|w>> such that
-    <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
-    in <math|X<rsub|v>> as <math|\<theta\>\<uparrow\>\<infty\>>. Then
+    <math|v<rsub|\<theta\>>\<rightarrow\>v> in <math|X<rsub|v>> as
+    <math|\<theta\>\<rightarrow\>\<infty\>>. Then
 
     <\equation*>
       <below|linf|\<theta\>\<uparrow\>\<infty\>>
@@ -3326,15 +3361,13 @@
   <\theorem>
     <label|thm:upper-bound-vk-to-lki><dueto|Upper bound, von Kármán to
     linearised Kirchhoff>Assume <math|\<omega\>> is convex. Set
-    <math|X<rsup|0><rsub|v>\<assign\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
-    Let <math|\<theta\>\<rightarrow\>\<infty\>> and fix some displacement
-    <math|v\<in\>X<rsub|v>>. As in Theorem
-    <reference|thm:lower-bound-vk-to-lki>, let
-    <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\>v>.
-    There exists a sequence <math|<around*|(|w<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>X<rsub|w>>
-    such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>v>
-    in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>.
+    <math|X<rsup|0><rsub|v>\<assign\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+    and fix some displacement <math|v\<in\>X<rsub|v>>. There exists a
+    sequence <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>X<rsub|w>>
+    such that <math|v<rsub|\<theta\>>\<rightarrow\>v> in
+    <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
+    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>
+    as <math|\<theta\>\<rightarrow\>\<infty\>>.
   </theorem>
 
   <\proof>
@@ -3371,7 +3404,7 @@
       u<rsub|\<theta\>>\<assign\>u+<tfrac|1|<sqrt|\<theta\>>>*<around*|(|\<alpha\>*\<nabla\>v+g|)>,<application-space|1em>v<rsub|\<theta\>>\<assign\>v-<tfrac|1|<sqrt|\<theta\>>>*\<alpha\>.
     </equation*>
 
-    Clearly <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>=v-\<theta\><rsup|<frac*|-1|2>>*\<alpha\>\<rightarrow\>v>
+    Clearly <math|v<rsub|\<theta\>>=v-\<theta\><rsup|<frac*|-1|2>>*\<alpha\>\<rightarrow\>v>
     as <math|\<theta\>\<rightarrow\>\<infty\>> in
     <math|W<rsup|2,2><around*|(|\<omega\>|)>>. Furthermore
 
@@ -3436,15 +3469,13 @@
 
   <\theorem>
     <label|thm:lower-bound-vk-to-lvk><dueto|Lower bound, von Kármán to
-    linearised von Kármán>Define <math|P<rsup|\<theta\>>:X<rsub|w>\<rightarrow\>X<rsub|u>\<times\>X<rsub|v>:<around*|(|u,v|)>\<mapsto\><around*|(|\<theta\><rsup|1/2>*u,v|)>>.
-    Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+    linearised von Kármán>Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|X<rsub|w>> such that
-    <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X<rsub|u>\<times\>X<rsub|v>> as <math|\<theta\>\<downarrow\>0>.
-    Then
+    <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
+    in <math|X<rsub|w>> as <math|\<theta\>\<rightarrow\>0>. Then
 
     <\equation*>
-      <below|linf|\<theta\>\<downarrow\>0>
+      <below|linf|\<theta\>\<rightarrow\>0>
       \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<geqslant\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>.
     </equation*>
   </theorem>
@@ -3477,14 +3508,11 @@
 
   <\theorem>
     <label|thm:upper-bound-vk-to-lvk><dueto|Upper bound, von Kármán to
-    linearised von Kármán>Let <math|\<theta\>\<searrow\>0> and
-    <math|<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>>,
-    <math|P<rsup|\<theta\>>> as given in Theorem
-    <reference|thm:lower-bound-vk-to-lvk>. There exists a sequence
-    <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>\<subset\>X<rsub|u>\<times\>X<rsub|v>>
-    such that <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\><around*|(|u,v|)>>
-    in <math|X<rsub|u>\<times\>X<rsub|v>> and
-    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>.
+    linearised von Kármán>Let <math|<around*|(|u,v|)>\<in\>X<rsub|w>>. There
+    exists a sequence <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>\<subset\>X<rsub|w>>
+    converging to <math|<around*|(|u,v|)>\<in\>X<rsub|w>> such that
+    <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>>
+    as <math|\<theta\>\<rightarrow\>0>.
   </theorem>
 
   <\proof>
@@ -3494,8 +3522,8 @@
       u<rsub|\<theta\>>\<assign\>\<theta\><rsup|-1/2>*u<text|<space|1em>and<space|1em>>v<rsub|\<theta\>>\<assign\>v.
     </equation*>
 
-    Clearly <math|P<rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<equiv\><around*|(|u,v|)>>
-    and, using again <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>,
+    Clearly <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<equiv\><around*|(|u,v|)>>
+    and using again <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>> we have:
 
     <\equation*>
       <sqrt|\<theta\>>*A<rsub|\<theta\>>=<grs>
@@ -7573,63 +7601,25 @@
   <section|<math|\<Gamma\>>-convergence via
   maps><label|sec:gamma-convergence-maps>
 
-  To handle the difficulty of multiple domains of definition of the energies
-  and multiple transformations of the sequences involved we employ a simple
-  technical device of defining the relevant sequential convergence for
-  <math|\<Gamma\>>-convergence via special maps. Even though this is not
-  conceptually novel and does add clutter to the notation, it both highlights
-  and gets rid of the issue. We state the definition and essential properties
-  next. For a quick introduction to <math|\<Gamma\>>-convergence we refer to
-  the notes <cite|braides_handbook_2006>.
-
-  We say that a functional \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
-  is <dfn|proper> if <math|F\<nequiv\>+\<infty\>> and
-  <math|F<around*|(|w|)>\<gtr\>-\<infty\>> always.<todo|Is it ok to remove
-  continuity from the definition of <math|P<rsup|h>> maps?>
-
-  <\definition>
-    <label|def:gamma-convergence-via-maps>Let <math|Y,X> be Banach spaces,
-    <math|<around*|(|F<rsup|h>:Y\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>|)><rsub|h\<gtr\>0>>
-    a family of proper functionals and \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
-    another proper functional. We say that
-    <dfn|<math|<around*|(|F<rsup|h>|)><rsub|h\<gtr\>0>>
-    <math|\<Gamma\>>-converges via maps <math|P<rsup|h>> to <math|F>> if
-    there exist maps <math|P<rsup|h>:Y\<rightarrow\>X> such that
-
-    <\enumerate-alpha>
-      <item><dfn|Lower bound:> For every <math|w\<in\>X> and every sequence
-      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y> with
+  In Definition <reference|def:gamma-convergence-via-maps> we employed the
+  technical device of <math|P<rsup|h>> maps to encode the rigid
+  transformations <math|\<rho\>> required for compactness and the lower
+  bounds of Section <reference|sec:gamma-convergence-hierarchy>. In this
+  section we gather some results and remarks on <math|\<Gamma\>>-convergence
+  in that context, while repeating some standard arguments where required. We
+  consider proper functionals
 
       <\equation*>
-        P<rsup|h><around*|(|y<rsup|h>|)>\<rightarrow\>w,
+    F<rsup|h>:Y\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>><text| and
+    >F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>,
       </equation*>
 
-      it holds that
-
-      <\equation*>
-        <below|linf|h\<rightarrow\>0> F<rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>F<around*|(|w|)>.
-      </equation*>
-
-      We say that the sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>>
-      <math|P<rsup|h>>-converges to <math|w>.
-
-      <item><dfn|Upper bound:> For every <math|w\<in\>X> there is a sequence
-      <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>, which
-      <math|P<rsup|h>>-converges to <math|w> as <math|h\<rightarrow\>0> and
-
-      <\equation*>
-        <below|lsup|h\<rightarrow\>0> F<rsup|h><around*|(|y<rsup|h>|)>\<leqslant\>F<around*|(|w|)>.
-      </equation*>
-
-      The sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>> is is
-      called a <dfn|recovery sequence for <math|w>>.
-    </enumerate-alpha>
-  </definition>
-
-  <\remark>
-    Note that in our application of this definition, we always pick
-    <strong|weak convergence> in <math|X>.
-  </remark>
+  such that <math|<around*|(|F<rsup|h>|)><rsub|h\<gtr\>0>>
+  <math|\<Gamma\>>-converges to <math|F> via maps <math|P<rsup|h>> as in
+  Definition <reference|def:gamma-convergence-via-maps>. We say that a
+  functional \ <math|F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>> is
+  <dfn|proper> if <math|F\<nequiv\>+\<infty\>> and
+  <math|F<around*|(|w|)>\<gtr\>-\<infty\>> always.
 
   <\remark>
     <label|rem:assume-bounded-energy>For the computation of the lower bound,
@@ -7654,42 +7644,25 @@
   <\remark>
     <label|rem:subsequences-for-lower-bounds>Again for the computation of the
     lower bound, it is enough to show that for every
-    <math|P<rsup|h>>-convergent sequence, there exists a subsequence
-    converging to the same limit and such that the lower bound
-    holds.<\footnote>
-      <todo|Actually one needs to take first a <math|P<rsup|h>>-convergent
-      subsequence with <math|<below|linf|h\<rightarrow\>0>
-      F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>=<below|lim|h\<rightarrow\>0>
-      F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>>>.
-    </footnote> To see why, assume one has this but the lower bound does not
-    hold to arrive at a contradiction after extracting a minimising sequence.
-    This implies that it is not a problem to take subsequences as needed
-    along the way, as we do in all the proofs.
+    <math|P<rsup|h>>-convergent sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>>,
+    there exists a subsequence <math|<around*|(|y<rsup|h<rprime|'>>|)><rsub|h<rprime|'>\<gtr\>0>>
+    <math|P<rsup|h>>-converging to the same limit with
+    <math|<below|linf|h\<rightarrow\>0> F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>=<below|lim|h\<rightarrow\>0>
+    F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>> and such that the
+    lower bound holds. <todo|check this> To see why, assume one has this but
+    the lower bound does not hold to arrive at a contradiction after
+    extracting a minimising sequence. This implies that it is not a problem
+    to take subsequences as needed along the way, as we do in all the proofs.
   </remark>
 
   The following statement turns out to be very useful for all upper bounds
   <cite-detail|braides_handbook_2006|Remark 2.8>.
 
   <\lemma>
-    <label|lem:rec-seq-dense-set>It is enough to define the recovery maps
-    <math|Q<rsup|h>> on a subset <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>>
-    which is dense wrt. the topology in which the limit functional is
-    continuous.
+    <label|lem:rec-seq-dense-set>It is enough to define the recovery
+    sequences on a subset <math|\<cal-A\><rsub|0>\<subset\>X<rsub|0>> which
+    is dense wrt. the topology in which the limit functional is continuous.
   </lemma>
-
-  <\notation*>
-    In the remainder of this section we consider proper functionals
-
-    <\equation*>
-      F<rsup|h>:Y\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>><text| and
-      >F:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>,
-    </equation*>
-
-    such that <math|<around*|(|F<rsup|h>|)><rsub|h\<gtr\>0>>
-    <math|\<Gamma\>>-converges to <math|F> via maps
-    <math|P<rsup|h>,Q<rsup|h>> (see Definition
-    <reference|def:gamma-convergence-via-maps>).
-  </notation*>
 
   Recall that the three dimensional problems in <math|\<Omega\><rsub|h>> may
   have non-unique minimisers or none at all. Therefore we must consider
@@ -7737,8 +7710,7 @@
     <math|\<nequiv\>\<infty\>>) there exists <math|w\<in\>X> with
     <math|F<around*|(|w|)>\<less\>\<infty\>>. Now let
     <math|<around*|(|w<rsup|h>|)><rsub|h\<gtr\>0>> be a recovery sequence for
-    <math|w>, i.e. <math|w<rsup|h>\<assign\>Q<rsup|h><around*|(|w|)>> and
-    <math|F<rsup|h><around*|(|w<rsup|h>|)>=F<around*|(|w|)>+o<around*|(|1|)>>
+    <math|w>, i.e. <math|F<rsup|h><around*|(|w<rsup|h>|)>=F<around*|(|w|)>+o<around*|(|1|)>>
     as <math|h\<rightarrow\>0>, then:
 
     <\equation*>
@@ -7761,9 +7733,8 @@
 
   <\proof>
     Let <math|<wide|w|^>\<in\>X> be arbitrary. By
-    <math|\<Gamma\>>-convergence the maps <math|Q<rsup|h>:X\<rightarrow\>Y>
-    provide a recovery sequence <math|<wide|y|^><rsup|h>=Q<rsup|h><around*|(|<wide|w|^>|)>>.
-    Then:
+    <math|\<Gamma\>>-convergence there exists a recovery sequence
+    <math|<around*|(|<wide|y|^><rsup|h>|)><rsub|h\<gtr\>0>>. Then:
 
     <\equation*>
       F<around*|(|<wide|w|^>|)>=<below|lim|h\<rightarrow\>0>
@@ -7774,9 +7745,9 @@
     </equation*>
 
     which means that <math|w> minimises <math|F>. Taking now
-    <math|<wide|w|^>=w> we see that we must have equality in the last two
-    steps and consequently <math|<below|lim|h\<rightarrow\>0>
-    F<rsup|h><around*|(|y<rsup|h>|)>=F<around*|(|w|)>>.
+    <math|<wide|w|^>=w> we see that we must have equality everywhere, in
+    particular in the last two steps, and consequently
+    <math|<below|lim|h\<rightarrow\>0> F<rsup|h><around*|(|y<rsup|h>|)>=F<around*|(|w|)>>.
   </proof>
 
   Notice that we can apply the preceding Lemma in the situation of Chapter
@@ -7785,7 +7756,7 @@
   <math|\<rho\><around*|(|y<rsup|h>|)>> from Lemma
   <reference|lem:approx-rotations>, because by the invariance of the energy
   by rotations and translations we have <math|F<rsup|h><around*|(|\<rho\><around*|(|y<rsup|h>|)>|)>=F<rsup|h><around*|(|y<rsup|h>|)>>
-  for all <math|h>.
+  for all <math|h>. <todo|still relevant?>
 
   <section|Compactness and identification of limit
   strain><label|sec:compactness-hierarchy>
