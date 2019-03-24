@@ -1,4 +1,4 @@
-<TeXmacs|1.99.8>
+<TeXmacs|1.99.9>
 
 <style|generic>
 
@@ -1013,6 +1013,139 @@
 
   <todo|Finish description of model, add pictures, etc.>
 
+  <section|Common issues with finite element methods for
+  plates><label|sec:fem-common-issues>
+
+  <todo|This section came from Ch.4 of the thesis and won't fit in here
+  without some massaging>
+
+  Discretizations for lower dimensional theories can face complications due
+  to the infamous <em|locking phenomena>. In a nutshell, these mean that as
+  some parameter goes to zero or infinity, discrete solutions \Plock\Q to
+  stiff states of lower, or even vanishing, bending or shearing than the
+  analytic ones.
+
+  A first rigorous definition of locking was proposed by
+  <cite|babuska_locking_1992>, which can be (a bit sloppily) rephrased as
+  follows. Consider a continuous problem <math|inf<rsub|w\<in\>W>
+  J<rsup|t><around*|(|w|)>> where <math|t\<rightarrow\>0> is a parameter like
+  thickness in a plate or some other physical quantity. For suitable
+  conforming discrete spaces <math|W<rsub|\<varepsilon\>>>, with
+  <math|\<varepsilon\>\<rightarrow\>0> being the mesh size, employ the
+  discretisation <math|inf<rsub|w<rsub|\<varepsilon\>>\<in\>W<rsub|\<varepsilon\>>>
+  J<rsup|t><rsub|\<varepsilon\>><around*|(|w<rsub|\<varepsilon\>>|)>>. This
+  discretisation is said to be <dfn|robust> when the solutions
+  <math|<around*|\<\|\|\>|w<rsub|\<varepsilon\>><rsup|t>-w<rsup|t>|\<\|\|\>><rsub|W>\<rightarrow\>0>
+  as <math|\<varepsilon\>\<rightarrow\>0>, <em|uniformly> in <math|t>. Non
+  robust discretisations exhibit locking: for fixed <math|\<varepsilon\>>, as
+  <math|t\<rightarrow\>0> the error increases.<\footnote>
+    Of course, if <math|t> is fixed <math|\<varepsilon\>> is further
+    decreased, the error will decrease again, and the asymptotic rate will be
+    recovered, albeit with a \Plag\Q.
+  </footnote>
+
+  A relevant note for our discretisation is made in the same paper: typically
+  models which allow for pure bending are affected by locking, while those
+  which are \Pgeometrically rigid\Q (in the sense that no deformation of the
+  midplane is possible without it simultaneously stretching) are not. Because
+  our parameter <math|\<theta\>> moves us into a constrained pure bending
+  regime as it increases, locking may be an issue.
+
+  Historically, locking in lower dimensional models was first encountered as
+  <math|C<rsup|0>> discretisations became popular in the 70s for
+  Kirchhoff-Love plates <cite|prathap_finite_2001>. Following
+  <cite|prathap_finite_2001>, we will discuss instead Timoshenko beams as
+  they are easier to explain from a modelling point of view in this
+  context.<\footnote>
+    <cite|babuska_locking_1992> use the heat equation for an orthotropic
+    material with very different conductivity values (<math|1> and
+    <math|1/t>) in two perpendicular directions. For decreasing mesh size
+    <math|h> and constant polynomial degree <math|p> in a <math|H<rsup|1>>
+    conforming discretisation the error increases unexpectedly as
+    <math|t\<rightarrow\>0>. However, increasing <math|p> and fixing
+    <math|h>, while again <math|t\<rightarrow\>0> solves the issue. This
+    motivates us to work in <math|\<cal-S\><rsup|2>>, although it is known
+    that this does not always solve the problem for plates
+    <cite|prathap_finite_2001>.
+  </footnote> Let us study the energy for a <dfn|Timoshenko beam>:
+
+  <\equation>
+    <label|eq:timoshenko-beam>\<Pi\>=<big|int><rsub|0><rsup|L><around*|[|<tfrac|1|2>*b*\<theta\><rsub|,x><rsup|2>+<tfrac|1|2>*\<alpha\>*<around*|(|\<theta\>-w<rsub|,x>|)><rsup|2>-q*w|]>*\<mathd\>x,
+  </equation>
+
+  where <math|w=w<around*|(|x|)>> is the <dfn|transverse deflection> and
+  <math|\<theta\>=\<theta\><around*|(|x|)>> is the <dfn|face rotation>
+  (rotation of the normal) of the <dfn|neutral axis> (so
+  <math|\<kappa\>=\<theta\><rsub|,x>> is its curvature), and
+  <math|b<around|(|x|)>=E<around|(|x|)>*I<around|(|x|)>> is the product of
+  <dfn|Young's modulus> <math|E> and the <dfn|area moment of inertia>
+  <math|I> of the beam. Timoshenko beams allow for <dfn|shear>, i.e.
+  rotations <math|\<theta\>> of the normal to the midplane not equal to
+  <math|w<rsub|,x>>, which makes them suitable for the modelling of thick
+  beams. The deviation <math|\<gamma\>=\<theta\>-w<rsub|,x>> (<dfn|shear
+  strain>) is penalized by the <dfn|shear rigidity> <math|\<alpha\>>.
+
+  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.550276par|0.40649par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
+  of a Timoshenko beam as depicted in <cite|quaglino_membrane_2012>. Shear
+  strain is given as the difference between the midplane's rotation and its
+  normal.>
+
+  The functional <eqref|eq:timoshenko-beam> will recover the elementary
+  Euler-Bernoulli beam theory as the shear rigidity
+  <math|\<alpha\>\<rightarrow\>\<infty\>>, which happens as the beam becomes
+  thinner, while also enforcing the pure bending Kirchhoff constraint that
+  <math|\<gamma\>=0> at every point of the beam. In our previous notation,
+  <math|t=\<alpha\><rsup|-1>>. Some computations substituting linear and
+  quadratic polynomial approximations <math|<wide|\<theta\>|^>> and
+  <math|<wide|w|^>> tell us the following (see
+  <cite-detail|prathap_finite_2001|Ch. 5, 6> for the details):
+
+  <\enumerate>
+    <item>If one uses linear elements for these quantities, then, as
+    <math|\<alpha\>\<rightarrow\>\<infty\>>, both predict values several
+    orders of magnitude below the analytic solution. As a matter of fact, an
+    inverse dependence on the number of elements is observed.
+
+    <item>If quadratic elements are used instead, then a spurious constraint
+    on the bending strain <math|<wide|\<kappa\>|^>> appears which locks it to
+    a constant value and induces oscillations in the shear
+    <math|<wide|\<gamma\>|^>>.
+
+    <item>If instead <math|<wide|\<theta\>|^>> is assumed linear and
+    <math|<wide|w|^>> quadratic (with some compatibility constraints), the
+    shear strain <math|<wide|\<gamma\>|^>> is linear and not artificially
+    constrained anymore, so that no locking happens.
+  </enumerate>
+
+  This simple example shows that finite element discretisations must pay
+  special attention to the choice of function spaces for each of the unknown
+  and any hidden (compatibility) constraints that may linger because of them.
+  Naively increasing the number of dofs is not sufficient since unexpected
+  effects can appear, like stress oscillations (point 2 above).
+
+  The investigation of all the incarnations and ramifications of this and
+  related phenomena can (and does) fill volumes, and we do not pretend to
+  advance it here. As an introduction to the topic, the thesis
+  <cite|quaglino_membrane_2012> provides a thorough and detailed analysis of
+  locking in this and many other models.
+
+  Another instance of unexpected behaviour is known as the Babu²ka paradox
+  <cite|babuska_plate_1990>, again a failure to converge as expected, which
+  can happen in e.g. the Kirchhoff model when both vertical and tangential
+  displacements are fixed at the boundaries of a polygonal domain: these
+  so-called \Phard\Q support constraints are not enforced in the same manner
+  as in the continuous model because of the approximated domain.
+
+  <\with-toc|hide-from-toc>
+    <paragraph*|Consequences for our discretisation>We have not conducted any
+    analysis of locking in our setting. However, we did not observe issues
+    and conjecture that it does not clearly manifest itself partly because we
+    do not solve for displacements and their derivatives simultaneously.
+    Moreover our simulations will not suffer from Babu²ka's paradox because
+    we do not prescribe boundary conditions. <todo|see the fenics shells
+    project>
+  </with-toc>
+
   <section|Implementation details of Hermite
   elements><label|sec:implementation-details>
 
@@ -1544,12 +1677,15 @@
     <associate|auto-30|<tuple|7|?>>
     <associate|auto-31|<tuple|7.1|?>>
     <associate|auto-32|<tuple|8|?>>
-    <associate|auto-33|<tuple|8.1|?>>
-    <associate|auto-34|<tuple|8.2|?>>
-    <associate|auto-35|<tuple|8.3|?>>
-    <associate|auto-36|<tuple|9|?>>
-    <associate|auto-37|<tuple|9.1|?>>
+    <associate|auto-33|<tuple|9|?>>
+    <associate|auto-34|<tuple|3|?>>
+    <associate|auto-35|<tuple|9|?>>
+    <associate|auto-36|<tuple|9.1|?>>
+    <associate|auto-37|<tuple|9.2|?>>
+    <associate|auto-38|<tuple|9.3|?>>
+    <associate|auto-39|<tuple|10|?>>
     <associate|auto-4|<tuple|2.1|?>>
+    <associate|auto-40|<tuple|10.1|?>>
     <associate|auto-5|<tuple|1|?>>
     <associate|auto-6|<tuple|2|?>>
     <associate|auto-7|<tuple|2.2|?>>
@@ -1561,6 +1697,7 @@
     <associate|eq:hermite-second-derivatives|<tuple|4|?>>
     <associate|eq:hermite-transform|<tuple|2|?>>
     <associate|eq:linear-kirchhoff-weak-el|<tuple|7|?>>
+    <associate|eq:timoshenko-beam|<tuple|8|?>>
     <associate|fig:cost-naive-dirichlet-hermite|<tuple|8|?>>
     <associate|fig:reference-triangle|<tuple|1|?>>
     <associate|footnote-1|<tuple|1|?>>
@@ -1572,6 +1709,8 @@
     <associate|footnote-15|<tuple|15|?>>
     <associate|footnote-16|<tuple|16|?>>
     <associate|footnote-17|<tuple|17|?>>
+    <associate|footnote-18|<tuple|18|?>>
+    <associate|footnote-19|<tuple|19|?>>
     <associate|footnote-2|<tuple|2|?>>
     <associate|footnote-3|<tuple|3|?>>
     <associate|footnote-4|<tuple|4|?>>
@@ -1589,6 +1728,8 @@
     <associate|footnr-15|<tuple|15|?>>
     <associate|footnr-16|<tuple|16|?>>
     <associate|footnr-17|<tuple|17|?>>
+    <associate|footnr-18|<tuple|18|?>>
+    <associate|footnr-19|<tuple|19|?>>
     <associate|footnr-2|<tuple|2|?>>
     <associate|footnr-3|<tuple|3|?>>
     <associate|footnr-4|<tuple|4|?>>
@@ -1597,16 +1738,17 @@
     <associate|footnr-7|<tuple|7|?>>
     <associate|footnr-8|<tuple|8|?>>
     <associate|footnr-9|<tuple|9|?>>
-    <associate|sec:ad-nodal-interpolation|<tuple|8.3|?>>
-    <associate|sec:bcs-implementation|<tuple|8.2|?>>
+    <associate|sec:ad-nodal-interpolation|<tuple|9.3|?>>
+    <associate|sec:bcs-implementation|<tuple|9.2|?>>
     <associate|sec:discrete-gradient-P1|<tuple|6.1|?>>
     <associate|sec:discrete-gradient-dkt|<tuple|6.2|?>>
     <associate|sec:discrete-linear-kirchhoff|<tuple|7|?>>
     <associate|sec:dkts|<tuple|5|?>>
     <associate|sec:euler-bernoulli|<tuple|3|?>>
-    <associate|sec:fiat-implementation|<tuple|8.1|?>>
-    <associate|sec:implementation-details|<tuple|8|?>>
-    <associate|sec:implementation-discrete-gradient-P1|<tuple|9.1|?>>
+    <associate|sec:fem-common-issues|<tuple|8|?>>
+    <associate|sec:fiat-implementation|<tuple|9.1|?>>
+    <associate|sec:implementation-details|<tuple|9|?>>
+    <associate|sec:implementation-discrete-gradient-P1|<tuple|10.1|?>>
     <associate|sec:nodal-interpolant|<tuple|2.4|?>>
   </collection>
 </references>
@@ -1665,33 +1807,33 @@
       maclaurin_autograd_2014
     </associate>
     <\associate|figure>
-      <tuple|normal|<surround|<hidden|<tuple>>||The reference triangle and
-      the mapping <with|mode|<quote|math>|\<b-x\>>>|<pageref|auto-5>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|1>||The reference
+      triangle and the mapping <with|mode|<quote|math>|\<b-x\>>>|<pageref|auto-5>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||The ten Hermite shape
-      functions over the reference triangle.
+      <tuple|normal|<surround|<hidden-binding|<tuple>|2>||The ten Hermite
+      shape functions over the reference triangle.
       <with|mode|<quote|math>|<wide|\<varphi\>|^><rsub|0>> is depicted
       last.>|<pageref|auto-6>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Clamped steel beam under the
-      effect of gravity alone.>|<pageref|auto-17>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|3>||Clamped steel beam
+      under the effect of gravity alone.>|<pageref|auto-17>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Cantilevered steel beam with
-      a weight hanging from the right endpoint.>|<pageref|auto-19>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|4>||Cantilevered steel
+      beam with a weight hanging from the right endpoint.>|<pageref|auto-19>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Simply supported steel beam
-      under the effect of gravity alone.>|<pageref|auto-21>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|5>||Simply supported
+      steel beam under the effect of gravity alone.>|<pageref|auto-21>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||A visual inspection of the
-      solutions isn't very revealing...>|<pageref|auto-23>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|6>||A visual inspection
+      of the solutions isn't very revealing...>|<pageref|auto-23>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||As expected, the relative
-      difference between the Lagrange and Hermite solutions decreases as the
-      grid resolution increases.>|<pageref|auto-24>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|7>||As expected, the
+      relative difference between the Lagrange and Hermite solutions
+      decreases as the grid resolution increases.>|<pageref|auto-24>>
 
-      <tuple|normal|<surround|<hidden|<tuple>>||Enforcing essential boundary
-      conditions after assembly requires manipulation of the system matrix,
-      invalidating its sparsity pattern. The cost of a naive
+      <tuple|normal|<surround|<hidden-binding|<tuple>|8>||Enforcing essential
+      boundary conditions after assembly requires manipulation of the system
+      matrix, invalidating its sparsity pattern. The cost of a naive
       <with|font-shape|<quote|italic>|a posteriori> modification in
       <with|font-shape|<quote|small-caps>|Python> is exponential in the
       number of degrees of freedom.>|<pageref|auto-25>>
