@@ -3262,7 +3262,7 @@
     and
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-z\<otimes\>z|\|><rsup|2>>|<cell|\<leqslant\>>|<cell|<around*|\||z<rsub|\<varepsilon\>>\<otimes\><around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|2>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>\<otimes\>z|\|><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>*<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|4>*<around*|\||z|\|><rsup|4>
+      <tformat|<table|<row|<cell|<big|int><rsub|\<omega\>><around*|\||z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>-z\<otimes\>z|\|><rsup|2>*\<mathd\>x>|<cell|\<leqslant\>>|<cell|<big|int><rsub|\<omega\>><around*|\||z<rsub|\<varepsilon\>>\<otimes\><around*|(|z<rsub|\<varepsilon\>>-z|)>|\|><rsup|2>+<around*|\||<around*|(|z<rsub|\<varepsilon\>>-z|)>\<otimes\>z|\|><rsup|2>*\<mathd\>x>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<big|int><rsub|\<omega\>><around*|\||z<rsub|\<varepsilon\>>|\|><rsup|2>*<around*|\||z<rsub|\<varepsilon\>>-z|\|><rsup|2>+<around*|\||z<rsub|\<varepsilon\>>-z|\|><rsup|2>*<around*|\||z|\|><rsup|2>*\<mathd\>x>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4><rsup|2>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>-z|\<\|\|\>><rsub|0,4><rsup|2>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<around*|\<\|\|\>|z<rsub|\<varepsilon\>>-z|\<\|\|\>><rsub|0,4><rsup|2>*<around*|\<\|\|\>|z|\<\|\|\>><rsub|0,4><rsup|2>
       <below|\<longrightarrow\>|\<varepsilon\>\<rightarrow\>0>
       0.<eq-number><label|eq:nonlinear-membrane-strain-convergence>>>>>
     </eqnarray*>
@@ -3540,7 +3540,7 @@
       u-x<rsub|3>*\<nabla\><rsup|2> v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<above|=|>>|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>,>>>>
     </eqnarray*>
 
-    as desired.
+    as stated.
   </proof>
 
   <section|Approximation and representation
@@ -3793,10 +3793,18 @@
     </equation*>
 
     up to the set of measure zero <math|<around*|{|n<rsub|3>=0|}>>. We can
-    apply <cite-detail|schmidt_plate_2007|Lemma 3.3> to <math|y> in order to
-    obtain functions <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+    apply <cite-detail|schmidt_plate_2007|Lemma 3.3><\footnote>
+      Namely: If <math|y\<in\>\<cal-A\><rsub|0>> and
+      <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+      vanishes over a neighbourhood of <math|N=<around*|{|I\<nospace\>I<rsub|<around*|(|y|)>>=0|}>>,
+      then there exist <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|\<omega\>|)>>
+      vanishing on <math|N> such that <math|A=<grs>
+      g+<wide|\<alpha\>|~>*I\<nospace\>I<rsub|<around*|(|y|)>>>.
+    </footnote> to <math|y> in order to obtain functions
+    <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
-    <math|<around*|{|\<nabla\><rsup|2>v=0|}>>.
+    <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and <math|A=<grs>
+    g+<wide|\<alpha\>|~>*I\<nospace\>I<rsub|<around*|(|y|)>>>.
 
     By examining the proof of this Lemma one can see that
     <math|<wide|\<alpha\>|~>,g\<equiv\>0> in a neighbourhood of
@@ -3812,13 +3820,13 @@
     solution to the remaining equation. Hence <math|g=0> and
     <math|<wide|\<alpha\>|~>=0> on these lines. Since the functions so
     obtained are <math|C<rsup|*\<infty\>>>, we can define
+    <math|\<alpha\>\<assign\>-<wide|\<alpha\>|~>*\<eta\>/n<rsub|3>> if
+    <math|n<rsub|3>\<neq\>0> and <math|\<alpha\>=0> otherwise, and this is a
+    smooth function such that
 
     <\equation*>
-      A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v
+      A=<value|grs> g+\<alpha\>*\<nabla\><rsup|2>v.
     </equation*>
-
-    with <math|\<alpha\>\<assign\>-<wide|\<alpha\>|~>*\<eta\>/n<rsub|3>>, a
-    smooth function.
   </proof>
 
   <\corollary>
