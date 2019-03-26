@@ -1546,10 +1546,16 @@
   <em|<math|\<Gamma\>>-convergence via maps <math|P<rsup|h><rsub|\<alpha\>>>>
   (Definition <reference|def:gamma-convergence-via-maps>) for general
   transformations <math|\<rho\>> with arbitrary
-  <math|R<around*|(|y|)>\<in\>SO<around*|(|3|)>> and
-  <math|c<around*|(|y|)>\<in\>\<bbb-R\><rsup|3>>. Despite adding clutter to
-  the notation, this helps to highlight and isolate the technical requirement
-  of the sequences involved with special rigid transformations.
+  <math|R<rsup|h>\<in\>SO<around*|(|3|)>> and
+  <math|c<rsup|h>\<in\>\<bbb-R\><rsup|3>>. Despite adding clutter to the
+  notation, this helps to highlight and isolate the technical requirement of
+  the sequences involved with special rigid transformations.<\footnote>
+    We only require that there be <em|some> constants
+    <math|R<rsup|h>,c<rsup|h>> for <math|P<rsup|h>>-convergence. In order to
+    obtain compactness and in the lower bounds we will take the specific ones
+    given in Lemma <reference|lem:approx-rotations> whereas for the recovery
+    sequences we will use <math|R<rsup|h>=I,c<rsup|h>=0>.
+  </footnote>
 
   <\definition>
     <label|def:ph-maps>Let <math|Y\<assign\>W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>>
@@ -1561,7 +1567,7 @@
 
     We say that a sequence <math|<around*|(|y<rsup|h>|)><rsub|h\<gtr\>0>\<subset\>Y>
     <dfn|<math|P<rsup|h>>-converges> to some <math|w\<in\>X<rsub|\<alpha\>>>
-    if and only if there exist constants <math|R<rsup|h>\<in\>SO<around*|(|3|)>,c\<in\>\<bbb-R\><rsup|3>>
+    if and only if there exist constants <math|R<rsup|h>\<in\>SO<around*|(|3|)>,c<rsup|h>\<in\>\<bbb-R\><rsup|3>>
     which define maps
 
     <\equation*>
@@ -1610,18 +1616,10 @@
     For <math|\<alpha\>=3>, we overload the notation with the parameter
     <math|\<theta\>> writing <math|<around*|(|u<rsub|\<theta\>><rsup|h>,v<rsub|\<theta\>><rsup|h>|)>>
     and <math|P<rsub|\<theta\>><rsup|h>> instead of
-    <math|<around*|(|u<rsub|\<alpha\>><rsup|h>,v<rsub|\<alpha\>><rsup|h>|)>>or
-    <math|P<rsup|h><rsub|\<alpha\>>>, letting the letter used in the subindex
-    resolve ambiguity.
+    <math|<around*|(|u<rsub|\<alpha\>><rsup|h>,v<rsub|\<alpha\>><rsup|h>|)>>
+    or <math|P<rsup|h><rsub|\<alpha\>>>, letting the letter used in the
+    subindex resolve ambiguity.
   </definition>
-
-  <\remark>
-    Note that, although for compactness and all the lower bounds we will
-    require specific constants <math|<wide|R|\<wide-bar\>>> and <math|c> for
-    the map <math|\<rho\>> as given in Lemma
-    <reference|lem:approx-rotations>, in general we only require that there
-    be <em|some> such constants for <math|P<rsup|h>>-convergence.
-  </remark>
 
   With Definition <reference|def:ph-maps> we can specify precisely what we
   mean by <math|\<Gamma\>>-convergence of the energies
@@ -2624,8 +2622,8 @@
       and
 
       <\equation*>
-        <around*|\||P<rsup|h><rsub|\<alpha\>>
-        <around*|(|y<rsup|h><rsub|k>|)>-v|\|><rsup|2>\<leqslant\>C<around*|(|k|)>*\<varepsilon\><rsup|-2>*h<rsup|2>.
+        <around*|\<\|\|\>|P<rsup|h><rsub|\<alpha\>>
+        <around*|(|y<rsup|h><rsub|k>|)>-v|\<\|\|\>><rsub|1,2><rsup|2>\<leqslant\>C<around*|(|k|)>*\<varepsilon\><rsup|-2>*h<rsup|2>.
       </equation*>
 
       And by a diagonal argument we can find
@@ -3083,13 +3081,6 @@
       v=0<text| and ><big|int><rsub|\<omega\>>v=0|}>.
     </equation*>
 
-    The product <math|X<rsub|u>\<times\>X<rsub|v>> is a Banach space when
-    equipped with the product norm
-
-    <\equation*>
-      <around*|\<\|\|\>|w|\<\|\|\>><rsup|2><rsub|X<rsub|u>\<times\>X<rsub|v>>=<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2><rsup|2>+<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,2><rsup|2>,<space|1em>w=<around*|(|u,v|)>\<in\>X<rsub|u>\<times\>X<rsub|v>.
-    </equation*>
-
     We set <math|X<rsub|w>\<assign\>X<rsub|u>\<times\>X<rsub|v>> with the
     weak topologies.
   </definition>
@@ -3295,7 +3286,7 @@
     linearised Kirchhoff>Assume <math|\<omega\>> is convex and let
     <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
     be a sequence in <math|X<rsub|w>> such that
-    <math|v<rsub|\<theta\>>\<rightarrow\>v> in <math|X<rsub|v>> as
+    <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in <math|X<rsub|v>> as
     <math|\<theta\>\<rightarrow\>\<infty\>>. Then
 
     <\equation*>
@@ -3357,7 +3348,7 @@
     <math|X<rsup|0><rsub|v>\<assign\>X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
     and fix some displacement <math|v\<in\>X<rsub|v>>. There exists a
     sequence <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>\<subset\>X<rsub|w>>
-    such that <math|v<rsub|\<theta\>>\<rightarrow\>v> in
+    such that <math|v<rsub|\<theta\>>\<rightharpoonup\>v> in
     <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
     <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<rightarrow\>\<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>>
     as <math|\<theta\>\<rightarrow\>\<infty\>>.
@@ -3440,7 +3431,7 @@
       <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|2em><application-space|2em><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>|<cell|\<leqslant\>>|<cell|>>|<row|<cell|<application-space|2em><application-space|2em>>|<cell|\<leqslant\>>|<cell|<around*|(|1+<sqrt|\<delta\>>|)>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t>>|<row|<cell|>|<cell|>|<cell|+<frac|1|4*<sqrt|\<delta\>>>*<wide*|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,<value|grs>
       g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|)>*\<mathd\>t|\<wide-squnderbrace\>><rsub|\<lesssim\><around*|\<\|\|\>|<value|grs>
-      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t++\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|\<delta\><rsup|<frac*|1|2>>|)>.>>>>
+      g+\<alpha\>*\<nabla\><rsup|2>v-A<rsub|min>|\<\|\|\>><rsup|2><rsub|0,2>\<less\>\<delta\>>>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,A<rsub|min>-t*\<nabla\><rsup|2>v+<wide|B|\<check\>>|)>*\<mathd\>t+\<cal-O\><rsub|\<delta\>\<downarrow\>0><around*|(|\<delta\><rsup|<frac*|1|2>>|)>.>>>>
     </eqnarray*>
 
     We plug this in and obtain:
@@ -3546,9 +3537,8 @@
   approximated by smooth functions with the same property. In order to apply
   the results of <cite|schmidt_plate_2007> we may restrict ourselves to
   isometries which partition <math|\<omega\>> into finitely many so-called
-  <em|bodies> and <em|arms>.<\footnote>
-    See Definition <reference|def:bodies-arms>.
-  </footnote> The space
+  <em|bodies> and <em|arms> (cf. Definition <reference|def:bodies-arms>). The
+  space
 
   <\equation*>
     \<cal-A\><rsub|0>\<assign\><around*|{|y\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|3>|)>:y<text|
@@ -4000,11 +3990,8 @@
     Define first <math|\<delta\><around*|(|t|)>\<assign\><below|inf|x>
     <frac|x<rsup|\<top\>>*M<around*|(|t|)>*x|<around*|\||x|\|><rsup|2>>>, a
     measurable function with <math|\<delta\><around*|(|t|)>\<geqslant\>\<delta\><rsub|0>>
-    for some <math|\<delta\><rsub|0>\<gtr\>0><\footnote>
-      But the computation after this statement is what shows that this
-      <math|\<delta\><rsub|0>> exists
-    </footnote> and every \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.
-    Then
+    for some <math|\<delta\><rsub|0>\<gtr\>0> and every
+    \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>. Then
 
     <\equation*>
       x<rsup|\<top\>>*M<rsub|0>*x=x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*x\<geqslant\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>=\<delta\><rsub|0>*<around*|\||x|\|><rsup|2>.
@@ -5088,7 +5075,7 @@
       Bringing the previous computations together, we have:
 
       <\equation*>
-        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~>|)>\<geqslant\>C<rsub|0>*\<theta\><rsup|-1>*<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|1,2><rsup|2>+<around*|(|C<rsub|2>-C<rsub|1>*\<theta\>+C<rsub|3>*<around*|(|\<theta\>+\<eta\>|)>|)>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2,2><rsup|2>.
+        D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|<wide|w|~>|)>\<geqslant\>C<rsub|0>*\<theta\><rsup|-1>*<around*|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|1,2><rsup|2>+<around*|(|C<rsub|2>-C<rsub|1>*\<theta\>-C<rsub|3>*<around*|(|\<theta\>+\<eta\>|)>|)>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2,2><rsup|2>.
       </equation*>
 
       So there exist some <math|\<theta\><rsub|c>> and <math|\<eta\>> small
@@ -5633,6 +5620,7 @@
 
     A standard inverse estimate (see e.g.
     <cite-detail|brenner_mathematical_2008|Section 4.5>) provides the bound
+    <todo|check!>
 
     <\equation*>
       <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,\<infty\>,T>\<lesssim\><around*|(|\<varepsilon\><rsup|<frac*|-1|2>>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T>|)><rsup|2>.
