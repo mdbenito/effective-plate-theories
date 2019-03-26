@@ -5621,22 +5621,19 @@
     </equation*>
 
     A standard inverse estimate (see e.g.
-    <cite-detail|brenner_mathematical_2008|Section 4.5>) provides the bound
-    <todo|check!>
+    <cite-detail|brenner_mathematical_2008|Theorem 4.5.11>) provides the
+    bound
 
     <\equation*>
-      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,\<infty\>,T>\<lesssim\><around*|(|\<varepsilon\><rsup|<frac*|-1|2>>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T>|)><rsup|2>.
+      <below|max|T\<in\>\<cal-T\><rsub|\<varepsilon\>>>
+      <around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,\<infty\>,T>\<lesssim\>\<varepsilon\><rsup|<frac*|-1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|4>|)><rsup|<frac*|1|4>>.
     </equation*>
 
-    We plug this into the preceding computation, apply Cauchy-Schwarz and the
-    trivial bound <math|<big|sum>a<rsub|n><rsup|2>\<leqslant\><around*|(|<big|sum>a<rsub|n>|)><rsup|2>>
-    to obtain:
+    We plug this into the preceding computation to obtain
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><big|int><rsub|T><around*|\||\<partial\><rsub|i>
-      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|-1>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
-      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|4>|)><rsup|<frac*|1|2>>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
-      z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|4>|)><rsup|<frac*|1|2>>>>|<row|<cell|>|<cell|\<leqslant\>>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
+      A<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x>|<cell|\<lesssim\>>|<cell|\<varepsilon\><rsup|-1>*<around*|(|<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,T><rsup|4>|)><rsup|<frac*|1|2>>*<big|sum><rsub|T\<in\>\<cal-T\><rsub|\<varepsilon\>>><around*|\<\|\|\>|\<partial\><rsub|i>
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,2,T><rsup|2>>>|<row|<cell|>|<cell|=>|<cell|\<varepsilon\><rsup|-1>*<around*|\<\|\|\>|z<rsub|\<varepsilon\>>|\<\|\|\>><rsub|0,4,\<omega\>><rsup|2>*<around*|\<\|\|\>|\<partial\><rsub|i>
       z<rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|0,2,\<omega\>>.>>>>
     </eqnarray*>
