@@ -3786,16 +3786,18 @@
     </footnote> to <math|y> in order to obtain functions
     <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
     s.t. <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> on
-    <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and <math|A=<grs>
-    g+<wide|\<alpha\>|~>*I\<nospace\>I<rsub|<around*|(|y|)>>>.
+    <math|<around*|{|I\<nospace\>I<rsub|<around*|(|y|)>>=0|}>> and
+    <math|A=<grs> g+<wide|\<alpha\>|~>*I\<nospace\>I<rsub|<around*|(|y|)>>>.
 
     By examining the proof of this Lemma one can see that
     <math|<wide|\<alpha\>|~>,g\<equiv\>0> in a neighbourhood of
-    <around*|{|<math|n<rsub|3>=0>|}>: since over bodies
+    <around*|{|<math|n<rsub|3>=0>|}>: since over bodies one has
     <math|<wide|\<alpha\>|~>,g<rsub|1>,g<rsub|2>=0> by construction, we need
-    only consider arms, i.e. domains covered by a leading curve. Here, if
+    only consider arms, i.e. domains covered by a leading curve (see
+    Definition <reference|def:bodies-arms>). On these sets, if
     <math|n<rsub|3>> vanishes at a point then it vanishes at a whole line
-    perpendicular to the leading curve. Now, because <math|A=0> in a
+    perpendicular to the leading curve, because the latter is orthogonal to
+    the level sets of the gradient. Now, because <math|A=0> in a
     neighbourhood of this line, when solving the equations in the proof of
     the Lemma which determine <math|g> then <math|<wide|\<alpha\>|~>>, one
     obtains <math|u<rsub|2,s>=0> and <math|u<rsub|2,t>=0>, and with the
