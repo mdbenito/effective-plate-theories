@@ -1,4 +1,4 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.8>
 
 <style|<tuple|svmono|extra-math|claims|old-spacing>>
 
@@ -3991,23 +3991,23 @@
   <\proof>
     Define first <math|\<delta\><around*|(|t|)>\<assign\><below|inf|x>
     <frac|x<rsup|\<top\>>*M<around*|(|t|)>*x|<around*|\||x|\|><rsup|2>>>, a
-    measurable function with <math|\<delta\><around*|(|t|)>\<geqslant\>\<delta\><rsub|0>>
-    for some <math|\<delta\><rsub|0>\<gtr\>0> and every
-    \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>. Then
+    measurable function with <math|\<delta\><around*|(|t|)>\<gtr\>0> for
+    every \ <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>. Then
 
     <\equation*>
-      x<rsup|\<top\>>*M<rsub|0>*x=x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*x\<geqslant\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>=\<delta\><rsub|0>*<around*|\||x|\|><rsup|2>.
+      x<rsup|\<top\>>*M<rsub|0>*x=x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*x\<geqslant\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>=\<delta\><rsub|0>*<around*|\||x|\|><rsup|2>,
     </equation*>
 
-    Analogously:
+    with <math|\<delta\><rsub|0>\<gtr\>0>. Analogously:
 
     <\equation*>
-      x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*M<around*|(|t|)>*\<mathd\>t*x\<geqslant\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>\<geqslant\><tfrac|1|12>*\<delta\><rsub|0>*<around*|\||x|\|><rsup|2>,
+      x<rsup|\<top\>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*M<around*|(|t|)>*\<mathd\>t*x\<geqslant\><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t<rsup|2>*\<delta\><around*|(|t|)>*\<mathd\>t*<around*|\||x|\|><rsup|2>\<geqslant\>\<delta\><rsub|1>*<around*|\||x|\|><rsup|2>,
     </equation*>
 
-    and this concludes the proof for <math|M<rsub|0>> and <math|M<rsub|2>>.
-    Now fix some <math|\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2>> and
-    consider the quantity
+    for some <math|\<delta\><rsub|1>\<gtr\>0>, and this concludes the proof
+    for <math|M<rsub|0>> and <math|M<rsub|2>>. Now fix some
+    <math|\<Lambda\>\<in\>\<bbb-R\><rsup|2\<times\>2>> and consider the
+    quantity
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|0>|<cell|\<leqslant\>>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)><rsup|\<top\>>*<around*|(|t*M<rsup|<frac*|1|2>><around*|(|t|)>-M<rsup|<frac*|1|2>><around*|(|t|)>*\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|t*I-\<Lambda\>|)>*M<around*|(|t|)>*<around*|(|t*I-\<Lambda\>|)>*\<mathd\>t>>|<row|<cell|>|<cell|=>|<cell|M<rsub|2>-\<Lambda\><rsup|\<top\>>*M<rsub|1>-M<rsub|1>*\<Lambda\>+\<Lambda\><rsup|\<top\>>*M<rsub|0>*\<Lambda\>.>>>>
