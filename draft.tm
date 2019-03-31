@@ -5415,15 +5415,11 @@
     We have not explictly investigated how this requirement interacts with
     the <math|\<Gamma\>>-convergence of the functionals, but in our proof we
     require only that <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>>
-    not faster than <math|\<varepsilon\><rsup|-2>>.
-
+    not faster than <math|\<varepsilon\><rsup|-2>>. In the implementation we
+    use <math|\<mu\><rsub|\<varepsilon\>>=1/\<varepsilon\><rsup|-1>>.
     Analogously, large values of the Lam� constants have a similar effect and
     therefore hinder convergence, so one needs to scale them to the order of
-    the problem. Finally, the method is sensitive to the magnitude of the
-    parameter <math|\<theta\>>, which one needs to keep in a range in
-    accordance with the rest of the constants. <todo|CHECK IF
-    <math|\<theta\>> does change. However, a heuristic analysis of the order
-    of magnitude of the energy can provide some insight>
+    the problem.
   </remark>
 
   <\remark>
@@ -5950,9 +5946,9 @@
   axes. We implement a general <math|Q<rsub|2>> for isotropic homogeneous
   material with the two (scaled) Lam� constants set to those of steel at
   standard conditions. We compute minimisers for increasing values of
-  <math|\<theta\>> and <math|\<mu\>=\<theta\>/10> via projected gradient
-  descent and examine the symmetry of the final solution as well as the value
-  of the penalty term.
+  <math|\<theta\>> and <math|\<mu\><rsub|\<varepsilon\>>\<equiv\>1/\<varepsilon\>>
+  via projected gradient descent and examine the symmetry of the final
+  solution as well as the value of the penalty term.
 
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
@@ -5968,27 +5964,13 @@
 
   <big-figure|<inactive|<image|img/|1par|||>>|<todo|A pringle.>>
 
-  <subsection|An exploration of symmetry as a function of <math|\<theta\>>>
-
   In order to investigate the behaviour of <math|\<theta\>> we select the
   second initial condition (the \Ppringle\Q) and measure symmetry as the
   quotient of its two principal axes. The evolution as <math|\<theta\>> grows
   is depicted in Figure <reference|fig:thetas-symmetry>.
 
   <big-figure|<image|img/theta-symmetry.eps|1par|||>|<label|fig:thetas-symmetry>Symmetry
-  of the minimiser as a function of <math|\<theta\>>. <math|\<mu\>> is set to
-  <math|\<theta\>/10>.>
-
-  An interesting magnitude to keep track of is the penalty
-  <math|<around*|\||curl z|\|>>. Large values should indicate solutions of
-  limited reliability, but the method failed to converge after 30000+
-  iterations to better ones.\ 
-
-  <big-figure|<image|img/theta-curl.eps|1par|||>|Deviation from the
-  constraint as a function of <math|\<theta\>>. <math|\<mu\>> is set to
-  <math|\<theta\>/10>. Note the abrupt change close to <math|\<theta\>=80>
-  which is actually a flip in the sign of <math|curl z>. This coincides with
-  the change in symmetry in Figure <reference|fig:thetas-symmetry>.>
+  of the minimiser as a function of <math|\<theta\>>.>
 
   <appendix|Auxiliary results><label|app:auxiliary>
 
