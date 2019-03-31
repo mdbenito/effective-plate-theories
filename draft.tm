@@ -6950,53 +6950,14 @@
   <section|On geometric rigidity and Korn's
   inequality><label|sec:geometric-rigidity-korn>
 
-  In linear elasticity, the direct method of the calculus of variations is
-  typically applied to prove existence of minimisers. The proof uses Korn's
-  first inequalities to obtain bounds on infimizing sequences in order to
-  extract (weakly) convergent subsequences, then some property of the space
-  of admissible functions is invoked to show that the limit remains in it
-  (e.g. convexity).
-
-  Recall that the tangent space to <math|SO<around*|(|n|)>> at the identity
-  is the space <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>>
-  of the skew symmetric matrices (see Section
-  <reference|sec:tangent-space-so(n)>), so a way to linearise the distance to
-  <math|SO<around*|(|n|)>> is to consider the distance to
-  <math|so<around*|(|n|)>>. In Lemma <reference|lem:distance-to-antisymmetric>
-  it is shown that:
-
-  <\equation*>
-    <around*|\<\|\|\>|dist <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>=<around*|\<\|\|\>|<grs>
-    w|\<\|\|\>><rsub|0,p>,
-  </equation*>
-
-  Then:
-
-  <\theorem>
-    <dueto|Korn's second inequality><label|th:korn2>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2>, and let <math|1\<less\>p\<less\>\<infty\>>.
-    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> with the
-    following property: For each <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
-    there exists an anti-symmetric matrix
-    <math|A<around*|(|w|)>\<in\>so<around*|(|n|)>> such that
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w-A<around*|(|w|)>|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
-      w|\<\|\|\>><rsub|0,p>=C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
-      <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>.
-    </equation*>
-
-    Or alternatively:
-
-    <\equation>
-      <label|eq:korn2><below|min|A\<in\>so<around*|(|n|)>>
-      <around*|\<\|\|\>|\<nabla\>w-A|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
-      w|\<\|\|\>><rsub|0,p>.
-    </equation>
-  </theorem>
-
-  In the context of linear elasticity the following is more commonly used:
+  In linear elasticity, the strain tensor is the symmetric gradient of the
+  displacements, so that the energy is roughly
+  <math|<big|int><rsub|\<Omega\>><around*|\||<value|grs> u|\|>*\<mathd\>x>.
+  In order to apply the direct method of the calculus of variations to prove
+  existence of minimisers, one requires bounds on infimizing sequences in
+  order to extract (weakly) convergent subsequences, then some property (e.g.
+  convexity) of the space of admissible functions is invoked to show that the
+  limit remains in it. The bounds are obtained by means of the following:
 
   <\theorem>
     <dueto|Korn's first inequality><label|th:korn1>Let
@@ -7011,11 +6972,102 @@
     </equation*>
   </theorem>
 
-  We remark that Korn's inequalities do not hold for <math|p=1>
-  <cite|ornstein_noninequality_1962>.
+  The second result of this form is of more interest to us, because it is the
+  linear version of the estimate upon which all the proofs of compactness in
+  the previous chapters rely.
 
-  The following standard Korn-Poincar� inequality is an essential ingredient
-  in the proof of Theorem <reference|th:implicit-function>:
+  <\theorem>
+    <dueto|Korn's second inequality><label|th:korn2>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2>, and let <math|1\<less\>p\<less\>\<infty\>>.
+    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> with the
+    following property: For each <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
+    there exists an anti-symmetric matrix
+    <math|A<rsub|w>\<in\>so<around*|(|n|)>> such that
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>w-A<rsub|w>|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|<grs>
+      w|\<\|\|\>><rsub|0,p>.
+    </equation*>
+  </theorem>
+
+  <\remark>
+    Korn's inequalities do not hold for <math|p=1>
+    <cite|ornstein_noninequality_1962>.
+  </remark>
+
+  Now, in Lemma <reference|lem:distance-to-antisymmetric> it is shown that
+  <math|<around*|\<\|\|\>|<grs> w|\<\|\|\>><rsub|0,p>=<around*|\<\|\|\>|dist
+  <around*|(|\<nabla\>w,so<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>>, so the
+  previous result tells us that we can bound
+  <math|<around*|\<\|\|\>|\<nabla\>w|\<\|\|\>>> by the distance to the space
+  <math|so<around*|(|n|)>\<assign\>\<bbb-R\><rsup|n\<times\>n><rsub|skew>> of
+  the skew symmetric matrices after subtracting the right antisymmetric
+  matrix. Recall that <math|so<around*|(|n|)>> is the tangent space to
+  <math|SO<around*|(|n|)>> at the identity (see Section
+  <reference|sec:tangent-space-so(n)>), so the distance to
+  <math|so<around*|(|n|)>> is a linearisation of the distance to
+  <math|SO<around*|(|n|)>>.
+
+  The nonlinear version by Friesecke, James and M�ller
+  <cite|friesecke_theorem_2002> of the previous Theorem tells us that
+  subtracting the right rotation one can bound
+  <math|<around*|\<\|\|\>|\<nabla\>w|\<\|\|\>>> by the distance to
+  <math|SO<around*|(|n|)>>. This has enabled the application of
+  <math|\<Gamma\>>-convergence methods to the derivation of rigorous lower
+  dimensional theories. In an analogous role to its linear counterpart, the
+  so-called <em|geometric rigidity estimate> implies the equicoerciveness of
+  the scaled energies, i.e. precompactness of sequences of bounded
+  energy.<\footnote>
+    We say that a family of functionals <math|F<rsup|h>:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
+    is <strong|equicoercive> if for all <math|c\<in\>\<bbb-R\>> there exists
+    a compact set <math|K<rsub|c>\<subset\>X> such that
+    <math|<around*|{|F<rsup|h>\<leqslant\>c|}>\<subset\>K<rsub|c>>. Or,
+    equivalently (in 1st countable topologies), if every sequence
+    <math|<around*|(|x<rsup|h>|)>> with <math|F<rsup|h><around*|(|x<rsup|h>|)>\<leqslant\>c>
+    has a convergent subsequence.
+  </footnote> The result is as follows:
+
+  <\theorem>
+    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>, Geometric
+    rigidity><label|thm:geometric-rigidity>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2>. There exists a constant
+    <math|C<around*|(|\<Omega\>|)>> with the following property: for each
+    <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
+    is an associated rotation <math|R<rsub|w>\<in\>SO<around*|(|n|)>> such
+    that
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>w-R<rsub|w>|\<\|\|\>><rsub|0,2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
+      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,2>.
+    </equation*>
+  </theorem>
+
+  In the same vein that this a nonlinear version of Korn's second inequality,
+  the following corollary plays the same role wrt. Korn's first inequality:
+
+  <\corollary>
+    <dueto|<cite-detail|jesenko_closure_2013|Theorem
+    A.8>><label|cor:geometric-rigidity-2>Let
+    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
+    set, <math|n\<geqslant\>2> and let <math|1\<less\>p\<less\>\<infty\>>.
+    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> such that for
+    all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
+
+    <\equation*>
+      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
+      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
+    </equation*>
+  </corollary>
+
+  Both estimates hold for <math|p\<in\><around*|(|1,\<infty\>|)>>
+  \ <cite-detail|conti_rigidity_2006|p.854>, but as in the linear case, not
+  for <math|p=1> <cite|conti_new_2005>.
+
+  We conclude this section with the following standard Korn-Poincar�
+  estimate, which is an essential ingredient in the proof of Theorem
+  <reference|th:implicit-function>:
 
   <\corollary>
     <label|cor:korn-poincare>Let
@@ -7102,64 +7154,6 @@
     <math|u<rsub|0>>, a contradiction to the assumption
     <math|<around*|\<\|\|\>|u<rsub|n>|\<\|\|\>><rsub|0,2>=1>.
   </proof>
-
-  In the non-linear case, in particular the derivation of lower dimensional
-  theories, a nonlinear version of Korn's inequality by Friesecke, James and
-  M�ller <cite|friesecke_theorem_2002> has enabled the application of
-  <math|\<Gamma\>>-convergence methods relying on the very same principle. In
-  an analogous role to its linear counterpart, the so-called <em|geometric
-  rigidity estimate> implies the equicoerciveness of the scaled energies,
-  i.e. precompactness of sequences of bounded energy.<\footnote>
-    We say that a family of functionals <math|F<rsup|h>:X\<rightarrow\><wide|\<bbb-R\>|\<wide-bar\>>>
-    is <strong|equicoercive> if for all <math|c\<in\>\<bbb-R\>> there exists
-    a compact set <math|K<rsub|c>\<subset\>X> such that
-    <math|<around*|{|F<rsup|h>\<leqslant\>c|}>\<subset\>K<rsub|c>>. Or,
-    equivalently (in 1st countable topologies), if every sequence
-    <math|<around*|(|x<rsup|h>|)>> with <math|F<rsup|h><around*|(|x<rsup|h>|)>\<leqslant\>c>
-    has a convergent subsequence.
-  </footnote> The result is as follows:
-
-  <\theorem>
-    <dueto|<cite-detail|friesecke_theorem_2002|Theorem 3.1>, Geometric
-    rigidity><label|thm:geometric-rigidity>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2>. There exists a constant
-    <math|C<around*|(|\<Omega\>|)>> with the following property: for each
-    <math|w\<in\>W<rsup|1,2><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>> there
-    is an associated rotation <math|R\<in\>SO<around*|(|n|)>> such that
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,2>\<leqslant\>C<around*|(|\<Omega\>|)>*<around*|\<\|\|\>|dist
-      <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,2>.
-    </equation*>
-  </theorem>
-
-  The inequality holds also for <math|p\<in\><around*|(|1,\<infty\>|)>>
-  \ <cite-detail|conti_rigidity_2006|p.854>, but as in the linear case, not
-  for <math|p=1> <cite|conti_new_2005>. We can therefore write:
-
-  <\equation*>
-    <below|min|R\<in\>SO<around*|(|n|)>><around*|\<\|\|\>|\<nabla\>w-R|\<\|\|\>><rsub|0,p>\<leqslant\>C<around*|(|p,\<Omega\>|)>*<around*|\<\|\|\>|dist
-    <around*|(|\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>,<text|
-    >1\<less\>p\<less\>\<infty\>.
-  </equation*>
-
-  Note how this is a nonlinear version of Korn's second inequality, whereas
-  the following corollary plays the same role wrt. Korn's first inequality:
-
-  <\corollary>
-    <dueto|<cite-detail|jesenko_closure_2013|Theorem
-    A.8>><label|cor:geometric-rigidity-2>Let
-    <math|\<Omega\>\<subset\>\<bbb-R\><rsup|n>> be an open bounded Lipschitz
-    set, <math|n\<geqslant\>2> and let <math|1\<less\>p\<less\>\<infty\>>.
-    There exists a constant <math|C<around*|(|p,\<Omega\>|)>> such that for
-    all <math|w\<in\>W<rsup|1,p><around*|(|\<Omega\>;\<bbb-R\><rsup|n>|)>>
-
-    <\equation*>
-      <around*|\<\|\|\>|\<nabla\>w|\<\|\|\>><rsub|0,p>\<leqslant\>C*<around*|(|<around*|\<\|\|\>|dist
-      <around*|(|I+\<nabla\>w,SO<around*|(|n|)>|)>|\<\|\|\>><rsub|0,p>+<around*|\<\|\|\>|w|\<\|\|\>><rsub|0,p>|)>.
-    </equation*>
-  </corollary>
 
   <section|Convergence boundedly in measure><label|sec:mackey>
 
