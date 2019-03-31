@@ -7202,19 +7202,11 @@
     On the one hand, <math|f*\<psi\>\<in\>L<rsup|2>> thanks to <math|f> being
     uniformly bounded, and the <math|L<rsup|2>> weak convergence
     <math|G<rsub|n>\<rightharpoonup\>G> then yields
-
-    <\equation*>
-      B<rsub|n>=<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>-G|)>*f*\<psi\>*\<mathd\>x\<rightarrow\>0.
-    </equation*>
-
+    <math|B<rsub|n>=<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>-G|)>*f*\<psi\>*\<mathd\>x\<rightarrow\>0>.
     On the other hand, we use H�lder's inequality and the fact that weakly
-    convergent sequences are bounded:
+    convergent sequences are bounded: <math|A<rsub|n>\<leqslant\><around*|\<\|\|\>|G<rsub|n>|\<\|\|\>><rsub|2>*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>\<leqslant\>C*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>>.
 
-    <\equation*>
-      A<rsub|n>\<leqslant\><around*|\<\|\|\>|G<rsub|n>|\<\|\|\>><rsub|2>*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>\<leqslant\>C*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>.
-    </equation*>
-
-    To estimate the integral <math|*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>>
+    \ To estimate the integral <math|*<around*|\<\|\|\>|f<rsub|n>*\<psi\>-f*\<psi\>|\<\|\|\>><rsub|2>>
     we note that the sequence <math|f<rsub|n>*\<psi\>\<rightarrow\>f*\<psi\>>
     in measure because <math|\<psi\>\<in\>L<rsup|2>> and the product of
     sequences converging in measure (in a finite measure space) converges in
@@ -7225,7 +7217,7 @@
     By the dominated convergence theorem:
 
     <\equation*>
-      <big|int><rsub|\<Omega\>><around*|(|f<rsub|n>*\<psi\>-f*\<psi\>|)><rsup|2>*\<mathd\>x\<longrightarrow\>0,
+      <big|int><rsub|\<Omega\>><around*|(|f<rsub|n>*\<psi\>-f*\<psi\>|)><rsup|2>*\<mathd\>x\<rightarrow\>0,
     </equation*>
 
     and the proof is complete.
@@ -7703,7 +7695,7 @@
     B<rsup|h><around*|(|t|)>=t*Id<rsub|3>.
   </equation*>
 
-  Throughout we assume <math|w\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>.
+  Throughout we assume <math|w\<in\>X\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>.
 
   In preparation for the computations to follow we collect the following
   results:<\footnote>
@@ -7754,12 +7746,14 @@
   </eqnarray*>
 
   <with-toc|hide-from-toc|<paragraph*|First variation>we begin with the first
-  variation of <math|I> along <math|\<eta\>=<rigid|<around*|(|\<varphi\>,\<psi\>|)>>\<in\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>\<times\><rigid|C<rsup|\<infty\>><around*|(|\<omega\>;\<bbb-R\>|)>>>:><\footnote>
+  variation of <math|I> along <math|\<eta\>=<rigid|<around*|(|\<varphi\>,\<psi\>|)>>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>,
+  applying where necessary the Sobolev embeddings
+  <math|W<rsup|2,2>\<hookrightarrow\>W<rsup|1,4>> and
+  <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>:><\footnote>
     Notice that because <math|Q<rsub|2>> vanishes on antisymmetric matrices,
     we could drop the symmetrisations but we leave them because they remind
     of the fact that the bilinear form is not elliptic on the whole space.
-  </footnote> <todo|do directly for <math|X<rsub|u>\<times\>X<rsub|v> > using
-  <math|W<rsup|2,2>\<hookrightarrow\>W<rsup|1,4>>>
+  </footnote>
 
   <\equation*>
     <tabular|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|-1|1|1|cell-halign|r>|<cwith|3|3|1|1|cell-width|>|<cwith|3|3|1|1|cell-hmode|auto>|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
@@ -7871,44 +7865,40 @@
     \<psi\><rsub|1>,\<nabla\><rsup|2> \<psi\><rsub|2>|]>.
   </equation>
 
-  The induced quadratic form is positive semidefinite on <math|X<rsub|v>> by
-  Poincar�'s inequality <eqref|eq:Poincar�-convex> and Corollary
-  <reference|cor:korn-poincare>, but not on
-  <math|X<rsub|u>\<times\>X<rsub|v>>.
-
   <\with-toc|hide-from-toc>
     <paragraph*|Partial derivatives>Finally, at the risk of being a bit
     repetitious, we collect the partial derivatives of <math|I>, for their
     use in Theorem <reference|th:implicit-function>. Setting <math|\<psi\>=0>
     in <eqref|eq:first-directional-derivative>, we have that the first
-    variation of <math|I> along <math|<rigid|\<varphi\>>\<in\>X<rsub|u>> is
-  </with-toc>
+    variation of <math|I> along <math|<rigid|\<varphi\>>\<in\>X<rsub|u>>
+    (Definition <reference|def:xu-xv-spaces>) is
 
-  <\equation*>
-    <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
+    <\equation*>
+      <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     I<around*|(|u+\<varepsilon\>*\<varphi\>,v|)>=\<theta\>*<around|\<langle\>|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<grs>
     \<varphi\>|\<rangle\>>.
   </equation*>
 
-  This map is linear in <math|\<varphi\>> and bounded and it is also
-  continuous on <math|u\<in\>X<rsub|u>>. Hence <math|I> is Fr�chet
-  differentiable wrt. <math|u\<in\>X<rsub|u>> and by Lemma
-  <reference|lem:gateaux-frechet> its differential <math|\<partial\><rsub|u>
-  I> at <math|<around*|(|u,v|)>> is given by the previous integral.
-  Analogously we set <math|\<varphi\>=0> in in
-  <eqref|eq:first-directional-derivative> and obtain for
-  <math|\<psi\>\<in\>X<rsub|v>>:
+    This map is linear in <math|\<varphi\>> and bounded and it is also
+    continuous on <math|u\<in\>X<rsub|u>>. Hence <math|I> is Fr�chet
+    differentiable wrt. <math|u\<in\>X<rsub|u>> and by Lemma
+    <reference|lem:gateaux-frechet> its differential
+    <math|\<partial\><rsub|u> I> at <math|<around*|(|u,v|)>> is given by the
+    previous integral. Analogously we set <math|\<varphi\>=0> in in
+    <eqref|eq:first-directional-derivative> and obtain for
+    <math|\<psi\>\<in\>X<rsub|v>>:
 
   <\equation*>
     <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     I<around*|(|u,v+\<varepsilon\>*\<psi\>|)>=\<theta\>*<around|\<langle\>|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
-    v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>
-  </equation*>
+      v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>
+    </equation*>
 
-  And in the same manner as above we conclude that this expression yields the
-  derivative <math|\<partial\><rsub|v>I<around*|(|u,v;\<theta\>|)>>.
+    And in the same manner as above we conclude that this expression yields
+    the derivative <math|\<partial\><rsub|v>I<around*|(|u,v;\<theta\>|)>>.
+  </with-toc>
 
   <appendix|Notation><label|app:notation>
 
