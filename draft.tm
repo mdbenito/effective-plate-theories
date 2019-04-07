@@ -647,10 +647,11 @@
     <around*|(|F,SO<around*|(|3|)>|)>,
   </equation*>
 
-  plus some other technical conditions related to the fact that <math|W>
-  depends on the third spatial component. This places us in the non-convex
-  setting, but with the potential to model physically relevant constraints
-  like e.g. non-interpenetration.
+  plus some other technical conditions (Assumptions
+  <reference|main-assumptions>) related to the fact that <math|W> depends on
+  the third spatial component. This places us in the non-convex setting, but
+  with the potential to model physically relevant constraints like e.g.
+  non-interpenetration.
 
   <section|Dimension reduction>
 
