@@ -6000,8 +6000,8 @@
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
-  <big-figure|<inactive|<image|img/|1par|||>>|Final state starting with zero
-  deformation, <math|\<theta\>=1>.>
+  <big-figure|<image|img/zero-top.png|0.5par|||>|Final state starting with
+  zero deformation, <math|\<theta\>=1>.>
 
   The second initial condition tested is an orthotropically skewed
   paraboloid. Basically, a spherical cap is pressed from the sides to obtain
