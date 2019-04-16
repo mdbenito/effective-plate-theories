@@ -6001,27 +6001,65 @@
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
   reach a lower energy state.
 
-  <big-figure|<image|img/zero-top.png|0.5par|||>|Final state starting with
-  zero deformation, <math|\<theta\>=1>.>
+  <big-figure|<tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<twith|table-valign|b>|<table|<row|<cell|<image|img/zero-top-01.eps|0.5par|||>>|<cell|<image|img/zero-top-02.eps|0.5par|||>>>|<row|<cell|<image|img/zero-top-03.eps|0.5par|||>>|<cell|<image|img/zero-top-04.eps|0.5par|||>>>>>>|Final
+  states starting with a flat configuration. From left to right, top to
+  bottom: <math|\<theta\>=1,100,150> and <math|190>. >
+
+  We highlight the behaviour of the solution as a function of
+  <math|\<theta\>> in Figures <inactive|<reference|>> and
+  <inactive|<reference|>>. In the first one we compute the mean bending
+  strains
+
+  <\equation*>
+    <frac|1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>><around*|(|\<nabla\><rsup|2>
+    v|)><rsub|i\<nocomma\>i>*\<mathd\>x<text|<space|1em>with
+    >i\<in\><around*|{|1,2|}>.
+  </equation*>
+
+  As mentioned, these act as an easy to compute proxy for the (mean)
+  principal curvatures. We observe how as <math|\<theta\>> increases both
+  strains decrease almost by an equal amount as the body gradually opens up
+  and flattens out, while retaining its radial symmetry. However, around
+  <math|\<theta\>\<approx\>50> a stark change takes place and one of the
+  principal strains decreases while the other increases.
+
+  <big-figure|<inactive|<image|img/theta-strains-zero.eps|1par|||>>|Mean
+  principal strains of the minimiser as a function of <math|\<theta\>> for
+  the flat initial condition.>
 
   The second initial condition tested is an orthotropically skewed
   paraboloid. Basically, a spherical cap is pressed from the sides to obtain
   a \Ppotato chip\Q:
 
-  <big-figure|<image|img/pringle.png|1par|||>|A pringle in its initial
+  <big-figure|<image|img/pringle.eps|1par|||>|A pringle in its initial
   configuration.>
 
-  We highlight the behaviour of the solution as a function of
-  <math|\<theta\>> for this initial condition in Figures
+  Testing this shape will highlight the effect of the initial configuration
+  on the final curvature. We examine its symmetry in Figures
   <reference|fig:thetas-strains> and <reference|fig:thetas-symmetry>.
 
-  <big-figure|<image|img/theta-strains.eps|1par|||>|<label|fig:thetas-strains>Mean
-  principal strains of the minimiser as a function of <math|\<theta\>>.>
+  <page-break*>
+
+  \ 
+
+  <big-figure|<tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<twith|table-valign|b>|<table|<row|<cell|<image|img/ani-parab-0b94093-top-01.eps|0.5par|||>>|<cell|<image|img/ani-parab-0b94093-top-51.eps|0.5par|||>>>|<row|<cell|<image|img/ani-parab-0b94093-top-61.eps|0.5par|||>>|<cell|<image|img/ani-parab-0b94093-top-91.eps|0.5par|||>>>>>>|Final
+  states starting with skewed paraboloid. From left to right, top to bottom,
+  <math|\<theta\>=1,51,61> and <math|91>.>
+
+  Again there is a critical value of <math|\<theta\>\<approx\>50> around
+  which the shape of the minimiser drastically changes. Note however, how in
+  contrast to the flat initial case, both seem to plateau around values away
+  from 0 and 1.
 
   \;
 
-  <big-figure|<image|img/theta-symmetry.eps|1par|||>|<label|fig:thetas-symmetry>Symmetry
-  of the minimiser as a function of <math|\<theta\>>.>
+  <big-figure|<image|img/theta-strains.eps|1par|||>|<label|fig:thetas-strains>Mean
+  principal strains of the minimiser as a function of <math|\<theta\>> for
+  the skewed paraboloid.>
+
+  <big-figure|<inactive|<image|img/theta-symmetry-ani-parab.eps|1par|||>>|<label|fig:thetas-symmetry>Symmetry
+  of the minimiser as a function of <math|\<theta\>> for the skewed
+  paraboloid.>
 
   <appendix|Auxiliary results><label|app:auxiliary>
 
