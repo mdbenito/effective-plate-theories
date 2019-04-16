@@ -5986,15 +5986,15 @@
   conditions. We apply neither body forces nor boundary conditions, but hold
   one interior cell to fix the value of the free constants. We compute
   minimisers for increasing values of <math|\<theta\>> and
-  <math|\<mu\><rsub|\<varepsilon\>>\<sim\>1/\<varepsilon\>> via projected
-  gradient descent (onto the space of admissible functions
+  <math|\<mu\><rsub|\<varepsilon\>>\<sim\>1/<sqrt|\<varepsilon\>>> via
+  projected gradient descent (onto the space of admissible functions
   <math|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>>) and examine the symmetry of
-  the final solution. In order to do this we track two magnitudes: on the one
-  hand we compute the mean bending strain over the domain
-  <math|<frac|1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>><around*|(|\<nabla\><rsup|2>
-  v|)><rsub|i\<nocomma\>j>*\<mathd\>x> with <math|i,j\<in\><around*|{|1,2|}>>
-  and on the other, as a simple proxy we employ the quotient of the lengths
-  of the principal axes.
+  the final solution. The choice <math|\<varepsilon\><rsup|-1/2>> has shown
+  to provide the fastest convergence results (higher penalties have the
+  expected effect of adversely affecting convergence). We track two
+  magnitudes as measures of symmetry: on the one hand we compute the mean
+  bending strain over the domain and on the other, as a second simple proxy
+  we employ the quotient of the lengths of the principal axes.
 
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
