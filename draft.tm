@@ -5281,10 +5281,10 @@
   non-conforming method using <math|C<rsup|0>> linear Lagrange
   elements.<\footnote>
     Alas, despite significant advances in the integration of DKT elements
-    into the <name|FEniCS> framework (cf. our code repositories
-    <cite|debenitodelgado_implementation_2017>), we were not able to
-    implement in time a functioning version of the decoupled gradient flow in
-    <cite|bartels_numerical_2016> adapted to
+    into the <name|FEniCS> framework <cite|alnaes_fenics_2015> (cf. our code
+    repositories <cite|debenitodelgado_implementation_2017>), we were not
+    able to implement in time a functioning version of the decoupled gradient
+    flow in <cite|bartels_numerical_2016> adapted to
     <math|\<cal-I\><rsup|\<theta\>><rsub|vK>>.
   </footnote> The first step is to transform the problem into one of
   constrained minimisation reducing the order of the elements required.
@@ -5968,15 +5968,15 @@
 
   <section|Experimental results>
 
-  For the implementation of the discretisation detailed above, we employ a
-  vanilla <name|FEniCS> 2017.1.0 installation. The code is available at
-  <cite|debenitodelgado_implementation_2017a> and includes the model,
-  parallel execution, experiment tracking using <name|Sacred>
-  <cite|greff_sacred_2017> with <name|MongoDB> as a backend and exploration
-  of results with <name|Jupyter> <cite|kluyver_jupyter_2016> notebooks,
-  <name|Omniboard> <cite|subramanian_webbased_2018> and a custom application.
-  Everything is packaged using <name|docker-compose> for simple, one-line
-  deployment.
+  For the implementation of the discretisation detailed above, we employ the
+  <name|FEniCS> library <cite|alnaes_fenics_2015> in its version 2017.1.0.
+  The code is available at <cite|debenitodelgado_implementation_2017a> and
+  includes the model, parallel execution, experiment tracking using
+  <name|Sacred> <cite|greff_sacred_2017> with <name|MongoDB> as a backend and
+  exploration of results with <name|Jupyter> <cite|kluyver_jupyter_2016>
+  notebooks, <name|Omniboard> <cite|subramanian_webbased_2018> and a custom
+  application. Everything is packaged using <name|docker-compose> for simple
+  reproduction of the results and one-line deployment.
 
   We set <math|\<omega\>=<wide|B|^><rsub|1><around*|(|0|)>>, a (coarse)
   polygonal approximation of the unit disc and test several initial
@@ -8064,7 +8064,15 @@
   </with>
 
   <\bibliography|bib|tm-alpha|thesis.bib>
-    <\bib-list|68>
+    <\bib-list|69>
+      <bibitem*|ABH+15><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
+      Jan Blechta, Johan Hake, August Johansson, Benjamin Kehlet, Anders
+      Logg, Chris Richardson, Johannes Ring,
+      Marie<nbsp>E.<nbsp>Rognes<localize|, and >Garth<nbsp>N.<nbsp>Wells.
+      <newblock>The FEniCS Project Version 1.5.
+      <newblock><with|font-shape|italic|Archive of Numerical Software>,
+      3(100), 2015.<newblock>
+
       <bibitem*|ABP88><label|bib-acerbi_thin_1988>Emilio Acerbi, Giuseppe
       Buttazzo<localize|, and >Danilo Percivale. <newblock>Thin inclusions in
       linear elasticity: a variational approach.
