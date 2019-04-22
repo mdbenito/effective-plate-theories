@@ -5990,8 +5990,9 @@
   projected gradient descent (onto the space of admissible functions
   <math|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>>) and examine the symmetry of
   the final solution. The choice <math|\<varepsilon\><rsup|-1/2>> has shown
-  to provide the fastest convergence results (higher penalties have the
-  expected effect of adversely affecting convergence). We track two
+  to provide the fastest convergence results while keeping the violation of
+  the constraint in the order of <math|10<rsup|-4>> (higher penalties have
+  the expected effect of adversely affecting convergence). We track two
   magnitudes as measures of symmetry: on the one hand we compute the mean
   bending strain over the domain and on the other, as a second simple proxy
   we employ the quotient of the lengths of the principal axes.
@@ -5999,16 +6000,20 @@
   The first initial configuration is the trivial deformation
   <math|y<rsup|0><rsub|\<varepsilon\>>=0>. Note that because the model is
   prestrained, the ground state is non-trivial and the plate \Pwants\Q to
-  reach a lower energy state.
+  reach a lower energy state. In Figure <reference|fig:minimisers-zero> we
+  depict the results of running the energy minimisation procedure for
+  multiple values of <math|\<theta\>>.
 
-  <big-figure|<tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<twith|table-valign|b>|<table|<row|<cell|<image|img/zero-top-01.eps|0.5par|||>>|<cell|<image|img/zero-top-02.eps|0.5par|||>>>|<row|<cell|<image|img/zero-top-03.eps|0.5par|||>>|<cell|<image|img/zero-top-04.eps|0.5par|||>>>>>>|Final
-  states starting with a flat configuration. From left to right, top to
-  bottom: <math|\<theta\>=1,100,150> and <math|190>. >
+  <big-figure|<tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-valign|b>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|<image|img/zero-c47ffc3-top-01.eps|0.5par|||>>|<cell|<image|img/zero-c47ffc3-top-81.eps|0.5par|||>>>|<row|<cell|<image|img/zero-c47ffc3-top-91.eps|0.5par|||>>|<cell|<image|img/zero-c47ffc3-top-150.eps|0.5par|||>>>>>>|<label|fig:minimisers-zero>Final
+  configurations after gradient descent starting with a flat disk viewed from
+  the top. From left to right, top to bottom: <math|\<theta\>=1,81,91> and
+  <math|150>. Color represents the magnitude of the displacements
+  <math|<around*|\||w|\|>>, from blue at its minimum to red at the maximum.>
 
-  We highlight the behaviour of the solution as a function of
-  <math|\<theta\>> in Figures <inactive|<reference|>> and
-  <inactive|<reference|>>. In the first one we compute the mean bending
-  strains
+  We further highlight the behaviour of the solution as a function of
+  <math|\<theta\>> in Figures <reference|fig:theta-strains-zero> and
+  <reference|fig:theta-symmetry-zero>. In the first one we compute the mean
+  bending strains
 
   <\equation*>
     <frac|1|<around*|\||\<omega\>|\|>>*<big|int><rsub|\<omega\>><around*|(|\<nabla\><rsup|2>
@@ -6020,23 +6025,31 @@
   principal curvatures. We observe how as <math|\<theta\>> increases both
   strains decrease almost by an equal amount as the body gradually opens up
   and flattens out, while retaining its radial symmetry. However, around
-  <math|\<theta\>\<approx\>50> a stark change takes place and one of the
-  principal strains decreases while the other increases.
+  <math|\<theta\>\<approx\>86> a stark change takes place and one of the
+  principal strains decreases while the other increases. This reflects the
+  abrupt change of the minimiser to a cylindrical shape.
 
-  <big-figure|<inactive|<image|img/theta-strains-zero.eps|1par|||>>|Mean
+  <big-figure|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|1par|||>|<label|fig:theta-strains-zero>Mean
   principal strains of the minimiser as a function of <math|\<theta\>> for
-  the flat initial condition.>
+  the flat disk.>
+
+  We observe the same phenomenon when we plot the quotient of the principal
+  axes of the deformed disk in Figure <reference|fig:theta-symmetry-zero>.
+
+  <big-figure|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|1par|||>|<label|fig:theta-symmetry-zero>Symmetry
+  of the minimiser as a function of <math|\<theta\>> for the flat disk.>
 
   The second initial condition tested is an orthotropically skewed
   paraboloid. Basically, a spherical cap is pressed from the sides to obtain
   a \Ppotato chip\Q:
 
-  <big-figure|<image|img/pringle.eps|1par|||>|A pringle in its initial
+  <big-figure|<image|img/pringle.eps|0.8par|||>|A pringle in its initial
   configuration.>
 
   Testing this shape will highlight the effect of the initial configuration
   on the final curvature. We examine its symmetry in Figures
-  <reference|fig:thetas-strains> and <reference|fig:thetas-symmetry>.
+  <reference|fig:theta-strains-ani-parab> and
+  <reference|fig:theta-symmetry-ani-parab>
 
   <page-break*>
 
@@ -6047,19 +6060,21 @@
   <math|\<theta\>=1,51,61> and <math|91>.>
 
   Again there is a critical value of <math|\<theta\>\<approx\>50> around
-  which the shape of the minimiser drastically changes. Note however, how in
-  contrast to the flat initial case, both seem to plateau around values away
-  from 0 and 1.
+  which the shape of the minimiser drastically changes. Note however how the
+  change is now gradual and we see intermediate shapes.
 
   \;
 
-  <big-figure|<image|img/theta-strains.eps|1par|||>|<label|fig:thetas-strains>Mean
+  <big-figure|<image|img/theta-strains-0b94093_ani_parab_circle_proj.eps|1par|||>|<label|fig:theta-strains-ani-parab>Mean
   principal strains of the minimiser as a function of <math|\<theta\>> for
   the skewed paraboloid.>
 
-  <big-figure|<inactive|<image|img/theta-symmetry-ani-parab.eps|1par|||>>|<label|fig:thetas-symmetry>Symmetry
-  of the minimiser as a function of <math|\<theta\>> for the skewed
-  paraboloid.>
+  <\big-figure>
+    <image|img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|1par|||>
+  </big-figure|<label|fig:theta-symmetry-ani-parab>Symmetry of the minimiser
+  as a function of <math|\<theta\>> for the skewed paraboloid.>
+
+  \;
 
   <appendix|Auxiliary results><label|app:auxiliary>
 
