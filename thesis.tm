@@ -72,18 +72,14 @@
     </macro>>
   </hide-preamble>
 
-  <set-this-page-header|>
-
-  <set-this-page-footer|>
-
-  \;
-
-  \;
+  <set-this-page-header|><set-this-page-footer|>
 
   <\doc-data|<doc-title|Effective two dimensional theories for multi-layered
   plates>>
     \;
   </doc-data>
+
+  \;
 
   <\with|par-sep|1fn>
     <\center>
@@ -115,17 +111,17 @@
 
       \;
 
+      \;
+
       Augsburg, April 2019
 
       \;
 
       \;
 
-      <image|img/universitat-augsburg.eps|0.3par|||>
+      <image|img/universitat-augsburg.eps|0.4par|||>
     </center>
   </with>
-
-  \;
 
   <new-page>
 
