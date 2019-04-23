@@ -195,7 +195,7 @@
 
   \;
 
-  <htab|5mm><em|Datum der mündlichen Prüfung:> xx. Mai 2019
+  <htab|5mm><em|Datum der mündlichen Prüfung:> xx. Juli 2019
 
   <new-page>
 
