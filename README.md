@@ -3,7 +3,7 @@
 This project contains the text for my Ph.D. Thesis *"Effective two
 dimensional theories for multi-layered plates"*. The revision handed
 in is commit
-[d6517de965](https://bitbucket.org/mdbenito/effective/commits/d6517de965d17fc49e86ec8e1d74af66c36ce6f0).
+[b9a428b](https://bitbucket.org/mdbenito/effective/commits/b9a428be5dab15049476987d714bd29caff44fe8).
 
 **This project uses [git-lfs](https://git-lfs.github.com/). You need to
 install it before cloning the repository.**
