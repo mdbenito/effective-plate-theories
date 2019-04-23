@@ -74,18 +74,64 @@
 
   <set-this-page-header|>
 
-  \;
+  <set-this-page-footer|>
 
   \;
 
   \;
 
-  \;
-
-  \;
-
-  <doc-data|<doc-title|Effective two dimensional theories for multi-layered
+  <\doc-data|<doc-title|Effective two dimensional theories for multi-layered
   plates>>
+    \;
+  </doc-data>
+
+  <\with|par-sep|1fn>
+    <\center>
+      <with|font-series|bold|<larger|Dissertation>>
+
+      \;
+
+      zur Erlangung des akademischen Grades
+
+      Dr. rer. nat.
+
+      \;
+
+      eingereicht an der
+
+      Mathematisch-Naturwissenschaftlich-Technischen Fakultät
+
+      der Universität Augsburg
+
+      \;
+
+      von
+
+      \;
+
+      <with|font-series|bold|Miguel de Benito Delgado>
+
+      \;
+
+      \;
+
+      Augsburg, April 2019
+
+      \;
+
+      \;
+
+      <image|img/universitat-augsburg.eps|0.3par|||>
+    </center>
+  </with>
+
+  \;
+
+  <new-page>
+
+  <set-this-page-header|>
+
+  <set-this-page-footer|>
 
   \;
 
@@ -94,6 +140,66 @@
   \;
 
   \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  <htab|5mm><em|Erstgutachter:> Prof. Dr. Bernd Schmidt
+
+  <htab|5mm><em|Zweitgutachter:> Prof. Dr. Malte A. Peter
+
+  <htab|5mm><em|Drittgutachterin:> Prof. Dr. Lisa Beck
+
+  \;
+
+  <htab|5mm><em|Datum der mündlichen Prüfung:> xx. Mai 2019
 
   <new-page>
 
