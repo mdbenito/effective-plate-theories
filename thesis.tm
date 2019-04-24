@@ -191,7 +191,7 @@
 
   <htab|5mm><em|Zweitgutachter:> Prof. Dr. Malte A. Peter
 
-  <htab|5mm><em|Drittgutachterin:> Prof. Dr. Lisa Beck
+  \;
 
   \;
 
