@@ -10,11 +10,16 @@ install it before cloning the repository.**
 
 ## Contents
 
+This work is written using [TeXmacs](http://www.texmacs.org).
+
 * `thesis.tm`: well, duh!
 * `coda.tm`: previously Appendix A: discretisation of classical...
 * `leftovers.tm`: bits and pieces that were either not completely
   right or just not needed anymore
-
+* `packages/`: style packages used in the TeXmacs file. The packages
+  should be copied somewhere in `$TEXMACS_PACKAGE_PATH`, which
+  contains `.`, `~/.TeXmacs/packages` and `$TEXMACS_PATH/packages` by
+  default.
 ## License
 
 Can I release this under [CC
