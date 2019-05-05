@@ -1,6 +1,6 @@
 <TeXmacs|1.99.8>
 
-<style|<tuple|svmono|old-spacing|packages/extra-math.ts|packages/claims.ts>>
+<style|<tuple|svmono|old-spacing|extra-math|claims>>
 
 <\body>
   <\hide-preamble>
