@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universität Augsburg>
+    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
 
     \;
   </hidden>|<\hidden>
@@ -194,7 +194,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -203,7 +203,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kármán>
+      Kï¿½rmï¿½n>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -693,7 +693,7 @@
 
     <\wide-tabular>
       <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
-      principal strains>|<cell|Symmetry>>|<row|<cell|<image|../img/theta-strains-c47ffc3_zero_circle_proj.eps|0.5par|||>>|<cell|<image|../img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.5par|||>>>>>
+      principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.5par|||>>|<cell|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.5par|||>>>>>
     </wide-tabular>
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
@@ -704,7 +704,7 @@
 
     <\wide-tabular>
       <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
-      principal strains>|<cell|Symmetry>>|<row|<cell|<image|../img/theta-strains-0b94093_ani_parab_circle_proj.eps|0.5par|||>>|<cell|<image|../img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|0.5par|||>>>>>
+      principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-0b94093_ani_parab_circle_proj.eps|0.5par|||>>|<cell|<image|img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|0.5par|||>>>>>
     </wide-tabular>
   </hidden>|<\hidden>
     \;
