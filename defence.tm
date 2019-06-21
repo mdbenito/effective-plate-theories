@@ -1,0 +1,764 @@
+<TeXmacs|1.99.9>
+
+<style|<tuple|generic|beamer-footer|old-spacing|extra-math>>
+
+<\body>
+  <screens|<\hidden>
+    <\cover>
+      \;
+
+      \;
+
+      \;
+
+      Effective two dimensional theories
+
+      <space|2em>for multi-layered plates
+
+      \;
+
+      \;
+
+      \;
+    <|cover>
+      \;
+
+      \;
+
+      \;
+
+      Miguel de Benito Delgado
+
+      \;
+    </cover|July 2nd, 2019|Universität Augsburg>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Setting|Introduction|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <strong|Goal: >effective theories at multiple scalings and their
+        minimisers
+      </shown>|<\shown>
+        <item>Reference plate:
+
+        <\equation*>
+          \<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\>
+        </equation*>
+
+        with <em|mid-plane> <math|\<omega\>=<around*|(|0,1|)><rsup|2>\<times\><around*|{|0|}>>
+        and <dfn|aspect ratio> <math|h/1\<ll\>1>
+      </shown>|<\shown>
+        <item>Minimise <strong|energy per unit volume> on <strong|rescaled
+        domain> (with <math|x<rsub|3>=z<rsub|3>/h>)
+
+        <\equation*>
+          \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+          y<around*|(|x|)>|)>*\<mathd\>x,<application-space|1em>\<alpha\>\<in\><around*|[|2,\<infty\>|)>.
+        </equation*>
+      </shown>|<\shown>
+        <item>With <strong|energy density>
+
+        <\equation*>
+          W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
+        </equation*>
+
+        and <math|\<lambda\>=<frac|1|2>> if <math|\<alpha\>=3> or <math|0>
+        otherwise.\ 
+      </shown>|<\shown>
+        <item>Take the <math|\<Gamma\>>-limit as <math|h\<rightarrow\>0>,
+        investigate minimisers.
+      </shown>>
+    </itemize>
+  </hidden>|<\shown>
+    <tit|Motivation|Introduction|>
+
+    <\itemize>
+      <unroll|<\shown>
+        Fabrication of 3D micro and nanoarchitectures from multi-layered
+        films.
+      </shown>|<\shown>
+        <item>Rolled structures for <strong|intracellular microinjections>,
+        <strong|nanoreactors>, on-chip <strong|capture and detection of
+        micro-organisms>, <text-dots>
+      </shown>|<\shown>
+        <item>Temperature driven controlled <strong|release of microparticles
+        and cells>, engineering of <strong|microfluidics devices>,
+        <text-dots>
+      </shown>|<\shown>
+        <item>Characteristic minimisers of bilayers:
+
+        <\render-big-figure||<tiny|Source: <hlink|Egunov et al.
+        2015|https://doi.org/<next-line>10.1039/C5SM01139F>. Cylindrical
+        shapes: <math|\<alpha\>\<in\><around*|[|2,3|)>>. Spherical caps:
+        <math|\<alpha\>\<gtr\>3>.>|<image|img/egunov2015-fig1-c.jpg||100pt||><space|6em><image|img/egunov2015-fig1-d-e.jpg||100pt||>>
+          \;
+        </render-big-figure>
+      </shown>|<\hidden*>
+        <item><tiny|\PThe spontaneous curvature of solid films gives rise to
+        nontrivial effects such as the transition from spherical to
+        elliptical deformation modes, which are characterized by the
+        bifurcation of the spontaneous curvature when the internal bending
+        moment <with|font-series|bold|or film plate size> reaches a critical
+        value\Q <todo|check in numerics> <todo|Check triangle plates too!>>
+      </hidden*>>
+    </itemize>
+
+    \;
+  </shown>|<\hidden>
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    <\cover-title>
+      A hierarchy of plate models
+    </cover-title>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Theorem: A hierarchy of models|A hierarchy of plate models|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <item>Let <math|X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3.>>>>>>
+      </shown>|<\hidden*>
+        <item>Define <math|W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>\<ni\><strong|y<rsup|h>\<rightarrow\>w>\<in\>X<rsub|\<alpha\>>>
+        iff the transformed and scaled displacements
+
+        <\equation*>
+          <\overlays|1|2>
+            <overlay-this|1|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|\<rho\><around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|><overlay-this|2|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<strong|\<theta\><rsup|2*\<lambda\>>>*h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|\<rho\><around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<strong|\<theta\><rsup|\<lambda\>>>*h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|>
+          </overlays>
+        </equation*>
+
+        converge <em|weakly> in <math|X<rsub|\<alpha\>>> to <math|w>.
+        <overlays-compressed|1|2|<overlay-from|2|With <math|\<lambda\>=1/2>
+        if <math|<strong|\<alpha\>=3>> or <math|0> otherwise.|>>
+      </hidden*>|<\hidden*>
+        <item>Then, under conditions on <math|W<rsub|0>>, the scaled energies
+
+        <\equation*>
+          \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>*\<mathd\>x,
+        </equation*>
+
+        with <math|\<alpha\>\<in\><around*|(|2,\<infty\>|)>>,
+        <math|\<Gamma\>>-converge to<text-dots>
+      </hidden*>>
+    </itemize>
+  </hidden>|<\hidden>
+    <tit|Theorem: A hierarchy of models|A hierarchy of plate models|>
+
+    <unroll|<\shown>
+      <\overlay-this|2>
+        <\overlays|1|1>
+          <alter-colors|<\overlay-until|1>
+            <with|color|grey|If <math|<with|color|grey|\<alpha\>=2>>:
+            <with|font-series|bold|non-linear Kirchhoff>, pure bending
+            (Schmidt, 2007)>
+
+            <\equation*>
+              <with|color|grey|\<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|I\<nospace\>I<around*|(|v|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+              if >v\<in\>W<rsup|2,2><around*|(|S|)>\<cap\><around*|{|\<nabla\>v\<in\>\<bbb-O\><around*|(|2,3|)>|}>,>>|<row|<cell|\<infty\>>|<cell|<text|
+              otherwise>.>>>>>>
+            </equation*>
+          </overlay-until|>|light grey|black>
+        </overlays>
+      </overlay-this|>
+
+      If <math|\<alpha\>=2>: <with|font-series|bold|non-linear Kirchhoff>,
+      pure bending (Schmidt, 2007)
+
+      <\equation*>
+        \<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|I\<nospace\>I<around*|(|v|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+        if >v\<in\>W<rsup|2,2><around*|(|S|)>\<cap\><around*|{|\<nabla\>v\<in\>\<bbb-O\><around*|(|2,3|)>|}>,>>|<row|<cell|\<infty\>>|<cell|<text|
+        otherwise>.>>>>>
+      </equation*>
+
+      \;
+    </shown>|<\hidden*>
+      If <math|\<alpha\>\<in\><around*|(|2,3|)>>:
+      <with|font-series|bold|Kirchhoff with linearised isometry constraint>,
+      pure bending
+
+      <\equation*>
+        \<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+        if >v\<in\>W<rsup|2,2><around*|(|S|)>\<cap\><around*|{|det
+        \<nabla\><rsup|2>v=0|}>,>>|<row|<cell|\<infty\>>|<cell|<text|
+        otherwise>.>>>>>
+      </equation*>
+    </hidden*>|<\hidden*>
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
+      bending and stretching in stress-strain
+
+      <\equation*>
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<sqrt|\<theta\>>*<around*|(|\<nabla\><rsub|s>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>
+        v|)>*\<mathd\>x<rprime|'>.
+      </equation*>
+    </hidden*>|<\hidden*>
+      If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
+      Kármán>
+
+      <\equation*>
+        \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
+        v|)>*\<mathd\>x<rprime|'>.
+      </equation*>
+    </hidden*>>
+  </hidden>|<\hidden>
+    <tit|Lower bounds, sketch|A hierarchy of plate models|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <strong|Goal: >Let <math|y<rsup|h>\<rightarrow\>w\<in\>X<rsub|\<alpha\>>>.
+        Show:
+
+        <\equation*>
+          <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsub|\<boxdot\>><around*|(|w|)><rsup|>.
+        </equation*>
+      </shown>|<\hidden*>
+        <item>Correct deformations <math|y<rsup|h>\<mapsto\><wide|y|~><rsup|h>>
+        and approximate with <math|R<rsup|h>> s.t.
+
+        <\equation*>
+          <around*|\<\|\|\>|\<nabla\><rsub|h>
+          <wide|y|~><rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2,\<Omega\><rsub|1>>\<lesssim\>h<rsup|\<alpha\>-1>.
+        </equation*>
+      </hidden*>|<\hidden*>
+        <item>Rewrite energy with <math|A<rsup|h>=A<rsup|h><around*|(|\<nabla\><rsub|h>
+        <wide|y|~><rsup|h>,B<rsup|h>,R<rsup|h>|)>>:
+
+        <\equation*>
+          W<rsub|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+          y<rsup|h>|)>=W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*A<rsup|h>|)>
+        </equation*>
+      </hidden*>|<\hidden*>
+        <item>Use Taylor on lower bound and <math|<with|color|grey|<below|ess
+        sup|<frac*|-1|2>\<less\>t\<less\><frac*|1|2>>
+        <below|sup|<around*|\||F|\|>\<leqslant\>s>
+        <around|\||W<rsub|0><around*|(|t,I+F|)>-<tfrac|1|2>*Q<rsub|3><around*|(|t,F|)>|\|>=o<around*|(|s<rsup|2>|)>>>:
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<below|linf|h\<downarrow\>0>
+          <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>>|<cell|\<geqslant\>>|<cell|<below|linf|h\<downarrow\>0>
+          <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|<value|chi*><rsup|h>*|>|>|orange|#55557f>>A<rsup|h>|)>+<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|o<around*|(|1|)>|>|>|light
+          grey|#55557f>>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|>|>|dark
+          red|#55557f>>|)>.>>>>
+        </eqnarray*>
+      </hidden*>>
+    </itemize>
+  </hidden>|<\hidden>
+    <tit|Lower bounds, sketch|A hierarchy of plate models|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <item>The limit strain <math|<with|color|dark
+        red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>> can be
+        identified for <math|\<alpha\>\<geqslant\>3>:
+
+        <\equation*>
+          <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<with|color|dark
+          red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>|)>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<theta\><rsup|<frac*|1|2>>*<around*|(|<value|grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>=3,>>|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>u,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
+        </equation*>
+      </shown>|<\hidden*>
+        <item>If <math|\<alpha\>\<in\><around*|(|2,3|)>>, relax
+        <math|Q<rsub|2>> to\ 
+
+        <\equation*>
+          <wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>\<assign\><below|min|E\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F+<wide|B|\<check\>><around*|(|t|)>|)>*\<mathd\>t
+        </equation*>
+
+        and conclude
+
+        <\equation*>
+          <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|)>\<geqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>.
+        </equation*>
+      </hidden*>>
+    </itemize>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Upper bound for <math|\<alpha\>\<in\><around*|(|2,3|)>>, sketch|A
+    hierarchy of plate models|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <strong|Goal: >Let <math|v\<in\>W<rsup|1,2>>. Construct
+        <math|y<rsup|h>\<rightarrow\>v> s.t.
+
+        <\equation*>
+          <below|lsup|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<leqslant\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|-\<nabla\><rsup|2>v|)><text|
+          if >v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>,
+        </equation*>
+
+        or <math|\<less\>\<infty\>> otherwise.
+      </shown>|<\hidden*>
+        <strong|Core ideas:>
+      </hidden*>|<\hidden*>
+        <item>Show density in <math|W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
+        of
+
+        <\equation*>
+          \<cal-V\><rsub|0>\<assign\><around|{|v\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>:\<exists\>\<eta\>\<gtr\>0<text|
+          s.t. >\<eta\>*v=y<rsub|3><text| for some \Pspecial\Q isometry
+          >y|}>.
+        </equation*>
+      </hidden*>|<\hidden*>
+        <item>Smooth <math|v> <math|\<rightsquigarrow\>> construct isometries
+        [FJM06, Thm. 7].
+      </hidden*>|<\hidden*>
+        <item>Had to relax <math|Q<rsub|2>> to
+        <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
+        <math|\<rightsquigarrow\>> need <strong|representation theorem for
+        symmetric tensors> to attain the minimum.
+      </hidden*>|<\hidden*>
+        <item>
+      </hidden*>>
+    </itemize>
+  </hidden>|<\hidden>
+    <tit|Upper bound for <math|\<alpha\>\<in\><around*|(|2,3|)>>, sketch|A
+    hierarchy of plate models|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <item>Rec. sequence based on <math|\<alpha\>=2> +
+        <with|color|orange|terms to attain min> in
+        <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> +
+        <with|color|dark green|corrector terms> <todo|ok?>
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-<with|color|orange|\<alpha\><around*|(|x<rprime|'>|)>>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h<rsup|\<alpha\>-1>*<around*|(|<with|color|orange|g<around*|(|x<rprime|'>|)>>,0|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+h<rsup|\<alpha\>>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>><with|color|dark
+          green|d<around*|(|x<rprime|'>,\<xi\>|)>>*\<mathd\>\<xi\>+<with|color|dark
+          green|D<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>.>>>>
+        </eqnarray*>
+      </shown>|<\hidden*>
+        <item><strong|Representation theorem> provides optimal tensor in
+        <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> as <math|A=<grs>
+        g+\<alpha\>*\<nabla\><rsup|2>v>.
+      </hidden*>|<\hidden*>
+        <item>Exploit <strong|frame invariance> with
+
+        <\equation*>
+          R<rsub|\<varepsilon\>>\<assign\><around*|(|\<nabla\><wide|y|\<wide-bar\>><rsub|\<varepsilon\>>,b<rsub|\<varepsilon\>>|)>=I+\<varepsilon\>*<matrix|<tformat|<cwith|1|-1|1|-1|cell-tborder|0ln>|<cwith|1|-1|1|-1|cell-bborder|0ln>|<cwith|1|-1|1|-1|cell-lborder|0ln>|<cwith|1|-1|1|-1|cell-rborder|0ln>|<cwith|1|1|1|1|cell-tborder|0ln>|<cwith|1|1|1|1|cell-bborder|1ln>|<cwith|2|2|1|1|cell-tborder|1ln>|<cwith|1|1|1|1|cell-lborder|0ln>|<cwith|1|1|1|1|cell-rborder|1ln>|<cwith|1|1|2|2|cell-lborder|1ln>|<cwith|2|2|2|2|cell-tborder|1ln>|<cwith|1|1|2|2|cell-bborder|1ln>|<cwith|2|2|2|2|cell-bborder|0ln>|<cwith|2|2|2|2|cell-lborder|1ln>|<cwith|2|2|1|1|cell-rborder|1ln>|<cwith|2|2|2|2|cell-rborder|0ln>|<table|<row|<cell|0>|<cell|-\<nabla\>v>>|<row|<cell|\<nabla\><rsup|\<top\>>v>|<cell|0>>>>>+<text|h.o.t.>
+        </equation*>
+
+        to obtain
+
+        <\equation*>
+          W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)><above|=|<around*|(|\<ldots\>|)>>W<rsub|0><around|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*<around*|(|A<rsup|h>+B<rsup|h>|)>+o<around*|(|h<rsup|\<alpha\>-1>|)>|)>,
+        </equation*>
+
+        where <math|A<rsup|h>\<rightarrow\><around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>>.
+      </hidden*>|<\hidden*>
+        <item>Choose <math|d> using the map <math|\<cal-L\>> attaining the
+        minimum in <math|Q<rsub|2>>, substitute
+        <math|\<alpha\><rsub|k>,g<rsub|k>> for <math|\<alpha\>,g>.
+      </hidden*>|<\hidden*>
+        <item>Show <math|\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h><rsub|k>|)>\<rightarrow\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>>.
+      </hidden*>>
+    </itemize>
+  </hidden>|<\hidden>
+    <tit|A representation theorem|A hierarchy of plate models|>
+
+    <\theorem*>
+      <label|thm:representation-matrix>Let <math|v\<in\>\<cal-V\><rsub|0>>
+      and <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+      such that <math|A\<equiv\>0> in a neighbourhood of
+      <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist maps
+      <math|\<alpha\>,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+      such that <math|\<alpha\>=g<rsub|i>=0> on
+      <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
+
+      <\equation*>
+        A=<grs> g+\<alpha\>*\<nabla\><rsup|2>v.
+      </equation*>
+    </theorem*>
+
+    <\proof>
+      <dueto|sketch>Reduce to [Sch07b, Lemma 3.3]
+
+      <todo|Would need to check the lemma and redo the whole proof to provide
+      intuition>.
+    </proof>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|The interpolating regime|A hierarchy of plate models|>
+
+    <\theorem*>
+      Assume <math|\<omega\>> is convex. The following two
+      <math|\<Gamma\>>-limits hold:
+
+      <\equation*>
+        \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
+        <above|<below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>|\<Gamma\>>
+        \<cal-I\><rsub|l\<nospace\>K\<nospace\>i>,<application-space|1em><text|and><application-space|1em>\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
+        <above|<below|\<longrightarrow\>|\<theta\>\<downarrow\>0>|\<Gamma\>>
+        \<cal-I\><rsub|l\<nospace\>v\<nospace\>K>.
+      </equation*>
+    </theorem*>
+
+    <\theorem*>
+      Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+      be a sequence in <math|X<rsub|w>> with finite energy
+
+      <\equation*>
+        <below|sup|\<theta\>\<gtr\>0> \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
+      </equation*>
+
+      Then:
+
+      <\enumerate>
+        <item>The sequence <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
+        is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
+        the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
+        Additionally <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
+        is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
+
+        <item>The sequence <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<downarrow\>0>>
+        is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
+        and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>.
+      </enumerate>
+    </theorem*>
+  </hidden>|<\hidden>
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    <\cover-title>
+      The structure of minimisers
+    </cover-title>
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Minimisers for <math|\<alpha\>\<in\><around*|(|2,3|)>>|The structure
+    of minimisers|>
+
+    <\theorem*>
+      The minimisers of <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>> are
+      of the form
+
+      <\equation*>
+        v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*F*x,
+      </equation*>
+
+      where
+
+      <\equation*>
+        F\<in\>\<cal-N\>\<assign\>argmin <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
+        F=0|}>
+      </equation*>
+
+      and <math|Q<rsub|2><rsup|\<ast\>>,F<rsub|0>> are explicitly computed
+      from <math|Q<rsub|2>> and <math|B>.
+
+      <math|v> is unique up to the addition of an affine transformation.
+    </theorem*>
+
+    <strong|Idea: >Compute explicitly <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|F|)>=Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>+a<rsub|0>>
+    using the moments of <math|M<around*|(|t|)>> in
+    <math|Q<rsub|2><around*|(|t,A|)>=a<rsup|\<top\>>*M<around*|(|t|)>*a>.
+
+    Then obtain a global representation of <math|\<nabla\><rsup|2>v> showing
+    it is constant over <math|\<omega\>>
+
+    <math|\<rightsquigarrow\>> minimisers are cylindrical (up to an affine
+    transformation).
+  </hidden>|<\hidden>
+    <tit|Minimisers for <math|\<alpha\>\<gtr\>3>|The structure of
+    minimisers|>
+
+    <\theorem*>
+      The minimisers of <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>> are
+      of the form
+
+      <\equation*>
+        u<around*|(|x<rprime|'>|)>=E<rsub|0>*x<rprime|'><text|<space|1em>and<space|1em>>v<around*|(|x<rprime|'>|)>=<frac|1|2>*x<rprime|'><rsup|\<top\>>*F<rsub|0>*x<rprime|'>,
+      </equation*>
+
+      where <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsub|sym><rsup|2\<times\>2>>
+      are explicitly computed from <math|Q<rsub|2>> and <math|B>.
+
+      <math|u> is unique up to an infinitesimal rigid motion and <math|v> up
+      to the addition of an affine transformation.
+    </theorem*>
+
+    <strong|Idea: >Absorb the misfit: There are explicitly computable
+    constants <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+    and <math|c<rsub|0>\<in\>\<bbb-R\>> depending on <math|B> and
+    <math|Q<rsub|2>>, such that
+
+    <\equation*>
+      <wide|Q|\<wide-bar\>><rsub|2><around*|(|E-E<rsub|0>,F-F<rsub|0>|)>=<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F|)>+c<rsub|0>.
+    </equation*>
+
+    Let <math|u,u<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+    and <math|v,v<rsub|0>\<in\>W<rsup|2,2><around*|(|\<omega\>|)>> choosing
+    <math|u<rsub|0>,v<rsub|0>> such that <math|<value|grs>u<rsub|0>=-E<rsub|0>>
+    and <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>>. Taking infima:
+
+    <\equation*>
+      <wide|c|~><rsub|0>\<leqslant\>inf \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<wide|c|~><rsub|0>+inf
+      \<cal-I\><rsup|B\<equiv\>0><rsub|l\<nospace\>v\<nospace\>K><around*|(|u-u<rsub|0>,v-v<rsub|0>|)>.
+    </equation*>
+  </hidden>|<\hidden>
+    <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
+
+    <\render-theorem|Conjecture>
+      There exists a critical value <math|\<theta\><rsub|c>\<gtr\>0> such
+      that minimisers of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      are paraboloids for <math|\<theta\>\<leqslant\>\<theta\><rsub|c>> and
+      cylinders for <math|\<theta\>\<gtr\>\<theta\><rsub|c>>.
+    </render-theorem>
+
+    <\theorem*>
+      There exists <math|<around*|(|u<rsub|0>,v<rsub|0>|)>\<in\>X> such that
+      there exists a (locally) unique function
+      <math|\<phi\><around*|(|\<theta\>|)>>, starting for <math|\<theta\>=0>
+      at <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>, such that every
+      <math|\<phi\><around*|(|\<theta\>|)>\<in\>X> is a critical point for
+      <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>.
+    </theorem*>
+
+    <\theorem*>
+      There exists <math|\<theta\><rsub|c>\<gtr\>0> such that for every
+      <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> every local
+      minimiser of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is a
+      global minimiser.
+    </theorem*>
+
+    <\with|par-columns|2>
+      <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.470002gw|0.669986gh>>|gr-geometry|<tuple|geometry|0.962817par|0.557067par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
+      yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>
+
+      Minimizers <math|<wide|w|~><rsub|\<theta\>>> in the
+      <move|<with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0tmpt|0tmpt>>|gr-geometry|<tuple|geometry|0.0200069par|0.0200058par|center>|gr-fill-color|orange|gr-opacity|30%|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics||<with|opacity|30%|fill-color|orange|<line|<point|0|0>|<point|0.0|0.3>|<point|0.3|0.3>|<point|0.3|0.0>|<point|0.0|0.0>>>>>||0.5ex>
+      region are minimal at least in the <move|<with|gr-mode|<tuple|edit|line>|gr-frame|<tuple|scale|1cm|<tuple|0.0199981gw|0.0100303gh>>|gr-geometry|<tuple|geometry|0.0200069par|0.0266722par|center>|gr-fill-color|pastel
+      yellow|gr-opacity|30%|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics||<with|opacity|30%|fill-color|pastel
+      yellow|<line|<point|0|0>|<point|0.0|0.3>|<point|0.3|0.3>|<point|0.3|0.0>|<point|0.0|0.0>>>>>||1ex>
+      region.
+    </with>
+
+    \;
+  </hidden>|<\hidden>
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    <\cover-title>
+      Discretisation
+    </cover-title>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Discretisation|Numerical experiments|>
+
+    <unroll|<\shown>
+      <strong|Goal:> investigate minimisers of
+
+      <\equation*>
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>
+        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>*\<mathd\>x.
+      </equation*>
+
+      \;
+
+      \;
+    </shown>|<\hidden*>
+      <strong|Problem:> Find minimisers of
+
+      <\equation*>
+        J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
+      </equation*>
+
+      with <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,u,z\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
+      and
+
+      <\equation*>
+        z\<in\>Z\<assign\><around*|{|\<zeta\>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:curl
+        \<zeta\>=0|}>.
+      </equation*>
+
+      If <math|z\<nin\>Z>, then <math|J<rsup|\<theta\>><around*|(|u,z|)>=+\<infty\>>.
+    </hidden*>>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Discretisation|Numerical experiments|>
+
+    <strong|Discrete problem: >Let <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>0>.
+    Compute minimisers of the discrete energy
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,>>>>
+    </eqnarray*>
+
+    for <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>><rsup|2>>,
+    with
+
+    <\equation*>
+      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
+      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+    </equation*>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|<samp|><math|\<Gamma\>>-convergence|Numerical experiments|>
+
+    <unroll|<\shown>
+      <\theorem*>
+        Assume that <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|\<varepsilon\><rsup|-2>|)>>
+        as <math|\<varepsilon\>\<rightarrow\>0>. Then
+
+        <\equation*>
+          J<rsup|\<theta\>><rsub|\<varepsilon\>><above|\<longrightarrow\>|\<Gamma\>>J<rsup|\<theta\>>
+        </equation*>
+
+        as <math|\<varepsilon\>\<rightarrow\>0> wrt. weak convergence in
+        <math|W<rsup|1,2>>.
+      </theorem*>
+    </shown>|<\hidden*>
+      <\theorem*>
+        Let <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
+        be a sequence in <math|<around*|(|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>|)><rsup|2>>
+        with bounded energy.
+
+        Then there exist <math|u\<in\>W<rsup|1,2>,z\<in\>Z> such that
+        <math|u<rsub|\<varepsilon\>>\<rightharpoonup\>u> and
+        <math|z<rsub|\<varepsilon\>>\<rightharpoonup\>z>. in
+        <math|W<rsup|1,2>>.
+      </theorem*>
+
+      Recall:
+
+      <\equation*>
+        X<rsub|u>\<assign\><around*|{|u\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>:<big|int><rsub|\<omega\>><gra>
+        u=0<text| and ><big|int><rsub|\<omega\>>u=0|}>.
+      </equation*>
+    </hidden*>>
+  </hidden>|<\hidden>
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    <\cover-title>
+      Results
+    </cover-title>
+
+    \;
+
+    \;
+  </hidden>|<\hidden>
+    <tit|A flat disk|Numerical experiments|>
+
+    \;
+
+    \;
+
+    <\wide-tabular>
+      <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
+      principal strains>|<cell|Symmetry>>|<row|<cell|<image|../img/theta-strains-c47ffc3_zero_circle_proj.eps|0.5par|||>>|<cell|<image|../img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.5par|||>>>>>
+    </wide-tabular>
+  </hidden>|<\hidden>
+    <tit|A pringle|Numerical experiments|>
+
+    \;
+
+    \;
+
+    <\wide-tabular>
+      <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
+      principal strains>|<cell|Symmetry>>|<row|<cell|<image|../img/theta-strains-0b94093_ani_parab_circle_proj.eps|0.5par|||>>|<cell|<image|../img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|0.5par|||>>>>>
+    </wide-tabular>
+  </hidden>|<\hidden>
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    \;
+
+    <\cover-title>
+      <text-dots>
+    </cover-title>
+  </hidden>|<\hidden>
+    <tit|Wake up!|Second section|Just a reminder>
+
+    \;
+  </hidden>>
+</body>
+
+<\initial>
+  <\collection>
+    <associate|bar-border-color|dark cyan>
+    <associate|figure-sep|<macro|>>
+    <associate|footer-bar-color|white>
+    <associate|footer-color|dark grey>
+    <associate|ftr-border-height|0pag>
+    <associate|info-flag|short>
+    <associate|locus-color|#55557f>
+    <associate|math-color|#55557f>
+    <associate|preamble|false>
+    <associate|strong-color|black>
+    <associate|tit-border-height|0.001pag>
+    <associate|title-bar-color|white>
+    <associate|title-color|darker grey>
+    <associate|visited-color|#55557f>
+  </collection>
+</initial>
+
+<\references>
+  <\collection>
+    <associate|auto-1|<tuple|<with|mode|<quote|math>|\<bullet\>>|?>>
+    <associate|thm:representation-matrix|<tuple|<with|mode|<quote|math>|\<bullet\>>|?>>
+  </collection>
+</references>
+
+<\auxiliary>
+  <\collection>
+    <\associate|>
+      <\tuple|normal>
+        \;
+      </tuple|<pageref|auto-1>>
+    </associate>
+  </collection>
+</auxiliary>

@@ -14,6 +14,7 @@ install it before cloning the repository.**
 This work is written using [TeXmacs](http://www.texmacs.org).
 
 * `thesis.tm`: well, duh!
+* `defence.tm`: slides for the... defence...
 * `coda.tm`: previously Appendix A: discretisation of classical...
 * `leftovers.tm`: bits and pieces that were either not completely
   right or just not needed anymore
@@ -21,6 +22,7 @@ This work is written using [TeXmacs](http://www.texmacs.org).
   should be copied somewhere in `$TEXMACS_PACKAGE_PATH`, which
   contains `.`, `~/.TeXmacs/packages` and `$TEXMACS_PATH/packages` by
   default.
+
 ## License
 
 Can I release this under [CC
