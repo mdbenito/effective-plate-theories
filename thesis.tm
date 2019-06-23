@@ -2425,7 +2425,7 @@
     <eqref|eq:energy-lki> by
 
     <\equation*>
-      \<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+      \<cal-I\><rsub|l\<nospace\>K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>><around*|(|-\<nabla\><rsup|2>v<around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
       if >v\<in\>W<rsup|2,2><rsub|s\<space\>h><around*|(|\<omega\>|)>,>>|<row|<cell|\<infty\>>|<cell|<text|
       otherwise>.>>>>>
     </equation*>
@@ -2740,8 +2740,8 @@
       Finally, as in <cite-detail|schmidt_plate_2007|Theorem 3.2>, in order
       for the energy to converge to the true limit, we must pick
       <math|\<alpha\>> and <math|g> in <eqref|eq:thm:lki:recovery> so as to
-      approximate the minimum <math|<wide|Q|\<wide-bar\>><rsub|2>>. This is
-      done with Corollary <reference|cor:representation-matrix-minimizer>,
+      approximate the minimum <math|<wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2>>.
+      This is done with Corollary <reference|cor:representation-matrix-minimizer>,
       substituting sequences of smooth functions
       <math|<around*|(|\<alpha\><rsub|k>|)><rsub|k\<in\>\<bbb-N\>>,<around*|(|g<rsub|k>|)><rsub|k\<in\>\<bbb-N\>>>
       for the functions <math|\<alpha\>,g>. Then, for each fixed <math|k> we
@@ -2974,7 +2974,7 @@
 
     <\step|Convergence>
       By the previous step we have <math|<frac|1|\<theta\>*h<rsup|4>>*W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-      y<rsup|h>|)>\<rightarrow\><frac|1|2*\<theta\>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>+x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s>|)>>
+      y<rsup|h>|)>\<rightarrow\><frac|1|2*\<theta\>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0>-x<rsub|3>*G<rsub|1>+<sqrt|\<theta\>>*<wide|B|\<check\>><rsub|s>|)>>
       a.e. as <math|h\<rightarrow\>0>, and the sequence is uniformly bounded
       so we can integrate over the domain and pass to the limit:
 
