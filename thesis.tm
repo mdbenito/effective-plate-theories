@@ -4002,7 +4002,8 @@
     </equation*>
   </proposition>
 
-  An immediate consequence is that in the homogeneous case (cf. Section
+  An immediate consequence, which also follows from a direct computation, is
+  that in the homogeneous case (cf. Section
   <reference|sec:linear-misfit-interpolating>), the linearised Kirchhoff
   energy reduces to a \Ppure bending\Q energy term:
 
@@ -4356,12 +4357,12 @@
     Let now <math|v\<in\>W<rsup|2,2><rsub|s h>> be a minimiser for
     <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>. Note first that
     <math|\<nabla\>v> cannot be constant over open sets: indeed we just saw
-    that w.l.o.g. <math|0\<nin\>\<cal-N\>> and consequently the condition
-    <math|\<nabla\><rsup|2>v=0> is excluded for a minimiser. Consider then
-    some point <math|x<rsub|0>\<in\>\<omega\>> with a neighbourhood <math|U>
-    where <math|\<nabla\>v> is not constant and use the representation
-    <eqref|eq:thm:repr-matrix:hessian>. We have that, pointwise and over
-    <math|U>:
+    that w.l.o.g. <math|0\<nin\>\<cal-N\>> and consequently the possibility
+    that <math|\<nabla\><rsup|2>v=0> is excluded for a minimiser. Consider
+    then some point <math|x<rsub|0>\<in\>\<omega\>> with a neighbourhood
+    <math|U> where <math|\<nabla\>v> is not constant and use the
+    representation <eqref|eq:thm:repr-matrix:hessian>. We have that,
+    pointwise and over <math|U>:
 
     <\equation*>
       0\<neq\>\<nabla\><rsup|2>v<around*|(|t,s|)>=<frac|\<lambda\><around*|(|t|)>|1-s*\<kappa\><around*|(|t|)>>*\<gamma\><rprime|'><around*|(|t|)>\<otimes\>\<gamma\><rprime|'><around*|(|t|)>.
@@ -4442,10 +4443,10 @@
     product and rearranging, this means for the first equation
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|0>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*e<rsub|0>-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*\<mathd\>t*f<rsub|0>>>|<row|<cell|>|<cell|=>|<cell|b<rsub|1>-M<rsub|0>*e<rsub|0>-M<rsub|1>*f<rsub|0>>>>>
+      <tformat|<table|<row|<cell|0>|<cell|=>|<cell|<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*b<around*|(|t|)>*\<mathd\>t-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>M<around*|(|t|)>*\<mathd\>t*e<rsub|0>-<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>t*M<around*|(|t|)>*\<mathd\>t*f<rsub|0>>>|<row|<cell|>|<cell|=>|<cell|b<rsub|1>-M<rsub|0>*e<rsub|0>-M<rsub|1>*f<rsub|0>,>>>>
     </eqnarray*>
 
-    or (with Lemma <reference|lem:momenta-of-M>)
+    or, with Lemma <reference|lem:momenta-of-M>:
 
     <\equation*>
       e<rsub|0>=M<rsub|0><rsup|-1>*b<rsub|1>-M<rsub|0><rsup|-1>*M<rsub|1>*f<rsub|0>.
@@ -4454,7 +4455,7 @@
     For the second equation we have
 
     <\equation*>
-      0=b<rsub|2>-M<rsub|1>*e<rsub|0>-M<rsub|2>*f<rsub|0>
+      0=b<rsub|2>-M<rsub|1>*e<rsub|0>-M<rsub|2>*f<rsub|0>,
     </equation*>
 
     and plugging in the value of <math|e<rsub|0>> and
@@ -4515,11 +4516,11 @@
   properties of minimisers in the interpolating regime, \Pclose\Q to the
   linearised von Kármán model, in the <strong|homogeneous setting> with
   <math|Q<rsub|2>> independent of <math|x<rsub|3>> and linear misfit
-  <math|B<around*|(|t|)>=t*I> (see <eqref|eq:energy-btI>)
+  <math|B<around*|(|t|)>=t*I> (see <eqref|eq:energy-btI>):
 
   <\equation*>
     \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x<rprime|'>+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x<rprime|'>.
   </equation*>
 
   Natural subsequent steps along this line of work, which we do not take
@@ -4531,20 +4532,20 @@
     supporting the conjecture that this critical value exists.
   </footnote>
 
-  The first goal is to show existence and uniqueness for
+  The first goal is to show existence and uniqueness of critical points for
   <math|\<theta\>\<ll\>1>. Here the main difficulty lies in the fact that
   minimisers at <math|\<theta\>=0> are not unique. \ Indeed,
 
   <\equation>
     <label|eq:structure-minimisers:line-at-v0><around*|(|u,v<rsub|0>|)>\<in\>argmin
     \<cal-I\><rsup|0><rsub|v\<nospace\>K><text|, for >u<text| arbitrary and
-    >v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>+a\<cdot\>x+b,
+    >v<rsub|0><around*|(|x<rprime|'>|)>=<tfrac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>+a\<cdot\>x<rprime|'>+b,
   </equation>
 
   for any <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>>, as can be readily
   checked by substituting. The second goal is proving that in fact these
-  minimisers are global by an application of a Taylor expansion for a
-  carefully perturbed functional.
+  critical points are global minimisers by an application of a Taylor
+  expansion for a carefully perturbed functional.
 
   As before in Section <reference|sec:gamma-convergence-interpolation>, we
   must restrict the functions <math|w> to lie in the Banach space
@@ -4603,7 +4604,7 @@
   and this vanishes at every <math|u\<in\>X<rsub|u>> and the unique
 
   <\equation*>
-    v<rsub|0><around*|(|x|)>=<frac*|1|2>*<around*|\||x|\|><rsup|2>+a\<cdot\>x+b,
+    v<rsub|0><around*|(|x<rprime|'>|)>=<frac*|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>+a\<cdot\>x<rprime|'>+b,
   </equation*>
 
   with <math|a\<in\>\<bbb-R\><rsup|2>,b\<in\>\<bbb-R\>> such that
@@ -4651,22 +4652,22 @@
   </equation*>
 
   Given any displacement <math|w:\<omega\>\<rightarrow\>\<bbb-R\><rsup|2>>
-  with <math|<grs> w=0>, we can shift <math|u> without changing the strain:
-  <math|<grs>u=<grs><around*|(|u+w|)>>, so one must exclude (at least) this
-  kind of in-plane displacements from the admissible set <math|X<rsub|u>> in
-  order to even expect injectivity. Since we can always decompose the
-  displacement gradient in <em|strain tensor> and <em|rotation tensor>,
-  <math|\<nabla\>u=<grs> u+<gra> u>, we want to exclude those <math|u> which
-  are either constant (above) or have a vanishing strain tensor and non zero
-  rotation tensor. Such <math|u> are called <em|infinitesimal rigid
-  displacements>. They would be automatically excluded by imposing Dirichlet
-  boundary conditions on a subset of <math|\<partial\>\<omega\>> with
-  positive measure, but imposing a pointwise constraint introduces serious
-  complications for the identification of the minimisers, as we saw in the
-  proof of Theorem <reference|thm:lki-minimizers>. Intuitively, the reason is
-  that it means imposing \Pinfinitely many\Q constraints, thus making the
-  function space much harder to work with. A weaker, scalar, condition is
-  sufficient:
+  with <math|<grs> w=0>, we can shift <math|u> by <math|w> without changing
+  the strain: <math|<grs>u=<grs><around*|(|u+w|)>>, so one must exclude (at
+  least) this kind of in-plane displacements from the admissible set
+  <math|X<rsub|u>> in order to even expect injectivity. Since we can always
+  decompose the displacement gradient in <em|strain tensor> and <em|rotation
+  tensor>, <math|\<nabla\>u=<grs> u+<gra> u>, we want to exclude those
+  <math|u> which are either constant (above) or have a vanishing strain
+  tensor and non zero rotation tensor. Such <math|u> are called
+  <em|infinitesimal rigid displacements>. They would be automatically
+  excluded by imposing Dirichlet boundary conditions on a subset of
+  <math|\<partial\>\<omega\>> with positive measure, but imposing a pointwise
+  constraint introduces serious complications for the identification of the
+  minimisers, as we saw in the proof of Theorem
+  <reference|thm:lki-minimizers>. Intuitively, the reason is that it means
+  imposing \Pinfinitely many\Q constraints, thus making the function space
+  much harder to work with. A weaker, scalar condition is sufficient:
 
   <\equation*>
     <big|int><rsub|\<omega\>><gra> u=0<text| for all >u\<in\>X<rsub|u>.
@@ -4675,8 +4676,8 @@
   Analogously, due to the bending energy term that will reappear in the
   derivative we need to exclude functions
   <math|v:\<omega\>\<rightarrow\>\<bbb-R\>> such that <math|\<nabla\><rsup|2>
-  v=0>, i.e. any affine transformation <math|v<around*|(|x|)>=a*x+b>. The
-  proper scalar conditions, which are those required to apply Poincaré's
+  v=0>, i.e. any affine transformation <math|v<around*|(|x<rprime|'>|)>=a*x<rprime|'>+b>.
+  The proper scalar conditions, which are those required to apply Poincaré's
   inequality in <math|W<rsup|2,2>> are:
 
   <\equation*>
@@ -4693,7 +4694,7 @@
     <\enumerate-alpha>
       <item>It is convex.
 
-      <item>It is symmetric: <math|x\<in\>\<omega\>\<Leftrightarrow\>-x\<in\>\<omega\>>.
+      <item>It is symmetric: <math|x<rprime|'>\<in\>\<omega\>\<Leftrightarrow\>-x<rprime|'>\<in\>\<omega\>>.
     </enumerate-alpha>
   </assumptions>
 
@@ -4701,7 +4702,7 @@
     As opposed to the construction of the recovery sequence in the linearised
     Kirchhoff regime, Theorem <reference|thm:upper-bound-lki>.
   </footnote> but it will provide the optimal Poincaré constant for the
-  domain <cite-detail|payne_optimal_1960|eq. (1.9)> in terms of the its
+  domain <cite-detail|payne_optimal_1960|eq. (1.9)> in terms of its
   <dfn|diameter> <math|d>:
 
   <\equation>
@@ -4714,17 +4715,17 @@
   straightforward to dispense with it for the results of this section.
 
   The symmetry condition provides two things that we will be using below:
-  first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
-  and second, it implies that <math|<big|int><rsub|\<omega\>>x=0>, hence the
-  displacement
+  first, the estimate <math|<big|int><rsub|\<omega\>><around*|\||x<rprime|'>|\|><rsup|2>\<leqslant\>d<rsup|2>*<around*|\||\<omega\>|\|>>
+  and second, the fact that <math|<big|int><rsub|\<omega\>>x<rprime|'>=0>,
+  hence the displacement
 
   <\equation*>
     v<rsub|0><around*|(|x<rprime|'>|)>\<assign\><tfrac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>-c<rsub|0>,
   </equation*>
 
-  with <math|c<rsub|0>\<assign\><frac|1|2>*<around*|(|<around*|\||x|\|><rsup|2>|)><rsub|\<omega\>>>
-  is in <math|X<rsub|v>> and is the only minimiser of the bending energy
-  <math|<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x.>
+  with <math|c<rsub|0>\<assign\><frac|1|2>*<around*|(|<around*|\||x<rprime|'>|\|><rsup|2>|)><rsub|\<omega\>>>
+  is in <math|X<rsub|v>> and it is the only minimiser of the bending energy
+  <math|<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x<rprime|'>.>
 
   Finally, we define the bounds
 
@@ -4843,10 +4844,10 @@
       first considering the last term, which vanishes if and only if
 
       <\equation*>
-        v<rsub|0><around*|(|x|)>=<tfrac|1|2>*<around*|\||x|\|><rsup|2>-c<rsub|0>,
+        v<rsub|0><around*|(|x<rprime|'>|)>=<tfrac|1|2>*<around*|\||x<rprime|'>|\|><rsup|2>-c<rsub|0>,
       </equation*>
 
-      with <math|c<rsub|0>=<frac|1|2>*<around*|(|<around*|\||x|\|><rsup|2>|)><rsub|\<omega\>>>.
+      with <math|c<rsub|0>=<frac|1|2>*<around*|(|<around*|\||x<rprime|'>|\|><rsup|2>|)><rsub|\<omega\>>>.
       We next observe that the first term encodes the orthogonality of
       <math|<value|grs> u+<tfrac|1|2>*\<nabla\>v<rsub|0>\<otimes\>\<nabla\>v<rsub|0>>
       to the space of symmetric gradients
@@ -4870,17 +4871,17 @@
 
       Finally, we compute <math|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
       f<around*|(|u<rsub|0>+\<varepsilon\>*\<varphi\><rsub|2>,v<rsub|0>+\<varepsilon\>*\<psi\><rsub|2>;0|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>
-      to have the derivative of <math|f>:
+      to have the derivative of <math|f> at
+      <math|<around*|(|u<rsub|0>,v<rsub|0>|)>>:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|F<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|\<assign\>>|<cell|D<rsub|u,v>
+        <tformat|<table|<row|<cell|F<rsub|0><around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|\<assign\>>|<cell|D<rsub|u,v>
         f<around*|(|u<rsub|0>,v<rsub|0>;0|)><around*|[|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>,<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>|]>>>|<row|<cell|>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
-        \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>|\<rangle\>>+<around*|\<langle\>|<value|grs>
-        \<varphi\><rsub|1>,<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>.>>>>
+        \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>+<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>.>>>>
       </eqnarray*>
     </step>
 
-    <\step|The map <math|F:X\<rightarrow\>\<cal-L\><around*|(|X,\<bbb-R\>|)>>
+    <\step|The map <math|F<rsub|0>:X\<rightarrow\>\<cal-L\><around*|(|X,\<bbb-R\>|)>>
     is an isomorphism>
       Note first that the map
 
@@ -4892,19 +4893,25 @@
 
       defines a scalar product in <math|X>, with positive-definiteness
       following from Korn-Poincaré's (Corollary
-      <reference|cor:korn-poincare>) and Poincaré's inequality. Then we can
-      write <math|F> as
+      <reference|cor:korn-poincare>) and Poincaré's inequalities. Then we can
+      write <math|F<rsub|0>> as
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|F<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
+        <tformat|<table|<row|<cell|F<rsub|0><around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
         \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>+<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|=>|<cell|<around|\<langle\>|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>,<around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>|\<rangle\>><rsub|X>,>>>>
       </eqnarray*>
 
       where we defined <math|<wide|\<pi\>|~>\<assign\><value|grs><rsup|-1>\<circ\>\<pi\>>,
       a continuous map from <math|L<rsup|2><around*|(|\<omega\>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
       to <math|X<rsub|u>> as shown in the proof of Lemma
-      <reference|lem:proj-q2-symgrad>. The Riesz representation for
-      <math|F<around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>> in
+      <reference|lem:proj-q2-symgrad>, and we used
+      that<math|<around*|\<langle\>|<value|grs>
+      \<varphi\><rsub|1>,<value|grs> <wide|\<pi\>|~><around*|(|G|)>|\<rangle\>>=<around*|\<langle\>|<value|grs>
+      \<varphi\><rsub|1>,\<pi\><around*|(|G|)>|\<rangle\>>=<around*|\<langle\>|<value|grs>
+      \<varphi\><rsub|1>,\<pi\><around*|(|G|)>|\<rangle\>>+<around*|\<langle\>|<value|grs>
+      \<varphi\><rsub|1>,G-\<pi\><around*|(|G|)>|\<rangle\>>=<around*|\<langle\>|<value|grs>
+      \<varphi\><rsub|1>,G|\<rangle\>>>. The Riesz representation for
+      <math|F<rsub|0><around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)>> in
       <math|\<cal-L\><around*|(|X,\<bbb-R\>|)>> is then
       <math|<around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>>
       and the map
@@ -4914,7 +4921,7 @@
       </equation*>
 
       is clearly an isomorphism in <math|X>, with continuity for
-      <math|\<psi\><rsub|2>\<mapsto\><wide|\<pi\>|~><around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)>>
+      <math|\<psi\><rsub|2>\<mapsto\><wide|\<pi\>|~><around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>>
       following from the continuity of <math|<wide|\<pi\>|~>> and the Sobolev
       embedding <math|W<rsup|1,2>\<hookrightarrow\>L<rsup|4>>.
     </step>
@@ -4968,7 +4975,7 @@
   <subsection|Local minimisers are global>
 
   In addition to the previous local result, we can prove that critical points
-  are in fact global for small non zero values of the parameter
+  are in fact global minimisers for small non zero values of the parameter
   <math|\<theta\>>. We do this in two steps: close to the origin
   <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> of the branch of solutions found
   in the previous section, we would like to perform a Taylor expansion and
@@ -5005,7 +5012,7 @@
   <\theorem>
     <label|thm:loc-min-are-glob>There exists <math|\<theta\><rsub|c>\<gtr\>0>
     such that for every <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>>,
-    every local minimiser of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
+    every critical point of <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
     and consequently of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>,
     is a global minimiser.
   </theorem>
@@ -5022,13 +5029,13 @@
     neighbourhood of <math|<wide|w|~><rsub|0>> where (local) minimisers of
     <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> will be
     global by first considering points close to one such minimiser and
-    finally those far away. We will need the first two derivatives of
+    finally those far away.
+
+    We will need the first two derivatives of
     <math|<wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> (see
     Appendix <reference|sec:derivatives-galore> for detailed, analogous
-    computations).
-
-    For the first differential we apply the chain rule to obtain
-    <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
+    computations). For the first differential we apply the chain rule to
+    obtain <math|D<rsub|u>\<nospace\><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|1|\<theta\>>*D<rsub|u>\<nospace\>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u<rsub|0>+<frac|u|\<theta\>>,v|)>>
     and substitute:
 
     <\eqnarray*>
@@ -5058,7 +5065,7 @@
     <\step|There exist <math|\<eta\>\<gtr\>0> and
     <math|\<theta\><rsub|c>\<gtr\>0> s.t.
     <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|w|)>>
-    is positive definite for all <math|\<theta\>\<less\>\<theta\><rsub|c>>
+    is positive definite for all <math|0\<less\>\<theta\>\<less\>\<theta\><rsub|c>>
     and all <math|<around*|\<\|\|\>|w-<wide|w|~><rsub|0>|\<\|\|\>><rsub|X>\<less\>\<eta\>>>
       Observe first that it is enough to prove the statement for arguments
       <math|<around*|(|\<varphi\>,\<psi\>|)>> such that
@@ -5089,15 +5096,18 @@
 
       Given <math|f,g\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
       we have, by the bounds <eqref|eq:bounds-Q2> for <math|Q<rsub|2>> and
-      Hölder (with the Sobolev embedding <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>):
+      Hölder's inequality (with the Sobolev embedding
+      <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<hookrightarrow\>L<rsup|4><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>):
 
       <\equation*>
         <around*|\<langle\>|<around*|(|f\<otimes\>g|)><rsub|sym>|\<rangle\>>\<lesssim\><big|int><rsub|\<omega\>><around*|\||f\<otimes\>g|\|><rsup|2>=<big|int><rsub|\<omega\>><around*|\||f|\|><rsup|2>*<around*|\||g|\|><rsup|2><space|0.2em>\<leqslant\><around*|\<\|\|\>|f|\<\|\|\>><rsub|0,4><rsup|2>*<around*|\<\|\|\>|g|\<\|\|\>><rsub|0,4><rsup|2>\<lesssim\><around*|\<\|\|\>|f|\<\|\|\>><rsub|1,2><rsup|2>*<around*|\<\|\|\>|g|\<\|\|\>><rsub|1,2><rsup|2>.
       </equation*>
 
-      Using this, the first and last term above can be estimated using
-      Korn-Poincaré (Corollary <reference|cor:korn-poincare>) and Poincaré's
-      inequality <eqref|eq:Poincarï¿½-convex>:
+      Using this, the first and last term in
+      <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>
+      can be estimated using Korn-Poincaré (Corollary
+      <reference|cor:korn-poincare>) and Poincaré's inequalities
+      <eqref|eq:Poincarï¿½-convex>:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|(|a|)>>|<cell|\<geqslant\>>|<cell|<frac|1|2*\<theta\>>*<around*|\<langle\>|<value|grs>
@@ -5109,8 +5119,9 @@
       <math|<around*|\<\|\|\>|v-v<rsub|0>|\<\|\|\>><rsub|2,2>\<less\>\<eta\>>
       to bound <math|<around*|\<\|\|\>|v|\<\|\|\>><rsub|2,2><rsup|2>> by some
       constant independent of <math|\<eta\>\<leqslant\>1>. For the second
-      term, use Cauchy-Schwarz <eqref|eq:cauchy-schwarz-q2> for
-      <math|Q<rsub|2>>, and the same ideas as above:
+      term in <math|D<rsup|2><wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>>,
+      use Cauchy-Schwarz <eqref|eq:cauchy-schwarz-q2> for <math|Q<rsub|2>>,
+      and the same ideas as above:
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|<around*|(|b|)>>|<cell|\<gtrsim\>>|<cell|-\<theta\>*<around*|\<\|\|\>|<grs>
@@ -5123,7 +5134,7 @@
       Again, we used that by assumption <math|<around*|\<\|\|\>|u|\<\|\|\>><rsub|1,2>\<less\>\<eta\>>
       and <math|<around*|\<\|\|\>|v-v<rsub|0>|\<\|\|\>><rsub|2,2>\<less\>\<eta\>>.
 
-      Finally we estimate the third term in <math|D<rsup|2>
+      Finally, we estimate the third term in <math|D<rsup|2>
       <wide|\<cal-I\>|~><rsup|\<theta\>><rsub|v\<nospace\>K>> with analogous
       arguments and obtain <math|<around*|(|c|)>\<geqslant\>C<rsub|2>*<around*|\<\|\|\>|\<psi\>|\<\|\|\>><rsub|2,2><rsup|2>>.
       Bringing the previous computations together, we have:
@@ -5210,7 +5221,7 @@
       <no-indent><with|font-shape|italic|Case 1:
       <math|<around*|\<\|\|\>|v-v<rsub|0>|\<\|\|\>><rsub|2,2>\<geqslant\>\<eta\>/3>:>
       We discard the first term in the energy, recall that
-      <math|v<rsub|0><around*|(|x|)>=<around*|\||x|\|><rsup|2>/2-c<rsub|0>>
+      <math|v<rsub|0><around*|(|x<rprime|'>|)>=<around*|\||x<rprime|'>|\|><rsup|2>/2-c<rsub|0>>
       and use the lower bound for <math|Q<rsub|2>> in <eqref|eq:bounds-Q2>
       and Poincaré's inequality <eqref|eq:Poincarï¿½-convex>:
 
