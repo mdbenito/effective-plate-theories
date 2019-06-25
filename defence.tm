@@ -44,16 +44,16 @@
 
     \;
 
-    \;
-
     <\center>
-      Effective, 2d theories\ 
+      <\large>
+        Effective, 2d theories\ 
 
-      for multi-layered or pre-strained plates
+        for multi-layered or pre-strained plates
 
-      at multiple scalings
+        at multiple scalings
 
-      and their minimisers
+        and their minimisers
+      </large>
     </center>
   </hidden>|<\hidden>
     <tit|(Some) motivation|Introduction|>
@@ -61,7 +61,7 @@
     <\itemize>
       <unroll|<\shown>
         <center|Fabrication of <with|font-series|bold|3D micro- and
-        nano-architectures>.>
+        nano-architectures>>
       </shown>|<\hidden*>
         <item>Characteristic minimisers of bilayers
 
@@ -79,17 +79,37 @@
         <item>Temperature driven controlled <strong|release of microparticles
         and cells>, engineering of <strong|microfluidics devices>,
         <text-dots>
-      </hidden*>|<\hidden*>
-        <item><tiny|\PThe spontaneous curvature of solid films gives rise to
-        nontrivial effects such as the transition from spherical to
-        elliptical deformation modes, which are characterized by the
-        bifurcation of the spontaneous curvature when the internal bending
-        moment <with|font-series|bold|or film plate size> reaches a critical
-        value\Q <todo|check in numerics> <todo|Check triangle plates too!>>
       </hidden*>>
     </itemize>
 
     \;
+  </hidden>|<\hidden>
+    \;
+
+    \PThe spontaneous curvature of solid films gives rise to nontrivial
+    effects such as the transition from spherical to elliptical deformation
+    modes, which are characterized by the bifurcation of the spontaneous
+    curvature when the internal bending moment <with|font-series|bold|or film
+    plate size> reaches a critical value\Q <todo|check in numerics>
+    <todo|Check triangle plates too!>
+
+    \;
+
+    \PLarge pre-strains in very thin layers tend to cause cylindrical shapes
+    whereas smaller pre-strains in thicker layers lead to spherical caps,
+    [26, 32, 14, 15, 22, 13]. To explain this observation one argues that
+    locally the energy is best released if a spherical shape is assumed. If,
+    however, the aspect ratio is very small, i.e., the lateral dimensions are
+    very large compared to the thickness, then this leads to geometric
+    incompatibilities: non-zero Gauÿ curvature introduces a change of the
+    metric which by far has too high elastic energy. In contrast, cylindrical
+    shapes do not lead to such incompatibilities.\Q
+
+    \;
+
+    \PSince \<gamma\> \<gtr\> \<alpha\> \<minus\> 2, the in-plane components
+    are indeed much smaller than the out-of-plane component. In his sense,
+    the shape is to leading order described by v only\Q
   </hidden>|<\hidden>
     \;
 
@@ -244,7 +264,8 @@
           <below|linf|h\<rightarrow\>0> \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h>|)>\<geqslant\>\<cal-I\><rsub|<around*|(|\<cdot\>|)>><around*|(|w|)><rsup|>.
         </equation*>
       </shown>|<\hidden*>
-        <item>Note we can approximate with <math|R<rsup|h>> s.t.
+        <item>Note we have maps <math|R<rsup|h>:\<omega\>\<rightarrow\>SO<around*|(|3|)>>
+        s.t.
 
         <\equation*>
           <around*|\<\|\|\>|\<nabla\><rsub|h>
@@ -351,14 +372,14 @@
         <with|color|dark green|corrector terms> <todo|ok?>
 
         <\eqnarray*>
-          <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-<with|color|orange|\<alpha\><around*|(|x<rprime|'>|)>>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h<rsup|\<alpha\>-1>*<around*|(|<with|color|orange|g<around*|(|x<rprime|'>|)>>,0|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+h<rsup|\<alpha\>>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>><with|color|dark
+          <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-<with|color|orange|a<around*|(|x<rprime|'>|)>>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h<rsup|\<alpha\>-1>*<around*|(|<with|color|orange|g<around*|(|x<rprime|'>|)>>,0|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+h<rsup|\<alpha\>>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>><with|color|dark
           green|d<around*|(|x<rprime|'>,\<xi\>|)>>*\<mathd\>\<xi\>+<with|color|dark
           green|D<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>.>>>>
         </eqnarray*>
       </shown>|<\hidden*>
         <item><strong|Representation theorem> provides optimal tensor in
         <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> as <math|A=<grs>
-        g+\<alpha\>*\<nabla\><rsup|2>v>.
+        g+a*\<nabla\><rsup|2>v>.
       </hidden*>|<\hidden*>
         <item>Exploit <strong|frame invariance> with rotations
 
@@ -372,78 +393,85 @@
           W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+h<rsup|\<alpha\>-1>*B<rsup|h>|)>|)><above|=|<around*|(|\<ldots\>|)>>W<rsub|0><around|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*<around*|(|A<rsup|h>+B<rsup|h>|)>+o<around*|(|h<rsup|\<alpha\>-1>|)>|)>,
         </equation*>
 
-        where <math|A<rsup|h>\<rightarrow\><around*|(|\<alpha\>-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>>.
+        where <math|A<rsup|h>\<rightarrow\><around*|(|a-x<rsub|3>|)>*<wide|\<nabla\>|^><rsup|2>v+<wide|\<nabla\>|^>g+d\<otimes\>e<rsub|3>>.
       </hidden*>|<\hidden*>
         <item>Choose <math|d> using the map <math|\<cal-L\>> attaining the
-        minimum in <math|Q<rsub|2>>, substitute
-        <math|\<alpha\><rsub|k>,g<rsub|k>> for <math|\<alpha\>,g>.
+        minimum in <math|Q<rsub|2>>, substitute <math|a<rsub|k>,g<rsub|k>>
+        for <math|a,g>.
       </hidden*>|<\hidden*>
-        <item>Show <math|\<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h><rsub|k>|)>\<rightarrow\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>>.
+        <\equation*>
+          \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y<rsup|h><rsub|k>|)>\<rightarrow\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<star\>><rsub|2><around*|(|-\<nabla\><rsup|2>v|)>*\<mathd\>x<rprime|'>+o<around*|(|1|)><rsub|k\<rightarrow\>\<infty\>>.
+        </equation*>
       </hidden*>>
     </itemize>
   </hidden>|<\hidden>
     <tit|A representation theorem|A hierarchy of plate models|>
 
-    <\render-theorem|Theorem 2.22>
-      Let <math|v\<in\>\<cal-V\><rsub|0>> and
-      <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-      such that <math|A\<equiv\>0> in a neighbourhood of
-      <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist maps
-      <math|a,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
-      such that <math|a=g<rsub|i>=0> on <math|<around*|{|\<nabla\><rsup|2>v=0|}>>
-      and
+    <unroll|<\shown>
+      <\render-theorem|Theorem 2.22>
+        Let <math|v\<in\>\<cal-V\><rsub|0>> and
+        <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
+        such that <math|A\<equiv\>0> in a neighbourhood of
+        <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist maps
+        <math|a,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
+        such that <math|a=g<rsub|i>=0> on
+        <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
 
-      <\equation*>
-        A=<grs> g+a*\<nabla\><rsup|2>v.
-      </equation*>
-    </render-theorem>
+        <\equation*>
+          A=<grs> g+a*\<nabla\><rsup|2>v.
+        </equation*>
+      </render-theorem>
+    </shown>|<\hidden*>
+      <\proof>
+        <dueto|sketch>Reduce to [Sch07b, Lemma 3.3]
 
-    <\proof>
-      <dueto|sketch>Reduce to [Sch07b, Lemma 3.3]
-
-      <todo|Would need to check the lemma and redo the whole proof to provide
-      intuition>.
-    </proof>
+        <todo|Would need to check the lemma and redo the whole proof to
+        provide intuition>.
+      </proof>
+    </hidden*>>
 
     \;
   </hidden>|<\hidden>
     <tit|The interpolating regime|A hierarchy of plate models|>
 
-    <\render-theorem|Theorem 2.7>
-      Assume <math|\<omega\>> is convex. The following two
-      <math|\<Gamma\>>-limits hold:
+    <unroll|<\shown>
+      <\render-theorem|Theorem 2.7>
+        Assume <math|\<omega\>> is convex. The following two
+        <math|\<Gamma\>>-limits hold:
 
-      <\equation*>
-        \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
-        <above|<below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>|\<Gamma\>>
-        \<cal-I\><rsub|l\<nospace\>K\<nospace\>i>,<application-space|1em><text|and><application-space|1em>\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
-        <above|<below|\<longrightarrow\>|\<theta\>\<downarrow\>0>|\<Gamma\>>
-        \<cal-I\><rsub|l\<nospace\>v\<nospace\>K>.
-      </equation*>
-    </render-theorem>
+        <\equation*>
+          \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
+          <above|<below|\<longrightarrow\>|\<theta\>\<uparrow\>\<infty\>>|\<Gamma\>>
+          \<cal-I\><rsub|l\<nospace\>K\<nospace\>i>,<application-space|1em><text|and><application-space|1em>\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
+          <above|<below|\<longrightarrow\>|\<theta\>\<downarrow\>0>|\<Gamma\>>
+          \<cal-I\><rsub|l\<nospace\>v\<nospace\>K>.
+        </equation*>
+      </render-theorem>
+    </shown>|<\hidden*>
+      <\render-theorem|Theorem 2.14>
+        Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
+        be a sequence in <math|X<rsub|w>> with finite energy
 
-    <\render-theorem|Theorem 2.14>
-      Let <math|<around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<gtr\>0>>
-      be a sequence in <math|X<rsub|w>> with finite energy
+        <\equation*>
+          <below|sup|\<theta\>\<gtr\>0> \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
+        </equation*>
 
-      <\equation*>
-        <below|sup|\<theta\>\<gtr\>0> \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>\<leqslant\>C.
-      </equation*>
+        Then:
 
-      Then:
+        <\enumerate>
+          <item>The sequence <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
+          is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>>
+          and the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
+          Additionally <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
+          is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
 
-      <\enumerate>
-        <item>The sequence <math|<around*|(|v<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
-        is weakly precompact in <math|W<rsup|2,2><around*|(|\<omega\>|)>> and
-        the weak limit is in <math|X<rsub|v>\<cap\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>.
-        Additionally <math|<around*|(|u<rsub|\<theta\>>|)><rsub|\<theta\>\<uparrow\>\<infty\>>>
-        is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>.
-
-        <item>The sequence <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<downarrow\>0>>
-        is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
-        and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>.
-      </enumerate>
-    </render-theorem>
+          <item>The sequence <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<downarrow\>0>>
+          is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
+          and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>
+          <todo|define space?>.
+        </enumerate>
+      </render-theorem>
+    </hidden*>>
   </hidden>|<\hidden>
     \;
 
@@ -529,8 +557,8 @@
         up to the addition of an affine transformation.
       </render-theorem>
     </shown>|<\hidden*>
-      <strong|Idea: >(Absorb the misfit) There are explicitly computable
-      constants <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
+      <strong|Idea: >(Absorb the misfit) Compute constants
+      <math|E<rsub|0>,F<rsub|0>\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>>
       and <math|c<rsub|0>\<in\>\<bbb-R\>> depending on <math|B> and
       <math|Q<rsub|2>>, such that
 
@@ -538,11 +566,10 @@
         <wide|Q|\<wide-bar\>><rsub|2><around*|(|E-E<rsub|0>,F-F<rsub|0>|)>=<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|t,E+t*F|)>+c<rsub|0>.
       </equation*>
     </hidden*>|<\hidden*>
-      Let <math|u,u<rsub|0>\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
-      and <math|v,v<rsub|0>\<in\>W<rsup|2,2><around*|(|\<omega\>|)>> choosing
-      <math|u<rsub|0>,v<rsub|0>> such that
+      Pick <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
       <math|<value|grs>u<rsub|0>=-E<rsub|0>> and
-      <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>>. Taking infima:
+      <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>>. For any
+      <math|<around*|(|u,v|)>>: <todo|what's the point?>
 
       <\equation*>
         <wide|c|~><rsub|0>\<leqslant\>inf
@@ -553,44 +580,54 @@
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
 
-    <\render-theorem|Theorem 3.10>
-      There exist <math|<around*|(|u<rsub|0>,v<rsub|0>|)>\<in\>X> and a
-      unique <math|\<phi\>:<around*|[|0,\<varepsilon\>|)>\<rightarrow\>X>
-      with <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>>,
-      such that every <math|\<phi\><around*|(|\<theta\>|)>\<in\>X> is a
-      critical point for <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
-      and viceversa.
-    </render-theorem>
-
-    <\render-theorem|Theorem 3.12>
-      There exists <math|\<theta\><rsub|c>\<gtr\>0> such that for every
-      <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> every critical
-      point of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> is the
-      global minimiser.
-    </render-theorem>
-
-    <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|0.840896cm|<tuple|0.474776gw|0.577713gh>>|gr-geometry|<tuple|geometry|0.962815par|0.257028par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|magnify|0.840896415|<graphics||<with|opacity|30%|fill-color|pastel
-    yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>
-
-    \;
-  </hidden>|<\hidden>
-    <tit|Goal|Numerical experiments|>
-
     \;
 
     \;
 
     <\render-theorem|Conjecture>
+      \;
+
       There exists a critical value <math|\<theta\><rsub|c>\<gtr\>0> such
       that minimisers of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
       are (roughly)
 
-      <\itemize-dot>
-        <item>paraboloids for <math|\<theta\>\<less\>\<theta\><rsub|c>>,
+      <\with|par-left|2tab>
+        <\itemize-dot>
+          <item>paraboloids for <math|\<theta\>\<less\>\<theta\><rsub|c>>,
 
-        <item>cylinders for <math|\<theta\>\<gtr\>\<theta\><rsub|c>>.
-      </itemize-dot>
+          <item>cylinders for <math|\<theta\>\<gtr\>\<theta\><rsub|c>>.
+        </itemize-dot>
+      </with>
     </render-theorem>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
+
+    <unroll|<\shown>
+      <\render-theorem|Theorem 3.10>
+        There exist <math|<around*|(|u<rsub|0>,v<rsub|0>|)>\<in\>X> and a
+        unique <math|\<phi\>:<around*|[|0,\<varepsilon\>|)>\<rightarrow\>X>
+        with <math|\<phi\><around*|(|0|)>=<around*|(|u<rsub|0>,v<rsub|0>|)>>,
+        such that every <math|\<phi\><around*|(|\<theta\>|)>\<in\>X> is a
+        critical point for <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+        and viceversa.
+      </render-theorem>
+
+      \;
+    </shown>|<\hidden*>
+      <\render-theorem|Theorem 3.12>
+        There exists <math|\<theta\><rsub|c>\<gtr\>0> such that for every
+        <math|\<theta\>\<in\><around*|(|0,\<theta\><rsub|c>|)>> every
+        critical point of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
+        is the global minimiser.
+      </render-theorem>
+
+      \;
+    </hidden*>|<\hidden*>
+      <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|0.840896cm|<tuple|0.474776gw|0.577713gh>>|gr-geometry|<tuple|geometry|0.962815par|0.257028par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|magnify|0.840896415|<graphics||<with|opacity|30%|fill-color|pastel
+      yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>
+    </hidden*>>
 
     \;
   </hidden>|<\hidden>
@@ -616,8 +653,8 @@
       <strong|Goal:> investigate minimisers of
 
       <\equation*>
-        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>
-        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>*\<mathd\>x.
+        \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>
+        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-B|)>.
       </equation*>
 
       \;
@@ -627,7 +664,7 @@
       <strong|Problem:> Find minimisers of
 
       <\equation*>
-        J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>*\<mathd\>x,
+        J<rsup|\<theta\>><around*|(|u,z|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<grs>u+<tfrac|1|2>*z\<otimes\>z|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z-B|)>,
       </equation*>
 
       with <math|B\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,u,z\<in\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>>
@@ -649,8 +686,8 @@
     Compute minimisers of the discrete energy
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>*\<mathd\>x+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
-      z<rsub|\<varepsilon\>>|\|><rsup|2>*\<mathd\>x,>>>>
+      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+      z<rsub|\<varepsilon\>>|\|><rsup|2>,>>>>
     </eqnarray*>
 
     for <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>><rsup|2>>,
