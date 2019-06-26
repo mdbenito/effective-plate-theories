@@ -1,11 +1,11 @@
 <TeXmacs|1.99.9>
 
-<style|<tuple|generic|beamer-footer|old-spacing|extra-math>>
+<style|<tuple|generic|beamer-footer|old-spacing|extra-math|boring-white>>
 
 <\body>
   <screens|<\shown>
     <\cover>
-      \;
+      \ 
 
       \;
 
@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universität Augsburg>
+    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -44,15 +44,27 @@
 
     \;
 
+    <\large>
+      <unroll-phantoms|<\shown>
+        <htab|5mm>multi-layered or pre-strained plates<htab|5mm>
+      </shown>|<\hidden*>
+        <htab|5mm>effective, 2D theories<htab|5mm>
+      </hidden*>|<\hidden*>
+        <htab|5mm>multiple scalings<htab|5mm>
+      </hidden*>|<\hidden*>
+        <htab|5mm>minimisers<htab|5mm>
+      </hidden*>>
+    </large>
+
     <\center>
       <\large>
-        Effective, 2d theories\ 
+        \;
 
-        for multi-layered or pre-strained plates
+        \ 
 
-        at multiple scalings
+        \;
 
-        and their minimisers
+        \;
       </large>
     </center>
   </hidden>|<\hidden>
@@ -101,7 +113,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauÿ curvature introduces a change of the
+    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
@@ -236,7 +248,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -245,13 +257,81 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kármán>
+      Kï¿½rmï¿½n>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
         v|)>*\<mathd\>x<rprime|'>.
       </equation*>
     </hidden*>>
+  </hidden>|<\hidden>
+    <tit|Theorem 2.6: A hierarchy of models|A hierarchy of plate models|>
+
+    <\wide-tabular>
+      <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|5|5|cell-lsep|0px>|<cwith|1|-1|5|5|cell-rsep|0px>|<cwith|1|-1|5|5|cell-bsep|0px>|<cwith|1|-1|5|5|cell-tsep|0px>|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|3|3|cell-lsep|0.7em>|<cwith|1|-1|3|3|cell-rsep|0.7em>|<cwith|1|-1|3|3|cell-bsep|0.7em>|<cwith|1|-1|3|3|cell-tsep|0.7em>|<table|<row|<\cell>
+        <math|\<alpha\>\<in\><around*|(|2,3|)>>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>
+      </cell>|<\cell>
+        <with|gr-mode|point|gr-frame|<tuple|scale|1cm|<tuple|0.5gw|0.5gh>>|gr-geometry|<tuple|geometry|0.3par|0.15par|center>|||<graphics|>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <phantom|<draw-over||<with|gr-mode|<tuple|edit|math-at>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<uparrow\>\<infty\>>|<point|0.1|-0.1>>>>|2cm>>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>=3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
+      </cell>|<\cell>
+        <phantom|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.3par|||>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <phantom|<draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-begin|\<less\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<downarrow\>0>|<point|0.1|-0.1>>>>|2cm>>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>\<gtr\>3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>
+      </cell>|<\cell>
+        <with|gr-mode|point|gr-frame|<tuple|scale|1cm|<tuple|0.5gw|0.5gh>>|gr-geometry|<tuple|geometry|0.3par|0.15par|center>|||<graphics|>>
+      </cell>|<\cell>
+        \;
+      </cell>>>>
+    </wide-tabular>
+
+    \;
   </hidden>|<\hidden>
     <tit|Lower bounds, sketch|A hierarchy of plate models|>
 
@@ -409,12 +489,9 @@
 
     <unroll|<\shown>
       <\render-theorem|Theorem 2.22>
-        Let <math|v\<in\>\<cal-V\><rsub|0>> and
-        <math|A\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2\<times\>2><rsub|sym>|)>>
-        such that <math|A\<equiv\>0> in a neighbourhood of
-        <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist maps
-        <math|a,g<rsub|1>,g<rsub|2>\<in\>C<rsup|\<infty\>><around*|(|<wide|\<omega\>|\<wide-bar\>>|)>>
-        such that <math|a=g<rsub|i>=0> on
+        Assume <math|A\<equiv\>0> in a neighbourhood of
+        <math|<around*|{|\<nabla\><rsup|2>v=0|}>>. There exist smooth maps
+        <math|a,g<rsub|1>,g<rsub|2>> such that <math|a=g<rsub|i>=0> on
         <math|<around*|{|\<nabla\><rsup|2>v=0|}>> and
 
         <\equation*>
@@ -431,6 +508,72 @@
     </hidden*>>
 
     \;
+  </hidden>|<\hidden>
+    <tit|The interpolating regime|A hierarchy of plate models|>
+
+    <\wide-tabular>
+      <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|5|5|cell-lsep|0px>|<cwith|1|-1|5|5|cell-rsep|0px>|<cwith|1|-1|5|5|cell-bsep|0px>|<cwith|1|-1|5|5|cell-tsep|0px>|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|3|3|cell-lsep|0.7em>|<cwith|1|-1|3|3|cell-rsep|0.7em>|<cwith|1|-1|3|3|cell-bsep|0.7em>|<cwith|1|-1|3|3|cell-tsep|0.7em>|<table|<row|<\cell>
+        <math|\<alpha\>\<in\><around*|(|2,3|)>>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>
+      </cell>|<\cell>
+        <with|gr-mode|point|gr-frame|<tuple|scale|1cm|<tuple|0.5gw|0.5gh>>|gr-geometry|<tuple|geometry|0.3par|0.15par|center>|||<graphics|>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \ <overlays-compressed|1|2|<overlay-other|1|<draw-over||<with|gr-mode|<tuple|edit|math-at>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<uparrow\>\<infty\>>|<point|0.1|-0.1>>>>|2cm>|>>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>=3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
+      </cell>|<\cell>
+        <phantom|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.3par|||>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \ <overlays-compressed|1|2|<overlay-other|1|<draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-begin|\<less\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<downarrow\>0>|<point|0.1|-0.1>>>>|2cm>|>>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>\<gtr\>3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>
+      </cell>|<\cell>
+        <with|gr-mode|point|gr-frame|<tuple|scale|1cm|<tuple|0.5gw|0.5gh>>|gr-geometry|<tuple|geometry|0.3par|0.15par|center>|||<graphics|>>
+      </cell>|<\cell>
+        \;
+      </cell>>>>
+    </wide-tabular>
   </hidden>|<\hidden>
     <tit|The interpolating regime|A hierarchy of plate models|>
 
@@ -580,6 +723,72 @@
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
 
+    <\wide-tabular>
+      <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|5|5|cell-lsep|0px>|<cwith|1|-1|5|5|cell-rsep|0px>|<cwith|1|-1|5|5|cell-bsep|0px>|<cwith|1|-1|5|5|cell-tsep|0px>|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|3|3|cell-lsep|0.7em>|<cwith|1|-1|3|3|cell-rsep|0.7em>|<cwith|1|-1|3|3|cell-bsep|0.7em>|<cwith|1|-1|3|3|cell-tsep|0.7em>|<table|<row|<\cell>
+        <math|\<alpha\>\<in\><around*|(|2,3|)>>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>
+      </cell>|<\cell>
+        <with-opacity|60%|<image|img/cylinder.png|0.2par|||>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|edit|math-at>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<uparrow\>\<infty\>>|<point|0.1|-0.1>>>>|2cm>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>=3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
+      </cell>|<\cell>
+        \ <overlays-compressed|1|2|<overlay-this|1|<phantom|<with-opacity|60%|<image|img/bogus.png|0.21par|||>>>|><overlay-other|1|<with-opacity|60%|<image|img/bogus.png|0.21par|||>>|>>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|<graphics|<with|arrow-begin|\<less\>|<arrow-with-text|<point|0.0|-0.8>|<point|0.0|0.8>|<math-at|\<Gamma\>>>>|<math-at|<very-small|\<theta\>\<downarrow\>0>|<point|0.1|-0.1>>>>|2cm>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        <math|\<alpha\>\<gtr\>3>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|\<alpha\>><rsup|h>>
+      </cell>|<\cell>
+        <draw-over||<with|gr-mode|<tuple|group-edit|move>|gr-geometry|<tuple|geometry|4cm|4cm|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-text-at-valign|top|<graphics|<with|arrow-end|\<gtr\>|<arrow-with-text|<point|-1.0|0.0>|<point|1.0|0.0>|<math-at|\<Gamma\>>>>|<with|text-at-valign|top|text-at-halign|center|<math-at|<very-small|h\<downarrow\>0>|<point|-0.022539244742858|-0.192700602122506>>>>>|2cm>
+      </cell>|<\cell>
+        <math|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K>>
+      </cell>|<\cell>
+        <image|img/rectangle-zero-6644b7b-side-01.eps|0.3par|||>
+      </cell>|<\cell>
+        \;
+      </cell>>>>
+    </wide-tabular>
+  </hidden>|<\hidden>
+    <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
+
     \;
 
     \;
@@ -642,7 +851,7 @@
     \;
 
     <\cover-title>
-      Discretisation
+      Numerics
     </cover-title>
 
     \;
@@ -714,6 +923,8 @@
         as <math|\<varepsilon\>\<rightarrow\>0> wrt. weak convergence in
         <math|W<rsup|1,2>>.
       </render-theorem>
+
+      \;
     </shown>|<\hidden*>
       <\render-theorem|Theorem 4.9>
         Let <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)><rsub|\<varepsilon\>\<gtr\>0>>
@@ -752,7 +963,7 @@
 
     \;
   </hidden>|<\hidden>
-    <tit|Conjecture|Numerical experiments|>
+    <tit|<samp|>Recall: conjecture|Numerical experiments|>
 
     \;
 
@@ -782,10 +993,32 @@
 
     \;
 
+    \;
+
+    <todo|Image of the mesh, basic info>
+
+    \;
+  </hidden>|<\hidden>
+    <tit|A flat disk|Numerical experiments|>
+
+    \;
+
+    \;
+
     <\wide-tabular>
       <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
       principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.5par|||>>|<cell|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.5par|||>>>>>
     </wide-tabular>
+  </hidden>|<\hidden>
+    <tit|A pringle|Numerical experiments|>
+
+    \;
+
+    \;
+
+    \;
+
+    <todo|Image of the mesh, basic info>
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
 
@@ -809,7 +1042,7 @@
     \;
 
     <\cover-title>
-      <text-dots>
+      .
     </cover-title>
   </hidden>|<\hidden>
     <tit|Wake up!|Second section|Just a reminder>
