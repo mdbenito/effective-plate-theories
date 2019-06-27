@@ -1002,16 +1002,42 @@
 
     \;
   </hidden>|<\hidden>
-    <tit|A flat disk|Numerical experiments|>
-
-    \;
-
-    \;
+    <tit|A flat reference state|Numerical experiments|>
 
     <\wide-tabular>
       <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
-      principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.5par|||>>|<cell|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.5par|||>>>>>
+      principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.4par|||>>|<cell|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.4par|||>>>>>
     </wide-tabular>
+
+    <\overlays|1|2>
+      <\overlay-other|1>
+        <\center>
+          <\wide-tabular>
+            <tformat|<cwith|1|-1|1|-1|cell-valign|t>|<twith|table-halign|l>|<twith|table-width|1par>|<cwith|1|1|1|1|cell-width|0.2par>|<cwith|1|1|1|1|cell-hmode|exact>|<cwith|1|1|4|4|cell-width|0.2par>|<cwith|1|1|4|4|cell-hmode|exact>|<table|<row|<\cell>
+              \;
+            </cell>|<\cell>
+              <image|img/egunov2015-fig7.jpg|0.3par|||>
+            </cell>|<\cell>
+              \;
+
+              <\tiny>
+                Maximum and minimum curvatures of two square bilayer films
+                with layers in each of approximately equal thickness.
+
+                Open triangles: <math|h = 0.8 mm>
+
+                Filled triangles: <math|h= 1.3 mm>
+
+                <htab|5mm>(<with|font-series|medium|<tiny|<hlink|Egunov et
+                al. 2015|https://doi.org/<next-line>10.1039/C5SM01139F>>>)
+              </tiny>
+            </cell>|<\cell>
+              \;
+            </cell>>>>
+          </wide-tabular>
+        </center>
+      </overlay-other|>
+    </overlays>
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
 
