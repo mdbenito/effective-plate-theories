@@ -6051,8 +6051,8 @@
     <math|\<varepsilon\>\<rightarrow\>0>, there is not much one can do to
     prove that our method actually approximates the true global minimisers of
     <math|\<cal-I\><rsub|vK><rsup|\<theta\>>>. Unless
-    <math|\<theta\>\<ll\>1>, in which case we know local minimisers to be
-    global (cf. Theorem <reference|thm:loc-min-are-glob>).<\footnote>
+    <math|\<theta\>\<ll\>1>, in which case we know all critical points to be
+    global minimisers (cf. Theorem <reference|thm:loc-min-are-glob>).<\footnote>
       One possibility to test the convergence of a sequence
       <math|<around*|(|w<rsup|\<star\>><rsub|\<varepsilon\>>|)>> of
       <em|local> minimisers to a <em|local> minimiser of
