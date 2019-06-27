@@ -34,7 +34,52 @@
 
     \;
   </shown>|<\hidden>
-    <tit|Goal|Introduction|>
+    <tit|(Some) motivation|Introduction|>
+
+    <\itemize>
+      <unroll|<\shown>
+        <center|Fabrication of <with|font-series|bold|3D micro- and
+        nano-structures>>
+      </shown>|<\hidden*>
+        <item>Exploit mismatching energy wells
+
+        <\wide-tabular>
+          <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|t>|<table|<row|<\cell>
+            <\overlays-phantoms|1|2>
+              <\overlay-other|1>
+                <image|img/egunov2015-fig1-c.jpg||100pt||>
+
+                Bilayers
+              </overlay-other|>
+            </overlays-phantoms>
+          </cell>|<\cell>
+            <overlays-phantoms|1|2|<\overlay-other|1>
+              <image|img/egunov2015-fig1-e.jpg||100pt||>
+
+              Large pre-strains
+            </overlay-other|>>
+          </cell>|<\cell>
+            <overlays-phantoms|1|2|<\overlay-other|1>
+              <image|img/egunov2015-fig1-d.jpg||101pt||>
+
+              Thick samples
+
+              <htab|5mm><overlay-other|1|<with|font-series|medium|<tiny|<hlink|Egunov
+              et al. 2015|https://doi.org/<next-line>10.1039/C5SM01139F>>>|>
+            </overlay-other|>>
+          </cell>>>>
+        </wide-tabular>
+      </hidden*>|<\hidden*>
+        <item>Rolled structures for <strong|intracellular microinjections>,
+        <strong|nanoreactors>, on-chip <strong|capture and detection of
+        micro-organisms>, <text-dots>
+      </hidden*>|<\hidden*>
+        <item>Temperature driven <strong|release of microparticles and
+        cells>, <strong|microfluidics devices>, <text-dots>
+      </hidden*>>
+    </itemize>
+  </hidden>|<\hidden>
+    <tit|Goals|Introduction|>
 
     \;
 
@@ -67,34 +112,6 @@
         \;
       </large>
     </center>
-  </hidden>|<\hidden>
-    <tit|(Some) motivation|Introduction|>
-
-    <\itemize>
-      <unroll|<\shown>
-        <center|Fabrication of <with|font-series|bold|3D micro- and
-        nano-architectures>>
-      </shown>|<\hidden*>
-        <item>Characteristic minimisers of bilayers
-
-        <\render-big-figure||<tiny|Spherical caps for thick samples.
-        Cylindrical shapes for large pre-strains.
-        <with|font-series|medium|Source: <hlink|Egunov et al.
-        2015|https://doi.org/<next-line>10.1039/C5SM01139F>>>|<image|img/egunov2015-fig1-d-e.jpg||100pt||><space|6em><image|img/egunov2015-fig1-c.jpg||100pt||>>
-          \;
-        </render-big-figure>
-      </hidden*>|<\hidden*>
-        <item>Rolled structures for <strong|intracellular microinjections>,
-        <strong|nanoreactors>, on-chip <strong|capture and detection of
-        micro-organisms>, <text-dots>
-      </hidden*>|<\hidden*>
-        <item>Temperature driven controlled <strong|release of microparticles
-        and cells>, engineering of <strong|microfluidics devices>,
-        <text-dots>
-      </hidden*>>
-    </itemize>
-
-    \;
   </hidden>|<\hidden>
     \;
 
@@ -1083,19 +1100,3 @@
     <associate|visited-color|#55557f>
   </collection>
 </initial>
-
-<\references>
-  <\collection>
-    <associate|auto-1|<tuple|<with|mode|<quote|math>|\<bullet\>>|?|defence.tm>>
-  </collection>
-</references>
-
-<\auxiliary>
-  <\collection>
-    <\associate|>
-      <\tuple|normal>
-        \;
-      </tuple|<pageref|auto-1>>
-    </associate>
-  </collection>
-</auxiliary>
