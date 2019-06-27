@@ -750,7 +750,7 @@
       </cell>|<\cell>
         <math|\<cal-I\><rsub|l\<nospace\>K\<nospace\>i>>
       </cell>|<\cell>
-        <with-opacity|60%|<image|img/cylinder.png|0.2par|||>>
+        <image|img/rectangle-cylinder-fake.eps|0.3par|||>
       </cell>|<\cell>
         \;
       </cell>>|<row|<\cell>
@@ -774,7 +774,7 @@
       </cell>|<\cell>
         <math|\<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>>
       </cell>|<\cell>
-        \ <overlays-compressed|1|2|<overlay-this|1|<phantom|<with-opacity|60%|<image|img/bogus.png|0.21par|||>>>|><overlay-other|1|<with-opacity|60%|<image|img/bogus.png|0.21par|||>>|>>
+        \ <overlays-compressed|1|2|<overlay-this|1|<phantom|<with-opacity|60%|<image|img/bogus.png|0.21par|||>>>|><overlay-other|1|<with-opacity|70%|<image|img/bogus.png|0.21par|||>>|>>
       </cell>|<\cell>
         \;
       </cell>>|<row|<\cell>
@@ -1072,10 +1072,10 @@
     \;
 
     <\cover-title>
-      .
+      Questions?
     </cover-title>
   </hidden>|<\hidden>
-    <tit|Wake up!|Second section|Just a reminder>
+    <tit|Cheat sheet|Just in case|>
 
     \;
   </hidden>>
