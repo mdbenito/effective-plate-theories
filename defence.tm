@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
+    </cover|July 2nd, 2019|Universität Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -113,7 +113,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
+    incompatibilities: non-zero Gauÿ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
@@ -248,7 +248,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -257,7 +257,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kï¿½rmï¿½n>
+      Kármán>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -907,7 +907,20 @@
       for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
     </equation*>
 
-    \;
+    <\itemize>
+      <unroll|<\shown>
+        <item>Discrete gradient flow: <math|w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>>
+        with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+        s.t.
+
+        <\equation*>
+          <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)>=-D\<nospace\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
+          for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>
+        </equation*>
+      </shown>|<\hidden*>
+        <item>Projected gradient descent.\ 
+      </hidden*>>
+    </itemize>
   </hidden>|<\hidden>
     <tit|<samp|><math|\<Gamma\>>-convergence|Numerical experiments|>
 
@@ -1061,6 +1074,7 @@
     <associate|info-flag|short>
     <associate|locus-color|#55557f>
     <associate|math-color|#55557f>
+    <associate|ornament-shape|rounded>
     <associate|preamble|false>
     <associate|strong-color|black>
     <associate|tit-border-height|0.001pag>
@@ -1072,7 +1086,7 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|<with|mode|<quote|math>|\<bullet\>>|?>>
+    <associate|auto-1|<tuple|<with|mode|<quote|math>|\<bullet\>>|?|defence.tm>>
   </collection>
 </references>
 
