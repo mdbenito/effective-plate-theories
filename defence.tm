@@ -115,33 +115,6 @@
   </hidden>|<\hidden>
     \;
 
-    \PThe spontaneous curvature of solid films gives rise to nontrivial
-    effects such as the transition from spherical to elliptical deformation
-    modes, which are characterized by the bifurcation of the spontaneous
-    curvature when the internal bending moment <with|font-series|bold|or film
-    plate size> reaches a critical value\Q <todo|check in numerics>
-    <todo|Check triangle plates too!>
-
-    \;
-
-    \PLarge pre-strains in very thin layers tend to cause cylindrical shapes
-    whereas smaller pre-strains in thicker layers lead to spherical caps,
-    [26, 32, 14, 15, 22, 13]. To explain this observation one argues that
-    locally the energy is best released if a spherical shape is assumed. If,
-    however, the aspect ratio is very small, i.e., the lateral dimensions are
-    very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauÿ curvature introduces a change of the
-    metric which by far has too high elastic energy. In contrast, cylindrical
-    shapes do not lead to such incompatibilities.\Q
-
-    \;
-
-    \PSince \<gamma\> \<gtr\> \<alpha\> \<minus\> 2, the in-plane components
-    are indeed much smaller than the out-of-plane component. In his sense,
-    the shape is to leading order described by v only\Q
-  </hidden>|<\hidden>
-    \;
-
     \;
 
     \;
@@ -160,7 +133,7 @@
 
     <\itemize>
       <unroll|<\shown>
-        <item>Reference plate:
+        <item>Reference <em|plate>:
 
         <\equation*>
           \<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\>
@@ -1077,7 +1050,30 @@
   </hidden>|<\hidden>
     <tit|Cheat sheet|Just in case|>
 
+    \PThe spontaneous curvature of solid films gives rise to nontrivial
+    effects such as the transition from spherical to elliptical deformation
+    modes, which are characterized by the bifurcation of the spontaneous
+    curvature when the internal bending moment <with|font-series|bold|or film
+    plate size> reaches a critical value\Q <todo|check in numerics>
+    <todo|Check triangle plates too!>
+
     \;
+
+    \PLarge pre-strains in very thin layers tend to cause cylindrical shapes
+    whereas smaller pre-strains in thicker layers lead to spherical caps,
+    [26, 32, 14, 15, 22, 13]. To explain this observation one argues that
+    locally the energy is best released if a spherical shape is assumed. If,
+    however, the aspect ratio is very small, i.e., the lateral dimensions are
+    very large compared to the thickness, then this leads to geometric
+    incompatibilities: non-zero Gauÿ curvature introduces a change of the
+    metric which by far has too high elastic energy. In contrast, cylindrical
+    shapes do not lead to such incompatibilities.\Q
+
+    \;
+
+    \PSince \<gamma\> \<gtr\> \<alpha\> \<minus\> 2, the in-plane components
+    are indeed much smaller than the out-of-plane component. In his sense,
+    the shape is to leading order described by v only\Q
   </hidden>>
 </body>
 
