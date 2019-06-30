@@ -1,4 +1,4 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.10>
 
 <style|<tuple|generic|beamer-footer|old-spacing|extra-math|boring-white>>
 
@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universität Augsburg>
+    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -64,8 +64,8 @@
 
               Thick samples
 
-              <htab|5mm><overlay-other|1|<with|font-series|medium|<tiny|<hlink|Egunov
-              et al. 2015|https://doi.org/<next-line>10.1039/C5SM01139F>>>|>
+              <htab|5mm><overlay-other|1|<tiny|<hlink|Egunov et al.
+              2015|https://doi.org/10.1039/C5SM01139F>>|>
             </overlay-other|>>
           </cell>>>>
         </wide-tabular>
@@ -153,11 +153,12 @@
         <item>With <strong|energy density>
 
         <\equation*>
-          W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
+          W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*<with|color|red|B<rsup|h><around*|(|x<rsub|3>|)>>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
         </equation*>
 
         and <math|\<lambda\>=<frac|1|2>> if <math|\<alpha\>=3> or <math|0>
-        otherwise.
+        otherwise. <math|B<rsup|h>> models the
+        <with|font-series|bold|misfit>.
       </hidden*>|<\hidden*>
         <item>Take the <math|\<Gamma\>>-limit as <math|h\<rightarrow\>0>.
       </hidden*>|<\hidden*>
@@ -238,7 +239,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -247,7 +248,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kármán>
+      Kï¿½rmï¿½n>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -359,8 +360,7 @@
           <tformat|<table|<row|<cell|<below|linf|h\<downarrow\>0>
           <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*<value|chi*><rsup|h>*A<rsup|h>|)>>|<cell|\<geqslant\>>|<cell|<below|linf|h\<downarrow\>0>
           <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|3><around*|(|x<rsub|3>,<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|<value|chi*><rsup|h>*|>|>|orange|#55557f>>A<rsup|h>|)>+<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|o<around*|(|1|)>|>|>|light
-          grey|#55557f>>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|>|>|dark
-          red|#55557f>>|)>.>>>>
+          grey|#55557f>>>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<overlays-compressed|1|2|<alter-colors|<alternate-other|1|<alternate-other|1|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>|>|>|red|#55557f>>|)>.>>>>
         </eqnarray*>
       </hidden*>>
     </itemize>
@@ -369,13 +369,11 @@
 
     <\itemize>
       <unroll|<\shown>
-        <item>The limit strain <math|<with|color|dark
-        red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>> can be
-        identified for <math|\<alpha\>\<geqslant\>3>:
+        <item>The limit strain <math|<with|color|red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>>
+        can be identified for <math|\<alpha\>\<geqslant\>3>:
 
         <\equation*>
-          <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<with|color|dark
-          red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>|)>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<theta\><rsup|<frac*|1|2>>*<around*|(|<value|grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>=3,>>|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>u,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
+          <frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,<with|color|red|<wide|G|\<check\>>+<wide|<wide|B|~>|\<check\>>>|)>=<choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<theta\><rsup|<frac*|1|2>>*<around*|(|<value|grs>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>=3,>>|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<value|grs>u,-\<nabla\><rsup|2>v|)>>|<cell|<text|if>>|<cell|\<alpha\>\<gtr\>3.>>>>>
         </equation*>
       </shown>|<\hidden*>
         <item>If <math|\<alpha\>\<in\><around*|(|2,3|)>>, relax
@@ -439,7 +437,7 @@
         <item>Rec. sequence based on <math|\<alpha\>=2> +
         <with|color|orange|terms to attain min> in
         <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>> +
-        <with|color|dark green|corrector terms> <todo|ok?>
+        <with|color|dark green|corrector terms>
 
         <\eqnarray*>
           <tformat|<table|<row|<cell|y<rsup|h><around*|(|x<rprime|'>,x<rsub|3>|)>>|<cell|\<assign\>>|<cell|<wide|y|\<wide-bar\>><rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h*<around*|(|x<rsub|3>-<with|color|orange|a<around*|(|x<rprime|'>|)>>|)>*b<rsub|\<varepsilon\>><around*|(|x<rprime|'>|)>+h<rsup|\<alpha\>-1>*<around*|(|<with|color|orange|g<around*|(|x<rprime|'>|)>>,0|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+h<rsup|\<alpha\>>*<with|math-display|false|<big|int><rsub|0><rsup|x<rsub|3>>><with|color|dark
@@ -776,16 +774,12 @@
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
 
-    \;
-
-    \;
-
     <\render-theorem|Conjecture>
       \;
 
       There exists a critical value <math|\<theta\><rsub|c>\<gtr\>0> such
       that minimisers of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
-      are (roughly)
+      are (roughly):
 
       <\with|par-left|2tab>
         <\itemize-dot>
@@ -912,7 +906,8 @@
 
     <unroll|<\shown>
       <\render-theorem|Theorem 4.8>
-        Assume that <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|\<varepsilon\><rsup|-2>|)>>
+        Assume <math|\<mu\><rsub|\<varepsilon\>>\<rightarrow\>\<infty\>> but
+        <math|\<mu\><rsub|\<varepsilon\>>=o<around*|(|\<varepsilon\><rsup|-2>|)>>
         as <math|\<varepsilon\>\<rightarrow\>0>. Then
 
         <\equation*>
@@ -996,49 +991,27 @@
 
         No initial deformation
 
-        <math|B=x<rsub|3>*I>
+        <math|B\<equiv\>Id>
 
-        Investigate principal curvatures as
+        Investigate principal bending strains as
         <math|\<theta\>\<uparrow\>\<infty\>>
       </cell>>>>
     </wide-tabular>
   </hidden>|<\hidden>
     <tit|A flat reference state|Numerical experiments|>
 
+    \;
+
+    \;
+
+    \;
+
     <\wide-tabular>
       <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|-1|1|-1|cell-hyphen|n>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<table|<row|<cell|Mean
       principal strains>|<cell|Symmetry>>|<row|<cell|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.4par|||>>|<cell|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.4par|||>>>>>
     </wide-tabular>
 
-    <\overlays|1|2>
-      <\overlay-other|1>
-        <\center>
-          <\wide-tabular>
-            <tformat|<cwith|1|-1|1|-1|cell-valign|t>|<twith|table-halign|l>|<twith|table-width|1par>|<cwith|1|1|1|1|cell-width|0.2par>|<cwith|1|1|1|1|cell-hmode|exact>|<cwith|1|1|4|4|cell-width|0.2par>|<cwith|1|1|4|4|cell-hmode|exact>|<table|<row|<\cell>
-              \;
-            </cell>|<\cell>
-              <image|img/egunov2015-fig7.jpg|0.3par|||>
-            </cell>|<\cell>
-              \;
-
-              <\tiny>
-                Maximum and minimum curvatures of two square bilayer films
-                with layers in each of approximately equal thickness.
-
-                Open triangles: <math|h = 0.8 mm>
-
-                Filled triangles: <math|h= 1.3 mm>
-
-                <htab|5mm>(<with|font-series|medium|<tiny|<hlink|Egunov et
-                al. 2015|https://doi.org/<next-line>10.1039/C5SM01139F>>>)
-              </tiny>
-            </cell>|<\cell>
-              \;
-            </cell>>>>
-          </wide-tabular>
-        </center>
-      </overlay-other|>
-    </overlays>
+    \;
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
 
@@ -1051,10 +1024,15 @@
         Anisotropic initial deformation
 
         <math|B\<equiv\>Id>
+
+        Investigate principal bending strains as
+        <math|\<theta\>\<uparrow\>\<infty\>>
       </cell>>>>
     </wide-tabular>
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
+
+    \;
 
     \;
 
@@ -1096,7 +1074,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauÿ curvature introduces a change of the
+    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
