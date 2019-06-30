@@ -1,9 +1,9 @@
-<TeXmacs|1.99.9>
+<TeXmacs|1.99.10>
 
 <style|generic>
 
 <\body>
-  <appendix|Coda: Discretization of classical beam and plate
+  <chapter*|Coda: Discretization of classical beam and plate
   models><label|app:classical-models>
 
   After a very brief overview of the setting and notation for finite element
@@ -1085,7 +1085,7 @@
   beams. The deviation <math|\<gamma\>=\<theta\>-w<rsub|,x>> (<dfn|shear
   strain>) is penalized by the <dfn|shear rigidity> <math|\<alpha\>>.
 
-  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.550276par|0.40649par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
+  <big-figure|<with|gr-mode|<tuple|group-edit|move>|gr-frame|<tuple|scale|1.00011cm|<tuple|0.512164gw|133352tmpt>>|gr-geometry|<tuple|geometry|0.550276par|0.31316par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-line-width|0.5ln|gr-snap|<tuple>|gr-snap-distance|5px|<graphics||<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.230916931567843|1.60596120034801>|<point|-0.148544523091675|1.66862678369866>|<point|-0.0716667791258666|1.65538684153523>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|0.00972948200027172|-0.443145877184576>|<point|-0.160290681478337|0.406954940208467>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0148530081934062|-0.417772174625187>|<point|-0.253389126082989|1.78386755565662>>>|<with|magnify|1.70020163478609|line-width|1.5ln|<line|<point|-0.0644042840617977|-1.9653633395692>|<point|-0.0644042840617977|-0.945242358697551>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.460940414233255|1.86426099999522>|<point|0.0218782806715506|-0.500243159750351>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<arc|<point|-0.417624574091877|1.62792780546945>|<point|-0.258373813521362|1.78168865892043>|<point|-0.0606840123967198|1.787180042285>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|0.0748786221741004>|<point|1.63579735072429|0.584939112609927>|<point|5.03620062029646|1.43503993000297>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.11526252217616>|<point|5.03620062029646|-1.11526252217616>>>|<with|magnify|1.70020163478609|<arc|<point|-4.82496886146284|-0.605202031740334>|<point|1.63579735072429|-0.0951415413045082>|<point|5.03620062029646|0.754959276088535>>>|<with|magnify|1.70020163478609|dash-style|10|<arc|<point|-4.82496886146284|-0.265161704783117>|<point|1.63579735072429|0.244898785652709>|<point|5.03620062029646|1.09499960304575>>>|<with|magnify|1.70020163478609|line-width|0.5ln|<line|<point|-0.0644042840617977|-2.13538350304781>|<point|-0.0644042840617977|1.9451004204388>>>|<with|magnify|1.70020163478609|dash-style|10|<line|<point|-5.16500918842006|-1.45530284913338>|<point|5.03620062029646|-1.45530284913338>>>|<with|magnify|1.70020163478609|<line|<point|-5.16500918842006|-1.79534317609059>|<point|5.03620062029646|-1.79534317609059>>>|<math-at|w<rsub|,x>|<point|-0.9228453618972|2.20511019304381>>|<math-at|\<theta\>|<point|0.109082928586192|1.13926790256041>>|<with|line-width|0.5ln|<line|<point|-0.538448|2.07136>|<point|-0.228386947427598|1.8485081475235>>>|<with|line-width|0.5ln|<line|<point|0.0671396|1.36888>|<point|-0.131493009912614|1.57720512248154>>>>>|Deflection
   of a Timoshenko beam as depicted in <cite|quaglino_membrane_2012>. Shear
   strain is given as the difference between the midplane's rotation and its
   normal.>
@@ -1638,20 +1638,120 @@
 
     \ \ \ \ return up
   </python-code>
+
+  <\bibliography|bib|tm-alpha|thesis.bib>
+    <\bib-list|16>
+      <bibitem*|ABH+15><label|bib-alnaes_fenics_2015>Martin<nbsp>S.<nbsp>Alnaes,
+      Jan Blechta, Johan Hake, August Johansson, Benjamin Kehlet, Anders
+      Logg, Chris Richardson, Johannes Ring,
+      Marie<nbsp>E.<nbsp>Rognes<localize|, and >Garth<nbsp>N.<nbsp>Wells.
+      <newblock>The FEniCS Project Version 1.5.
+      <newblock><with|font-shape|italic|Archive of Numerical Software>,
+      3(100), 2015.<newblock>
+
+      <bibitem*|Bar15><label|bib-bartels_numerical_2015>Sören Bartels.
+      <newblock><with|font-shape|italic|Numerical Methods for Nonlinear
+      Partial Differential Equations>, <localize|volume><nbsp>47<localize| of
+      ><with|font-shape|italic|Springer Series in Computational Mathematics>.
+      <newblock>Springer International Publishing, Cham, 2015.<newblock>
+
+      <bibitem*|Bar16><label|bib-bartels_numerical_2016>Sören Bartels.
+      <newblock>Numerical solution of a Föppl-von Kármán model.
+      <newblock>2016.<newblock>
+
+      <bibitem*|BP90><label|bib-babuska_plate_1990>I.<nbsp>Babu²ka<localize|
+      and >J.<nbsp>Pitkäranta. <newblock>The plate paradox for hard and soft
+      simple support. <newblock><with|font-shape|italic|SIAM Journal on
+      Mathematical Analysis>, 21(3):551\U576, may 1990.<newblock>
+
+      <bibitem*|BS92><label|bib-babuska_locking_1992>Ivo Babu²ka<localize|
+      and >Manil Suri. <newblock>On Locking and Robustness in the Finite
+      Element Method. <newblock><with|font-shape|italic|SIAM Journal on
+      Numerical Analysis>, 29(5):1261\U1293, 1992.<newblock>
+
+      <bibitem*|BS05><label|bib-brenner_interior_2005>Susanne<nbsp>C.<nbsp>Brenner<localize|
+      and >Li-Yeng Sung. <newblock><math|C<rsup|0>> interior penalty methods
+      for fourth order elliptic boundary value problems on polygonal domains.
+      <newblock><with|font-shape|italic|Journal of Scientific Computing>,
+      22-23(1-3):83\U118, jun 2005.<newblock>
+
+      <bibitem*|BS08><label|bib-brenner_mathematical_2008>Susanne<nbsp>C.<nbsp>Brenner<localize|
+      and >L.<nbsp>Ridgway Scott. <newblock><with|font-shape|italic|The
+      Mathematical Theory of Finite Element Methods>.
+      <newblock><localize|Number><nbsp>15<localize| in >Texts in Applied
+      Mathematics. Springer New York, New York, NY, 3rd<localize| edition>,
+      2008.<newblock>
+
+      <bibitem*|CR72><label|bib-ciarlet_general_1972>Philippe<nbsp>G
+      Ciarlet<localize| and >P.<nbsp>A.<nbsp>Raviart. <newblock>General
+      lagrange and hermite interpolation in <math|\<bbb-R\><rsup|n>> with
+      applications to finite element methods.
+      <newblock><with|font-shape|italic|Archive for Rational Mechanics and
+      Analysis>, 46:177\U199, jan 1972.<newblock>
+
+      <bibitem*|GRS07><label|bib-grossmann_numerical_2007>Christian
+      Grossmann, Hans-Görg Roos<localize|, and >Martin Stynes.
+      <newblock><with|font-shape|italic|Numerical Treatment of Partial
+      Differential Equations>. <newblock>Universitext. Springer Berlin
+      Heidelberg, Berlin, Heidelberg, 2007.<newblock>
+
+      <bibitem*|LMW12><label|bib-logg_automated_2012>Anders Logg, Kent-Andre
+      Mardal<localize|, and >Garth<nbsp>N.<nbsp>Wells<localize|, editors>.
+      <newblock><with|font-shape|italic|Automated Solution of Differential
+      Equations by the Finite Element Method>.
+      <newblock><localize|Number><nbsp>84<localize| in >Lecture Notes in
+      Computational Science and Engineering. Springer, 2012.<newblock>
+
+      <bibitem*|MDJ14><label|bib-maclaurin_autograd_2014>Douglas Maclaurin,
+      David Duvenaud<localize|, and >Matt Johnson. <newblock>Autograd:
+      Efficient computation of derivatives of numpy code. <newblock>Harvard
+      Intelligent Probabilistic Systems Group, nov 2014.<newblock>
+
+      <bibitem*|ØW10><label|bib-olgaard_optimizations_2010>Kristian<nbsp>B.<nbsp>Ølgaard<localize|
+      and >Garth<nbsp>N.<nbsp>Wells. <newblock>Optimizations for quadrature
+      representations of finite element tensors through automated code
+      generation. <newblock><with|font-shape|italic|ACM Trans. Math. Softw.>,
+      37(1):8\U1, jan 2010.<newblock>
+
+      <bibitem*|Pra01><label|bib-prathap_finite_2001>Gangan Prathap.
+      <newblock>Finite element analysis as computation.
+      <newblock>2001.<newblock>
+
+      <bibitem*|Qua09><label|bib-quarteroni_numerical_2009>Alfio Quarteroni.
+      <newblock><with|font-shape|italic|Numerical Models for Differential
+      Problems>. <newblock><localize|Number><nbsp>8<localize| in >Modeling,
+      Simulation and Applications. Springer, 1st<localize| edition>,
+      2009.<newblock>
+
+      <bibitem*|Qua12><label|bib-quaglino_membrane_2012>Alessio Quaglino.
+      <newblock><with|font-shape|italic|Membrane Locking in Discrete Shell
+      Theories>. <newblock>Doctoral dissertation, Georg-August-Universität
+      Göttingen, Göttingen, may 2012.<newblock>
+
+      <bibitem*|Sol06><label|bib-solin_partial_2006>Pavel Solin.
+      <newblock><with|font-shape|italic|Partial Differential Equations and
+      the Finite Element Method>. <newblock>Pure and Applied Mathematics.
+      John Wiley & Sons, 2006.<newblock>
+    </bib-list>
+  </bibliography>
 </body>
 
 <\initial>
   <\collection>
+    <associate|font|stix>
+    <associate|font-base-size|11>
+    <associate|font-family|rm>
+    <associate|math-font|math-stix>
     <associate|page-height|auto>
-    <associate|page-type|letter>
+    <associate|page-type|a4>
     <associate|page-width|auto>
   </collection>
 </initial>
 
 <\references>
   <\collection>
-    <associate|app:classical-models|<tuple|A|?>>
-    <associate|auto-1|<tuple|A|?>>
+    <associate|app:classical-models|<tuple|?|?>>
+    <associate|auto-1|<tuple|?|?>>
     <associate|auto-10|<tuple|2.5|?>>
     <associate|auto-11|<tuple|2.6|?>>
     <associate|auto-12|<tuple|3|?>>
@@ -1686,11 +1786,28 @@
     <associate|auto-39|<tuple|10|?>>
     <associate|auto-4|<tuple|2.1|?>>
     <associate|auto-40|<tuple|10.1|?>>
+    <associate|auto-41|<tuple|19|?>>
     <associate|auto-5|<tuple|1|?>>
     <associate|auto-6|<tuple|2|?>>
     <associate|auto-7|<tuple|2.2|?>>
     <associate|auto-8|<tuple|2.3|?>>
     <associate|auto-9|<tuple|2.4|?>>
+    <associate|bib-alnaes_fenics_2015|<tuple|ABH+15|?>>
+    <associate|bib-babuska_locking_1992|<tuple|BS92|?>>
+    <associate|bib-babuska_plate_1990|<tuple|BP90|?>>
+    <associate|bib-bartels_numerical_2015|<tuple|Bar15|?>>
+    <associate|bib-bartels_numerical_2016|<tuple|Bar16|?>>
+    <associate|bib-brenner_interior_2005|<tuple|BS05|?>>
+    <associate|bib-brenner_mathematical_2008|<tuple|BS08|?>>
+    <associate|bib-ciarlet_general_1972|<tuple|CR72|?>>
+    <associate|bib-grossmann_numerical_2007|<tuple|GRS07|?>>
+    <associate|bib-logg_automated_2012|<tuple|LMW12|?>>
+    <associate|bib-maclaurin_autograd_2014|<tuple|MDJ14|?>>
+    <associate|bib-olgaard_optimizations_2010|<tuple|ØW10|?>>
+    <associate|bib-prathap_finite_2001|<tuple|Pra01|?>>
+    <associate|bib-quaglino_membrane_2012|<tuple|Qua12|?>>
+    <associate|bib-quarteroni_numerical_2009|<tuple|Qua09|?>>
+    <associate|bib-solin_partial_2006|<tuple|Sol06|?>>
     <associate|eq:delta-property|<tuple|1|?>>
     <associate|eq:euler-bernoulli|<tuple|5|?>>
     <associate|eq:hermite-first-derivatives|<tuple|3|?>>
@@ -1804,6 +1921,24 @@
 
       bartels_numerical_2015
 
+      babuska_locking_1992
+
+      prathap_finite_2001
+
+      prathap_finite_2001
+
+      babuska_locking_1992
+
+      prathap_finite_2001
+
+      quaglino_membrane_2012
+
+      prathap_finite_2001
+
+      quaglino_membrane_2012
+
+      babuska_plate_1990
+
       maclaurin_autograd_2014
     </associate>
     <\associate|figure>
@@ -1837,12 +1972,22 @@
       <with|font-shape|<quote|italic>|a posteriori> modification in
       <with|font-shape|<quote|small-caps>|Python> is exponential in the
       number of degrees of freedom.>|<pageref|auto-25>>
+
+      <tuple|normal|<surround|<hidden-binding|<tuple>|9>||Deflection of a
+      Timoshenko beam as depicted in [<write|bib|quaglino_membrane_2012><reference|bib-quaglino_membrane_2012>].
+      Shear strain is given as the difference between the midplane's rotation
+      and its normal.>|<pageref|auto-33>>
+    </associate>
+    <\associate|hide-from-toc>
+      <with|par-left|<quote|4tab>|Consequences for our discretisation
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-34><vspace|0.15fn>>
     </associate>
     <\associate|toc>
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
-      A<space|2spc>Coda: Discretization of classical beam and plate models>
+      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|Coda:
+      Discretization of classical beam and plate models>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|1fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Setting>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1933,30 +2078,39 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-31>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Implementation
-      details of Hermite elements> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Common
+      issues with finite element methods for plates>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32><vspace|0.5fn>
 
-      <with|par-left|<quote|1tab>|8.1<space|2spc><with|font-shape|<quote|small-caps>|FIAT>
-      implementation of Hermite elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-33>>
-
-      <with|par-left|<quote|1tab>|8.2<space|2spc>Essential boundary
-      conditions for Hermite elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-34>>
-
-      <with|par-left|<quote|1tab>|8.3<space|2spc>Automatic differentiation
-      for nodal interpolation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35>>
-
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>Implementation
+      details of Hermite elements> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-35><vspace|0.5fn>
+
+      <with|par-left|<quote|1tab>|9.1<space|2spc><with|font-shape|<quote|small-caps>|FIAT>
+      implementation of Hermite elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-36>>
+
+      <with|par-left|<quote|1tab>|9.2<space|2spc>Essential boundary
+      conditions for Hermite elements <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-37>>
+
+      <with|par-left|<quote|1tab>|9.3<space|2spc>Automatic differentiation
+      for nodal interpolation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-38>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Implementation
       of DKTs in <with|font-shape|<quote|small-caps>|FEniCS>>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36><vspace|0.5fn>
+      <no-break><pageref|auto-39><vspace|0.5fn>
 
-      <with|par-left|<quote|1tab>|9.1<space|2spc>Discrete gradient operators
+      <with|par-left|<quote|1tab>|10.1<space|2spc>Discrete gradient operators
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37>>
+      <no-break><pageref|auto-40>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Bibliography>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-41><vspace|0.5fn>
     </associate>
   </collection>
 </auxiliary>
