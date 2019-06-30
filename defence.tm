@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universität Augsburg>
+    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -139,7 +139,7 @@
           \<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\><rsup|3>
         </equation*>
 
-        with <em|mid-plane> <math|\<omega\>> and <dfn|aspect ratio>
+        with <em|mid-plane> <math|\<omega\>> and <strong|aspect ratio>
         <math|h/1\<ll\>1>.
       </shown>|<\hidden*>
         <item>Minimise <strong|scaled energy per unit volume> on
@@ -153,7 +153,7 @@
         <item>With <strong|energy density>
 
         <\equation*>
-          W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*<with|color|red|B<rsup|h><around*|(|x<rsub|3>|)>>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
+          W<rsub|\<alpha\>><rsup|h><around*|(|<with|color|red|x<rsub|3>>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*<with|color|red|B<rsup|h><around*|(|x<rsub|3>|)>>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
         </equation*>
 
         and <math|\<lambda\>=<frac|1|2>> if <math|\<alpha\>=3> or <math|0>
@@ -239,7 +239,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -248,7 +248,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kármán>
+      Kï¿½rmï¿½n>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -487,12 +487,7 @@
         </equation*>
       </render-theorem>
     </shown>|<\hidden*>
-      <\proof>
-        <dueto|sketch>Reduce to [Sch07b, Lemma 3.3]
-
-        <todo|Would need to check the lemma and redo the whole proof to
-        provide intuition>.
-      </proof>
+      Reduce to [Sch07b, Lemma 3.3]
     </hidden*>>
 
     \;
@@ -774,9 +769,12 @@
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
 
-    <\render-theorem|Conjecture>
-      \;
+    <\equation*>
+      \<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|<sqrt|\<theta\>>*<around*|(|\<nabla\><rsub|s>u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>
+      v|)>*\<mathd\>x<rprime|'>
+    </equation*>
 
+    <\render-theorem|Conjecture>
       There exists a critical value <math|\<theta\><rsub|c>\<gtr\>0> such
       that minimisers of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>>
       are (roughly):
@@ -832,8 +830,6 @@
         </wide-tabular>
       </overlay-other|>
     </overlays>
-
-    \;
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
 
@@ -1149,7 +1145,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauÿ curvature introduces a change of the
+    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
