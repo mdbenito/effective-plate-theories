@@ -136,17 +136,17 @@
         <item>Reference <em|plate>:
 
         <\equation*>
-          \<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\>
+          \<Omega\><rsub|h>=\<omega\>\<times\><around*|(|-h/2,h/2|)>\<subset\>\<bbb-R\><rsup|3>
         </equation*>
 
-        with <em|mid-plane> <math|\<omega\>=<around*|(|0,1|)><rsup|2>\<times\><around*|{|0|}>>
-        and <dfn|aspect ratio> <math|h/1\<ll\>1>.
+        with <em|mid-plane> <math|\<omega\>> and <dfn|aspect ratio>
+        <math|h/1\<ll\>1>.
       </shown>|<\hidden*>
-        <item>Minimise <strong|energy per unit volume> on <strong|rescaled
-        domain>
+        <item>Minimise <strong|scaled energy per unit volume> on
+        <strong|rescaled domain>
 
         <\equation*>
-          \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,\<nabla\><rsub|h>
+          \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|\<alpha\>><rsup|h><around*|(|x<rsub|3>,<with|color|red|\<nabla\><rsub|h>>
           y<around*|(|x|)>|)>*\<mathd\>x,<application-space|1em>\<alpha\>\<in\><around*|[|2,\<infty\>|)>.
         </equation*>
       </hidden*>|<\hidden*>
@@ -174,17 +174,17 @@
         <item>Let <math|X<rsub|\<alpha\>>\<assign\><choice|<tformat|<table|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<in\><around*|(|2,3|)>,>>|<row|<cell|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\>|)>>|<cell|<text|if>>|<cell|\<alpha\>\<geqslant\>3.>>>>>>
       </shown>|<\hidden*>
         <item>Define <math|W<rsup|1,2><around*|(|\<Omega\><rsub|1>;\<bbb-R\><rsup|3>|)>\<ni\><strong|y<rsup|h>\<rightarrow\>w>\<in\>X<rsub|\<alpha\>>>
-        iff the transformed and scaled displacements
+        iff the averaged and scaled displacements
 
         <\equation*>
           <\overlays|1|2>
-            <overlay-this|1|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|\<rho\><around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|><overlay-this|2|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<strong|\<theta\><rsup|2*\<lambda\>>>*h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|\<rho\><around*|(|y<rsup|h>|)><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<strong|\<theta\><rsup|\<lambda\>>>*h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>\<rho\><around*|(|y<rsup|h>|)><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|>
+            <overlay-this|1|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|h<rsup|\<alpha\>-2>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|><overlay-this|2|<around*|{|<tabular|<tformat|<table|<row|<cell|u<rsub|\<alpha\>=3><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|\<theta\>*h<rsup|\<gamma\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>><around*|(|y<rsup|h><rprime|'><around*|(|x<rprime|'>,x<rsub|3>|)>-x<rprime|'>|)>*\<mathd\>x<rsub|3>,>>|<row|<cell|v<rsub|\<alpha\>=3><rsup|h><around*|(|x<rprime|'>|)>>|<cell|\<assign\>>|<cell|<frac|1|<sqrt|\<theta\>>*h<rsup|\<delta\>>>*<big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>y<rsup|h><rsub|3><around*|(|x<rprime|'>,x<rsub|3>|)>*\<mathd\>x<rsub|3>,>>>>>|\<nobracket\>>|>
           </overlays>
         </equation*>
 
         converge <em|weakly> in <math|X<rsub|\<alpha\>>> to <math|w>.
-        <overlays-compressed|1|2|<overlay-from|2|With <math|\<lambda\>=1/2>
-        if <math|<strong|\<alpha\>=3>> or <math|0> otherwise.|>>
+        <overlays-compressed|1|2|<overlay-from|2|With
+        \P<math|<around*|\||u|\|>\<sim\>\<cal-O\><around*|(|<around*|\||v|\|>/h|)>>\Q|>>
       </hidden*>|<\hidden*>
         <item>Then, under conditions on <math|W<rsub|0>>, the scaled energies
 
@@ -220,7 +220,7 @@
       pure bending (Schmidt, 2007)
 
       <\equation*>
-        \<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|I\<nospace\>I<around*|(|v|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+        \<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|I\<nospace\>I<rsub|<around*|(|v|)>><around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
         if >v\<in\>W<rsup|2,2><around*|(|S|)>\<cap\><around*|{|\<nabla\>v\<in\>\<bbb-O\><around*|(|2,3|)>|}>,>>|<row|<cell|\<infty\>>|<cell|<text|
         otherwise>.>>>>>
       </equation*>
@@ -350,7 +350,7 @@
           y<rsup|h>|)>=W<rsub|0><around*|(|x<rsub|3>,I+h<rsup|\<alpha\>-1>*A<rsup|h>|)>
         </equation*>
       </hidden*>|<\hidden*>
-        <item>Use Taylor on lower bound and <math|<with|color|grey|<below|ess
+        <item>Use Taylor to lower bound and <math|<with|color|grey|<below|ess
         sup|<frac*|-1|2>\<less\>t\<less\><frac*|1|2>>
         <below|sup|<around*|\||F|\|>\<leqslant\>s>
         <around|\||W<rsub|0><around*|(|t,I+F|)>-<tfrac|1|2>*Q<rsub|3><around*|(|t,F|)>|\|>=o<around*|(|s<rsup|2>|)>>>:
@@ -421,8 +421,8 @@
           >y|}>.
         </equation*>
       </hidden*>|<\hidden*>
-        <item>Smooth <math|v> <math|\<rightsquigarrow\>> construct isometries
-        [FJM06, Thm. 7].
+        <item><math|\<cal-V\><rsub|0>\<ni\>v> <math|\<rightsquigarrow\>>
+        construct isometries [FJM06, Thm. 7].
       </hidden*>|<\hidden*>
         <item>Had to relax <math|Q<rsub|2>> to
         <math|<wide|Q|\<wide-bar\>><rsub|2><rsup|\<star\>>>
@@ -600,8 +600,7 @@
 
           <item>The sequence <math|<around*|(|\<theta\><rsup|1/2>*u<rsub|\<theta\>>,v<rsub|\<theta\>>|)><rsub|\<theta\>\<downarrow\>0>>
           is weakly precompact in <math|W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>
-          and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>
-          <todo|define space?>.
+          and the weak limit is in <math|X<rsub|u>\<times\>X<rsub|v>>.
         </enumerate>
       </render-theorem>
     </hidden*>>
@@ -667,8 +666,7 @@
       Use local representation of <math|\<nabla\><rsup|2>v>. Show it is
       constant over <math|\<omega\>>.
 
-      <space|5em><math|\<rightsquigarrow\>> minimisers are cylindrical (up to
-      an affine transformation).
+      <space|5em><math|\<rightsquigarrow\>> minimisers are cylindrical
     </hidden*>>
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>\<gtr\>3>|The structure of
@@ -702,11 +700,10 @@
       Pick <math|<around*|(|u<rsub|0>,v<rsub|0>|)>> such that
       <math|<value|grs>u<rsub|0>=-E<rsub|0>> and
       <math|\<nabla\><rsup|2>v<rsub|0>=F<rsub|0>>. For any
-      <math|<around*|(|u,v|)>>: <todo|what's the point?>
+      <math|<around*|(|u,v|)>>:\ 
 
       <\equation*>
-        <wide|c|~><rsub|0>\<leqslant\>inf
-        \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<wide|c|~><rsub|0>+inf
+        0\<leqslant\>inf \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>=<wide|c|~><rsub|0>+inf
         \<cal-I\><rsup|B\<equiv\>0><rsub|l\<nospace\>v\<nospace\>K><around*|(|u-u<rsub|0>,v-v<rsub|0>|)>.
       </equation*>
     </hidden*>>
@@ -899,7 +896,8 @@
 
     <\itemize>
       <unroll|<\shown>
-        <item>Discrete gradient flow: <math|w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>>
+        <item>Discrete projected gradient flow:
+        <math|w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|X<rsub|u>><around*|(|d<rsub|\<varepsilon\>><rsup|j>|)>>
         with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
         s.t.
 
@@ -907,9 +905,7 @@
           <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)>=-D\<nospace\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
           for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>
         </equation*>
-      </shown>|<\hidden*>
-        <item>Projected gradient descent.\ 
-      </hidden*>>
+      </shown>>
     </itemize>
   </hidden>|<\hidden>
     <tit|<samp|><math|\<Gamma\>>-convergence|Numerical experiments|>
@@ -990,17 +986,22 @@
 
     \;
   </hidden>|<\hidden>
-    <tit|A flat disk|Numerical experiments|>
+    <tit|A flat reference state|Numerical experiments|>
 
-    \;
+    <\wide-tabular>
+      <tformat|<cwith|1|1|2|2|cell-valign|c>|<cwith|1|1|2|2|cell-width|0.5par>|<cwith|1|1|2|2|cell-hmode|exact>|<table|<row|<\cell>
+        <image|img/circle-60x60.eps|0.5par|||>
+      </cell>|<\cell>
+        <math|\<sim\>7000> nodes
 
-    \;
+        No initial deformation
 
-    \;
+        <math|B=x<rsub|3>*I>
 
-    <todo|Image of the mesh, basic info>
-
-    \;
+        Investigate principal curvatures as
+        <math|\<theta\>\<uparrow\>\<infty\>>
+      </cell>>>>
+    </wide-tabular>
   </hidden>|<\hidden>
     <tit|A flat reference state|Numerical experiments|>
 
@@ -1041,13 +1042,17 @@
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
 
-    \;
+    <\wide-tabular>
+      <tformat|<cwith|1|1|2|2|cell-valign|c>|<cwith|1|1|2|2|cell-width|0.5par>|<cwith|1|1|2|2|cell-hmode|exact>|<table|<row|<\cell>
+        <image|img/circle-60x60.eps|0.5par|||>
+      </cell>|<\cell>
+        <math|\<sim\>7000> nodes
 
-    \;
+        Anisotropic initial deformation
 
-    \;
-
-    <todo|Image of the mesh, basic info>
+        <math|B\<equiv\>Id>
+      </cell>>>>
+    </wide-tabular>
   </hidden>|<\hidden>
     <tit|A pringle|Numerical experiments|>
 
