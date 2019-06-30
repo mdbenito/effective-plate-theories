@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
+    </cover|July 2nd, 2019|Universität Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -42,33 +42,11 @@
         nano-structures>>
       </shown>|<\hidden*>
         <item>Exploit mismatching energy wells
-
-        <\wide-tabular>
-          <tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|-1|cell-valign|t>|<table|<row|<\cell>
-            <\overlays-phantoms|1|2>
-              <\overlay-other|1>
-                <image|img/egunov2015-fig1-c.jpg||100pt||>
-
-                Bilayers
-              </overlay-other|>
-            </overlays-phantoms>
-          </cell>|<\cell>
-            <overlays-phantoms|1|2|<\overlay-other|1>
-              <image|img/egunov2015-fig1-e.jpg||100pt||>
-
-              Large pre-strains
-            </overlay-other|>>
-          </cell>|<\cell>
-            <overlays-phantoms|1|2|<\overlay-other|1>
-              <image|img/egunov2015-fig1-d.jpg||101pt||>
-
-              Thick samples
-
-              <htab|5mm><overlay-other|1|<tiny|<hlink|Egunov et al.
-              2015|https://doi.org/10.1039/C5SM01139F>>|>
-            </overlay-other|>>
-          </cell>>>>
-        </wide-tabular>
+      </hidden*>|<\hidden*>
+        <overlays-phantoms|1|3|<htab|5mm><overlay-from|1|<tabular|<tformat|<cwith|2|2|1|1|cell-halign|c>|<table|<row|<cell|<image|img/egunov2015-fig1-c.jpg||100pt||>>>|<row|<cell|Bilayers>>|<row|<cell|>>>>>|><overlay-from|2|<tabular|<tformat|<cwith|1|2|1|1|cell-halign|c>|<cwith|1|2|1|1|cell-valign|t>|<table|<row|<cell|<image|img/egunov2015-fig1-e.jpg||100pt||>>>|<row|<cell|Large
+        pre-strains>>|<row|<cell|>>>>>|><overlay-from|3|<tabular|<tformat|<cwith|1|2|1|1|cell-halign|c>|<cwith|1|2|1|1|cell-valign|t>|<cwith|1|1|1|1|cell-halign|c>|<cwith|3|3|1|1|cell-halign|r>|<table|<row|<cell|<image|img/egunov2015-fig1-d.jpg||101pt||>>>|<row|<cell|Thick
+        samples>>|<row|<cell|<tiny|<hlink|Egunov et al.
+        2015|https://doi.org/10.1039/C5SM01139F>>>>>>>|><htab|5mm>>
       </hidden*>|<\hidden*>
         <item>Rolled structures for <strong|intracellular microinjections>,
         <strong|nanoreactors>, on-chip <strong|capture and detection of
@@ -239,7 +217,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -248,7 +226,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kï¿½rmï¿½n>
+      Kármán>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -1145,7 +1123,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
+    incompatibilities: non-zero Gauÿ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
