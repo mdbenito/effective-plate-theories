@@ -3,3 +3,4 @@ img/ani-parab-0b94093-top-*eps filter=lfs diff=lfs merge=lfs -text
 img/pringle.eps filter=lfs diff=lfs merge=lfs -text
 img/rectangle-zero-6644b7b*.eps filter=lfs diff=lfs merge=lfs -text
 img/rectangle-cylinder-fake.eps filter=lfs diff=lfs merge=lfs -text
+img/circle-60x60.eps filter=lfs diff=lfs merge=lfs -text
