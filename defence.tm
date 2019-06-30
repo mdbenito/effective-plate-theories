@@ -30,7 +30,7 @@
       Miguel de Benito Delgado
 
       \;
-    </cover|July 2nd, 2019|Universitï¿½t Augsburg>
+    </cover|July 2nd, 2019|Universität Augsburg>
 
     \;
   </shown>|<\hidden>
@@ -239,7 +239,7 @@
         otherwise>.>>>>>
       </equation*>
     </hidden*>|<\hidden*>
-      If <math|\<alpha\>=3>: <with|font-series|bold|von Kï¿½rmï¿½n type>, coupled
+      If <math|\<alpha\>=3>: <with|font-series|bold|von Kármán type>, coupled
       bending and stretching in stress-strain
 
       <\equation*>
@@ -248,7 +248,7 @@
       </equation*>
     </hidden*>|<\hidden*>
       If <math|\<alpha\>\<gtr\>3>: <with|font-series|bold|linearised von
-      Kï¿½rmï¿½n>
+      Kármán>
 
       <\equation*>
         \<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>\<assign\><frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|\<nabla\><rsub|s>u,-\<nabla\><rsup|2>
@@ -790,6 +790,49 @@
       </with>
     </render-theorem>
 
+    <\overlays|1|2>
+      <\overlay-other|1>
+        <\wide-tabular>
+          <tformat|<twith|table-halign|l>|<twith|table-width|1par>|<cwith|1|1|3|3|cell-width|0.1par>|<cwith|1|1|3|3|cell-hmode|exact>|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|1|cell-width|0.1par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|5|5|cell-width|0.1par>|<cwith|1|-1|5|5|cell-hmode|exact>|<cwith|1|-1|1|-1|cell-lsep|0px>|<cwith|1|-1|1|-1|cell-rsep|0px>|<cwith|1|-1|1|-1|cell-bsep|0px>|<cwith|1|-1|1|-1|cell-tsep|0px>|<cwith|1|-1|1|-1|cell-valign|t>|<cwith|1|1|4|4|cell-tsep|0.2em>|<table|<row|<\cell>
+            \;
+          </cell>|<\cell>
+            <image|img/egunov2015-fig7.jpg|0.3par|||>
+          </cell>|<\cell>
+            \;
+          </cell>|<\cell>
+            <image|img/mansfield1962-fig1.jpg|0.3par|||>
+          </cell>|<\cell>
+            \;
+          </cell>>|<row|<\cell>
+            \;
+          </cell>|<\cell>
+            <\tiny>
+              Maximum and minimum curvatures of two square bilayer films with
+              layers in each of approximately equal thickness.
+
+              Open / filled triangles: <math|h = 0.8 mm> / <math|1.3 mm>
+
+              <htab|5mm><hlink|Egunov et al.
+              2015|https://doi.org/10.1039/C5SM01139F>
+            </tiny>
+          </cell>|<\cell>
+            \;
+          </cell>|<\cell>
+            <\tiny>
+              Variation of principal curvatures with temperature gradient
+              through thickness for a lenticular disk.
+
+              \;
+
+              <htab|5mm><hlink|Mansfield 1962|https://doi.org/10.1098/rspa.1962.0143>
+            </tiny>
+          </cell>|<\cell>
+            \;
+          </cell>>>>
+        </wide-tabular>
+      </overlay-other|>
+    </overlays>
+
     \;
   </hidden>|<\hidden>
     <tit|Minimisers for <math|\<alpha\>=3>|The structure of minimisers|>
@@ -961,25 +1004,57 @@
 
     \;
 
-    \;
-
     There exists a critical value <math|\<theta\><rsub|c>\<gtr\>0> such that
     minimisers of <math|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K>> are
     (roughly):
 
-    \;
-
     <\with|par-left|2tab>
       <\itemize-dot>
         <item>paraboloids for <math|\<theta\>\<less\>\<theta\><rsub|c>>,
-
-        \;
 
         <item>cylinders for <math|\<theta\>\<gtr\>\<theta\><rsub|c>>.
       </itemize-dot>
     </with>
 
     \;
+
+    <\wide-tabular>
+      <tformat|<twith|table-halign|l>|<twith|table-width|1par>|<cwith|1|1|3|3|cell-width|0.1par>|<cwith|1|1|3|3|cell-hmode|exact>|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|1|cell-width|0.1par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|5|5|cell-width|0.1par>|<cwith|1|-1|5|5|cell-hmode|exact>|<cwith|1|-1|1|-1|cell-lsep|0px>|<cwith|1|-1|1|-1|cell-rsep|0px>|<cwith|1|-1|1|-1|cell-bsep|0px>|<cwith|1|-1|1|-1|cell-tsep|0px>|<cwith|1|-1|1|-1|cell-valign|t>|<cwith|1|1|4|4|cell-tsep|0.2em>|<table|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        <image|img/egunov2015-fig7.jpg|0.3par|||>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <image|img/mansfield1962-fig1.jpg|0.3par|||>
+      </cell>|<\cell>
+        \;
+      </cell>>|<row|<\cell>
+        \;
+      </cell>|<\cell>
+        <\tiny>
+          Maximum and minimum curvatures of two square bilayer films with
+          layers in each of approximately equal thickness.
+
+          Open / filled triangles: <math|h = 0.8 mm> / <math|1.3 mm>
+
+          <htab|5mm><hlink|Egunov et al. 2015|https://doi.org/10.1039/C5SM01139F>
+        </tiny>
+      </cell>|<\cell>
+        \;
+      </cell>|<\cell>
+        <\tiny>
+          Variation of principal curvatures with temperature gradient through
+          thickness for a lenticular disk.
+
+          \;
+
+          <htab|5mm><hlink|Mansfield 1962|https://doi.org/10.1098/rspa.1962.0143>
+        </tiny>
+      </cell>|<\cell>
+        \;
+      </cell>>>>
+    </wide-tabular>
   </hidden>|<\hidden>
     <tit|A flat reference state|Numerical experiments|>
 
@@ -1074,7 +1149,7 @@
     locally the energy is best released if a spherical shape is assumed. If,
     however, the aspect ratio is very small, i.e., the lateral dimensions are
     very large compared to the thickness, then this leads to geometric
-    incompatibilities: non-zero Gauï¿½ curvature introduces a change of the
+    incompatibilities: non-zero Gauÿ curvature introduces a change of the
     metric which by far has too high elastic energy. In contrast, cylindrical
     shapes do not lead to such incompatibilities.\Q
 
