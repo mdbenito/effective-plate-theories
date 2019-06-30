@@ -5979,7 +5979,7 @@
   <cite-detail|bartels_numerical_2015|Ÿ4.3.1>):
 
   <\theorem>
-    <dueto|Gradient descent>Let <math|V<rsub|\<varepsilon\>>> and
+    <dueto|Projected gradient descent>Let <math|V<rsub|\<varepsilon\>>> and
     <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>> be given as in Problem
     <reference|prob:discrete-vk> and let <math|<around*|(|\<cdot\>,\<cdot\>|)>>
     be the scalar product on <math|V<rsub|\<varepsilon\>>>. The map
@@ -5992,19 +5992,22 @@
     </eqnarray*>
 
     is the Fréchet derivative of <math|J<rsup|\<theta\>><rsub|\<varepsilon\>>>.
-    Given <math|w<rsub|\<varepsilon\>><rsup|0>=<around*|(|u<rsub|\<varepsilon\>><rsup|0>,v<rsub|\<varepsilon\>><rsup|0>|)>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>,
-    the sequence defined as
+    Let <math|\<pi\><rsub|u>:V<rsub|\<varepsilon\>><rsup|2>\<rightarrow\><around*|(|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>|)><rsup|2>>
+    be the linear orthogonal projection onto its image. The sequence defined
+    as
 
     <\equation*>
-      w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>
+      w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|u>
+      d<rsub|\<varepsilon\>><rsup|j>
     </equation*>
 
-    with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+    with <math|w<rsub|\<varepsilon\>><rsup|0>=<around*|(|u<rsub|\<varepsilon\>><rsup|0>,v<rsub|\<varepsilon\>><rsup|0>|)>\<in\><around*|(|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>|)><rsup|2>>
+    and <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
     such that
 
     <\equation>
       <label|eq:discrete-gradient-descent><around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)>=-F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
-      for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>
+      for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>,
     </equation>
 
     and <math|\<alpha\><rsub|j>> determined with line search is energy
@@ -6013,7 +6016,9 @@
     such that
 
     <\equation*>
-      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<rho\>*\<alpha\><rsub|j>*<around*|\<\|\|\>|d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|2>,
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|u>
+      d<rsub|\<varepsilon\>><rsup|j>|)>\<leqslant\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<rho\>*\<alpha\><rsub|j>*<around*|\<\|\|\>|\<pi\><rsub|u>
+      d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|2>,
     </equation*>
 
     where <math|\<rho\>\<in\><around*|(|0,1/2|)>> is the proverbial fudge
@@ -6024,11 +6029,16 @@
     For the computation of <math|F<rsup|\<theta\>><rsub|\<varepsilon\>>> see
     Appendix <reference|sec:derivatives-galore>, where we work with analogous
     functionals. To see that the iteration is energy decreasing use
-    <eqref|eq:discrete-gradient-descent> to compute
+    <eqref|eq:discrete-gradient-descent> and the self-adjointness of
+    <math|\<pi\><rsub|u>=\<pi\><rsup|2><rsub|u>> to compute
 
     <\equation*>
-      <frac|\<mathd\>|\<mathd\>\<alpha\>>
-      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\>*d<rsub|\<varepsilon\>><rsup|j>|)><rsub|\|\<alpha\>=0>=F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|d<rsub|\<varepsilon\>><rsup|j>|)>=-<around*|(|d<rsup|j><rsub|\<varepsilon\>>,d<rsup|j><rsub|\<varepsilon\>>|)>\<leqslant\>0.
+      <frac|\<mathd\>|\<mathd\>\<alpha\>><move|\|<rsub|\<alpha\>=0>||-1.4spc>
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\>*\<pi\><rsub|u>
+      d<rsub|\<varepsilon\>><rsup|j>|)>=F<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<pi\><rsub|u>
+      d<rsub|\<varepsilon\>><rsup|j>|)>=-<around*|(|\<pi\><rsub|u>
+      d<rsup|j><rsub|\<varepsilon\>>,\<pi\><rsub|u>
+      d<rsup|j><rsub|\<varepsilon\>>|)>\<leqslant\>0.
     </equation*>
 
     The existence of <math|\<alpha\><rsub|j>\<gtr\>0> is guaranteed as long
@@ -6037,7 +6047,9 @@
     <eqref|eq:discrete-gradient-descent>:
 
     <\equation*>
-      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*d<rsub|\<varepsilon\>><rsup|j>|)>=J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<alpha\><rsub|j>*<around*|\<\|\|\>|d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|\<cal-S\>>+\<cal-O\><around*|(|\<alpha\><rsub|j><rsup|2>|)>.
+      J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|u>
+      d<rsub|\<varepsilon\>><rsup|j>|)>=J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|w<rsup|j><rsub|\<varepsilon\>>|)>-\<alpha\><rsub|j>*<around*|\<\|\|\>|\<pi\><rsub|u>
+      d<rsup|j><rsub|\<varepsilon\>>|\<\|\|\>><rsup|2><rsub|\<cal-S\>>+\<cal-O\><around*|(|\<alpha\><rsub|j><rsup|2>|)>.
     </equation*>
   </proof>
 
