@@ -5581,32 +5581,35 @@
   <\remark>
     <dueto|Common issues with finite element methods for
     plates><label|rem:fem-common-issues>Discretisations for lower dimensional
-    theories can face complications due to the infamous <em|locking
-    phenomena>. In a nutshell, these mean that as the thickness of the plate
-    tends to zero, discrete solutions \Plock\Q to stiff states of lower, or
-    even vanishing, bending or shearing than the analytic ones.<\footnote>
-      We refer to <cite|babuska_locking_1992> for a first rigorous definition
-      of locking, to <cite-detail|prathap_finite_2001|Chapters 5 and 6> for
-      detailed computations highlighting the issues with linear elements in
-      the context of Timoshenko beams and to the thesis
-      <cite|quaglino_membrane_2012> for a thorough and detailed analysis of
-      locking in shell models.
-    </footnote> Another instance of unexpected behaviour is known as the
-    Babu²ka paradox <cite|babuska_plate_1990>, again a failure to converge as
-    expected, which can happen in e.g. the Kirchhoff model when both vertical
-    and tangential displacements are fixed at the boundaries of a polygonal
-    domain: these so-called \Phard\Q support constraints are not enforced in
-    the same manner as in the continuous model because of the approximated
-    domain.
+    theories can face complications due to the infamous
+    <with|font-shape|italic|locking phenomena>. In a nutshell, these mean
+    that as the thickness of the plate tends to zero, discrete solutions
+    \Plock\Q to stiff states of lower, or even vanishing, bending or shearing
+    than the analytic ones.<footnote|We refer to <cite|babuska_locking_1992>
+    for a first rigorous definition of locking, to
+    <cite-detail|prathap_finite_2001|Chapters 5 and 6> for detailed
+    computations highlighting the issues with linear elements in the context
+    of Timoshenko beams and to the thesis <cite|quaglino_membrane_2012> for a
+    thorough and detailed analysis of locking in shell models.> Another
+    instance of unexpected behaviour is known as the Babu²ka paradox
+    <cite|babuska_plate_1990>, again a failure to converge as expected, which
+    can happen in e.g. the Kirchhoff model when both vertical and tangential
+    displacements are fixed at the boundaries of a polygonal domain: these
+    so-called \Phard\Q support constraints are not enforced in the same
+    manner as in the continuous model because of the approximated domain.
 
-    Since the thickness of the plate does not appear as a parameter in our
-    effective functional, we have not conducted any analysis of locking in
-    our setting. This would require error bounds for the
-    <with|font-shape|italic|de-scaled> discrete displacements which converge
-    to zero as the mesh diameter <math|\<varepsilon\>\<rightarrow\>0> and are
-    uniform in the plate thickness <math|h>. Moreover our simulations will
-    not suffer from Babu²ka's paradox because we do not prescribe boundary
-    conditions.
+    There are two potential sources of locking in our setting: the penalty
+    term <math|\<mu\><rsub|\<epsilon\>>>, which is akin to the shear strain
+    in Timoshenko beams, and <math|\<theta\>>. We have not obtained any a
+    priori bounds on the error in this work, but a rigorous treatment of the
+    problem would require estimates which are uniform in these parameters as
+    the mesh diameter goes to zero. For the regimes studied and the
+    geometries considered we have found the issue to be of moderate practical
+    relevance, but it does manifest itself e.g. with more complicated domains
+    or higher values of <math|\<theta\>>.
+
+    Finally, our simulations will not suffer from Babu²ka's paradox because
+    we do not prescribe boundary conditions.
   </remark>
 
   <section|<math|\<Gamma\>>-convergence of the discrete energies>
