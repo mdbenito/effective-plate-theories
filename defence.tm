@@ -120,6 +120,14 @@
         with <em|mid-plane> <math|\<omega\>> and <strong|aspect ratio>
         <math|h/1\<ll\>1>.
       </shown>|<\hidden*>
+        <item>Inhomogenous <strong|energy density>
+
+        <\equation*>
+          W<rsub|\<alpha\>><rsup|h><around*|(|<with|color|red|x<rsub|3>>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*<with|color|red|B<rsup|h><around*|(|x<rsub|3>|)>>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
+        </equation*>
+
+        <math|B<rsup|h>> models the <with|font-series|bold|misfit>
+      </hidden*>|<\hidden*>
         <item>Minimise <strong|scaled energy per unit volume> on
         <strong|rescaled domain>
 
@@ -128,17 +136,8 @@
           y<around*|(|x|)>|)>*\<mathd\>x,<application-space|1em>\<alpha\>\<in\><around*|[|2,\<infty\>|)>.
         </equation*>
       </hidden*>|<\hidden*>
-        <item>With <strong|energy density>
-
-        <\equation*>
-          W<rsub|\<alpha\>><rsup|h><around*|(|<with|color|red|x<rsub|3>>,F|)>=W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*<with|color|red|B<rsup|h><around*|(|x<rsub|3>|)>>|)>|)>,<application-space|1em>F\<in\>\<bbb-R\><rsup|3\<times\>3>.
-        </equation*>
-
-        and <math|\<lambda\>=<frac|1|2>> if <math|\<alpha\>=3> or <math|0>
-        otherwise. <math|B<rsup|h>> models the
-        <with|font-series|bold|misfit>.
-      </hidden*>|<\hidden*>
-        <item>Take the <math|\<Gamma\>>-limit as <math|h\<rightarrow\>0>.
+        <item>Take the <math|\<Gamma\>>-limit as <math|h\<rightarrow\>0> for
+        <math|\<alpha\>\<in\><around*|[|2,*\<infty\>|)>>.
       </hidden*>|<\hidden*>
         <item>Later: investigate minimisers.
       </hidden*>>
@@ -171,7 +170,7 @@
           \<cal-I\><rsub|\<alpha\>><rsup|h><around*|(|y|)>=<frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsub|0><around*|(|x<rsub|3>,F*<around*|(|I+h<rsup|\<alpha\>-1>*\<theta\><rsup|\<lambda\>>*B<rsup|h><around*|(|x<rsub|3>|)>|)>|)>*\<mathd\>x,
         </equation*>
 
-        with <math|\<alpha\>\<in\><around*|(|2,\<infty\>|)>>,
+        with <math|\<alpha\>\<in\><around*|[|2,\<infty\>|)>>,
         <math|\<Gamma\>>-converge to<text-dots>
       </hidden*>>
     </itemize>
@@ -199,7 +198,7 @@
       pure bending (Schmidt, 2007)
 
       <\equation*>
-        \<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|I\<nospace\>I<rsub|<around*|(|v|)>><around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
+        \<cal-I\><rsub|K\<nospace\>i><around*|(|v|)>\<assign\><choice|<tformat|<cwith|1|-1|1|1|cell-halign|r>|<table|<row|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsup|\<dagger\>><rsub|2><around*|(|II<rsub|<around*|(|v|)>><around*|(|x<rprime|'>|)>|)>*\<mathd\>x<rprime|'>>|<cell|<text|
         if >v\<in\>W<rsup|2,2><around*|(|S|)>\<cap\><around*|{|\<nabla\>v\<in\>\<bbb-O\><around*|(|2,3|)>|}>,>>|<row|<cell|\<infty\>>|<cell|<text|
         otherwise>.>>>>>
       </equation*>
@@ -540,8 +539,7 @@
 
     <unroll|<\shown>
       <\render-theorem|Theorem 2.7>
-        Assume <math|\<omega\>> is convex. The following two
-        <math|\<Gamma\>>-limits hold:
+        The following two <math|\<Gamma\>>-limits hold:
 
         <\equation*>
           \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>>
@@ -889,35 +887,39 @@
   </hidden>|<\hidden>
     <tit|Discretisation|Numerical experiments|>
 
-    <strong|Discrete problem: >Let <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>0>.
-    Compute minimisers of the discrete energy
+    <unroll|<\shown>
+      <strong|Discrete problem: >Let <math|\<mu\><rsub|\<varepsilon\>>\<gtr\>0>.
+      Compute minimisers of the discrete energy
 
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
-      z<rsub|\<varepsilon\>>|\|><rsup|2>,>>>>
-    </eqnarray*>
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<grs>u<rsub|\<varepsilon\>>+<tfrac|1|2>*z<rsub|\<varepsilon\>>\<otimes\>z<rsub|\<varepsilon\>>|)>+<frac|1|24>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\>z<rsub|\<varepsilon\>>-B|)>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+\<mu\><rsub|\<varepsilon\>>*<big|int><rsub|\<omega\>><around*|\||curl
+        z<rsub|\<varepsilon\>>|\|><rsup|2>,>>>>
+      </eqnarray*>
 
-    for <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>><rsup|2>>,
-    with
+      for <math|<around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>\<in\>V<rsub|\<varepsilon\>><rsup|2>>,
+      with
 
-    <\equation*>
-      V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
-      for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
-    </equation*>
+      <\equation*>
+        V<rsub|\<varepsilon\>>\<assign\><around*|{|v<rsub|\<varepsilon\>>\<in\>C<around*|(|<wide|\<omega\>|\<wide-bar\>>;\<bbb-R\><rsup|2>|)>:v<rsub|\<varepsilon\>\|T>\<in\>P<rsub|1><around*|(|T|)><rsup|2><text|
+        for all >T\<in\>\<cal-T\><rsub|\<varepsilon\>>|}>.
+      </equation*>
+    </shown>|<\hidden*>
+      \;
 
-    <\itemize>
-      <unroll|<\shown>
-        <item>Discrete projected gradient flow:
-        <math|w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|X<rsub|u>><around*|(|d<rsub|\<varepsilon\>><rsup|j>|)>>
-        with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
-        s.t.
+      <\itemize>
+        <unroll|<\shown>
+          <item>Discrete projected gradient flow:
+          <math|w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|X<rsub|u>><around*|(|d<rsub|\<varepsilon\>><rsup|j>|)>>
+          with <math|d<rsub|\<varepsilon\>><rsup|j>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>>
+          s.t.
 
-        <\equation*>
-          <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)>=-D\<nospace\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
-          for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>
-        </equation*>
-      </shown>>
-    </itemize>
+          <\equation*>
+            <around*|(|d<rsup|j><rsub|\<varepsilon\>>,\<xi\><rsub|\<varepsilon\>>|)>=-D\<nospace\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|[|w<rsup|j><rsub|\<varepsilon\>>|]><around*|(|\<xi\><rsub|\<varepsilon\>>|)><text|
+            for all >\<xi\><rsub|\<varepsilon\>>\<in\>V<rsub|\<varepsilon\>>\<times\>V<rsub|\<varepsilon\>>
+          </equation*>
+        </shown>>
+      </itemize>
+    </hidden*>>
   </hidden>|<\hidden>
     <tit|<samp|><math|\<Gamma\>>-convergence|Numerical experiments|>
 
@@ -1042,8 +1044,7 @@
 
         <math|B\<equiv\>Id>
 
-        Investigate principal bending strains as
-        <math|\<theta\>\<uparrow\>\<infty\>>
+        Investigate principal bending strains as <math|\<theta\>> varies
       </cell>>>>
     </wide-tabular>
   </hidden>|<\hidden>
@@ -1074,8 +1075,7 @@
 
         <math|B\<equiv\>Id>
 
-        Investigate principal bending strains as
-        <math|\<theta\>\<uparrow\>\<infty\>>
+        Investigate principal bending strains as <math|\<theta\>> varies
       </cell>>>>
     </wide-tabular>
   </hidden>|<\hidden>
