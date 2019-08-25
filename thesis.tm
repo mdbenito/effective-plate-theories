@@ -1,6 +1,6 @@
-<TeXmacs|1.99.10>
+<TeXmacs|1.99.11>
 
-<style|<tuple|svmono|old-spacing|extra-math|claims>>
+<style|<tuple|svmono5|old-spacing|extra-math|claims>>
 
 <\body>
   <\hide-preamble>
@@ -70,6 +70,16 @@
     <assign|problem|<\macro|body>
       <surround|<compound|next-problem>||<compound|render-exercise|<compound|problem-numbered|<compound|problem-text>|<compound|the-problem>>|<em|<arg|body>>>>
     </macro>>
+
+    <assign|section-post-sep|<macro|>>
+
+    <assign|chapter-post-sep|<macro|>>
+
+    <assign|locus-color|#000000>
+
+    <assign|visited-color|#000000>
+
+    \;
   </hide-preamble>
 
   <set-this-page-header|><set-this-page-footer|>
@@ -78,6 +88,10 @@
   plates>>
     \;
   </doc-data>
+
+  <set-this-page-header|>
+
+  <set-this-page-footer|>
 
   \;
 
@@ -99,8 +113,6 @@
 
       der Universität Augsburg
 
-      \;
-
       von
 
       \;
@@ -109,13 +121,7 @@
 
       \;
 
-      \;
-
-      \;
-
       Augsburg, April 2019
-
-      \;
 
       \;
 
@@ -123,21 +129,9 @@
     </center>
   </with>
 
-  <new-page>
+  <page-break*>
 
-  <set-this-page-header|>
-
-  <set-this-page-footer|>
-
-  \;
-
-  \;
-
-  \;
-
-  \;
-
-  \;
+  <set-this-page-header|><set-this-page-footer|>
 
   \;
 
@@ -195,23 +189,15 @@
 
   \;
 
-  <htab|5mm><em|Datum der mündlichen Prüfung:> 2. Juli 2019
+  <htab|5mm><em|Datum der mündlichen Prüfung:> 2. Juli 2019<new-page>
 
-  <new-page>
+  \;
+
+  \;
+
+  <set-this-page-footer|>
 
   <set-this-page-header|>
-
-  \;
-
-  \;
-
-  \;
-
-  \;
-
-  \;
-
-  \;
 
   \;
 
@@ -1168,10 +1154,16 @@
   <math|\<Gamma\>>-limit
 
   <\equation*>
-    I<rsup|0><around*|(|y|)>\<equallim\><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>*<frac|1|24>*<big|int><rsub|S>Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>*\<mathd\>x,<space|1em><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>=<choice|<tformat|<table|<row|<cell|1,>|<cell|y\<in\>\<cal-A\>,>>|<row|<cell|\<infty\>,>|<cell|<text|else>,>>>>>
+    I<rsup|0><around*|(|y|)>\<equallim\><with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>*<frac|1|24>*<big|int><rsub|S>Q<rsub|2><around*|(|II-a<rsub|1>*Id|)>-a<rsub|2>*\<mathd\>x,
   </equation*>
 
-  where <math|\<cal-A\>> is a suitable class of admissible deformations and
+  where
+
+  <\equation*>
+    <with|math-font|Bbb|1><rsub|\<cal-A\>><around*|(|y|)>=<choice|<tformat|<table|<row|<cell|1,>|<cell|y\<in\>\<cal-A\>,>>|<row|<cell|\<infty\>,>|<cell|<text|else>,>>>>>
+  </equation*>
+
+  and <math|\<cal-A\>> is a suitable class of admissible deformations and
   <math|a<rsub|1>=a<rsub|1><around*|(|f|)>,a<rsub|2>=a<rsub|2><around*|(|f|)>>
   can be explicitly computed. This is a \Pspherical\Q or isotropic
   perturbation of the shape tensor <math|II> (the second fundamental form of
@@ -1257,7 +1249,7 @@
   for notation)
 
   <equation-lab|<label|eq:intro:interpolating-functional>\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>=<frac|\<theta\>|2>*<big|int><rsub|\<omega\>>Q<rsub|2><around|(|<grs>
-  u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>*\<mathd\>x,|<math|\<star\>>>
+  u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>+<frac|1|24><big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>v-I|)>,|<math|\<star\>>>
 
   where <math|Q<rsub|2>> is the quadratic form of linear
   elasticity.<\footnote>
@@ -2340,9 +2332,9 @@
       antisymmetric matrices to obtain
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|5em><below|linf|h\<rightarrow\>0>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|3em><below|linf|h\<rightarrow\>0>
         <frac|1|h<rsup|2*\<alpha\>-2>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
-        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<application-space|1em>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
+        y<rsup|h>|)>*\<mathd\>x>|<cell|>|<cell|>>|<row|<cell|<application-space|2em>>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around*|(|x<rsub|3>,G<rsub|0><around*|(|x<rprime|'>|)>|\<nobracket\>>+x<rsub|3>*G<rsub|1><around*|(|x<rprime|'>|)><around|\<nobracket\>|+<wide|<wide|B|~>|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<application-space|1em>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
         G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>.>>>>
       </eqnarray*>
 
@@ -2353,8 +2345,8 @@
         <frac|1|\<theta\>*h<rsup|4>>*<big|int><rsub|\<Omega\><rsub|1>>W<rsup|h><rsub|\<alpha\>><around*|(|x<rsub|3>,\<nabla\><rsub|h>
         y<rsup|h>|)>*\<mathd\>x>|<cell|\<geqslant\>>|<cell|<frac|1|2*\<theta\>>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around*|(|sym
         G<rsub|0>,G<rsub|1>|)>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><wide|Q|\<wide-bar\>><rsub|2><around|(|\<theta\><rsup|1/2>*<around|(|<grs>
-        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,-\<nabla\><rsup|2>
-        v|)>.>>>>
+        u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>,|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|4em><around*|\<nobracket\>|-\<nabla\><rsup|2>
+        v|)>*\<mathd\>x<rprime|'>.>>>>
       </eqnarray*>
 
       \;
@@ -2612,7 +2604,7 @@
       can write
 
       <\eqnarray*>
-        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|2em>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|<application-space|2em>>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,<around|(|I+\<varepsilon\>*h*A<rsup|h>+h*<wide|F|~><rsup|h>|)>*<around|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around|(|x<rsub|3>,I+h*<wide*|<around|(|\<varepsilon\>*<around*|(|A<rsup|h>+B<rsup|h>|)>+<wide|F|~><rsup|h>+o<around*|(|\<varepsilon\>|)>|)>|\<wide-squnderbrace\>><rsub|=:C<rsup|h>>|)>.>>>>
+        <tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|3>|<cwith|1|1|1|1|cell-hyphen|n>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<cell|<application-space|3em>W<rsub|0><around*|(|x<rsub|3>,\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>|<cell|>|<cell|>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,R<rsub|\<varepsilon\>><rsup|\<top\>>*\<nabla\><rsub|h>y<rsup|h>*<around*|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around*|(|x<rsub|3>,<around|(|I+\<varepsilon\>*h*A<rsup|h>+h*<wide|F|~><rsup|h>|)>*<around|(|I+\<varepsilon\>*h*B<rsup|h>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|W<rsub|0><around|(|x<rsub|3>,I+h*<wide*|<around|(|\<varepsilon\>*<around*|(|A<rsup|h>+B<rsup|h>|)>+<wide|F|~><rsup|h>+o<around*|(|\<varepsilon\>|)>|)>|\<wide-squnderbrace\>><rsub|=:C<rsup|h>>|)>.>>>>
       </eqnarray*>
 
       Because of <eqref|eq:thm:lki:fh> by our choice of <math|D> we need to
@@ -2890,7 +2882,7 @@
       the previous computations together we obtain:
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<frac|1|2>*<around*|[|<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|]>>|<cell|=>|<cell|h<rsup|2>*<around*|[|<wide|G|^><rsub|0>-x<rsub|3>*<wide|G|^><rsub|1>+<wide|<wide|<wide|B|~>|\<check\>>|^><rsub|s>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<around*|\<nobracket\>|<phantom|<wide|<wide|B|~>|\<check\>><rsub|s>>+<smash|<wide*|<sqrt|\<theta\>*><around*|(|B<around*|(|t|)><rsub|\<cdot\>3>\<otimes\>e<rsub|3>|)><rsub|s>+<tfrac|\<theta\>|2>*<around*|\||<wide|\<nabla\>|^>v|\|><rsup|2>*e<rsub|3>\<otimes\>e<rsub|3>+\<theta\>*<around*|(|\<partial\><rsub|3>d\<otimes\>e<rsub|3>|)><rsub|s>|\<wide-squnderbrace\>><rsub|H>>|]>>>|<row|<cell|>|<cell|>|<cell|<phantom|<wide|<wide|B|~>|\<check\>><rsub|s>>+o<around*|(|h<rsup|2>|)>,>>>>
+        <tformat|<table|<row|<cell|<frac|1|2>*<around*|[|<around*|(|M<rsup|h>|)><rsup|\<top\>>*M<rsup|h>-I|]>>|<cell|=>|<cell|h<rsup|2>*<around*|[|<wide|G|^><rsub|0>-x<rsub|3>*<wide|G|^><rsub|1>+<wide|<wide|<wide|B|~>|\<check\>>|^><rsub|s>|\<nobracket\>>>>|<row|<cell|>|<cell|>|<cell|<shift|<around*|\<nobracket\>|<phantom|<wide|<wide|B|~>|\<check\>><rsub|s>><smash|<below|<shift|<wide*|+<sqrt|\<theta\>*><around*|(|B<around*|(|t|)><rsub|\<cdot\>3>\<otimes\>e<rsub|3>|)><rsub|s>+<tfrac|\<theta\>|2>*<around*|\||<wide|\<nabla\>|^>v|\|><rsup|2>*e<rsub|3>\<otimes\>e<rsub|3>+\<theta\>*<around*|(|\<partial\><rsub|3>d\<otimes\>e<rsub|3>|)><rsub|s>|\<wide-squnderbrace\>>||>|H>>|]>|-1em|>>>|<row|<cell|>|<cell|>|<cell|<phantom|<wide|<wide|B|~>|\<check\>><rsub|s>>+o<around*|(|h<rsup|2>|)>,>>>>
       </eqnarray*>
 
       hence
@@ -3701,7 +3693,7 @@
   <\proof>
     <\footnote>
       We are grateful to Prof. Hornung for the help provided with this proof.
-    </footnote>
+    </footnote><no-break-here>
 
     <\step|Approximation>
       Let <math|v\<in\>W<rsup|2,2><rsub|s\<nospace\>h><around*|(|\<omega\>|)>>
@@ -4901,7 +4893,7 @@
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|F<rsub|0><around*|(|\<varphi\><rsub|2>,\<psi\><rsub|2>|)><around*|[|\<varphi\><rsub|1>,\<psi\><rsub|1>|]>>|<cell|=>|<cell|<around*|\<langle\>|<value|grs>
-        \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>+<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|=>|<cell|<around|\<langle\>|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>,<around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>|\<rangle\>><rsub|X>,>>>>
+        \<varphi\><rsub|1>,<value|grs> \<varphi\><rsub|2>+<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<tfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>\<psi\><rsub|1>,\<nabla\><rsup|2>\<psi\><rsub|2>|\<rangle\>>>>|<row|<cell|>|<cell|=>|<cell|<around|\<langle\>|<around*|(|\<varphi\><rsub|1>,\<psi\><rsub|1>|)>,<around|(|\<varphi\><rsub|2>+<wide|\<pi\>|~><around*|(|<around*|(|\<nabla\>v<rsub|0>\<otimes\>\<nabla\>\<psi\><rsub|2>|)><rsub|sym>|)>,<tfrac|1|12>*\<psi\><rsub|2>|)>|\<rangle\>><rsub|X>,>>>>
       </eqnarray*>
 
       where we defined <math|<wide|\<pi\>|~>\<assign\><value|grs><rsup|-1>\<circ\>\<pi\>>,
@@ -5503,7 +5495,8 @@
       <around*|\||I<rsub|\<varepsilon\>><around*|(|v|)>-v|\|><rsub|r,p>\<leqslant\>C*\<varepsilon\><rsup|2-r>*<around*|\<\|\|\>|D<rsup|2>v|\<\|\|\>><rsub|0,p>,
     </equation*>
 
-    where <math|<around*|\||\<cdot\>|\|>> denotes the standard seminorm.
+    <no-break-here*>where <math|<around*|\||\<cdot\>|\|>> denotes the
+    standard seminorm.
   </lemma>
 
   <\proof>
@@ -6154,14 +6147,14 @@
   principal strains decreases while the other increases. This reflects the
   abrupt change of the minimiser to a cylindrical shape.
 
-  <big-figure|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|1par|||>|<label|fig:theta-strains-zero>Mean
+  <big-figure|<image|img/theta-strains-c47ffc3_zero_circle_proj.eps|0.95par|||>|<label|fig:theta-strains-zero>Mean
   principal strains of the minimiser as a function of <math|\<theta\>> for
   the flat disk.>
 
   We observe the same phenomenon when we plot the quotient of the principal
   axes of the deformed disk in Figure <reference|fig:theta-symmetry-zero>.
 
-  <big-figure|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|1par|||>|<label|fig:theta-symmetry-zero>Symmetry
+  <big-figure|<image|img/theta-symmetry-c47ffc3_zero_circle_proj.eps|0.95par|||>|<label|fig:theta-symmetry-zero>Symmetry
   of the minimiser as a function of <math|\<theta\>> for the flat disk.>
 
   The second initial condition tested is an orthotropically skewed
@@ -6176,8 +6169,6 @@
   <reference|fig:theta-strains-ani-parab> and
   <reference|fig:theta-symmetry-ani-parab>
 
-  <page-break*>
-
   \ 
 
   <big-figure|<tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<twith|table-lborder|0px>|<twith|table-rborder|0px>|<twith|table-bborder|0px>|<twith|table-tborder|0px>|<twith|table-lsep|0px>|<twith|table-rsep|0px>|<twith|table-bsep|0px>|<twith|table-tsep|0px>|<twith|table-valign|b>|<table|<row|<cell|<image|img/ani-parab-0b94093-top-01.eps|0.5par|||>>|<cell|<image|img/ani-parab-0b94093-top-51.eps|0.5par|||>>>|<row|<cell|<image|img/ani-parab-0b94093-top-61.eps|0.5par|||>>|<cell|<image|img/ani-parab-0b94093-top-91.eps|0.5par|||>>>>>>|Final
@@ -6190,16 +6181,14 @@
 
   \;
 
-  <big-figure|<image|img/theta-strains-0b94093_ani_parab_circle_proj.eps|1par|||>|<label|fig:theta-strains-ani-parab>Mean
+  <big-figure|<image|img/theta-strains-0b94093_ani_parab_circle_proj.eps|0.95par|||>|<label|fig:theta-strains-ani-parab>Mean
   principal strains of the minimiser as a function of <math|\<theta\>> for
   the skewed paraboloid.>
 
   <\big-figure>
-    <image|img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|1par|||>
+    <image|img/theta-symmetry-0b94093_ani_parab_circle_proj.eps|0.95par|||>
   </big-figure|<label|fig:theta-symmetry-ani-parab>Symmetry of the minimiser
   as a function of <math|\<theta\>> for the skewed paraboloid.>
-
-  \;
 
   <appendix|Auxiliary results><label|app:auxiliary>
 
@@ -6940,9 +6929,9 @@
     directional derivatives at <math|<wide|G|^>+c\<otimes\>e<rsub|3>> in
     direction <math|h\<in\>\<bbb-R\><rsup|3>>. Because
 
-    <\equation*>
-      Q<rsub|3><around*|(|<wide|G|^>+<around*|(|c+h|)>\<otimes\>e<rsub|3>|)>=Q<rsub|3><around*|(|<wide|G|^>+c\<otimes\>e<rsub|3>|)>+<wide*|Q<rsub|3><around*|(|h\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=o<around*|(|<around*|\||h|\|><rsup|2>|)>>+2*Q<rsub|3><around*|[|<wide|G|^>+c\<otimes\>e<rsub|3>,h\<otimes\>e<rsub|3>|]>,
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|Q<rsub|3><around*|(|<wide|G|^>+<around*|(|c+h|)>\<otimes\>e<rsub|3>|)>>|<cell|=>|<cell|Q<rsub|3><around*|(|<wide|G|^>+c\<otimes\>e<rsub|3>|)>+<wide*|Q<rsub|3><around*|(|h\<otimes\>e<rsub|3>|)>|\<wide-squnderbrace\>><rsub|=o<around*|(|<around*|\||h|\|><rsup|2>|)>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*Q<rsub|3><around*|[|<wide|G|^>+c\<otimes\>e<rsub|3>,h\<otimes\>e<rsub|3>|]>,>>>>
+    </eqnarray*>
 
     we have:
 
@@ -7034,7 +7023,7 @@
     and <math|0\<less\>\<varepsilon\>\<ll\>1>. On the one hand:
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>>|<cell|=>|<cell|<wide*|W<rsub|0><around*|(|t,I|)>|\<wide-squnderbrace\>><rsub|=0>+<below|<wide*|D\<nospace\>W<rsub|0><around*|(|t,I|)>|\<wide-squnderbrace\>>|=0><around*|[|\<varepsilon\>*A|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,I|)><around*|[|\<varepsilon\>*A,\<varepsilon\>*A|]>+o<around*|(|\<varepsilon\><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|\<varepsilon\><rsup|2>|2>*Q<rsub|3><around*|(|t,A|)>+o<around*|(|\<varepsilon\><rsup|2>|)>.>>>>
+      <tformat|<table|<row|<cell|W<rsub|0><rsub|><around*|(|t,I+\<varepsilon\>*A|)>>|<cell|=>|<cell|<wide*|W<rsub|0><around*|(|t,I|)>|\<wide-squnderbrace\>><rsub|=0>+<below|<wide*|D\<nospace\>W<rsub|0><around*|(|t,I|)>|\<wide-squnderbrace\>>|=0><around*|[|\<varepsilon\>*A|]>+<frac|1|2>*D<rsup|2>W<rsub|0><around*|(|t,I|)><around*|[|\<varepsilon\>*A,\<varepsilon\>*A|]>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+o<around*|(|\<varepsilon\><rsup|2>|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|\<varepsilon\><rsup|2>|2>*Q<rsub|3><around*|(|t,A|)>+o<around*|(|\<varepsilon\><rsup|2>|)>.>>>>
     </eqnarray*>
 
     On the other hand, letting <math|F> be the projection of
@@ -7426,9 +7415,9 @@
     <math|\<psi\>\<in\>L<rsup|2><around*|(|\<Omega\>|)>> arbitrarily and
     estimate the integral
 
-    <\equation*>
-      <big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G*f*\<psi\>|)>*\<mathd\>x=<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G<rsub|n>*f*\<psi\>|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:A<rsub|n>>+<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f*\<psi\>-G*f*\<psi\>*|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:B<rsub|n>>.
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G*f*\<psi\>|)>*\<mathd\>x>|<cell|=>|<cell|<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f<rsub|n>*\<psi\>-G<rsub|n>*f*\<psi\>|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:A<rsub|n>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<wide*|<big|int><rsub|\<Omega\>><around*|(|G<rsub|n>*f*\<psi\>-G*f*\<psi\>*|)>*\<mathd\>x|\<wide-squnderbrace\>><rsub|=:B<rsub|n>>.>>>>
+    </eqnarray*>
 
     On the one hand, <math|f*\<psi\>\<in\>L<rsup|2>> thanks to <math|f> being
     uniformly bounded, and the <math|L<rsup|2>> weak convergence
@@ -7928,8 +7917,11 @@
 
   Throughout we assume <math|w\<in\>X\<assign\>W<rsup|1,2><around*|(|\<omega\>;\<bbb-R\><rsup|2>|)>\<times\>W<rsup|2,2><around*|(|\<omega\>|)>>.
 
-  In preparation for the computations to follow we collect the following
-  results:<\footnote>
+  With the notation of Lemma <reference|lem:q2-scalar-product>,
+  <math|<around*|\<langle\>|A,B|\<rangle\>>\<assign\><big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,B|]>>
+  and <math|<around*|\<langle\>|A|\<rangle\>>\<assign\><around*|\<langle\>|A,A|\<rangle\>>>,
+  we collect some results in preparation for the computations to
+  follow:<\footnote>
     Recall that if <math|Q<around*|[|\<cdot\>,\<cdot\>|]>> is a bilinear form
     in <math|\<bbb-R\><rsup|n\<times\>n>> and
     <math|F,G\<in\>\<bbb-R\><rsup|n\<times\>n>> are functions of
@@ -7952,28 +7944,28 @@
       Q<rsub|2><around*|(|F|)>=2*Q<rsub|2><around*|[|\<partial\><rsub|\<varepsilon\>\<nocomma\>\<varepsilon\>><rsup|2>
       F,F|]>+2*Q<rsub|2><around*|(|\<partial\><rsub|\<varepsilon\>> F|)>.
     </equation*>
-  </footnote>
+  </footnote>\ 
 
   <\equation*>
     <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around|(|A+\<varepsilon\>*B|)>=2Q<rsub|2><around*|[|A+\<varepsilon\>*B,B|]><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>=2*Q<rsub|2><around*|[|A,B|]>,
+    <around|\<langle\>|A+\<varepsilon\>*B|\<rangle\>>=2*<around*|\<langle\>|A+\<varepsilon\>*B,B|\<rangle\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>=2<around*|\<langle\>|A,B|\<rangle\>>,
   </equation*>
 
-  <\equation*>
-    <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around|(|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|)>=2*Q<rsub|2><around*|[|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>C,B+2*\<varepsilon\>*C|]><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>=2*Q<rsub|2><around*|[|A,B|]>,
-  </equation*>
+  <\eqnarray*>
+    <tformat|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
+    <around|\<langle\>|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|\<rangle\>>>|<cell|=>|<cell|2*<around*|\<langle\>|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>C,B+2*\<varepsilon\>*C|\<rangle\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|=>|<cell|2*<around*|\<langle\>|A,B|\<rangle\>>,>>>>
+  </eqnarray*>
 
   and
 
   <\equation*>
     <frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around|(|A+\<varepsilon\>*B|)>=2*Q<rsub|2><around*|(|B|)>,
+    <around|\<langle\>|A+\<varepsilon\>*B|\<rangle\>>=2*<around*|\<langle\>|B|\<rangle\>>,
   </equation*>
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|<frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    Q<rsub|2><around|(|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|)>>|<cell|=>|<cell|2*Q<rsub|2><around*|[|2*C,A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|]><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*Q<rsub|2><around*|(|B+2*\<varepsilon\>*C|)><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|=>|<cell|4*Q<rsub|2><around*|[|A,C|]>+2*Q<rsub|2><around*|(|B|)>.>>>>
+    <around|\<langle\>|A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|\<rangle\>>>|<cell|=>|<cell|2*<around*|\<langle\>|2*C,A+\<varepsilon\>*B+\<varepsilon\><rsup|2>*C|\<rangle\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+2*<around*|\<langle\>|B+2*\<varepsilon\>*C|\<rangle\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>>>|<row|<cell|>|<cell|=>|<cell|4*<around*|\<langle\>|A,C|\<rangle\>>+2*<around*|\<langle\>|B|\<rangle\>>.>>>>
   </eqnarray*>
 
   <with-toc|hide-from-toc|<paragraph*|First variation>we begin with the first
@@ -7990,24 +7982,24 @@
     <tabular|<tformat|<cwith|1|1|1|1|cell-row-span|1>|<cwith|1|1|1|1|cell-col-span|2>|<cwith|2|-1|1|1|cell-halign|r>|<cwith|3|3|1|1|cell-width|>|<cwith|3|3|1|1|cell-hmode|auto>|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     I<around*|(|w+\<varepsilon\>*\<eta\>|)>>|<cell|>>|<row|<cell|=>|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     I<around*|(|u+\<varepsilon\>*\<varphi\>,v+\<varepsilon\>*\<psi\>|)>>>|<row|<cell|<space|2em>=>|<cell|<frac|\<theta\>|2>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    <big|int><rsub|\<omega\>>Q<rsub|2><around|(|<value|grs>
-    u+\<varepsilon\>*<grs> \<varphi\>+<tfrac|1|2>*<around*|(|\<nabla\>v+\<varepsilon\>*\<nabla\>\<psi\>|)>\<otimes\><around*|(|\<nabla\>v+\<varepsilon\>*\<nabla\>\<psi\>|)>|)>>>|<row|<cell|>|<cell|<space|2em>+<frac|1|24>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|\<nabla\><rsup|2>
-    v-I+\<varepsilon\>*\<nabla\><rsup|2>\<psi\>|)>>>|<row|<cell|=>|<cell|<frac|\<theta\>|2>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-    <big|int><rsub|\<omega\>>Q<rsub|2><around|(|A+<wide*|\<varepsilon\>*<grs>
-    \<varphi\>+<frac|\<varepsilon\>|2>*\<nabla\>v\<otimes\>\<nabla\>\<psi\>+<frac|\<varepsilon\>|2>*\<nabla\>\<psi\>\<otimes\>\<nabla\>v|\<wide-squnderbrace\>><rsub|\<varepsilon\>*B>+<wide*|<dfrac|\<varepsilon\><rsup|2>|2>*\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<wide-squnderbrace\>><rsub|\<varepsilon\><rsup|2>*C>|)>>>|<row|<cell|>|<cell|<space|2em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>
-    v-I,\<nabla\><rsup|2>\<psi\>|]>>>|<row|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|A,B|]>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>
-    v-I,\<nabla\><rsup|2>\<psi\>|]>>>|<row|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around|[|A,<grs>
-    \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|]>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>.>>>>>
+    <around|\<langle\>|<value|grs> u+\<varepsilon\>*<grs>
+    \<varphi\>+<tfrac|1|2>*<around*|(|\<nabla\>v+\<varepsilon\>*\<nabla\>\<psi\>|)>\<otimes\><around*|(|\<nabla\>v+\<varepsilon\>*\<nabla\>\<psi\>|)>|\<rangle\>>>>|<row|<cell|>|<cell|<space|2em>+<frac|1|24>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
+    <around*|\<langle\>|\<nabla\><rsup|2>
+    v-I+\<varepsilon\>*\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>|<row|<cell|=>|<cell|<frac|\<theta\>|2>*<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
+    <around|\<langle\>|A+<wide*|\<varepsilon\>*<grs>
+    \<varphi\>+<frac|\<varepsilon\>|2>*\<nabla\>v\<otimes\>\<nabla\>\<psi\>+<frac|\<varepsilon\>|2>*\<nabla\>\<psi\>\<otimes\>\<nabla\>v|\<wide-squnderbrace\>><rsub|\<varepsilon\>*B>|\<nobracket\>>>>|<row|<cell|>|<cell|<space|2em><around|\<nobracket\>|+<wide*|<dfrac|\<varepsilon\><rsup|2>|2>*\<nabla\>\<psi\>\<otimes\>\<nabla\>\<psi\>|\<wide-squnderbrace\>><rsub|\<varepsilon\><rsup|2>*C>|\<rangle\>>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
+    v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>*\<mathd\>x>>|<row|<cell|=>|<cell|\<theta\>*<around*|\<langle\>|A,B|\<rangle\>>+<frac|1|12>*<big|int><rsub|\<omega\>><around*|\<langle\>|\<nabla\><rsup|2>
+    v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>|<row|<cell|=>|<cell|\<theta\>*<around|\<langle\>|A,<grs>
+    \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.>>>>>
   </equation*>
 
   We have then:
 
   <\eqnarray*>
     <tformat|<twith|table-hyphen|n>|<table|<row|<cell|\<delta\>
-    I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|\<theta\>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|<value|grs>
+    I<around*|(|w;\<eta\>|)>>|<cell|=>|<cell|\<theta\>*<around*|\<langle\>|<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<grs>
-    \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|]>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|12>*<big|int><rsub|\<omega\>>Q<rsub|2><around*|[|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|]>.<eq-number><label|eq:first-directional-derivative>>>>>
+    \<varphi\>+<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>.<eq-number><label|eq:first-directional-derivative>>>>>
   </eqnarray*>
 
   <with-toc|hide-from-toc|<paragraph*|First Fréchet derivative>With estimates
@@ -8657,7 +8649,7 @@
 <\initial>
   <\collection>
     <associate|font|stix>
-    <associate|font-base-size|11>
+    <associate|font-base-size|12>
     <associate|global-author|Miguel de Benito Delgado>
     <associate|global-subject|Effective theories for multilayered plates.
     Ph.D. Thesis>
@@ -8665,9 +8657,9 @@
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
     <associate|page-medium|paper>
-    <associate|page-screen-margin|true>
-    <associate|page-type|b5>
-    <associate|page-width-margin|true>
+    <associate|page-offset|1>
+    <associate|page-packet|2>
+    <associate|page-type|a5>
     <associate|preamble|false>
     <associate|save-aux|false>
     <associate|visited-color|#00007f>
