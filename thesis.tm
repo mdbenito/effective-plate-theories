@@ -2007,7 +2007,7 @@
 
   <\eqnarray*>
     <tformat|<table|<row|<cell|\<cal-I\><rsup|\<theta\>><rsub|v\<nospace\>K><around*|(|u,v|)>>|<cell|=>|<cell|<frac|\<theta\>|2>*<big|int><rsub|\<Omega\><rsub|1>>Q<rsub|2><around|(|x<rsub|3>,<value|grs>
-    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x+<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3><rsup|2>*Q<rsub|2><around*|(|x<rsub|3>,\<nabla\><rsup|2>
+    u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<space|1em>+<frac|1|2>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3><rsup|2>*Q<rsub|2><around*|(|x<rsub|3>,\<nabla\><rsup|2>
     v-I|)>*\<mathd\>x>>|<row|<cell|>|<cell|>|<cell|<space|1em>-<sqrt|\<theta\>>*<big|int><rsub|\<Omega\><rsub|1>>x<rsub|3>*Q<rsub|2><around*|[|x<rsub|3>,<value|grs>
     u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,\<nabla\><rsup|2>
     v-I|]>*\<mathd\>x,>>>>
@@ -5181,7 +5181,7 @@
       <\big-figure>
         \;
 
-        <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.460002gw|0.669985gh>>|gr-geometry|<tuple|geometry|0.632605par|0.441778par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
+        <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.450003gw|0.669985gh>>|gr-geometry|<tuple|geometry|0.684776par|0.441778par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
         yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>
 
         \;
@@ -8656,9 +8656,11 @@
     <associate|info-flag|detailed>
     <associate|locus-color|#00007f>
     <associate|math-font|math-stix>
+    <associate|page-border|attached>
     <associate|page-medium|paper>
     <associate|page-offset|1>
     <associate|page-packet|2>
+    <associate|page-screen-margin|false>
     <associate|page-type|a5>
     <associate|preamble|false>
     <associate|save-aux|false>

@@ -35,15 +35,15 @@
 
   <assign|tex-odd-side-margin|<macro|3mm>>
 
-  <assign|tex-even-side-margin|<macro|0mm>>
+  <assign|tex-even-side-margin|<macro|-7mm>>
 
-  <assign|tex-text-width|<macro|118mm>>
+  <assign|tex-text-width|<macro|115mm>>
 
   \;
 
   <assign|tex-voffset|<macro|-10.4mm>>
 
-  <assign|tex-hoffset|<macro|-10.4mm>>
+  <assign|tex-hoffset|<macro|-6.4mm>>
 
   <assign|tex-top-margin|<macro|-5mm>>
 
@@ -61,7 +61,7 @@
 
   \;
 
-  <assign|tex-footnote-sep|<macro|7pt>>
+  <assign|tex-footnote-sep|<macro|2.5mm>>
 
   <assign|*tex-footnote-tm-barlen|<macro|0.4par>>
 
@@ -69,9 +69,9 @@
 
   <assign|*tex-float-sep|<macro|<tmlen|10pt|12pt|14pt>>>
 
-  <assign|tex-margin-par-width|<macro|70pt>>
+  <assign|tex-margin-par-width|<macro|12mm>>
 
-  <assign|*tex-margin-par-sep|<macro|9pt>>
+  <assign|*tex-margin-par-sep|<macro|3mm>>
 
   <active*|<\src-comment>
     Global layout.
