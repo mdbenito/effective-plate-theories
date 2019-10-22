@@ -1912,7 +1912,7 @@
   <math|\<theta\>> moves from <math|\<infty\>> to <math|0>. In this sense one
   can say that the theory of von Kármán type bridges the other two. More
   precisely, in Section <reference|sec:gamma-convergence-interpolation> we
-  prove:
+  prove:<new-page>
 
   <\theorem>
     <label|thm:gamma-interpolating><dueto|Interpolating regime>Assume
@@ -2807,7 +2807,7 @@
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|\<nabla\><rsub|h><rsup|\<top\>>
-        y<rsup|h>*\<nabla\><rsub|h> y<rsup|h>>|<cell|=>|<cell|<around*|(|I+h*<sqrt|\<theta\>>*E<rsup|\<top\>>+h<rsup|2>*\<theta\>*F<rsup|\<top\>>|)>*<around*|(|I+h*<sqrt|\<theta\>>*E+h<rsup|2>*\<theta\>*F|)>+\<cal-O\><around*|(|h<rsup|3>|)>>>|<row|<cell|>|<cell|=>|<cell|I+<below|<wide*|h*<sqrt|\<theta\>>*2*E<rsub|s>|\<wide-squnderbrace\>>|=0>+h<rsup|2>*\<theta\>*<below|<wide*|<around*|(|2*F<rsub|s>+E<rsup|\<top\>>*E|)>|\<wide-squnderbrace\>>|N>+\<cal-O\><around*|(|h<rsup|3>|)>>>>>
+        y<rsup|h>*\<nabla\><rsub|h> y<rsup|h>>|<cell|=>|<cell|<around*|(|I+h*<sqrt|\<theta\>>*E<rsup|\<top\>>+h<rsup|2>*\<theta\>*F<rsup|\<top\>>|)>*<around*|(|I+h*<sqrt|\<theta\>>*E+h<rsup|2>*\<theta\>*F|)>+\<cal-O\><around*|(|h<rsup|3>|)>>>|<row|<cell|>|<cell|=>|<cell|I+<below|<wide*|h*<sqrt|\<theta\>>*2*E<rsub|s>|\<wide-squnderbrace\>>|=0>+h<rsup|2>*\<theta\>*<below|<wide*|<around*|(|2*F<rsub|s>+E<rsup|\<top\>>*E|)>|\<wide-squnderbrace\>>|N>+\<cal-O\><around*|(|h<rsup|3>|)>,>>>>
       </eqnarray*>
 
       where we used that <math|E> is antisymmetric. For any matrix <math|M>
@@ -3948,11 +3948,11 @@
 
     <\equation*>
       F\<in\>\<cal-N\>\<assign\>argmin <around*|{|Q<rsub|2><rsup|\<ast\>><around*|(|F-F<rsub|0>|)>:F\<in\>\<bbb-R\><rsup|2\<times\>2><rsub|sym>,det
-      F=0|}>
+      F=0|}>,
     </equation*>
 
-    and <math|Q<rsub|2><rsup|\<ast\>>,F<rsub|0>> are given in Proposition
-    <reference|pro:effective-q2bar>.
+    <no-break-here*>and <math|Q<rsub|2><rsup|\<ast\>>,F<rsub|0>> are given in
+    Proposition <reference|pro:effective-q2bar>.
   </theorem>
 
   <\theorem>
@@ -5181,7 +5181,7 @@
       <\big-figure>
         \;
 
-        <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.450003gw|0.669985gh>>|gr-geometry|<tuple|geometry|0.684776par|0.441778par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
+        <with|gr-mode|<tuple|group-edit|props>|gr-frame|<tuple|scale|1cm|<tuple|0.450003gw|0.669985gh>>|gr-geometry|<tuple|geometry|0.684775par|0.459477par|center>|gr-grid|<tuple|empty>|gr-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-edit-grid-aspect|<tuple|<tuple|axes|none>|<tuple|1|none>|<tuple|10|none>>|gr-edit-grid|<tuple|empty>|gr-edit-grid-old|<tuple|cartesian|<point|0|0>|1>|gr-fill-color|orange|gr-opacity|30%|gr-line-width|0.5ln|<graphics||<with|opacity|30%|fill-color|pastel
         yellow|line-width|0.5ln|<carc|<point|-3.5|-0.6>|<point|-0.5|-3.4>|<point|2.5|-0.6>>>|<with|opacity|30%|fill-color|orange|line-width|0.5ln|<carc|<point|0|1>|<point|1.0|0.0>|<point|0.0|-1.0>>>|<point|0|0>|<point|-0.5|-0.6>|<with|dash-style|10|<carc|<point|0|-4>|<point|-4.0|0.0>|<point|0.0|4.0>>>|<point|-0.2|-3>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|3.82323731858297|1.17594915102419>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-3.28454075805271|-1.52830460091433>>>|<with|dash-style|10|line-width|0.5ln|<line|<point|0|0>|<point|-0.771000667087247|0.636834335876308>>>|<with|line-width|0.5ln|<line|<point|-0.5|-0.6>|<point|-0.2|-3.0>>>|<math-at|\<eta\>|<point|2.73555|1.18643>>|<math-at|<frac|2|3>*\<eta\>|<point|-3.09975081227676|-1.09402692485778>>|<math-at|<frac|\<eta\>|3>|<point|-0.327423997878026|0.49334906085461>>|<math-at|<wide|w|~><rsub|0>|<point|0.123710584191031|-0.313880474401376>>|<math-at|<wide|w|~><rsub|\<theta\>>|<point|-0.841645917184813|-0.289158665550999>>|<math-at|w|<point|-0.752216114155312|-3.01676881994973>>|<math-at|\<leqslant\>\<eta\>|<point|-0.260352186016669|-2.10011718878158>>>>
 
         \;
@@ -5935,11 +5935,11 @@
     u<rsub|\<varepsilon\>>|)>=Q<rsub|2><around*|(|<value|grs>
     u<rsub|\<varepsilon\>>|)>>, so
 
-    <\equation*>
-      <big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>
-      u<rsub|\<varepsilon\>>|)>=<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<value|grs>
-      u<rsub|\<varepsilon\>>|)>\<lesssim\><big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>\<lesssim\>J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>.
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<big|int><rsub|\<omega\>>Q<rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>>|<cell|=>|<cell|<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|<value|grs>
+      u<rsub|\<varepsilon\>>|)>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|<big|int><rsub|\<omega\>>Q<rsup|\<varepsilon\>><rsub|2><around*|(|A<rsub|\<varepsilon\>>|)>+<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>>>|<row|<cell|>|<cell|\<lesssim\>>|<cell|J<rsup|\<theta\>><rsub|\<varepsilon\>><around*|(|u<rsub|\<varepsilon\>>,z<rsub|\<varepsilon\>>|)>+<big|int><rsub|\<omega\>><wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>.>>>>
+    </eqnarray*>
 
     We claim now that <math|<around*|\<\|\|\>|<wide|I|^><rsub|\<varepsilon\>><around*|(|<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|)>-<around*|\||z<rsub|\<varepsilon\>>|\|><rsup|4>|\<\|\|\>><rsub|0,1>=\<cal-O\><around*|(|\<varepsilon\>|)>>.
     Indeed, by the local interpolation estimate (Lemma
@@ -6000,7 +6000,7 @@
 
     <\equation*>
       w<rsup|j+1><rsub|\<varepsilon\>>\<assign\>w<rsup|j><rsub|\<varepsilon\>>+\<alpha\><rsub|j>*\<pi\><rsub|u>
-      d<rsub|\<varepsilon\>><rsup|j>
+      d<rsub|\<varepsilon\>><rsup|j>,
     </equation*>
 
     with <math|w<rsub|\<varepsilon\>><rsup|0>=<around*|(|u<rsub|\<varepsilon\>><rsup|0>,v<rsub|\<varepsilon\>><rsup|0>|)>\<in\><around*|(|V<rsub|\<varepsilon\>>\<cap\>X<rsub|u>|)><rsup|2>>
@@ -6554,7 +6554,7 @@
 
     <\equation*>
       tr <around*|(|<around*|[|A|]>|)>=<below|max|S\<in\>SO<around*|(|n|)>>
-      tr <around*|(|A*S<rsup|\<top\>>|)>
+      tr <around*|(|A*S<rsup|\<top\>>|)>,
     </equation*>
 
     and the first equality is proved. We can prove the second one with
@@ -6887,7 +6887,7 @@
       Q<rsub|2><around*|(|t,G|)>=Q<rsub|3><around*|(|t,<wide|G|^>+\<cal-L\><around*|(|t,G|)>\<otimes\>e<rsub|3>|)>
     </equation*>
 
-    for all <math|G\<in\>\<bbb-R\><rsup|2\<times\>2>>.
+    <no-break-here*>for all <math|G\<in\>\<bbb-R\><rsup|2\<times\>2>>.
   </lemma>
 
   <\proof>
@@ -6908,7 +6908,7 @@
 
     <\equation>
       <label|eq:der=0><frac|\<partial\> Q<rsub|3>|\<partial\>
-      c><around*|(|<wide|G|^>+c<rprime|\<star\>>\<otimes\>e<rsub|3>|)>=<wide|0|\<vect\>>
+      c><around*|(|<wide|G|^>+c<rprime|\<star\>>\<otimes\>e<rsub|3>|)>=<wide|0|\<vect\>>.
     </equation>
 
     In fact, we prove that <math|c<rprime|\<star\>>=\<cal-L\><around*|(|G|)>>
@@ -7069,13 +7069,13 @@
     it holds that
 
     <\equation*>
-      Q<rsub|3><around*|(|t,F|)>\<geqslant\>c<rsub|1>*<around*|\||F|\|><rsup|2>
+      Q<rsub|3><around*|(|t,F|)>\<geqslant\>c<rsub|1>*<around*|\||F|\|><rsup|2>,
     </equation*>
 
     and
 
     <\equation*>
-      Q<rsub|2><around*|(|t,G|)>\<geqslant\>c<rsub|2>*<around*|\||G|\|><rsup|2>
+      Q<rsub|2><around*|(|t,G|)>\<geqslant\>c<rsub|2>*<around*|\||G|\|><rsup|2>,
     </equation*>
 
     uniformly in <math|t\<in\><around*|(|<frac*|-1|2>,<frac*|1|2>|)>>.\ 
@@ -7151,7 +7151,7 @@
     Additionally, we have Cauchy-Schwarz' inequality:
 
     <\equation>
-      <label|eq:cauchy-schwarz-q2><around*|\||<around*|\<langle\>|A,B|\<rangle\>>|\|>\<leqslant\><around*|\<langle\>|A,A|\<rangle\>><rsup|<frac*|1|2>>*<around*|\<langle\>|B,B|\<rangle\>><rsup|<frac*|1|2>>
+      <label|eq:cauchy-schwarz-q2><around*|\||<around*|\<langle\>|A,B|\<rangle\>>|\|>\<leqslant\><around*|\<langle\>|A,A|\<rangle\>><rsup|<frac*|1|2>>*<around*|\<langle\>|B,B|\<rangle\>><rsup|<frac*|1|2>>.
     </equation>
   </lemma>
 
@@ -7477,7 +7477,7 @@
     <\equation*>
       <below|lim|h<rprime|'>\<rightarrow\>0>
       F<rsup|h<rprime|'>><around*|(|y<rsup|h<rprime|'>>|)>=<below|linf|h\<rightarrow\>0>
-      F<rsup|h><around*|(|y<rsup|h>|)>
+      F<rsup|h><around*|(|y<rsup|h>|)>,
     </equation*>
 
     and since we want to show that the right hand side is greater or equal
@@ -8112,12 +8112,12 @@
     <eqref|eq:first-directional-derivative> and obtain for
     <math|\<psi\>\<in\>X<rsub|v>>:
 
-    <\equation*>
-      <frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
-      I<around*|(|u,v+\<varepsilon\>*\<psi\>|)>=\<theta\>*<around|\<langle\>|<value|grs>
-      u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>+<frac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
-      v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>
-    </equation*>
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<frac|\<mathd\>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
+      I<around*|(|u,v+\<varepsilon\>*\<psi\>|)>>|<cell|=>|<cell|\<theta\>*<around|\<langle\>|<value|grs>
+      u+<tfrac|1|2>*\<nabla\>v\<otimes\>\<nabla\>v,<around*|(|\<nabla\>v\<otimes\>\<nabla\>\<psi\>|)><rsub|sym>|\<rangle\>>>>|<row|<cell|>|<cell|>|<cell|<application-space|1em>+<dfrac|1|12>*<around*|\<langle\>|\<nabla\><rsup|2>
+      v-I,\<nabla\><rsup|2>\<psi\>|\<rangle\>>>>>>
+    </eqnarray*>
 
     And in the same manner as above we conclude that this expression yields
     the derivative <math|\<partial\><rsub|v>I<around*|(|u,v;\<theta\>|)>>.
