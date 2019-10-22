@@ -8360,8 +8360,8 @@
       functions. <newblock><with|font-shape|italic|Archive for Rational
       Mechanics and Analysis>, 175(2):287\U300, feb 2005.<newblock>
 
-      <bibitem*|Cia88><label|bib-ciarlet_mathematical_1988>Philippe<nbsp>G
-      Ciarlet. <newblock><with|font-shape|italic|Mathematical Elasticity:
+      <bibitem*|Cia88><label|bib-ciarlet_mathematical_1988>Philippe<nbsp>G.<nbsp>Ciarlet.
+      <newblock><with|font-shape|italic|Mathematical Elasticity:
       Three-Dimensional Elasticity>, <localize|volume><nbsp>1<localize| of
       ><with|font-shape|italic|Studies in Mathematics and Its Applications>.
       <newblock>Elsevier, 1988.<newblock>
@@ -8372,10 +8372,10 @@
       ><with|font-shape|italic|Studies in Mathematics and Its Applications>.
       <newblock>North-Holland, 1997.<newblock>
 
-      <bibitem*|Cia05><label|bib-ciarlet_introduction_2005>Philippe<nbsp>G
-      Ciarlet. <newblock><with|font-shape|italic|An Introduction to
-      Differential Geometry with Applications to Elasticity>.
-      <newblock>Springer, City University of Hong Kong, aug 2005.<newblock>
+      <bibitem*|Cia05><label|bib-ciarlet_introduction_2005>Philippe<nbsp>G.<nbsp>Ciarlet.
+      <newblock><with|font-shape|italic|An Introduction to Differential
+      Geometry with Applications to Elasticity>. <newblock>Springer, City
+      University of Hong Kong, aug 2005.<newblock>
 
       <bibitem*|CM08><label|bib-conti_confining_2008>Sergio Conti<localize|
       and >Francesco Maggi. <newblock>Confining thin elastic sheets and
