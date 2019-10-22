@@ -35,9 +35,9 @@
 
   <assign|tex-odd-side-margin|<macro|3mm>>
 
-  <assign|tex-even-side-margin|<macro|-7mm>>
+  <assign|tex-even-side-margin|<macro|-5mm>>
 
-  <assign|tex-text-width|<macro|115mm>>
+  <assign|tex-text-width|<macro|113mm>>
 
   \;
 
@@ -49,7 +49,7 @@
 
   <assign|*tex-head-height|<macro|10pt>>
 
-  <assign|tex-head-sep|<macro|10pt>>
+  <assign|tex-head-sep|<macro|5mm>>
 
   <assign|*tex-top-skip|<macro|9pt>>
 
