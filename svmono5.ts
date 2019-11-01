@@ -53,7 +53,7 @@
 
   <assign|*tex-top-skip|<macro|9pt>>
 
-  <assign|tex-text-height|<macro|180mm>>
+  <assign|tex-text-height|<macro|176mm>>
 
   <assign|*tex-foot-height-heuristic|<macro|1em>>
 
