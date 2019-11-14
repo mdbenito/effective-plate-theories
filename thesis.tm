@@ -227,7 +227,7 @@
   \;
 
   <\table-of-contents|toc>
-    <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+    <vspace*|12em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|20pt|par-first|<quote|<tmlen|-42507.2>>|par-mode|left>
         <yes-indent><with|font-series|bold|math-font-series|bold|<resize|1|||20pt|>Lower
         dimensional models in elasticity>
@@ -516,8 +516,8 @@
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
       <\with|par-left|<quote|<tmlen|90327.8>>|par-first|<quote|<tmlen|-47820.6>>|par-mode|left>
         <yes-indent><resize|A.6|||22.5pt|>Compactness and identification of
-        limit strain <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-        </with>
+        the limit strain <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      </with>
     </cell>|<cell|<pageref|auto-53>>>>>>
 
     <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
@@ -3616,6 +3616,8 @@
       \<cal-I\><rsub|v\<nospace\>K><rsup|\<theta\>><around*|(|u<rsub|\<theta\>>,v<rsub|\<theta\>>|)>>|<cell|\<geqslant\>>|<cell|<frac|1|2>*<big|int><rsub|\<omega\>><big|int><rsub|<frac*|-1|2>><rsup|<frac*|1|2>>Q<rsub|2><around*|(|x<rsub|3>,<grs>
       u-x<rsub|3>*\<nabla\><rsup|2>v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|=>|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>.>>>>
     </eqnarray*>
+
+    \;
   </proof>
 
   <\theorem>
@@ -7410,7 +7412,7 @@
   <\proof>
     Let <math|M\<assign\>sup<rsub|n> <around*|\<\|\|\>|f<rsub|n>|\<\|\|\>><rsub|\<infty\>>>.
     Observe first that <math|<big|int><rsub|\<Omega\>><around*|\||f<rsub|n>*G<rsub|n>|\|><rsup|2>*\<mathd\>x\<leqslant\>M<rsup|2>*<around*|\<\|\|\>|G<rsub|n>|\<\|\|\>><rsup|2><rsub|2>\<less\>\<infty\>>
-    and analogously the product <math|f*G\<in\>L<rsup|2>>. Therefore these
+    and, analogously, the product <math|f*G\<in\>L<rsup|2>>. Therefore these
     are elements of the dual <math|<around*|(|L<rsup|2>|)><rprime|'>\<simeq\>L<rsup|2>>
     and we may indeed attempt to show weak convergence. To this end we take
     <math|\<psi\>\<in\>L<rsup|2><around*|(|\<Omega\>|)>> arbitrarily and
@@ -7601,7 +7603,7 @@
   <reference|chap:hierarchy> and in particular Theorem
   <reference|thm:gamma-hierarchy>.
 
-  <section|Compactness and identification of limit
+  <section|Compactness and identification of the limit
   strain><label|sec:compactness-hierarchy>
 
   We collect here some known results proving compactness of sequences of
@@ -7963,6 +7965,8 @@
     <frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
     <around|\<langle\>|A+\<varepsilon\>*B|\<rangle\>>=2*<around*|\<langle\>|B|\<rangle\>>,
   </equation*>
+
+  <no-break-here>
 
   <\eqnarray*>
     <tformat|<cwith|2|2|3|3|cell-bsep|0.3em>|<cwith|2|2|3|3|cell-tsep|0.3em>|<twith|table-hyphen|y>|<table|<row|<cell|<frac|\<mathd\><rsup|2>|\<mathd\>\<varepsilon\>><move|\|<rsub|\<varepsilon\>=0>||-1.4spc>
