@@ -3157,6 +3157,8 @@
       y<rsup|h>-R<rsup|h>|\<\|\|\>><rsub|0,2>>|<cell|=>|<cell|<around*|\<\|\|\>|\<mathe\><rsup|-h<rsup|\<alpha\>-2>*E<rsub|a>>*\<nabla\><rsub|h>
       y<rsup|h>-I|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|=>|<cell|<around*|\<\|\|\>|<around*|(|I-h<rsup|\<alpha\>-2>*E<rsub|a>|)>*<around*|(|I+h<rsup|\<alpha\>-2>*E<rsub|a>|)>+\<cal-O\><around*|(|h<rsup|\<alpha\>-1>|)>-I|\<\|\|\>><rsub|0,2>>>|<row|<cell|>|<cell|=>|<cell|\<cal-O\><around*|(|h<rsup|\<alpha\>-1>|)>.>>>>
     </eqnarray*>
+
+    \;
   </proof>
 
   Together with the compactness results of Appendix
@@ -3654,7 +3656,7 @@
       u-x<rsub|3>*\<nabla\><rsup|2> v+<wide|B|\<check\>><around*|(|x<rsub|3>|)>|)>*\<mathd\>x<rsub|3>*\<mathd\>x<rprime|'>>>|<row|<cell|>|<cell|<above|=|>>|<cell|\<cal-I\><rsub|l\<nospace\>v\<nospace\>K><around*|(|u,v|)>,>>>>
     </eqnarray*>
 
-    as stated.
+    <no-break-here*>as stated.
   </proof>
 
   <section|Approximation and representation
