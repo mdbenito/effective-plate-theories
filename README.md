@@ -6,6 +6,10 @@ in is commit
 [dbdb9f6](https://bitbucket.org/mdbenito/effective/commits/dbdb9f6cbddadb116001bc46b383a2b873c9cec2)
 (tagged as 'submitted').
 
+The revision in print is in commit
+[1d5a836](https://bitbucket.org/mdbenito/effective/commits/1d5a836076d04025797bbdf71024190f6e66c8bd)
+(tagged as 'in print').
+
 **This project uses [git-lfs](https://git-lfs.github.com/). You need to
 install it before cloning the repository.**
 
